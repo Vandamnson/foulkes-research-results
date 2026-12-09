@@ -1,0 +1,66 @@
+FixedRank.Radial.Words.bracket_nonzero {k d h : ℕ} (hh : h ≤ d + 1) {s : Fin h → Fin k} (hs : Function.Injective s) :
+  ∃ x, FixedRank.Radial.Words.bracket hh s x ≠ 0
+'FixedRank.Radial.Words.bracket_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.exists_generic.{u_1} {k d : ℕ} {ι : Type u_1} (S : Finset ι)
+  (f : ι → (Fin k → FixedRank.Radial.Ix d → ℂ) → ℂ) (hp : ∀ i ∈ S, FixedRank.Radial.Words.SlotPoly (f i))
+  (hn : ∀ i ∈ S, ∃ x, f i x ≠ 0) : ∃ x, ∀ i ∈ S, f i x ≠ 0
+'FixedRank.Radial.Words.exists_generic' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.separator_labels {k m : ℕ} (hm : 2 ≤ m) (hk : m + 3 ≤ k) (σ : Equiv.Perm (Fin k)) (hσ : σ ≠ 1) :
+  ∃ r s t u i j,
+    i ≠ j ∧
+      Function.Injective r ∧
+        Function.Injective s ∧
+          Function.Injective t ∧
+            Function.Injective u ∧
+              FixedRank.Radial.Words.degreeAt r + FixedRank.Radial.Words.degreeAt s =
+                  FixedRank.Radial.Words.degreeAt t + FixedRank.Radial.Words.degreeAt u ∧
+                ¬Function.Injective (FixedRank.Radial.Words.collapse i j ∘ r) ∧
+                  Function.Injective (FixedRank.Radial.Words.collapse i j ∘ t) ∧
+                    Function.Injective (FixedRank.Radial.Words.collapse i j ∘ u) ∧
+                      Function.Injective (FixedRank.Radial.Words.collapse i j ∘ ⇑σ ∘ r) ∧
+                        Function.Injective (FixedRank.Radial.Words.collapse i j ∘ ⇑σ ∘ s)
+'FixedRank.Radial.Words.separator_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.rotate_fill {k m d : ℕ} [NeZero k] (hm : m ≤ d + 1) {x : Fin k → FixedRank.Radial.Ix d → ℂ}
+  (hx : FixedRank.Radial.Words.GoodPoint x) {r s : Fin m → Fin k} (hr : Function.Injective r)
+  (hs : Function.Injective s) {F : (Fin k → FixedRank.Radial.Ix d → ℂ) → ℂ}
+  (hF :
+    FixedRank.Radial.Words.Realized (FixedRank.Radial.Words.colShape d m + FixedRank.Radial.Words.colShape d m)
+      (FixedRank.Radial.Words.degreeAt r + FixedRank.Radial.Words.degreeAt s) F)
+  (hne : F x ≠ 0) {y : Fin k → FixedRank.Radial.Ix d → ℂ} (hz : F y = 0) :
+  ∃ G,
+    FixedRank.Radial.Words.Realized ((2 * k) • FixedRank.Radial.Words.colShape d m) (fun x => 2 * m) G ∧
+      G x ≠ 0 ∧ G y = 0
+'FixedRank.Radial.Words.rotate_fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.generic_good (k d : ℕ) : FixedRank.Radial.Words.GenericSlots FixedRank.Radial.Words.GoodPoint
+'FixedRank.Radial.Words.generic_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.generic_separates {k d m : ℕ} (hm : 2 ≤ m) (hd : m ≤ d + 1) (hk : m + 3 ≤ k)
+  (σ : Equiv.Perm (Fin k)) (hσ : σ ≠ 1) : FixedRank.Radial.Words.GenericSlots (FixedRank.Radial.Words.Separates m σ)
+'FixedRank.Radial.Words.generic_separates' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.isolate {k d m : ℕ} (hm : 2 ≤ m) (hd : m ≤ d + 1) (hk : m + 3 ≤ k) :
+  ∃ x G,
+    FixedRank.Radial.Words.GoodPoint x ∧
+      FixedRank.Radial.Words.Realized (FixedRank.Radial.Words.buffers k • FixedRank.Radial.Words.colShape d m)
+          (fun x => FixedRank.Radial.Words.used k m) G ∧
+        G x ≠ 0 ∧ ∀ (σ : Equiv.Perm (Fin k)), σ ≠ 1 → G (x ∘ ⇑σ) = 0
+'FixedRank.Radial.Words.isolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.fill_columns {k d a : ℕ} {x : Fin k → FixedRank.Radial.Ix d → ℂ}
+  (hx : FixedRank.Radial.Words.GoodPoint x) (hk : d + 1 ≤ k) (D : Fin (d + 1) → ℕ) (ht : ∑ i, (↑i + 1) * D i = k * a) :
+  ∃ F, FixedRank.Radial.Words.Realized (FixedRank.Packets.ofColumns D) (fun x => a) F ∧ F x ≠ 0
+'FixedRank.Radial.Words.fill_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.fixed_support {k d a : ℕ} (m : Fin (d + 1)) (hm : 1 ≤ ↑m) (hk : d + 4 ≤ k) (D : Fin (d + 1) → ℕ)
+  (ht : ∑ i, (↑i + 1) * D i = k * a) (hb : FixedRank.Radial.Words.buffers k ≤ D m) :
+  0 < FixedRank.coeff k a (FixedRank.Packets.ofColumns D)
+'FixedRank.Radial.Words.fixed_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.outer_support (d : ℕ) :
+  ∃ K B,
+    ∀ (a b : ℕ) (l : FixedRank.Shape d) (m : Fin (d + 1)),
+      1 ≤ ↑m → K ≤ b → FixedRank.IsShape b a l → b * B ≤ FixedRank.Packets.columns l m → 0 < FixedRank.coeff b a l
+'FixedRank.Radial.Words.outer_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Separator.Balance, 11 theorem declarations
+Audited Separator.Generic, 14 theorem declarations
+Audited Separator.Labels, 9 theorem declarations
+Audited Separator.Rotate, 5 theorem declarations
+Audited Separator.Open, 6 theorem declarations
+Audited Separator.Isolate, 3 theorem declarations
+Audited Separator.Occurrence, 16 theorem declarations
+Separator audit passed for 64 theorem declarations in 7 modules

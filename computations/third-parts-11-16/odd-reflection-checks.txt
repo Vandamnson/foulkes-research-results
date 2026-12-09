@@ -1,0 +1,4 @@
+Odd M through 65
+Telescoping identities 5984
+Adjacent signs at r >= 1 496
+Endpoint bracket tests 560

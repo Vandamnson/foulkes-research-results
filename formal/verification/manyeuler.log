@@ -1,0 +1,69 @@
+FixedRank.ManyEuler.encode_val {d b : ℕ} {v : FixedRank.Shape d} (hv : FixedRank.mass v = b) (i : Fin d) :
+  ↑(FixedRank.ManyEuler.encode b v i) = FixedRank.tail v i
+'FixedRank.ManyEuler.encode_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ManyEuler.recover {d b : ℕ} {v : FixedRank.Shape d} (hv : FixedRank.mass v = b) :
+  FixedRank.ManyEuler.undo b (FixedRank.ManyEuler.encode b v) = v
+'FixedRank.ManyEuler.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ManyEuler.record_injective {d a b : ℕ} {l : FixedRank.Shape d} : Function.Injective FixedRank.ManyEuler.record
+'FixedRank.ManyEuler.record_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ManyEuler.recorded {d a b : ℕ} {l : FixedRank.Shape d} (s : FixedRank.ManyEuler.Entries a b l)
+  (q : Fin d → ℝ) :
+  ∏ z, FixedRank.ManyEuler.value q z ^ ↑(FixedRank.ManyEuler.record s z) = ∏ i, q i ^ FixedRank.tail l i
+'FixedRank.ManyEuler.recorded' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ManyEuler.generating {d : ℕ} (a b : ℕ) (l : FixedRank.Shape d) {q : Fin d → ℝ} (hq : ∀ (i : Fin d), 0 < q i) :
+  ↑(FixedRank.weightCount a b fun i => ↑(l i)) * ∏ i, q i ^ FixedRank.tail l i ≤
+    ∏ z, ∑ j, FixedRank.ManyEuler.value q z ^ ↑j
+'FixedRank.ManyEuler.generating' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ManyEuler.evaluate {d : ℕ} (D : Fin d → ℕ) (v : FixedRank.Slot d) :
+  ∏ i, FixedRank.ManyEuler.radius D i ^ v i = Real.exp (-FixedRank.ManyEuler.charge D v)
+'FixedRank.ManyEuler.evaluate' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ManyEuler.charge_mono {d : ℕ} (D : Fin d → ℕ) {v w : FixedRank.Slot d} (h : v ≤ w) :
+  FixedRank.ManyEuler.charge D v ≤ FixedRank.ManyEuler.charge D w
+'FixedRank.ManyEuler.charge_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ManyEuler.weight {d : ℕ} {D : Fin d → ℕ} (hD : ∀ (i : Fin d), 0 < D i) (a b : ℕ) (l : FixedRank.Shape d)
+  {w : FixedRank.Slot d} (hw : FixedRank.tail l ≤ w) :
+  ↑(FixedRank.weightCount a b fun i => ↑(l i)) ≤
+    (↑a + 1) * Real.exp (FixedRank.ManyEuler.charge D w + 4 * (FixedRank.ManyEuler.volume D - 1))
+'FixedRank.ManyEuler.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ManyEuler.cap {d : ℕ} {D : Fin (d + 1) → ℕ} (hD : ∀ (i : Fin (d + 1)), 0 < D i) {t a k : ℕ}
+  {l : FixedRank.Shape (d + 1)} (hk : k ≤ FixedRank.tail l 0) (ht : FixedRank.tail l 0 ≤ k + t) :
+  ↑(FixedRank.CapSlice.cost a k l) ≤
+    (↑a + 1) *
+      Real.exp
+        (FixedRank.ManyEuler.charge D (Fin.cons t fun i => FixedRank.tail l i.succ) +
+          4 * (FixedRank.ManyEuler.volume D - 1))
+'FixedRank.ManyEuler.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ManyEuler.radius_pos {d : ℕ} (D : Fin d → ℕ) (i : Fin d) : 0 < FixedRank.ManyEuler.radius D i
+'FixedRank.ManyEuler.radius_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ManyEuler.radius_lt {d : ℕ} {D : Fin d → ℕ} (hD : ∀ (i : Fin d), 0 < D i) (i : Fin d) :
+  FixedRank.ManyEuler.radius D i < 1
+'FixedRank.ManyEuler.radius_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ManyEuler.activity_pos {d k : ℕ} (D : Fin d → ℕ) (z : Fin d → Fin (k + 1)) :
+  0 < FixedRank.ManyEuler.activity D z
+'FixedRank.ManyEuler.activity_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ManyEuler.activity_le {d k : ℕ} {D : Fin d → ℕ} (hD : ∀ (i : Fin d), 0 < D i) (z : Fin d → Fin (k + 1)) :
+  FixedRank.ManyEuler.activity D z ≤ 1
+'FixedRank.ManyEuler.activity_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ManyEuler.activity_sum {d : ℕ} {D : Fin d → ℕ} (hD : ∀ (i : Fin d), 0 < D i) (k : ℕ) :
+  ∑ z, FixedRank.ManyEuler.activity D z ≤ FixedRank.ManyEuler.volume D
+'FixedRank.ManyEuler.activity_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ManyEuler.line {x : ℝ} {D : ℕ} (hd : 0 < D) (hx : 0 ≤ x) (hx' : x ≤ 1) (a k : ℕ) :
+  ∏ j, FixedRank.DoubleEuler.geom a (x * Real.exp (-1 / ↑D) ^ ↑j) ≤
+    FixedRank.DoubleEuler.geom a x * Real.exp (x * (4 * ↑D))
+'FixedRank.ManyEuler.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ManyEuler.split {d : ℕ} {D : Fin (d + 1) → ℕ} (a k : ℕ) :
+  ∏ z, FixedRank.DoubleEuler.geom a (FixedRank.ManyEuler.activity D z) =
+    ∏ z,
+      ∏ j,
+        FixedRank.DoubleEuler.geom a
+          (FixedRank.ManyEuler.activity (fun i => D i.succ) z * FixedRank.ManyEuler.radius D 0 ^ ↑j)
+'FixedRank.ManyEuler.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ManyEuler.rectangle {d : ℕ} {D : Fin d → ℕ} (hD : ∀ (i : Fin d), 0 < D i) (a k : ℕ) :
+  ∏ z, FixedRank.DoubleEuler.geom a (FixedRank.ManyEuler.activity D z) ≤
+    (↑a + 1) * Real.exp (4 * (FixedRank.ManyEuler.volume D - 1))
+'FixedRank.ManyEuler.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited ManyEuler.Encode, 7 theorem declarations
+Audited ManyEuler.Geometric, 9 theorem declarations
+Audited ManyEuler.Telescope, 2 theorem declarations
+Audited ManyEuler.Estimate, 10 theorem declarations
+ManyEuler audit passed for 28 theorem declarations in 4 modules

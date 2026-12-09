@@ -1,0 +1,164 @@
+FixedRank.BinaryBridge.height_add (d : ℕ) (u v : List ℕ) :
+  FixedRank.BinaryBridge.height d (u ++ v) = FixedRank.BinaryBridge.height d u + FixedRank.BinaryBridge.height d v
+'FixedRank.BinaryBridge.height_add' depends on axioms: [propext]
+FixedRank.BinaryBridge.height_head (d x : ℕ) (w : List ℕ) :
+  FixedRank.BinaryBridge.height d (x :: w) = ↑d - 2 * ↑x + FixedRank.BinaryBridge.height d w
+'FixedRank.BinaryBridge.height_head' depends on axioms: [propext]
+FixedRank.BinaryBridge.runs_add (d : ℕ) (H : ℤ) (u v : List ℕ) :
+  FixedRank.BinaryBridge.runs d H (u ++ v) ↔
+    FixedRank.BinaryBridge.runs d H u ∧ FixedRank.BinaryBridge.runs d (H + FixedRank.BinaryBridge.height d u) v
+'FixedRank.BinaryBridge.runs_add' depends on axioms: [propext]
+FixedRank.BinaryBridge.runs_buffer {d : ℕ} {H : ℤ} {w : List ℕ} (hw : ∀ x ∈ w, x ≤ d)
+  (hp : ∀ (u v : List ℕ), u ++ v = w → ↑d ≤ H + FixedRank.BinaryBridge.height d u) : FixedRank.BinaryBridge.runs d H w
+'FixedRank.BinaryBridge.runs_buffer' depends on axioms: [propext, Quot.sound]
+FixedRank.BinaryBridge.rotate_up {d : ℕ} (w : List ℕ) (hw : 0 ≤ FixedRank.BinaryBridge.height d w) :
+  ∃ u v, u ++ v = w ∧ ∀ (p q : List ℕ), p ++ q = v ++ u → 0 ≤ FixedRank.BinaryBridge.height d p
+'FixedRank.BinaryBridge.rotate_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryBridge.buffered_path {d j : ℕ} (w : List ℕ) (hcap : ∀ x ∈ w, x ≤ d)
+  (hw : 0 ≤ FixedRank.BinaryBridge.height d w) (hs : w.sum ≤ j) (hj : j ≤ w.sum + 2 * d) :
+  ∃ u v,
+    u ++ v = w ∧
+      have k := j - w.sum;
+      have z := 0 :: (v ++ u) ++ [0, min k d, k - d];
+      z.length = w.length + 4 ∧ z.sum = j ∧ FixedRank.BinaryBridge.runs d 0 z
+'FixedRank.BinaryBridge.buffered_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryBridge.entry_injective (d n j : ℕ) : Function.Injective FixedRank.BinaryBridge.entry
+'FixedRank.BinaryBridge.entry_injective' depends on axioms: [propext, Quot.sound]
+FixedRank.BinaryBridge.runs_cap {d : ℕ} {H : ℤ} {w : List ℕ} (h : FixedRank.BinaryBridge.runs d H w) (x : ℕ) :
+  x ∈ w → x ≤ d
+'FixedRank.BinaryBridge.runs_cap' depends on axioms: [propext, Quot.sound]
+FixedRank.BinaryBridge.encode_path {d n j r : ℕ} (h : 2 * j ≤ n * d) (hj : j ≤ r) (hr : r ≤ j + 2 * d)
+  (w : FixedRank.BinaryBridge.Word d n j) : ∃ y, FixedRank.BinaryBridge.undo n ↑y.1 ↑↑y.2 = ↑w
+'FixedRank.BinaryBridge.encode_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryBridge.path_count {d n j r : ℕ} (h : 2 * j ≤ n * d) (hj : j ≤ r) (hr : r ≤ j + 2 * d) :
+  Nat.card (FixedRank.BinaryBridge.Word d n j) ≤ (n + 1) * Nat.card (FixedRank.BinaryBridge.Path d (n + 4) r)
+'FixedRank.BinaryBridge.path_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryBridge.digits_inj {B : ℕ} {v w : List ℕ} (hv : ∀ x ∈ v, x < B) (hw : ∀ x ∈ w, x < B)
+  (hl : v.length = w.length) (he : FixedRank.BinaryBridge.digits B v = FixedRank.BinaryBridge.digits B w) : v = w
+'FixedRank.BinaryBridge.digits_inj' depends on axioms: [propext, Quot.sound]
+FixedRank.BinaryBridge.links_count (p : List ℕ) (i j : ℕ) :
+  List.count j (List.map Prod.fst (FixedRank.BinaryBridge.links p i)) = List.count j p ∧
+    List.count j (List.map Prod.snd (FixedRank.BinaryBridge.links p i)) = if j = i then p.length else 0
+'FixedRank.BinaryBridge.links_count' depends on axioms: [propext, Quot.sound]
+FixedRank.BinaryBridge.cost_links (B i : ℕ) (p : List ℕ) :
+  FixedRank.BinaryBridge.cost B (FixedRank.BinaryBridge.links p i) = p.length * B ^ i
+'FixedRank.BinaryBridge.cost_links' depends on axioms: [propext]
+FixedRank.BinaryBridge.pair_path {d i : ℕ} {w p : List ℕ} (hp : ∀ x ∈ p, x < i)
+  (hr : FixedRank.BinaryBridge.runs d (↑p.length) w) : ∃ E U, FixedRank.BinaryBridge.Edges d i w p E U
+'FixedRank.BinaryBridge.pair_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryBridge.edge_degree.{u_1} {K : Type u_1} [Field K] {B : ℕ} (hB : 1 < B) {E : List (ℕ × ℕ)}
+  (h : ∀ e ∈ E, e.1 < e.2) :
+  FixedRank.BinaryBridge.edgePoly K B E ≠ 0 ∧
+    (FixedRank.BinaryBridge.edgePoly K B E).natDegree = FixedRank.BinaryBridge.cost B E
+'FixedRank.BinaryBridge.edge_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryBridge.separated.{u_1, u_2} {K : Type u_1} [Field K] {ι : Type u_2} [Fintype ι] (p : ι → Polynomial K)
+  (hp : ∀ (i : ι), p i ≠ 0) (hinj : Function.Injective fun i => (p i).natDegree) (c : ι → K) (he : ∑ i, c i • p i = 0)
+  (i : ι) : c i = 0
+'FixedRank.BinaryBridge.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryBridge.path_polynomials.{u_1} {K : Type u_1} [Field K] {d n j : ℕ} (hd : 0 < d)
+  [Fintype (FixedRank.BinaryBridge.Path d n j)] :
+  ∃ E U,
+    (∀ (p : FixedRank.BinaryBridge.Path d n j), FixedRank.BinaryBridge.Edges d 0 ↑↑p [] (E p) (U p)) ∧
+      ∀ (c : FixedRank.BinaryBridge.Path d n j → K),
+        ∑ p, c p • FixedRank.BinaryBridge.edgePoly K (d + 1) (E p) = 0 →
+          ∀ (p : FixedRank.BinaryBridge.Path d n j), c p = 0
+'FixedRank.BinaryBridge.path_polynomials' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryBridge.step_test.{u_1, u_3} {I : Type u_1} {K : Type u_3} [Fintype I] [DecidableEq I] [Field K]
+  (x : I → K) (e : I → ℕ) (j : I) :
+  (FixedRank.BinaryBridge.test x fun i => e i + if i = j then 1 else 0) = FixedRank.BinaryBridge.test x e * x j
+'FixedRank.BinaryBridge.step_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryBridge.expand.{u_1, u_2, u_3} {I : Type u_1} {Ω : Type u_2} {K : Type u_3} [Fintype I] [DecidableEq I]
+  [Fintype Ω] [Field K] {b : I → ℕ} {x : Ω → I → K} {f : Ω → K}
+  (h : ∀ (e : I → ℕ), (∀ (i : I), e i ≤ b i) → ∑ w, f w * FixedRank.BinaryBridge.test (x w) e = 0) (L : List (I × K))
+  (e : I → ℕ) (hb : ∀ (i : I), e i + List.count i (List.map Prod.fst L) ≤ b i) :
+  ∑ w, f w * FixedRank.BinaryBridge.test (x w) e * FixedRank.BinaryBridge.select (x w) L = 0
+'FixedRank.BinaryBridge.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryBridge.interpolate.{u_1, u_2, u_3} {I : Type u_1} {Ω : Type u_2} {K : Type u_3} [Fintype I]
+  [DecidableEq I] [Fintype Ω] [Field K] {b : I → ℕ} {x : Ω → I → K} {f : Ω → K}
+  (h : ∀ (e : I → ℕ), (∀ (i : I), e i ≤ b i) → ∑ w, f w * FixedRank.BinaryBridge.test (x w) e = 0)
+  (sep :
+    ∀ (w : Ω),
+      ∃ L,
+        (∀ (i : I), List.count i (List.map Prod.fst L) ≤ b i) ∧
+          (∀ u ∈ L, x w u.1 ≠ u.2) ∧ ∀ (v : Ω), v ≠ w → ∃ u ∈ L, x v u.1 = u.2)
+  (w : Ω) : f w = 0
+'FixedRank.BinaryBridge.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryBridge.count_exclusions.{u_1} {n : ℕ} {K : Type u_1} (g : Fin n → Fin n → K) (l : List (Fin n))
+  (hl : l.Nodup) (i : Fin n) :
+  List.count i (List.map Prod.fst (FixedRank.BinaryBridge.exclusions g l)) = if i ∈ l then n - 1 - ↑i else 0
+'FixedRank.BinaryBridge.count_exclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryBridge.tower.{u_1} {n : ℕ} {K : Type u_1} [Field K] {x : Equiv.Perm (Fin n) → Fin n → K}
+  {f : Equiv.Perm (Fin n) → K}
+  (hx : ∀ (i : Fin n) (v w : Equiv.Perm (Fin n)), (∀ j < i, v j = w j) → (x v i = x w i ↔ v i = w i))
+  (h : ∀ (e : Fin n → ℕ), (∀ (i : Fin n), e i ≤ n - 1 - ↑i) → ∑ w, f w * FixedRank.BinaryBridge.test (x w) e = 0)
+  (w : Equiv.Perm (Fin n)) : f w = 0
+'FixedRank.BinaryBridge.tower' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryBridge.index_inj {n : ℕ} (ρ : Equiv.Perm (Fin n)) : Function.Injective (FixedRank.BinaryBridge.index ρ)
+'FixedRank.BinaryBridge.index_inj' depends on axioms: [propext, Quot.sound]
+FixedRank.BinaryBridge.index_last {n : ℕ} (ρ : Equiv.Perm (Fin n)) (i : Fin n) :
+  FixedRank.BinaryBridge.index ρ (↑i + 3) = 3 + ↑(ρ i)
+'FixedRank.BinaryBridge.index_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryBridge.index_early {n : ℕ} {v w : Equiv.Perm (Fin n)} {i : Fin n} (h : ∀ j < i, v j = w j) {k : ℕ}
+  (hk : k < ↑i + 3) : FixedRank.BinaryBridge.index v k = FixedRank.BinaryBridge.index w k
+'FixedRank.BinaryBridge.index_early' depends on axioms: [propext, Quot.sound]
+FixedRank.BinaryBridge.lower_ne.{u_1} {n : ℕ} {K : Type u_1} [Field K] {z : ℕ → K} (hz : Function.Injective z)
+  (ρ : Equiv.Perm (Fin n)) (i : Fin n) : FixedRank.BinaryBridge.lower z ρ i ≠ 0
+'FixedRank.BinaryBridge.lower_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryBridge.cross.{u_1} {K : Type u_1} [Field K] {a b c u v : K} (hac : a ≠ c) (hbc : b ≠ c) (hab : a ≠ b)
+  (hu : (a - u) * (b - c) ≠ 0) (hv : (a - v) * (b - c) ≠ 0) :
+  (a - c) * (b - u) / ((a - u) * (b - c)) = (a - c) * (b - v) / ((a - v) * (b - c)) ↔ u = v
+'FixedRank.BinaryBridge.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryBridge.chain.{u_1} {n : ℕ} {K : Type u_1} [Field K] {z : ℕ → K} (hz : Function.Injective z) (i : Fin n)
+  (v w : Equiv.Perm (Fin n)) (h : ∀ j < i, v j = w j) :
+  FixedRank.BinaryBridge.upper z v i / FixedRank.BinaryBridge.lower z v i =
+      FixedRank.BinaryBridge.upper z w i / FixedRank.BinaryBridge.lower z w i ↔
+    v i = w i
+'FixedRank.BinaryBridge.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryBridge.cleared.{u_1} {n : ℕ} {K : Type u_1} [Field K] {z : ℕ → K} (hz : Function.Injective z)
+  {f : Equiv.Perm (Fin n) → K}
+  (h :
+    ∀ (e : Fin n → ℕ),
+      (∀ (i : Fin n), e i ≤ n - 1 - ↑i) →
+        ∑ w,
+            f w *
+              ∏ i, FixedRank.BinaryBridge.upper z w i ^ e i * FixedRank.BinaryBridge.lower z w i ^ (n - 1 - ↑i - e i) =
+          0)
+  (w : Equiv.Perm (Fin n)) : f w = 0
+'FixedRank.BinaryBridge.cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryBridge.points_inj.{u_1} {K : Type u_1} [Field K] [CharZero K] {B : ℕ} (hB : 1 < B) (t : ℕ) :
+  Function.Injective (FixedRank.BinaryBridge.points K B t)
+'FixedRank.BinaryBridge.points_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryBridge.eval_edges.{u_1} {K : Type u_1} [Field K] (B t : ℕ) (E : List (ℕ × ℕ)) :
+  Polynomial.eval (FixedRank.BinaryBridge.points K B t 3) (FixedRank.BinaryBridge.edgePoly K B E) =
+    FixedRank.BinaryBridge.bracketEval (FixedRank.BinaryBridge.points K B t) E
+'FixedRank.BinaryBridge.eval_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryBridge.point_range.{u_1} {K : Type u_1} [Field K] [CharZero K] {B : ℕ} (hB : 1 < B) :
+  (Set.range fun t => FixedRank.BinaryBridge.points K B t 3).Infinite
+'FixedRank.BinaryBridge.point_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryBridge.tested_paths.{u_1} {K : Type u_1} [Field K] {d n r : ℕ} [CharZero K] (hd : 0 < d)
+  [Fintype (FixedRank.BinaryBridge.Path d n r)] :
+  ∃ E U,
+    (∀ (p : FixedRank.BinaryBridge.Path d n r), FixedRank.BinaryBridge.Edges d 0 ↑↑p [] (E p) (U p)) ∧
+      ∀ (c : FixedRank.BinaryBridge.Path d n r → K),
+        (∀ (z : ℕ → K),
+            Function.Injective z →
+              ∃ f,
+                f 1 = ∑ p, c p * FixedRank.BinaryBridge.bracketEval z (E p) ∧
+                  ∀ (e : Fin n → ℕ),
+                    (∀ (i : Fin n), e i ≤ n - 1 - ↑i) →
+                      ∑ w,
+                          f w *
+                            ∏ i,
+                              FixedRank.BinaryBridge.upper z w i ^ e i *
+                                FixedRank.BinaryBridge.lower z w i ^ (n - 1 - ↑i - e i) =
+                        0) →
+          ∀ (p : FixedRank.BinaryBridge.Path d n r), c p = 0
+'FixedRank.BinaryBridge.tested_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited BinaryBridge.Path, 38 theorem declarations
+Audited BinaryBridge.Interpolation, 7 theorem declarations
+Audited BinaryBridge.Edges, 33 theorem declarations
+Audited BinaryBridge.Tower, 5 theorem declarations
+Audited BinaryBridge.Leading, 6 theorem declarations
+Audited BinaryBridge.Ratio, 24 theorem declarations
+Audited BinaryBridge.Separate, 10 theorem declarations
+BinaryBridge audit passed for 123 theorem declarations in 7 modules

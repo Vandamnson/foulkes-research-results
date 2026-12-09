@@ -1,0 +1,1453 @@
+Ordinary Foulkes in each fixed rank
+Lean development, 8 December 2026
+
+Status
+======
+
+This is a partial formalization. The unresolved conclusion is
+
+  for each positive rank R there is N(R) such that for all b >= a >= N(R)
+  and every partition lambda of ab with at most R parts,
+  [s_lambda] h_a[h_b] <= [s_lambda] h_b[h_a].
+
+The exact statement in the coefficient model is FixedRank.FixedRankFoulkes.
+In the Schur model it is the left side of FixedRank.schur_iff_no_escape.
+That theorem is an equivalence. FixedRank.schur_fixedRank_of_estimates
+requires a proof of (forall d, Estimates d), which remains open here.
+
+Comparison at the square of the smaller degree
+===============================================
+
+For each fixed rank R >= 3 and positive integer K, the comparison holds
+eventually for all b >= a if K lambda_R >= a². There is also M(R)
+independent of K such that for b >= M(R) a it suffices that
+K lambda_3 >= a². The bounds on a may depend on R and K.
+See Universal.schur_square_last and Universal.long_range.
+Universal.schur_iff_no_square_edge retains all the restrictions below.
+
+Universal.schur_occurs in LargeGap/Positive.lean gives a separate
+positivity theorem. For each fixed R >= 2 there are L,N such that for
+a,b >= N, every partition of ab with at most R parts and second part at
+least L occurs in h_b[h_a]. For smaller second parts the two
+multiplicities agree once a and b are sufficiently large.
+Universal.same_support in LargeGap/Coincidence.lean proves that
+the two supports eventually coincide. Comparison of the positive
+multiplicities remains the central difficulty.
+
+Interior comparison and the remaining boundary
+===============================================
+
+Pieces/Complete.lean proves schur_interior_all_ratios. For each fixed
+rank R >= 3 and positive integer K there is N(R,K) such that for all
+b >= a >= N(R,K), the comparison holds whenever K lambda_i >= ab for
+every row. Equal rows are allowed. There is no upper bound on b/a.
+Grouping/Schur.lean gives strict comparison when a < b <= A*a for
+any fixed A in this same interior region, with a threshold depending
+also on A.
+
+Pieces.schur_iff_no_frontier_edge is an equivalence. A failure in some
+fixed rank would give a fixed R >= 3 and, for each n, a failing shape
+with exactly R positive rows, a >= n and n lambda_R < ab, satisfying
+all the earlier restrictions in Sample.Unresolved. Ruling out that
+family remains open. The separate reductions below describe earlier
+stages of this argument.
+The boundary reduction is schur_iff_no_unresolved_escape
+in Reduction/Boundary.lean. A failure yields a sequence at a single rank
+R >= 3 with a tending to infinity. Write r and s for the second and
+third parts, and T for the total after the first row. Along this sequence
+
+  R <= a < b <= r,   b < a(a-1),   b < T,   T+s >= 2a+4,   s >= 2.
+
+Conversely, such a sequence of failures refutes the fixed-rank statement.
+
+Window/Exclusion.lean strengthens the reduction in schur_iff_no_outside_escape.
+For any fixed natural A, a failure supplies a sequence as above and a
+constant B >= 0 such that every term has either b > A*a or
+
+  sum_i (lambda_i - ab/R)^2 > t (log a - B),
+  where t = ab(a+R)/(R(R+1)).
+
+Indeed, Window/Schur.lean proves strict comparison for a sufficiently
+large, a < b <= A*a, and sum of squared deviations at most t (log a - B).
+The threshold and B may depend on R and A. This includes b = a+1 for
+A >= 2. Equality of the degrees gives equality of the characters.
+TiltMean/Calibration.lean realizes any positive ordered vector of
+one-letter means summing to the degree by ordered positive radii.
+This is a statement about the monomial distribution. The alternating
+sum that extracts a Schur coefficient needs its own lower estimate.
+Separated/Schur.lean gives a second strict comparison theorem and the
+combined reduction schur_iff_no_remaining_escape. Fix R >= 3, A and
+delta > 0. There are constants L > 0 and N, uniform in the shape
+and the degrees, such that for N <= a < b <= A*a,
+
+  lambda_i >= delta*a*b for every i,
+  lambda_i - lambda_j >= L*a*sqrt(b) for every i < j
+
+imply strict comparison of the Schur coefficients. The proof uses a
+single set of radii for both characters. On the target side it matches
+the letter means to lambda/b exactly. The signed integral at these radii
+has a positive main term, with separate errors from the character and
+from the Weyl factors. Only an upper bound is needed on the source side.
+
+For any fixed A and delta > 0, any failure yields a sequence satisfying
+all the earlier restrictions and one additional disjunction at each term.
+Either b > A*a, some row is smaller than delta*a*b, or some pair is
+closer than L*a*sqrt(b). The logarithmic-window exclusion still applies.
+The four fields needed by schur_of_unresolved_estimates remain open.
+No assertion of novelty or of a complete proof is intended.
+
+Open INVENTORY.html for the proof status and references to mathlib from
+the Lean environment. BULK-CHECK.txt gives the scope of a counterexample
+to a uniformity assertion in the draft. It has no adverse implication for
+an individual multiplicity comparison.
+
+What the inventory checks
+=========================
+
+Library/Available.lean imports only Mathlib and prints the types of
+16 selected declarations. Read verification/mathlib-types.txt for the
+complete output. This list helps find reusable results. For example,
+Library/PartitionSeries.lean specializes the restricted partition product
+to the coefficient noOnesCount. This file is outside the core count.
+
+Inventory.lean reads the compiled core to find which Mathlib declarations
+the project actually uses. The separate Audit.lean walks transitive
+axiom dependencies. An instruction of the form #print axioms asks Lean
+to report those dependencies. It adds no assumption.
+
+Classical.axiomOfChoice in Exhaustion.lean selects one witness for each
+index from a proved existence statement. It relies on Classical.choice.
+Propositional extensionality (propext) lets equivalent propositions be
+identified. Quot.sound identifies quotient representatives proved
+equivalent. None of these principles supplies a multiplicity inequality.
+A theorem with an Estimates argument still requires that argument even
+when all its foundational dependencies are standard.
+
+How the development fits together
+===================================
+
+  Full multiset character           (Schur, Weights)
+       |  permutation symmetry and alternation
+       v
+  Finite bialternant expansion      (Symmetry, Expansion)
+       |  existence and uniqueness, then coefficient extraction
+       v
+  Full signed coefficient           (Alternant)
+       |  recover pure slots and the first exponent
+       v
+  Compressed signed coefficient     (Coefficients, Padding)
+       |-- rank 1, rank 2 and every two-row shape
+       |                            (Binary, RankTwo, TwoRows)
+       |-- first boundary and truncation
+       |                            (Increment, Units, FirstBoundary)
+       v
+  Delete trailing zeros              (DropLast)
+       v
+  Highest vectors on grids          (Character, GridWeight)
+       |  outer monotonicity plus inner stabilization
+       v
+  Remove second part <= a           (OuterStep, WidthCap, Narrow)
+       v
+  Lower b to at most the second part    (Quadratic/Frontier)
+       |  remove b >= a(a-1) by the grid shuffle
+       v
+  Remove t + third part <= 2a+2     (Layers/Schur, Layers/Restriction)
+       v
+  Remove third part <= 1             (Hooks/Finish)
+       v
+  Remove T+s = 2a+3 on the frontier  (Boundary/Compare)
+       v
+  Counterexample sequences           (Reduction/Boundary, WideReduction)
+       |
+       |-- thin third row                     OPEN
+       |-- bulk second row                    OPEN
+       |-- unequal subquadratic rows          OPEN
+       |-- comparable subquadratic rows       OPEN
+                                                   ^
+  Lattice contraction and tail bounds               |
+  (Contraction, Constrained, Shells, GapBounds)
+       ^
+  Integer center and LR array inequalities (EvenRound, Center, Tableau)
+       |
+  Need the character identities and pointwise estimates
+
+  Separate GL comparison            (Embedding)
+  The coefficient argument for large b uses the grid shuffle directly.
+
+Conventions
+===========
+
+Shape d has d+1 coordinates, in descending order for a valid partition.
+The first coordinate has index 0. A zero last part is allowed. In the
+sequence reduction the ambient rank is d+3. The letters r,s name parts
+two and three. The mass t is the sum of all parts after the first.
+
+The character in the core is specified by its weight counts. Each weight
+counts multisets of a monomials of degree b. The proof weight_finite
+rules out the convention Nat.card = 0 for infinite types here.
+The bialternant denominator uses exponents (0,-1,...,-d), a common
+monomial shift of the usual staircase. SchurExpansion is an identity at
+every integer exponent after multiplying by the denominator. The core uses
+this identity directly.
+
+Useful results
+==============
+
+* schur_exists, schur_unique, schur_extraction and schur_iff_compressed
+  prove that the definition by signed counts agrees with the unique
+  Schur coordinates in the preceding model. Uniqueness concerns the
+  coefficient function. Finite support sets can contain zero terms.
+* two_rows_coeff proves equality at any two degrees for all shapes with
+  at most two nonzero leading parts. rank_one and rank_two are unconditional.
+* first_boundary_coeff proves equality whenever 1 <= a <= b and t <= a+1.
+  The unmatched oversized slot pairs with its unit-vector decomposition.
+* difference_truncation, for 1 <= a <= k <= b and t <= k+1, proves
+
+      coeff b a l - coeff a b l = coeff k a l - coeff a k l.
+
+  Here l supplies a fixed tail. The individual terms can change.
+  compare_of_truncated adjusts the first part so the new partition has
+  size ak. For a >= 3 it is enough to test a < b < t. This is a reduction
+  to a smaller domain of possible witnesses. An original witness outside
+  that domain would give another witness inside it.
+* In the reduced domain the third row is positive and b < (R-1)r.
+  Sample.small_b and Sample.thin_b express the consequences for
+  subquadratic second rows and thin tails using integer inequalities.
+* Radial.Action.weyl_dimension gives the signed weight formula for
+  matrix units with a positive contravariant pairing. Its proof uses
+  a partial inverse of the shifted Casimir and cancellation of traces.
+  Radial.Words.grid_highest_coeff applies it to functions on grids
+  constant on the fibers of the row packing map. In this model the
+  weight multiplicity is exactly a multiset count.
+* outer_mono follows from inserting a pure row into a highest vector.
+  coeff_cap gives stabilization of the signed count as soon as the
+  inner degree reaches the second part. The proof marks oversized
+  slots and cancels alternating terms at a first collision. narrow_rank
+  combines the two statements through the square of side a. The rank
+  bound guarantees that the adjusted first part gives a partition.
+* integer_fiber_contraction uses Dickson's lemma to round toward an
+  integer center in a fixed additive fiber. contraction_preimage_bound
+  bounds the number of preimages by (2qC+1)^dimension.
+  gap_product_bound and penalty_bound control shifted gaps and slacks.
+  radius_bound shows that rounding from a shell of radius at most q+1
+  lands in a bounded central region when each scale is bounded below.
+  uniform_shells obtains one cutoff independent of the finite sets from
+  a geometric bound at each point and a lower bound in the center.
+  These hypotheses still need to be proved for the tableau sums.
+* drop_last_coeff proves stability under deletion of a trailing zero.
+  lengths_suffice reduces the global claim to partitions of exact length.
+* pieri_cancel and timesH_plethysm_zero give a signed cancellation and a
+  width obstruction for a product with a complete homogeneous factor.
+  The width cap and highest-weight argument above settle r <= a when R <= a.
+* Marked and MarkedRatio use an elementary injection for actual partitions
+  with parts at least two. For N <= r and N-n >= 4 floor(sqrt(r)) + 5,
+  marked_geometric bounds the count at N below by the count at n times
+  2^floor((N-n)/(4 floor(sqrt(r))+5)). marked_shift proves the exponential
+  saving with c = log(2)/18 given the shift and this separation. No
+  asymptotic partition formula is required for that bound. Thin also has
+  a separate conditional derivation from assumed logarithmic estimates.
+* center_tableau constructs an integer point with the prefix inequalities,
+  even content, zero price loss and explicit error bounds given real
+  multiplier data. TableauPoint.exponent proves the exact affine identity.
+  constrained_contraction allows simultaneous linear inequalities.
+  Proving the array expansion and identifying it with these integer
+  fibers, including multiplicities, are separate tasks.
+* Cap, Bulk, Thin and Unequal supply quantitative lemmas applied to the
+  actual coefficients or increments in Comparisons. Its four results
+  expose bounds as hypotheses. They do not discharge the Estimates fields.
+* BulkUniformity and BulkFamily test the uniformity in the parameter B.
+  See BULK-CHECK.txt for the corrected distinction between K and L.
+* schur_tail_third proves the comparison for a >= 1, b >= a and
+  t + lambda_3 <= 2a+2, with no restriction on rank other than the
+  three displayed coordinates. For lambda_3 = 0 it uses two_rows_coeff.
+  For a < b and t <= 2a+1, Layers.interior_gap in Layers/Gap.lean
+  proves an exact formula under this same bound on t + lambda_3.
+  The signed count reduces first to multisets of slots of mass at least
+  two. Clipping the determinant thresholds at zero forces a permutation.
+  Its zero occurs at position 0 or 1. The latter term has negative sign.
+  Removing unit slots again yields a pair of multisets A,B. In the gap,
+  oversize letters cancel exactly the terms where B is empty. Group the
+  remaining pairs by each letter's degree and first-coordinate content.
+  Each group is a complete product of plethysms, hence Schur-positive
+  by the grid highest-space argument. This avoids a separate general
+  Littlewood–Richardson theorem. See Layers/Positive.lean.
+* Sample.deep_of_bad and restrict_deep exclude the entire interior from
+  every admissible failure. Sample.deep_thin implies r >= (2-o(1))a
+  in a thin sequence of failures. The next boundary t + lambda_3 = 2a+3
+  can have a third permutation position. Boundary/Compare.lean handles
+  this case in the reduced range.
+* Series/Branch, Stable, Products, PairCoefficient and SplitBlock give
+  the horizontal-strip rule, extraction with a long strip, positivity
+  for products, and two multiplicity comparisons used in the thin-row
+  strategy. Series/Inverse proves the signed composition formula for
+  reciprocal series with unit constant term. These lemmas do not by
+  themselves verify the signed error bounds for the full thin regime.
+* Radial.Words.quadratic_compare proves Compare a b l for every valid
+  shape when a and b are positive and b >= a(a-1). The shuffle of grid
+  functions commutes with the matrix units. An invariant function lifts
+  to a functional on iterated symmetric powers. Vanishing of the shuffle
+  on basis tuples gives vanishing on products by multilinearity, so the
+  OAI product-vanishing theorem kills the functional. Injectivity on the
+  highest spaces gives the coefficient comparison. See verification/quadratic.log.
+* Sample.lower_degree preserves a and the tail when replacing a failing b
+  above r by r. Inner stabilization preserves the source coefficient.
+  Outer monotonicity bounds the new target by the original target.
+* allTests_quadratic uses the upstream OAI comparison embedding when
+  a >= 2 and b >= a(a-1). It bounds dimensions of equivariant Hom spaces
+  from every finite-dimensional complex test representation. The core
+  imports no representation-theoretic conclusions from this module.
+
+* Hooks/Finish.lean proves schur_third_le_one, equality for valid
+  partitions with third part at most one at all degrees, in ranks at
+  least three. This allows any number of final ones. The proof peels
+  off two variables and evaluates an alternating column coefficient
+  by polynomial continuation to minus one colors. Grouping multisets
+  by the first two exponents and remaining degree shows exactly which
+  profiles survive. A transpose of rectangles with marked row lengths
+  then exchanges the degrees. Hooks/Tighten.lean combines this with
+  the bound in Layers/Schur.lean on T+s, and Reduction/Current.lean
+  incorporates the quadratic and second-part restrictions.
+
+* Square/Decomposition.lean proves the classical symmetric-square
+  identity in the coefficient model. The coefficient of a partition
+  of 2k in h_k[h_2] is one if all parts are even and zero otherwise.
+  Branching, Pieri and a reflection of interlacing intervals prove it
+  by induction on the number of variables.
+* Boundary/Compare.lean proves schur_boundary for T+s = 2a+3 when
+  3 <= a < b <= r and s >= 2. In the signed formula the extra source
+  term is the coefficient of (r+1,lambda_4,...) in h_(a+2-s)[h_2].
+  If this equals one, rounding down the third part to an even number
+  produces a witness in a positive family of terms. All other families
+  have nonnegative sum. The proof uses b <= r at this step.
+  Boundary/Exclusion.lean excludes the boundary from the remaining
+  sequences, and Reduction/Boundary.lean gives the joint equivalence.
+
+* Thin/MarkedFormula.lean groups each Weyl count by the rows using a
+  variable after the first two. The remaining binary rows contribute
+  a Gaussian polynomial. Thin/Fractions.lean derives its signed
+  expansion from the recurrence on rectangles over integer power
+  series. Thin/Comparison.lean proves schur_gap, and Thin/Reduction.lean
+  expresses Gain on a thin sequence via the two explicit signed sums.
+  These identities do not determine the sign of their difference.
+* Thin/Ideal.lean proves the finite two-letter cancellation in the
+  tableau model defined by horizontal strips. Thin/Infinite.lean proves
+  signed_strips for the infinite geometric alphabet over integer formal
+  power series. At degree r, using r+3 letters before the two removals
+  suffices. This establishes the combinatorial cancellation used in
+  rank-transition.tex section 3. Evaluation at a complex point, uniform
+  control of the remaining products and the passage to the signed gap
+  are separate obligations.
+
+* Errors/Gap.lean gives an alternative to expanding the Gaussian
+  polynomial. For 1 <= a <= b and third part at most a, the exact
+  target minus source Schur coefficient is
+
+    gainSum(T,a,b,r,tau) + errorSum(b,a,l) - errorSum(a,b,l).
+
+  Here r is the second part, tau the shape below the second row and
+  T = r + |tau|. Boundary/Pay.lean proves gain_nonneg. No bound on T
+  is used in the new identity. Each orientation sums over the same
+  finite set of nonunit core multisets of mass at most 2T. The first
+  correction counts each distinct oversized value once, even if it is
+  repeated. Uncapped.lean identifies the unrestricted charged sum.
+* Errors/Support.lean confines nonzero remainders to three cases. Write
+  n for the outside degree, g for the inside degree, u for the third
+  part, k for the core cardinality and M for its mass. The cases are
+
+    no oversized row, (k > n or k+u >= n+2), M+2n <= T+2k+2u
+    at least one oversized occurrence and M+n+1 <= T+k
+    at least two oversized occurrences and M = T.
+
+  This is a necessary condition. The alternatives may overlap.
+  Errors/Repeated.lean separates the count of distinct oversized
+  values from the number of oversized occurrences. ScalarDrop.lean
+  proves an injective encoding by partitions without ones once the
+  offset, length, sum and number of shifted ones are fixed.
+* Errors/OneMinor.lean and Errors/TwoMinor.lean keep the transverse
+  determinant intact after isolating one or two permutation values.
+  The two-column minor has width at most two. Slack is a single
+  complete factor. Errors/PieriInduction.lean removes the first row
+  of a partition and controls the remaining terms of equal mass by
+  their strictly larger first part. Errors/Uniform.lean proves that
+  any additive functional on the minor numerators is bounded by a
+  rank-dependent constant times a common absolute bound on products
+  of complete factors of the same degree with the denominator included.
+  The proof does not yet supply that common bound on the actual profiles.
+
+* Placement/Regroup.lean removes the dependence on the number of
+  distinct oversized values. Summing over the marked row leaves a
+  transverse term with a scalar gate. All gates are then constant
+  on a profile, the multiset of pairs of head and transverse degree.
+  Placement/Fiber.lean identifies a fixed profile with a product
+  of complete plethysms. Each profile is summed before taking the
+  absolute value.
+* Placement/Best.lean proves peak_bound. For each profile take the
+  largest absolute value of finitely many evaluations on products of
+  complete factors with or without a slack factor. The other factors
+  are indexed by compositions of total degree at most twice the number
+  of transverse variables. The absolute remainder is bounded by the
+  sum of these maxima over contributing profiles times one constant
+  depending only on rank. Placement/Comparison.lean gives the resulting
+  sufficient condition for the coefficient comparison.
+* Placement/Comparison.lean also proves relevant_saving. Let r be the
+  second part, v the mass below it, H the allowable additional head
+  charge and C a natural exponent. Suppose
+
+  5v + H + (C+1)(floor(log_2(a+2))+1)(4 floor(sqrt(r))+5) <= a.
+
+  Every contributing profile allows the deletion of m <= 2 oversized
+  rows and the subtraction of 2-m from each surviving scalar part.
+  Fix the number, total mass and number of shifted ones of the scalar
+  parts. At any allowed new head charge z, the number of partitions
+  without ones at N = r-a-z covers the size of this scalar fiber
+  multiplied by (a+2)^C. The resulting charge is in the active band
+  with one distinguished row. This statement pays for scalar choices
+  only. It does not construct the new transverse product or bound how
+  many source profiles share its image.
+
+* Allocation/Assignment.lean assigns each nonzero contributing profile
+  to a leading product with one distinguished factor of degree at least
+  two. Moving and reserving factors costs at most (v+1)^2 in the
+  transverse coefficient. For w=2(d+3), the extra charge is at most
+  w v + w^2. Capture/Count.lean bounds the number of auxiliary records
+  by (2T+w+2)^16. Capture/Inject.lean proves that the record, target and
+  surviving scalar partition recover the original profile. Distinct
+  targets contribute disjoint families by Capture/Targets.lean.
+* Capture/Bound.lean sums over these families. Capture/Short.lean
+  proves the coefficient comparison for a large enough depending on
+  d, a<b, antitone label, s>=2, r<=a^2 and
+
+    5v + w v + w^2 + 53(floor(log_2(a+2))+1)(4 floor(sqrt(r))+5) <= a.
+
+  Capture/Eventual.lean proves short_eventually and its Schur version
+  schur_short_eventually. For a sequence of partitions of ab of fixed
+  rank d+3 with a tending to infinity and a<=b, it suffices that
+  v=o(a) and sqrt(r) log(a+2)=o(a). This includes s<=1 by the
+  earlier equality. No separate assumption on r/a^2 is needed.
+* Capture/Variance.lean and Capture/VarianceFailure.lean extend the
+  independent uniformity check in BULK-CHECK.txt to the count variance.
+
+* Transition/Restriction.lean gives an explicit necessary inequality
+  along any sequence of failures in the thin case. Eventually
+
+    a log 2 < 3180 sqrt(r) log(a+2).
+
+  Transition/Reduction.lean restricts the failure test accordingly.
+  Its equivalence is general and applies to Sample.Unresolved with
+  the same admissibility proof used by Reduction/Boundary.lean.
+
+* Cross/Equal.lean gives the exact Schur coefficient difference for
+  every positive second part r, allowing ties. For t the shape below
+  the first two rows, with d+1 coordinates, take degree r+d+1 in
+
+      (1-X) (corrected b a t - corrected a b t).
+
+  Each corrected series sums over two successive vertical deletions
+  of sizes e and f from t, with sign (-1)^(e+f) and shift d+1-f.
+  Cross/Nonnegative.lean proves nonnegativity before the signed
+  corrections. Cross/Reflection.lean gives the reflection law and
+  the degree bound ab+2(d+1)-mass(t) for the corrected series.
+* Arc/Bridge.lean converts this coefficient to an integral at any
+  positive radius. Its real part has the sign of the actual gap.
+  Arc/Phase.lean removes the common phase on the unit circle.
+  The remaining analytic task is to prove the sign. Arc/Bernoulli.lean
+  and Arc/Sup.lean supply bounds for products and coefficient extraction.
+* Bulk/Rates.lean proves uniform bounds on K a v₂ for the original
+  saddle under the count and first moment conditions in BULK-CHECK.txt.
+  Bulk/Third.lean and Bulk/Upper.lean bound the transverse cost using
+  specified line and transverse degree bounds. Bulk/Normalized.lean
+  gives the count variance bound at each fixed cutoff. Bulk/Count.lean
+  gives an explicit bound on the obstruction family. Averaging the
+  radii and the local probability estimates remain open.
+
+* Tilt/Decay.lean gives a finite form of growing-tails.tex (7). Put
+  q = exp(-θ+iφ), ρ = exp(-θ), θ≥0. Choose 2≤L≤b, θL≤1 and either
+  L=b or θ(L+1)≥1. For 1≤a≤b and 0<2η≤π, 3η≤L|φ|, |φ|≤π,
+
+    |G(q)| ≤ (a+b+1) G(ρ) exp(-min(a,L) exp(-2) (1-cos η) / 96).
+
+  Here G is the binary Gaussian polynomial for the a by b rectangle.
+  A finite lag argument gives the uniform cosine deficit. The proof
+  uses the Newton product, its modal term and Fourier extraction.
+  The multiplier in the full signed series still needs control.
+* ProfileGain/Gain.lean proves an exponential lower bound for products
+  of the paired bracket ratios in fixed-bulk.tex §15. For the i-th
+  slot set A=a-i, D=n-a, E=i-w. With 1≤A≤a, E≥0 and A+E≤2a,
+  summing E over the slots to at least δa² gives a product at least
+
+    exp(δ q^(4a) min(D,a) / 6),       0 < q ≤ 1.
+
+  This does not assume a differentiable interpolation of the factors.
+  Matched/Ratio.lean proves the Gaussian profile ratio formula.
+  Matched/Separation.lean puts a specified unit vector first and
+  proves the comparison from its multiplicity m when m(m-1)≥δa².
+  The total number of slots must be at most a and each transverse
+  size at most both a and m+1. Concentration/Profile.lean groups
+  the complete character by these profiles.
+
+* SourceMode/Conditioning.lean treats a finite alphabet of N weights
+  in [0,1], one of them equal to one. Let h_j denote the coefficients
+  defined by successive insertion of geometric factors, and let P(z)
+  denote the product of the factors truncated at degree a≥1 in each
+  cell. For z=h_(a-1)/h_a, log concavity gives
+
+      z^a h_a ≤ P(z) ≤ (Na+1) z^a h_a.
+
+  The first inequality is in SourceMode/Prefix.lean. If S is the sum
+  of the weights then z≤1 and a/(S+a-1)≤z≤a/S. SourceMode/Extra.lean
+  bounds the new h_a after adjoining weights y with z y ≤ 1/2 by
+
+      (Na+1) exp(2 z Σ y) h_a.
+
+  This supplies a polynomial conditioning cost for the large gap
+  comparison. Application to a particular set of transverse weights
+  requires bounds on its tail. A polynomial loss alone does not
+  cover adjacent degrees.
+
+* Concentration/Transfer.lean gives a finite comparison at positive real
+  weights for a distinguished transverse label of degree one. For
+  0<q≤1, 0≤x_i≤1, a≥1 and δa²≤h(h+1), the source character times
+  its explicit retained fraction and exp(δ q^(4a) min(D,a)/6) is at
+  most the target character. The profiles in this estimate count
+  multisets. Padding by D preserves their distinctness. The source
+  has outer count a and inner cap a+D. The target interchanges them.
+  A negative lower bound on the retained fraction gives no gain.
+
+  Concentration/Error.lean bounds the two losses uniformly. Write
+  n for the number of cells, S for marked weight, H for the weight
+  above the degree cutoff and z for the tilt. If n≤(a+1)^d,
+  zS≥εa and h≤εa/16, the first error is at most
+  (a+1)^(d+1) exp(-3εa/16). The second is at most (a+1)^d exp(-ca)
+  when z≤1 and 0≤H≤(a+1)^d exp(-ca). Both vanish for fixed d
+  and positive ε,c as a tends to infinity.
+
+  Concentration/Asymptotic.lean proves a uniform gain for ordinary
+  complete homogeneous characters evaluated at (1,q,y). Fix d, 0<p<1,
+  c>0 and v>0. Suppose 0<q≤1, q^a≥v, 0≤y_j≤p² and some unit
+  transverse label has weight at least c. For all sufficiently large
+  a and all positive D with a+D≤a², the target character is at least
+  exp(s min(D,a)) times the source character for some s>0 depending
+  only on d,p,c,v. This includes D=1. The proof identifies the cells
+  with all monomials and handles omitted zero-weight cells on the
+  smaller side. The cutoff B does not enter once these weight bounds
+  are fixed.
+
+  Concentration/Monomials.lean identifies cells with monomial letters
+  by a weight-preserving bijection.
+
+  These are scalar character inequalities. Applying them to an
+  escaping sequence still requires deriving the needed bounds for
+  its actual transverse weights and radii in the relevant regime.
+  Positive evaluations alone do not control the signed Weyl
+  extraction for an individual Schur coefficient. The thin
+  transition, bulk, unequal-row and comparable-row estimates in
+  the joint reduction remain open.
+
+* Extraction/Integral.lean expresses the actual Schur coefficient times
+  its diagonal monomial as a normalized iterated Fourier integral.
+  Extraction/Factor.lean separates the character, Weyl denominator and
+  inverse target phase. Extraction/Upper.lean bounds each coefficient
+  by its ordinary weight multiplicity at that same highest weight.
+
+  Under the positive-weight hypotheses of the preceding character gain,
+  Extraction/Comparison.lean proves comparison if the target coefficient,
+  multiplied by its diagonal monomial and divided by its character,
+  is at least exp(-κ min(D,a)). The theorem
+  retains this lower bound as a hypothesis. A relative bound between
+  normalized source and target coefficients is another sufficient test.
+
+  Extraction/Poisson.lean evaluates the reciprocal-factorial determinant.
+  It is positive for all weakly decreasing natural parts, including the
+  empty sequence. Extraction/PoissonMass.lean proves positivity of the
+  corresponding signed sum of independent Poisson masses for strictly
+  positive, weakly decreasing integer means.
+
+  Extraction/Anchor.lean removes the redundant first angle using total
+  degree. Extraction/Signed.lean identifies the independent-angle
+  integral with the ordinary Schur coefficient at fixed count.
+  Extraction/GeometricLaw.lean verifies the generating function and
+  expectation for each geometric cell. Extraction/RareSign.lean
+  controls the change of the signed Poisson factor in a collection of
+  independent geometric cells, each incrementing a single coordinate.
+  Its explicit error is bounded by the sum of the absolute Weyl weights
+  times (8 times the sum of squared cell means plus 4 times the sum of
+  the absolute discrepancies of the coordinate means).
+  Extraction/Sparse.lean gives one threshold for both the maximum cell
+  mean and the total discrepancy. Below it, at least half the strictly
+  positive Poisson factor survives, uniformly in the number of cells.
+  Cell phases carrying other coordinates and cells with composite marks
+  must still be controlled at the actual saddle and after conditioning.
+
+  The Gaussian model calculation is documented in Extraction/Gaussian.lean, Extraction/GaussianBounds.lean, Extraction/GaussianModel.lean. Its identities do not give an approximation error for the actual law.
+
+  For the actual plethysm law a signed local approximation with an error
+  small enough after Weyl cancellation remains unproved. Finite Poisson
+  or Gaussian model identities, and scalar positive-character bounds,
+  do not establish it. The full fixed-rank theorem remains open here.
+
+* The geometric variables of the actual monomial alphabet have a
+  positive signed marginal in fixed rare coordinates. Suppose the marked
+  expectations are fixed positive decreasing integers (equality allowed),
+  the count fugacity has a positive lower bound, and for some coordinate
+  k the quantity x_k^a has a positive lower bound with a <= g. At all
+  sufficiently large a the signed marginal at the actual radii is bounded
+  below by one eighth of the positive Poisson determinant factor.
+
+  The proof uses deletion of a coordinate, a common linear term for rare
+  expectations, and the distinct monomials t e_k + e_j for 0 <= t < g.
+  Constants are uniform in the cap g >= a. All unmarked Fourier angles
+  and the count angle are zero in this statement. It does not prove
+  comparison after extracting the outer count and every row.
+  See RareCells/TrueMarginal.lean for the quantified hypotheses.
+
+* Comparison of the finite-row factors
+  For fixed positive rare-row means the signed marginal at the actual radii converges to a common Poisson factor. Two calibrated alphabets obey any prescribed relative upper ratio above one under the long-line hypotheses. The estimate is uniform in their sizes. External angles have a separate error bound in terms of marked mass and transverse scales.
+  Prove the signed comparison after extracting the count and the nonfinite coordinates. A common rare factor alone does not suffice.
+  See Coupling/AdjacentMarginal.lean and Coupling/TargetLimit.lean.
+
+* Existence of the rank-three test family
+  The positive geometric saddle exists for positive normalized row demands on the homogeneous alphabet. The rank-three examples have actual saddles violating the proposed uniform scale. The weaker scale bounds continue to hold on the same examples.
+  The obstruction concerns the uniform scale in the working proof. The sign of a Foulkes difference is a separate question.
+  See Saddle/Counterfamily.lean and Saddle/Existence.lean.
+
+* Exact count extraction and row symmetry
+  The geometric product on the ordinary alphabet gives the scaled Schur coefficient when the count and independent row exponents are extracted together. Averaging the signed shifted phase over any nonempty set of permutations preserving the radii leaves this integral unchanged, even when a permutation moves the first row.
+  Estimate the surviving integral on the scale set by the row gaps. Exact identities alone do not determine the sign of the difference between the two plethysms.
+  See Conditioned/Symmetry.lean and Conditioned/Integral.lean.
+
+* Cancellation when row radii coincide
+  For one equal-radius block the averaged phase contributes a product of row gaps and angular differences. The Weyl denominator supplies a second angular difference for every pair. The proof uses finite sums of interlacing determinants.
+  This gives a pointwise upper bound. The joint integral still needs a positive lower estimate and relative control at nearby degrees.
+  See Walls/Estimate.lean and Walls/Bound.lean.
+
+* Relative error for one equal-radius block
+  For a Fourier polynomial with Gaussian weights on the required frequencies, the signed average is an exact Gaussian product. An integrated error with two angular differences per pair controls the relative error of an ordinary coefficient. The sufficient precision contains no product of shifted row gaps.
+  The weighted error bound is a hypothesis. Establish it for the actual character and treat several blocks and the other rank regimes.
+  See Proxy/Relative.lean and Proxy/Transform.lean.
+
+* Error from repetitions in the actual character
+  Marking one occurrence gives a recurrence for the difference between a normalized multiset character and the transform of independent uniform letters. The bound for that difference has the same exponential envelope as the full character, with an additional factor measuring how far the letter phases move.
+  The rate here uses a bound for the single-letter transform. Estimate that transform and then compare the independent model with the lattice Gaussian.
+  See Cycles/Independent.lean and Cycles/Approximation.lean.
+
+* Uniform Fourier decay in rank at least three
+  For any bounded ratio of outer to inner degree, the unit-radius character has Gaussian decay near zero and exponential decay away from zero. The estimate also bounds the error of replacing the character by independent draws. The proof pairs translated boxes inside the monomial simplex.
+  Control the integrated error against a Gaussian model, establish the main-term comparison and handle the regimes requiring unequal radii.
+  See Decay/Uniform.lean and Decay/Single.lean.
+
+* Integrated error from repeated letters
+  In rank at least three with both degree ratios bounded, replacing the actual normalized character by independent draws costs an inverse square root of the count after rescaling the integral by the natural volume and squared angular factors. The bound is uniform in the shape.
+  Pass from independent draws to a Gaussian and evaluate its signed main term. Unequal radii still require additional arguments.
+  See Weighted/Replacement.lean and Weighted/Power.lean.
+
+* Gaussian parameter of one monomial
+  A transfer of one exponent gives exact first and second moments of a uniform monomial. On zero-sum angles the covariance is scalar. A global cubic bound controls the difference of the one-letter transform and its matching Gaussian.
+  Propagate the error through the independent power while retaining Fourier decay.
+  See Moments/OneStep.lean and Moments/Covariance.lean.
+
+* Integrated Gaussian approximation
+  The actual normalized character admits a Gaussian approximation with the squared angular weight for comparable degrees at unit radii.
+  A signed main term on the same scale must still be evaluated, and the other regimes remain open.
+  See Central/Comparison.lean and Central/Gaussian.lean.
+
+* Evaluation of the signed Gaussian integral
+  A common shift separates the Gaussian into one-dimensional integrals. The exact determinant product gives the main term. The error is bounded by explicit Gaussian tails independent of the partition.
+  The determinant product must dominate the combined errors in a suitable window. A comparison between degrees and estimates outside this window are still needed.
+  See Diagonal/Signed.lean and Diagonal/Frequency.lean.
+
+* Dimension ratio for comparable degrees
+  At fixed rank at least three, the ratio of target dimension to source dimension grows at least linearly in the smaller degree, uniformly for bounded degree ratios. This includes adjacent degrees.
+  The gain must be combined with estimates on the individual signed coefficients. Dimension alone does not imply their comparison.
+  See Growth/Root.lean and Growth/Ratio.lean.
+
+* Comparison near the rectangle
+  For each fixed rank at least three and bounded degree ratio, the two signed estimates and the dimension ratio imply strict comparison in a growing central window for sufficiently large unequal degrees.
+  Shapes outside the window and unbounded degree ratios still require additional arguments.
+  See Window/Schur.lean and Window/Real.lean.
+
+* Character comparison at common radii
+  For nonnegative radii at most one, a lower bound on the total monomial weight implies a gain for every degree increment. In the interior regime the gain is at least a fixed multiple of the smaller degree per increment.
+  Uniform signed coefficient estimates at unequal radii are needed to use this character comparison away from the central region.
+  See TiltGain/Interior.lean and TiltGain/Gain.lean.
+
+* Independent draws at unequal radii
+  A simultaneous induction controls the weighted character and its marked errors. A positive lower bound on all letter weights transfers the uniform Fourier decay to the tilted distribution.
+  The tilted covariance, block cancellations and a Gaussian lower bound are still needed to deduce comparison in the interior.
+  See WeightedCycles/Ordinary.lean and WeightedCycles/Mean.lean.
+
+* Matching the coordinate means
+  Every strictly positive vector of prescribed one-letter means with the correct sum is realized by positive radii. Ordered means give ordered radii. A fixed positive lower bound on the mean proportions gives a degree-independent lower bound on the powers of the radii.
+  The signed integral still requires uniform control of the weighted Gaussian approximation and the interactions between groups of close rows.
+  See TiltMean/Calibration.lean and TiltMean/Order.lean.
+
+* Gaussian comparison at prescribed means
+  A one-letter Fourier deficit bounds the quadratic energy from below. For calibrated means the weighted character has a Gaussian approximation with explicit pointwise decay in the angular error.
+  The signed asymptotic for uneven row sizes requires an integrated estimate and a lower bound after alternating over the groups of nearby rows.
+  See TiltGaussian/Ordinary.lean and TiltGaussian/Bounds.lean.
+
+* Integrating the tilted character
+  The calibrated Gaussian error saves an inverse square root of the count after integration against polynomially bounded angular factors. The source upper bound needs no calibration. A product of one-dimensional Gaussians gives a lower bound on the mass of the centered model.
+  The Weyl factors must preserve a positive leading term in the signed integral. Groups of nearly equal rows need additional cancellation estimates.
+  See TiltIntegral/Error.lean and TiltIntegral/Source.lean.
+
+* Strict comparison for separated interior rows
+  For fixed rank at least three, bounded degree ratio and every positive lower bound on the row proportions, strict comparison holds when all adjacent row gaps exceed a sufficiently large constant times the smaller degree times the square root of the larger degree.
+  The reduction retains sequences with unbounded degree ratios, vanishing row proportions or close pairs of rows, and keeps the exclusions from the central window and the boundary analysis.
+  See Separated/Schur.lean and Separated/Comparison.lean.
+
+* Gaussian Fourier transform on a bounded box
+  A one-parameter interpolation converts the Fourier transform error into a sum of boundary integrals. This gives the transform at any frequency with a known dual direction, leaving the original integration variables and domain in place.
+  Apply the estimate to the calibrated quadratic form on each group of nearly equal rows. Then sum the signed Fourier modes and bound the interactions between groups.
+  See BoxFlux/Estimate.lean and BoxFlux/Calculus.lean.
+
+* Covariance on groups of equal radii
+  The centered covariance acts by one scalar on the differences within each group of equal radii. The anchored Fourier average at any frequency summing to zero within every group has an explicit Gaussian formula with an exponentially small boundary term.
+  Use this estimate on the signed sums of Fourier modes and retain the product of the shifted row gaps for close pairs.
+  See Contrast/Modes.lean and Contrast/Basics.lean.
+
+* Alternating sums within groups of rows
+  For weakly decreasing radii, the Weyl factors split into factors between distinct groups and factors inside each group. The latter combine with the signed correction to give two powers of each angular difference in error bounds. Their signed Gaussian sum factors exactly into shifted row differences through a determinant on each group.
+  Integrate these bounds together with the Gaussian transform, and then make the leading term uniformly positive after scaling by the shifted gaps inside each group.
+  See Blocks/Modes.lean and Blocks/Alternants.lean.
+
+* Uniform bounds with close rows
+  The Gaussian determinant and all the errors retain the same product of shifted gaps within each group and two inverse powers of the angular scale per internal pair. The lower estimate uses calibration at the group means and the upper estimate works at the same radii without calibrating the source.
+  Choose groups of rows on a finite list of scales, calibrate the target and apply the character comparison with the same group weights on both sides.
+  See Cluster/Comparison.lean and Cluster/Transform.lean.
+
+* Strict comparison throughout the interior
+  In every fixed rank at least three and for every fixed bound on the degree ratio, strict comparison holds for all sufficiently large unequal degrees when each row has at least a fixed positive share of the total size. No separation between consecutive rows is required. The proof chooses the groups of rows using a finite set of scales.
+  A remaining family of counterexamples would have to admit either degree ratios tending to infinity, or bounded ratios with a last row of vanishing relative size. The new reduction retains the previously established boundary exclusions.
+  See Grouping/Schur.lean and Grouping/Uniform.lean.
+
+* Multiplication of highest vectors on grids
+  At fixed inner degree, addition of a shape of positive multiplicity does not decrease the target multiplicity. The map symmetrizes the product of grid functions. Polynomial encoding shows that multiplication by a nonzero invariant grid function is injective.
+  Use this inequality to compare highly unequal degrees by splitting the target shape into pieces of bounded degree ratio.
+  See Semigroup/Highest.lean and Semigroup/Product.lean.
+
+* Interior multiplicities above a prescribed power
+  For fixed rank and fixed positive row proportions, taking the degree ratio in a sufficiently high bounded interval makes each target multiplicity larger than a prescribed power of the smaller degree raised to the smaller degree. The bound beats the source upper bound throughout the range below the quadratic cutoff.
+  Decompose a target of larger degree into partitions meeting this estimate, with the same inner degree for all pieces.
+  See Abundance/Target.lean and Abundance/Magnitude.lean.
+
+* Interior comparison for all degree ratios
+  The comparison holds uniformly over all larger degrees if each row is at least a fixed positive share of the total size. At intermediate ratios the proof splits the partition into pieces of comparable degrees, then multiplies highest vectors to preserve a lower bound from a single piece.
+  After deleting trailing zeros, it remains to rule out sequences of failures for which the last part is positive but its proportion of the total tends to zero.
+  See Pieces/Complete.lean and Pieces/Divide.lean.
+
+* Reducing occurrence to bounded outer degrees
+  Reserve a fixed number of columns at one height per outer slot. The remaining boxes can be partitioned into groups of bounded outer degree. Multiplication carries occurrence in all the groups back to the original shape.
+  Each bounded outer degree needs an occurrence argument that allows all parities and ties among the rows.
+  See Packets/Transfer.lean and Packets/Divide.lean.
+
+* Certifying occurrence by evaluating tensors
+  A highest tensor with a nonzero orbit sum gives a positive coefficient. Relabeling accounts for the slot degrees. Alternating tensors realize minors, and products and linear combinations give further certificates.
+  Construct a highest tensor whose evaluations vanish at all but one translate, while keeping all slot degrees equal.
+  See Support/Evaluate.lean and Support/Bracket.lean.
+
+* Occurrence from a large row gap
+  A balanced product of minors distinguishes the identity from every other permutation. After reserving a rectangle, the remaining columns can be assigned cyclically. The packet argument makes the occurrence bound uniform in the outer degree.
+  Use this occurrence statement to transport a large rectangular multiplicity into a general partition.
+  See Separator/Occurrence.lean and Separator/Isolate.lean.
+
+* Occurrence and comparison at the scale of a squared
+  At fixed rank and sufficiently large degrees every partition with sufficiently large second row occurs. The comparison holds whenever the last row is at least a fixed positive multiple of a². Above a fixed degree ratio this bound is required only on the third row.
+  A remaining failure sequence has smallest positive row o(a²). If its ratios tend to infinity then the third row can also be taken to be o(a²).
+  See LargeGap/Rectangle.lean and LargeGap/Positive.lean.
+
+* A finite comparison of added shells
+  At the same radii, each transverse line pays a quadratic contribution. After accounting for the missing cells, a positive lower bound on one transverse weight gives a uniform difference of logarithms for each added shell under the stated count and error bounds.
+  The scalar inequality requires compatible radii and a signed estimate for the coefficient integral. The small positive row comparison remains open.
+  See Margin/Uniform.lean and Margin/Lines.lean.
+
+* Controlling the additional complex factors
+  For a triangular alphabet and compatible radii, the modulus of the entire product contributed by the extra diagonals, including the change in count, is bounded by exp(−κ(b−a)) at every choice of Fourier angles. Multiplying the target integrand by this factor gives the source coefficient with exactly the same normalization after integration.
+  The signed coefficient integral still needs lower bounds and error estimates. A uniform bound on the extra factors alone cannot compare signed integrals.
+  See Shells/Common.lean and Shells/Gain.lean.
+
+* Ordered radii in the three-row boundary region
+  At adjacent or sufficiently close degrees with a second row at least a fixed fraction of a² and a third row comparable to a, both Schur coefficients admit a common integral. The extra factor has a uniform exponential bound. The calibrated radii preserve any ties in the chosen mean vector.
+  It remains to bound the cancellation in the signed integral. Other boundary scales and additional small rows also remain open.
+  See CompactEdge/Calibrated.lean and CompactEdge/Uniform.lean.
+
+* Uniform control of the extra factors on the torus
+  At compatible radii the error from replacing the multiplier by its positive value at zero is bounded by a constant times the weighted angular distance. The constant is independent of the number of extra diagonals. A signed lower bound and a sufficiently small weighted error therefore imply the coefficient comparison.
+  Prove the relative error estimate and the signed lower bound. The other boundary scales remain open.
+  See Variation/Comparison.lean and Variation/Multiplier.lean.
+
+* Uniform Fourier decay from two lines of cells
+  At ordered three-row radii with lower bounds on the endpoint weights, two lines of the triangular alphabet suffice to bound the normalized geometric product everywhere on the principal torus. The count and transverse angles have quadratic decay. The middle angle enters at the scale of the inner degree, with the quadratic term capped at one.
+  The decay estimate controls absolute tails. The signed lower bound still requires the behavior near zero, including the cancellation at a tied pair of rows.
+  See EdgeEnergy/Joint.lean and EdgeEnergy/Global.lean.
+
+* Cubic error for the centered geometric product
+  The exact linear phase is removed using the calibrated means. The remaining product differs from its Gaussian by at most C times (a+1) times the cube of the weighted angular distance. The transverse radius and the count radius must stay below a fixed constant less than one.
+  Combine this approximation with the global decay estimate and the Weyl factors to obtain a positive signed main term uniformly near a tied pair. Other row scales and ranks still need separate control.
+  See EdgeNormal/Joint.lean and EdgeNormal/Uniform.lean.
+
+* The first two rows in the three-row integral
+  The variance has uniform upper and lower bounds in the scaled directions. The difference between the first two means is bounded by a constant times the cube of the degree times the radius deficit. When the first two means are averaged, the signed correction and the first Weyl factor yield exactly a product of two sines. Its bound and Taylor errors retain the shifted row gap.
+  A positive main term for the signed integral still requires integrating the scaled approximation with tail and error bounds. Further regimes and additional rows remain open.
+  See EdgeWall/Grouped.lean and EdgeWall/Gap.lean.
+
+* A uniform lower bound for the signed three-variable Gaussian
+  At grouped radii the difference of the first two rows separates exactly from the other Gaussian variables. The cosine transform gives the integral of the two sines at finite frequency. For any fixed D and squared shifted gap at most D times the cubed degree, this signed model is at least a fixed positive multiple of the full Gaussian mass times the shifted gap divided by the cubed degree.
+  Transfer the lower bound from the Gaussian on real space to the corrected torus integral. The transverse factors, tails, weighted perturbation, other boundary scales and additional rows still require control.
+  See EdgeProfile/Uniform.lean and EdgeProfile/Main.lean.
+
+* Weighted error and transfer for the grouped saddle
+  Both the pointwise Gaussian approximation and the global decay bound retain the shifted first-row gap. Integrating with three different angular scales bounds the weighted perturbation by a constant times the gap divided by the sixth power of the degree. For the grouped calibration it now suffices to lower-bound the actual signed average on the natural scale.
+  Prove that lower bound by transferring the real-space Gaussian integral to the torus. The separated first-row case, further boundary scales and additional rows still require analysis.
+  See EdgeTransfer/Comparison.lean and EdgeTransfer/Pointwise.lean.
+
+* Integrated accuracy of the grouped Gaussian on the principal box
+  For every positive tolerance the actual corrected torus average differs from the finite-box Gaussian average by at most that tolerance times the shifted first-row gap divided by a to the power 11/2, once a is sufficiently large. The estimate is uniform under the grouped calibration hypotheses. The order of integration agrees with the full real-space model after a proved interchange on the compact box.
+  Control the missing real-space tails and lower-bound the total Gaussian mass on its natural scale. The ordinary saddle, further row scales and additional ranks remain open.
+  See EdgeError/Comparison.lean and EdgeError/Box.lean.
+
+* Three rows with a linear third row and close first rows
+  For fixed positive c and C and any fixed D, the Schur comparison holds for all sufficiently large a and a ≤ b ≤ (1+κ)a, for some κ>0, whenever the second row is at least c a², the third row is between c a and C a, and the squared shifted gap of the first two rows is at most D a³. The proof compares the principal box to the full Gaussian and controls the discarded tails uniformly.
+  Handle the ordinary saddle beyond bounded shifted gaps, then address the other boundary regimes, degree ratios and higher ranks.
+  See RealBox/Comparison.lean and RealBox/Estimate.lean.
+
+* Three-row comparison without a first-gap restriction
+  Fix c and C positive. For all sufficiently large a and a ≤ b ≤ (1+κ)a with some κ>0, the Schur coefficient comparison holds for every three-row shape with second row at least c a² and third row between c a and C a. The ordinary calibration treats large first gaps. The grouped theorem handles the complementary range, including equal first rows.
+  The result leaves other third-row scales, thinner second rows, wider degree ratios and additional ranks. It does not establish the unrestricted fixed-rank theorem.
+  See EdgeOrdinary/Dense.lean and EdgeOrdinary/Comparison.lean.
+
+* Rescaling and exponential comparison of generating products
+  A coefficientwise Gaussian binomial bound controls the binary line after rescaling the count parameter by the quotient of two geometric sums. The higher power sums on the other lines decrease, with a quantitative second-moment gain. For separated degrees the normalized product is exponentially smaller if the first transverse weight and q to the power a are bounded below and the remaining weights decay geometrically. This statement allows equal radii on the binary line.
+  This compares real generating products. Transferring it to the signed Schur coefficients still requires the normalization identities and a lower bound for the calibrated target in the wider degree range. Other row scales and higher ranks also remain.
+  See BinaryTilt/Uniform.lean and BinaryTilt/Series.lean.
+
+* A target-only test via rescaling the count variable
+  For a positive relative degree gap, the rescaled real product estimate gives a uniform exponential threshold for the target integral. Above this threshold the Schur comparison follows. This needs lower bounds on q to the power a+1 and the first transverse weight, and an upper bound below one on the transverse radius. The proof uses the source count marginal and the ordinary character bound and requires no source calibration.
+  The test is conditional on target bounds. Establish these first for degrees up to twice the smaller degree, then widen the interval. Other row scales and higher ranks remain to be analyzed.
+  See TiltBridge/Test.lean and TiltBridge/Ratio.lean.
+
+* Three-row comparison through a factor of two in the degrees
+  Fix c and C positive. For all sufficiently large a and a ≤ b ≤ 2a, every three-row shape with second row at least c a² and third row between c a and C a satisfies the Schur coefficient comparison. This permits arbitrary first gaps, including ties. For separated degrees the count rescaling makes the required lower bound exponentially small. Both Gaussian estimates yield enough mass.
+  Extending to other degree ratios, a wider range of second and third rows and arbitrary ranks remains open in this formalization.
+  See EdgeTarget/Dense.lean and EdgeTarget/Grouped.lean.
+
+* Three-row comparison at any fixed upper degree ratio
+  For any fixed positive B, c and C, and all sufficiently large a, the Schur comparison holds for a ≤ b ≤ B a, second row at least c a² and third row between c a and C a. The compactness constants may depend on B. The target integral estimate on its natural angular scale allows arbitrary counts. Both tied and separated leading rows are covered.
+  This does not cover all shapes or unbounded degree ratios. The full fixed-rank theorem remains open in this formalization.
+  See WideEdge/Dense.lean and WideEdge/Uniform.lean.
+
+* Calibrating a third row that grows faster than the degree
+  For bounded degree ratios with a dense second row, take the third row between D a and η a². The calibrated transverse geometric sum can be made arbitrarily large, with its product with the count radius bounded above and below uniformly. The free radii remain separated on the reciprocal width scale. The modulus of the source multiplier can be made arbitrarily small, even at adjacent degrees, by choosing D large enough. The constants controlling the radii are chosen before the multiplier tolerance.
+  The common integral still has signs. The next requirement is a uniform lower bound relative to its absolute integral as the transverse width varies. This is a reduction and does not yet prove the comparison for this range.
+  See MovingScale/Data.lean and MovingScale/Multiplier.lean.
+
+* Gaussian estimates uniform in the growing third-row scale
+  For J equal to the transverse geometric sum, this stage controls the characteristic function on the entire three-dimensional torus, the centered Gaussian approximation error, and both sides of the variance form in coordinates x, a y, J w. At equal leading radii and shifted leading gap L with L² ≤ D a³, the signed Gaussian sine-pair integral is at least a positive constant times L/a³ times the Gaussian mass. The constant is uniform as the count radius tends to zero and the transverse radius tends to one under the stated bounds on z J.
+  The Gaussian comparison still has to be transferred to the signed integral with its transverse Weyl factors. This stage does not prove a new Schur comparison by itself.
+  See ScaleBox/Profile.lean and ScaleBox/Loss.lean.
+
+* Three-row comparison with no upper cutoff on the third row
+  For any fixed positive B and c and all sufficiently large a, the Schur comparison holds whenever a ≤ b ≤ B a, the second row is at least c a² and the third row at least c a. This includes all intermediate third-row sizes and any first gap. The proof retains the transverse Weyl factors on both sides of a relative error estimate, integrates on the moving angular scales and uses the signed Gaussian bound when the first two rows nearly coincide.
+  This does not give uniformity in the upper ratio B or lower proportion c. Other three-row shapes and the higher-rank boundary still require further work. The full fixed-rank assertion is not concluded.
+  See ScaleWeyl/Dense.lean and ScaleWeyl/Discrepancy.lean.
+
+* Unbounded degree ratios with a quadratic second row and linear third row
+  For every fixed c,C > 0 and all sufficiently large a, the three-row Schur comparison holds for every b ≥ a if c a² ≤ r ≤ C a² and c a ≤ s ≤ C a. The target can be truncated at a fixed multiple of a by monotonicity in its outer degree. A geometric series bounds the cost of restoring every remaining diagonal in the source. The savings are fixed before choosing the truncation ratio, while the local target estimate may depend on that ratio.
+  This removes a degree-ratio restriction only for these row sizes. In the rank-three bulk branch a sequence of failures would now force the larger of r/a² and s/a to tend to infinity. Other row scales and higher ranks still require further work.
+  See LongEdge/Dense.lean and LongEdge/Radii.lean.
+
+* Every degree ratio and every third row above a linear lower bound when the second row is quadratic
+  Fix c,C > 0. For all sufficiently large a and every b ≥ a, the three-row Schur comparison holds whenever c a² ≤ r ≤ C a² and s ≥ c a. The upper restriction on the third row is removed by using a small count radius at the truncated degree. The full geometric source product costs at most an exponential in a, and the power of the count radius pays for this with room for the polynomial loss in the target integral.
+  In the rank-three bulk branch any sequence of failures must have r/a² tending to infinity. Other three-row regimes and higher ranks remain. This does not yet prove the fixed-rank theorem.
+  See LongScale/Dense.lean and LongScale/Target.lean.
+
+* A polynomial relation between the two lower rows at arbitrary degree ratios
+  For all fixed c,C > 0 and natural p, put R = r/a² and S = s/a. For sufficiently large a and every b ≥ a, the three-row Schur comparison holds whenever R ≥ c, S ≥ c and R ≤ C S^p. The proof bounds the source by a function of the two row sizes. It cuts a smaller target of matching parity with nearly equal leading rows, applies a signed integral lower bound there and transfers back by the highest vector product.
+  A three-row sequence of failures in the bulk branch would satisfy C S^p < R ≤ a eventually for every fixed p and C. This still allows S to be bounded or grow slowly. Other branches and higher ranks require further work.
+  See PowerEdge/Dense.lean and PowerEdge/Escape.lean.
+
+* Rotating bounded compositions and separating binary bracket products
+  A rotation followed by four extra entries turns a bounded composition into a binary highest-weight path, with at most the original length plus one choices of cut. The paths give independent univariate bracket products by their distinct degrees. Interpolation on permutations uses a chain of cross ratios with the denominators cleared. Over a field of characteristic zero, if a linear combination of the path evaluations is the identity term of a family annihilated by all these tests at every injective specialization, all its coefficients vanish.
+  The identity-term hypothesis still has to be realized by symmetrized highest vectors with the required degrees. A multiplicity estimate also needs the dimension comparison, ordered counting bounds and the gain at the smaller target. The general fixed-rank theorem remains open in this development.
+  See BinaryBridge/Separate.lean and BinaryBridge/Path.lean.
+
+* Independence after symmetrization with three repeated groups
+  Use three groups of sizes 3, 4 and 5 and n free labels. The product of differences over all ordered pairs of labels in different groups kills every permutation that creates a new coincidence. The remaining permutation sums separate the path evaluations over any characteristic-zero field, for any common padding factor that is nonzero on the specified specializations. There are exactly n! tests. For any finite-dimensional space realizing these evaluations linearly this bounds the path count by n! times its dimension. The ordered composition estimate then follows with the extra factor for the cut.
+  The realization hypothesis is still open for the desired highest-weight spaces. The required multidegree padding and representation-theoretic construction, counting estimates and product bound remain. This is a conditional dimension estimate, not yet a plethysm coefficient bound.
+  See AnchorClasses/Words.lean and AnchorClasses/Joint.lean.
+
+* Padding the tests to the required degrees
+  A sorted list of endpoints, paired across its two halves, realizes any even degree sum for which no color has more than half of the endpoints. With n free labels and twelve reserved labels, the tests use at most 6(n+12) degrees per label. For B at least 36(n+12) the pairing supplies a common product of differences nonzero on the specified repeated specializations. Its incidence degrees, together with the test degrees, are exactly B at the reserved labels and 8(n+12) at the free labels. The ordered bound thus requires no further padding hypothesis.
+  The incidence counts and the polynomial evaluations must still be realized by highest-weight vectors in the required space. The ordered counting estimates, product inequality and small target comparison are separate remaining steps. No general fixed-rank assertion follows yet.
+  See DegreePad/Fill.lean and DegreePad/Balance.lean.
+
+* From ordered binary paths to ordinary target coefficients
+  For a = h+16, B ≥ 36a and d = B−8a, put t = 6B + 4(h+4)a. If the last row of a three-row partition of Ba vanishes and its second row is r+t, the number of ordered h-tuples between zero and d summing to min(r,⌊hd/2⌋) is at most (h+1)(h+4)! times its coefficient in h_B[h_a]. The proof realizes the path, padding and test factors with exactly the required multidegrees. A single linear evaluation on the grid highest space recovers all orbit sums. Binary reciprocity and deletion of a last zero give the target orientation.
+  A full comparison needs quantitative control of the ordered count versus the source partition number, the three-row product estimate and the gain at the small target. Other boundary cases and higher ranks are unresolved.
+  See BinaryLift/Bound.lean and BinaryLift/Orbit.lean.
+
+* A finite comparison with the source binary partition count
+  The staircase injection turns each partition and a permutation into a distinct ordered word. Unimodality for independent intervals handles a change of cap. Deleting a marked unit controls the cost of lowering the sum, and sixteen entries can be removed uniformly. The staircase factorial pays for the cut and all interpolation tests in the target. The resulting comparison between the source binary partition count and the ordinary target coefficient has explicit integer factors.
+  One still has to control those factors on the relevant family of shapes and combine the binary bound with an independent three-row contribution. The product estimate and the general fixed-rank assertion remain open in this development.
+  See OrderedCount/Compare.lean and OrderedCount/Transfer.lean.
+
+* Subexponential comparison with a binary target
+  Fix J natural and δ positive. There are N and C such that for a ≥ N, B ≤ b ≤ a², b ≤ B+Ja and Ca² ≤ r ≤ ab, the number of partitions of r inside an a by b rectangle is at most exp(δa) times the coefficient of any partition of Ba in h_B[h_a] with last row zero and second row at least r−Ja². Here the partitions indexing the coefficient have three entries including the final zero. The estimate includes the middle of the rectangle. The proof bounds the three finite loss factors separately and uses no local limit approximation.
+  The binary estimate is one ingredient for the remaining three-row bulk branch. A product lower bound for two highest spaces, a source upper bound and sufficient gain from the smaller three-row target still have to be combined. Other regimes and higher ranks remain open in this development.
+  See BinaryLoss/Uniform.lean and BinaryLoss/Data.lean.
+
+* A multiplicative lower bound by filtering the highest spaces
+  For an arbitrary three-row shape μ of size ma and a binary shape ν of size Ba, the product of their multiplicities in h_m[h_a] and h_B[h_a] is at most binom(a+m,a) times the multiplicity of μ+ν in h_{B+m}[h_a]. Group grid functions by the rows involving the third variable. Multiplication by a binary highest vector preserves each group. Rank-nullity on successive kernels then retains a full copy of the binary space at every nonzero observation. Combining with the uniform binary estimate bounds the cost of replacing that factor by the source binary partition count.
+  The small three-row factor must still overcome the binomial cost, the source composition count and the exponential loss with an arbitrarily small fixed rate. The other boundary regimes and higher ranks remain open in this development.
+  See TagProduct/Combine.lean and TagProduct/Product.lean.
+
+* Reducing the source to a binary partition and a weak composition
+  Ordering the source monomials by their second exponents gives an injection into a binary partition and an ordered weak composition of the last row. Thus, after a cut of at most Ja rows and for a sufficiently large second row on the quadratic scale, it suffices for the smaller target multiplicity to exceed the product of the two binomial costs and exp(δa). The estimate is uniform up to the middle of the binary rectangle and allows every fixed positive δ.
+  The remaining analytic task in this branch is to prove the required gain at a suitable cut, first for large and then for bounded ratios of the last row to a. Other three-row branches and higher ranks still require work.
+  See BinarySource/Margin.lean and BinarySource/Cost.lean.
+
+* Every degree ratio for a third row above a uniform linear threshold
+  There is an absolute D > 0 such that for every c > 0 and all sufficiently large a, the three-row comparison holds for all b ≥ a if the second row is at least c a² and the third row is at least D a. No relation between the two normalized rows remains. The new proof combines the binary construction with the calibrated integral estimate at a cut between 3a and 4a. A separate reduction handles any specified range of third rows for which a short target gain is available.
+  The bulk branch still needs the strip between c a and D a for arbitrary positive c. Other three-row and higher-rank boundary cases also remain.
+  See BinaryGain/Dense.lean and BinaryGain/Dense.lean.
+
+* The complete three-row bulk comparison
+  For every fixed c > 0 and all sufficiently large a, the ordinary Schur comparison holds at every b ≥ a for every three-row partition (ab−r−s,r,s) with r ≥ c a² and s ≥ c a. A third layer in the generating product pays the cost of both binomial factors and the signed integral estimate at a sufficiently large fixed cut. This supplies the bulk alternative of the sequence reduction at rank three.
+  The thin, unequal and comparable alternatives and higher ranks remain unresolved in full.
+  See BoundedGain/Bulk.lean and BoundedGain/Short.lean.
+
+* A pure-row formula for the cost of the degree cap
+  At fixed outer degree and fixed tail, increasing the inner degree by one increases the multiplicity by exactly the rank of a restriction to one row consisting entirely of the second letter. Its cost is bounded by a single unsigned weight count with that row removed. In every rank, if the tail mass plus its largest part r is at most a(a+1) and r ≥ a, a sufficient bound for all b > a uses only the gain from a to a+1 slots at inner degree r, and the sum of the unsigned costs at a+1 slots.
+  The new bound requires a lower estimate on the outer increment. Neither its adequacy over the whole remaining range nor the full fixed-rank comparison is proved.
+  See CapSlice/Compare.lean and CapSlice/Exact.lean.
+
+* A product bound for successive outer differences
+  For three rows, projecting highest vectors onto words with no pure first row realizes the increase in multiplicity from one extra slot, at fixed lower rows. If the first gap is less than the inner degree, the full highest space survives. These projected dimensions are nondecreasing in the inner degree. Addition of any block of positive projected dimension preserves the lower bound for another block.
+  This controls the outer difference by products. Large lower bounds for the required tails and their comparison with the cap costs still need proof.
+  See FreeLayer/Blocks.lean and FreeLayer/Kernel.lean.
+
+* The first three-row strip above the smaller degree
+  For all sufficiently large a, all b ≥ a and all three-row partitions with second row at most a+1, the Schur comparison holds. When b > a and the second row equals a+1 the inequality is strict as soon as the third row exceeds an absolute threshold. A nearly rectangular block retains its full dimension in the outer increment. Powers of determinants and a binary block fill the desired tail exactly. An elementary finite product bounds the pure-row cap cost by a smaller partition count.
+  This handles the first strip above a. Other parts of the comparable, unequal and thin regimes and higher ranks remain open here.
+  See FirstStrip/Comparison.lean and FirstStrip/Seed.lean.
+
+* A growing band above the smaller degree
+  For all sufficiently large a and every b ≥ a the three-row comparison holds if r ≤ a+1+sqrt(a+1)/1000, without any restriction on the third row s. For b > a, r ≥ a+1 in this band and 3s ≥ a+1, the comparison is strict. A wider range of residual weights is now allowed and the parity correction in the seed absorbs the additional second-row size.
+  The square-root width does not cover the entire linear scale. The remaining comparable, unequal and thin regimes and higher ranks still require estimates.
+  See WiderStrip/Band.lean and WiderStrip/Total.lean.
+
+* Recovering labels from a signed polynomial coefficient
+  Two cells per bit give a family of size 2^(L²) with equal degree totals. A signed evaluation and a single polynomial coefficient give monomials that recover the labels. Their sums remain independent under arbitrary repetitions of cell permutations and exchanges of the two labels provided the identity occurs.
+  One must realize the signed test on the full symmetrization and show it vanishes on the kernel of pure-row restriction. The general fixed-rank comparison remains unresolved.
+  See TripleCode/Detector.lean and TripleCode/Extract.lean.
+
+* Exponentially many independent vectors after pure-row restriction
+  For L at least 10, put M = 2L²(4L+1). At outer degree 3+2L², inner degree 3M and lower rows (4M,4M), the dimension of the projected highest space is at least 2^(L²). The three-column determinant construction survives all slot permutations. The signed test vanishes on the kernel of pure-row restriction.
+  This dimension bound requires a filling argument and a two-coordinate partition estimate to give a comparison on a linear band. Other rank-three regimes and higher ranks remain.
+  See TripleChart/Exponential.lean and TripleChart/OrbitTest.lean.
+
+* A two-variable bound on the cap loss
+  A multiset of letters is recovered from its pair multiplicities. Allowing all counts independently gives a finite geometric product. Concavity of the logarithm bounds each row by a fractional power of the one-dimensional Euler product. For positive integers D and E the residual weight with at most t and s units in the two lower rows is at most (a+1) exp(t/D+s/E+4D+4E(D+1)).
+  The total loss must be compared with the projected family after adjusting the two lower rows and the slot count. The all-rank statement remains open in this project.
+  See DoubleEuler/Cap.lean and DoubleEuler/Rectangle.lean.
+
+* A positive linear width for the three-row comparison
+  For all sufficiently large a, every b ≥ a and every three-row partition of ab, ordinary Schur comparison holds when 3000000000000000 times the positive part of r−(a+1) is at most a+1. Here r is the second row. For b > a and r ≥ a+1 in this band, the comparison is strict if 3s ≥ a+1, where s is the third row. The width is proportional to a with a very small explicit constant.
+  The threshold in a is existential. This band does not cover all three-row partitions. Other three-row regimes and the general fixed-rank comparison remain unresolved.
+  See CubeBand/LinearBand.lean and CubeBand/CubeTotal.lean.
+
+* Projected dimensions in every rank
+  In any finite rank, restriction to grids without a pure first row realizes the outer increment. Its dimension persists under multiplication by a nonzero projected factor and under increase of inner degree. Adding zero rows to a three-row increment preserves its dimension under the proved size condition.
+  To treat more rows one needs a positive projected factor with prescribed extra rows, and a bound on the extra cost of specifying them. This does not yet settle the general comparison.
+  See RankLayer/More.lean and RankLayer/Slots.lean.
+
+* A projected family with prescribed further rows
+  For every fixed rank at least three, the large-gap occurrence theorem supplies a correction with any prescribed further rows. After adding small blocks, the slot count and the first two tail entries of the correction coincide. Thus a projected family of size at least 2^(L²) survives near the smaller degree for a cubic scale L, when the square of the total size below the third row is less than the outer slot count.
+  One must also bound the cost of specifying these further rows and absorb the cost into the gain. Larger further rows and other regimes remain.
+  See LowerSeed/AnyRank.lean and LowerSeed/Reserve.lean.
+
+* Controlling the cost of prescribing further rows
+  A folded multiset can be lifted by recording weak compositions in a fixed listing. Iterating this bound controls each residual weight by the two-coordinate exponential estimate times (a+w)^w, where w is the total mass below the third row. For w²≤a≤60000 L³ this factor is at most exp(L²/10) for all sufficiently large L.
+  The comparison requires a shared scale for the lower and upper bounds and a deduction for the Schur coefficients. Unrestricted larger rows remain open.
+  See LowerCost/Residual.lean and LowerCost/Fold.lean.
+
+* A linear band in every fixed rank with controlled further rows
+  Fix a rank of at least three. For all sufficiently large a, every b ≥ a and every partition of ab of this rank or less, ordinary Schur comparison holds if 3000000000000000 times the positive part of r−(a+1) is at most a+1 and w² ≤ a. Here r is the second row and w counts all boxes strictly below row three. For b > a and r ≥ a+1 in this band, the comparison is strict if 3s ≥ a+1, where s is the third row.
+  The threshold in a depends on the rank. The large second-row regimes and the restriction on further rows still prevent an unrestricted fixed-rank result.
+  See WideRank/RankBand.lean and WideRank/RankTotal.lean.
+
+* A finite Euler product with independent scales in every row
+  For a residual weight with tail bounded by v, choose a positive integer D_i for each tail coordinate. The weight count is bounded by (a+1) times exp(sum_i v_i/D_i + 4 times (product_i(1+D_i) minus 1)). This applies to every cap slice. The exponent telescopes when the coordinates are introduced successively.
+  The general bound still needs an optimized scale and a projected family that matches its growth. An unrestricted comparison is still missing.
+  See ManyEuler/Estimate.lean and ManyEuler/Telescope.lean.
+
+* The total loss at a scale adapted to every tail coordinate
+  Write H for the first positive integer such that the product of (floor(v_i/(H+1))+1) is less than H+1, where v is the full tail. For every fixed rank, positive C and fixed positive lower fraction for the third row relative to n=a+1, some positive linear width in the second row guarantees total cap cost strictly below 2^(floor(H/C)) for all sufficiently large a. No smallness of the further rows is needed for the cost estimate.
+  A matching lower bound on the projected increment is still necessary. The larger second-row regimes also remain unresolved.
+  See TailScale/TotalCost.lean and TailScale/Budget.lean.
+
+* Fixed-rank comparison for further rows of order a to the two-thirds power
+  For each fixed rank at least three and natural number K, there are positive integers A and N such that the ordinary Schur comparison holds for every b ≥ a ≥ N when A times the positive part of r−(a+1) is at most a+1 and w³ ≤ K(a+1)². Here r is the second part and w is the sum below the third row. The comparison is strict for a < b, r ≥ a+1 and 3s ≥ a+1 under these hypotheses.
+  The width constant depends on K and the rank. The restriction on the lower rows has been relaxed but remains in the theorem. The comparison beyond this band is also unresolved.
+  See CubicTail/CubicBand.lean and CubicTail/CubicWins.lean.
+
+* A finite test for projected independence of alternating tensors
+  A family of columns forms a highest tensor on its disjoint sites. Nonzero column values are permutation signs. A family of tensors of common weight gives independent projected vectors if there is a nonzero detector word for each label with no pure row, and every nonzero value matching a permuted detector histogram has the same label and value one. Labels can use different site types.
+  The criterion requires explicit detector words and sign control. It does not yet give larger multiplicities for arbitrary lower rows.
+  See ColumnGrid/Transport.lean and ColumnGrid/Detect.lean.
+
+* Padding the sites without changing the projected test
+  An unpadded family of highest tensors with row loads bounded by b can be padded independently in every row by the first letter. A projected dimension bound follows from nonzero detector words using a nonzero letter in every row and the matching test for tail histograms alone. The padding sites are forced in every nonzero term.
+  The proposed family of marker columns still requires a direct proof of the matching test. The unrestricted coefficient inequality remains open.
+  See SitePad/Result.lean and SitePad/PurePad.lean.
+
+What remains
+============
+
+See RestrictedEstimates in FixedRank/WideReduction.lean applied to
+Sample.Unresolved in Reduction/Boundary.lean for the unproved obligations. With s the third row, they treat s=o(a), then
+s bounded below by a positive multiple of a with either r of order at
+least a squared, or r=o(a squared) and s/r tending to zero or bounded
+below. All four fields allow b to vary. The short case above only covers
+a subrange of the first field. The original draft is in the
+sibling ordinary-1015 folder. See fixed-guide.tex and fixed-comparable.tex
+sections 8 through 11. Applying the analytic bounds requires the actual
+tableau encoding, the uniform estimates for signed weights, and control
+of the discarded terms. The general lattice lemmas alone do not supply
+these.
+
+Collaboration
+=============
+
+Claude Code received isolated Lean proof obligations with tools disabled.
+Its drafts contributed exponential domination, Pieri cancellation,
+even rounding, constrained contraction, the binary multiset equivalence, unit
+decomposition, reconstruction from strictly decreasing shifted exponents,
+the permutation lemma fixes_high, a word insertion identity and a
+spanning argument for the lift of grid functions. Further drafts
+contributed the product character and power series arguments, the
+profile count and sign calculation, removal of trailing zeros, branching
+uniqueness, specialization of a character, reindexing the interlacing
+counts, the arithmetic for the boundary witness, the Gaussian product, counting
+binary rows, the vertical-strip inversion and specialization, and the
+conversion from real to discrete logarithms in Capture/LogBound.lean. Integrated versions were checked
+locally with Lean. Claude's responses do not count as verification.
+One response claimed a write despite running with no tools. Only the
+text of the proposed proof was used, after corrections. Another objection
+used a single long axis in a regime requiring two. It was rejected.
+
+Reproduction
+============
+
+Run from this directory with Lean 4.34.1 and the prebuilt dependency tree
+of https://github.com/openai/math at commit
+4eaee87548250b2682affda7d05d947c05554bae, subdirectory lean/.
+The mathlib checkout used here is d13f23b723b8a846827a245b89c10fc7d3f11612.
+The working copy locates that tree relative to this folder. Elsewhere set
+FOULKES_LEAN_ROOT to the absolute path of the lean/ directory containing .lake and
+the built OAI and mathlib modules. Dependencies are excluded from the zip.
+
+  ./verify.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-extension.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-series.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-hooks.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-boundary.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-thin.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-errors.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-placement.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-capture.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-transition.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-arc.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-tilt.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-source.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-concentration.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-extraction.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-rarecells.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-coupling.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-saddle.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-conditioned.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-walls.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-proxy.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-cycles.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-decay.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-weighted.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-moments.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-central.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-diagonal.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-growth.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-window.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-tiltgain.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-weightedcycles.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-tiltmean.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-tiltgaussian.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-tiltintegral.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-separated.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-boxflux.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-contrast.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-blocks.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-cluster.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-grouping.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-semigroup.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-abundance.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-pieces.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-packets.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-support.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-separator.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-largegap.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-margin.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-shells.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-compactedge.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-variation.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-edgeenergy.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-edgenormal.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-edgewall.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-edgeprofile.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-edgetransfer.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-edgeerror.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-realbox.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-edgeordinary.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-binarytilt.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-tiltbridge.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-edgetarget.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-wideedge.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-movingscale.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-scalebox.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-scaleweyl.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-longedge.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-longscale.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-poweredge.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-binarybridge.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-anchorclasses.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-degreepad.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-binarylift.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-orderedcount.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-binaryloss.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-tagproduct.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-binarysource.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-binarygain.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-boundedgain.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-capslice.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-freelayer.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-firststrip.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-widerstrip.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-triplecode.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-triplechart.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-doubleeuler.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-cubeband.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-ranklayer.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-lowerseed.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-lowercost.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-widerank.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-manyeuler.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-tailscale.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-cubictail.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-columngrid.sh
+  FIXEDRANK_OUT="/absolute/path/printed/by/verify.sh" ./verify-sitepad.sh
+  ./verify.sh embedding
+
+To refresh the inventory, use the new directory printed by the core
+build as FIXEDRANK_OUT when invoking lean-local, after the nine extensions
+have built into that directory. Save the logs from the successful core,
+quadratic and series builds as verification/core.log, verification/quadratic.log
+and verification/layers.log. Save the column audit and the joint theorem
+checks from verify-hooks.sh as verification/hooks.log and
+verification/reduction.log. Save the boundary audit and reduction
+checks as verification/boundary.log and verification/joint.log. Save
+the thin-tail audit as verification/thin.log and the remainder audit as
+verification/errors.log. Save the profile audit as verification/placement.log.
+Save the new audit as verification/capture.log and the transition
+check as verification/transition.log. Save the Arc audit as
+verification/arc.log and the Tilt audit as verification/tilt.log. Save the source audit as verification/source.log and the concentration audit as verification/concentration.log. Save the extraction audit as verification/extraction.log. With
+FIXEDRANK_OUT exported, run
+
+  ./lean-local -DwarningAsError=true Inventory.lean > verification/references.tsv
+  ./lean-local -DwarningAsError=true Layers/References.lean > verification/layers.tsv
+  ./lean-local -DwarningAsError=true Hooks/References.lean > verification/hooks.tsv
+  ./lean-local -DwarningAsError=true Boundary/References.lean > verification/boundary.tsv
+  ./lean-local -DwarningAsError=true Thin/References.lean > verification/thin.tsv
+  ./lean-local -DwarningAsError=true Errors/References.lean > verification/errors.tsv
+  ./lean-local -DwarningAsError=true Placement/References.lean > verification/placement.tsv
+  ./lean-local -DwarningAsError=true Capture/References.lean > verification/capture.tsv
+  ./lean-local -DwarningAsError=true Arc/References.lean > verification/arc.tsv
+  ./lean-local -DwarningAsError=true Tilt/References.lean > verification/tilt.tsv
+  ./lean-local -DwarningAsError=true SourceMode/References.lean > verification/source.tsv
+  ./lean-local -DwarningAsError=true Concentration/References.lean > verification/concentration.tsv
+  ./lean-local -DwarningAsError=true Extraction/References.lean > verification/extraction.tsv
+  ./lean-local -DwarningAsError=true RareCells/References.lean > verification/rarecells.tsv
+  ./lean-local -DwarningAsError=true Coupling/References.lean > verification/coupling.tsv
+  ./lean-local -DwarningAsError=true Saddle/References.lean > verification/saddle.tsv
+  ./lean-local -DwarningAsError=true Conditioned/References.lean > verification/conditioned.tsv
+  ./lean-local -DwarningAsError=true Walls/References.lean > verification/walls.tsv
+  ./lean-local -DwarningAsError=true Proxy/References.lean > verification/proxy.tsv
+  ./lean-local -DwarningAsError=true Cycles/References.lean > verification/cycles.tsv
+  ./lean-local -DwarningAsError=true Decay/References.lean > verification/decay.tsv
+  ./lean-local -DwarningAsError=true Weighted/References.lean > verification/weighted.tsv
+  ./lean-local -DwarningAsError=true Moments/References.lean > verification/moments.tsv
+  ./lean-local -DwarningAsError=true Central/References.lean > verification/central.tsv
+  ./lean-local -DwarningAsError=true Diagonal/References.lean > verification/diagonal.tsv
+  ./lean-local -DwarningAsError=true Growth/References.lean > verification/growth.tsv
+  ./lean-local -DwarningAsError=true Window/References.lean > verification/window.tsv
+  ./lean-local -DwarningAsError=true TiltGain/References.lean > verification/tiltgain.tsv
+  ./lean-local -DwarningAsError=true WeightedCycles/References.lean > verification/weightedcycles.tsv
+  ./lean-local -DwarningAsError=true TiltMean/References.lean > verification/tiltmean.tsv
+  ./lean-local -DwarningAsError=true TiltGaussian/References.lean > verification/tiltgaussian.tsv
+  ./lean-local -DwarningAsError=true TiltIntegral/References.lean > verification/tiltintegral.tsv
+  ./lean-local -DwarningAsError=true Separated/References.lean > verification/separated.tsv
+  ./lean-local -DwarningAsError=true BoxFlux/References.lean > verification/boxflux.tsv
+  ./lean-local -DwarningAsError=true Contrast/References.lean > verification/contrast.tsv
+  ./lean-local -DwarningAsError=true Blocks/References.lean > verification/blocks.tsv
+  ./lean-local -DwarningAsError=true Cluster/References.lean > verification/cluster.tsv
+  ./lean-local -DwarningAsError=true Grouping/References.lean > verification/grouping.tsv
+  ./lean-local -DwarningAsError=true Semigroup/References.lean > verification/semigroup.tsv
+  ./lean-local -DwarningAsError=true Abundance/References.lean > verification/abundance.tsv
+  ./lean-local -DwarningAsError=true Pieces/References.lean > verification/pieces.tsv
+  ./lean-local -DwarningAsError=true Packets/References.lean > verification/packets.tsv
+  ./lean-local -DwarningAsError=true Support/References.lean > verification/support.tsv
+  ./lean-local -DwarningAsError=true Separator/References.lean > verification/separator.tsv
+  ./lean-local -DwarningAsError=true LargeGap/References.lean > verification/largegap.tsv
+  ./lean-local -DwarningAsError=true Margin/References.lean > verification/margin.tsv
+  ./lean-local -DwarningAsError=true Shells/References.lean > verification/shells.tsv
+  ./lean-local -DwarningAsError=true CompactEdge/References.lean > verification/compactedge.tsv
+  ./lean-local -DwarningAsError=true Variation/References.lean > verification/variation.tsv
+  ./lean-local -DwarningAsError=true EdgeEnergy/References.lean > verification/edgeenergy.tsv
+  ./lean-local -DwarningAsError=true EdgeNormal/References.lean > verification/edgenormal.tsv
+  ./lean-local -DwarningAsError=true EdgeWall/References.lean > verification/edgewall.tsv
+  ./lean-local -DwarningAsError=true EdgeProfile/References.lean > verification/edgeprofile.tsv
+  ./lean-local -DwarningAsError=true EdgeTransfer/References.lean > verification/edgetransfer.tsv
+  ./lean-local -DwarningAsError=true EdgeError/References.lean > verification/edgeerror.tsv
+  ./lean-local -DwarningAsError=true RealBox/References.lean > verification/realbox.tsv
+  ./lean-local -DwarningAsError=true EdgeOrdinary/References.lean > verification/edgeordinary.tsv
+  ./lean-local -DwarningAsError=true BinaryTilt/References.lean > verification/binarytilt.tsv
+  ./lean-local -DwarningAsError=true TiltBridge/References.lean > verification/tiltbridge.tsv
+  ./lean-local -DwarningAsError=true EdgeTarget/References.lean > verification/edgetarget.tsv
+  ./lean-local -DwarningAsError=true WideEdge/References.lean > verification/wideedge.tsv
+  ./lean-local -DwarningAsError=true MovingScale/References.lean > verification/movingscale.tsv
+  ./lean-local -DwarningAsError=true ScaleBox/References.lean > verification/scalebox.tsv
+  ./lean-local -DwarningAsError=true ScaleWeyl/References.lean > verification/scaleweyl.tsv
+  ./lean-local -DwarningAsError=true LongEdge/References.lean > verification/longedge.tsv
+  ./lean-local -DwarningAsError=true LongScale/References.lean > verification/longscale.tsv
+  ./lean-local -DwarningAsError=true PowerEdge/References.lean > verification/poweredge.tsv
+  ./lean-local -DwarningAsError=true BinaryBridge/References.lean > verification/binarybridge.tsv
+  ./lean-local -DwarningAsError=true AnchorClasses/References.lean > verification/anchorclasses.tsv
+  ./lean-local -DwarningAsError=true DegreePad/References.lean > verification/degreepad.tsv
+  ./lean-local -DwarningAsError=true BinaryLift/References.lean > verification/binarylift.tsv
+  ./lean-local -DwarningAsError=true OrderedCount/References.lean > verification/orderedcount.tsv
+  ./lean-local -DwarningAsError=true BinaryLoss/References.lean > verification/binaryloss.tsv
+  ./lean-local -DwarningAsError=true TagProduct/References.lean > verification/tagproduct.tsv
+  ./lean-local -DwarningAsError=true BinarySource/References.lean > verification/binarysource.tsv
+  ./lean-local -DwarningAsError=true BinaryGain/References.lean > verification/binarygain.tsv
+  ./lean-local -DwarningAsError=true BoundedGain/References.lean > verification/boundedgain.tsv
+  ./lean-local -DwarningAsError=true CapSlice/References.lean > verification/capslice.tsv
+  ./lean-local -DwarningAsError=true FreeLayer/References.lean > verification/freelayer.tsv
+  ./lean-local -DwarningAsError=true FirstStrip/References.lean > verification/firststrip.tsv
+  ./lean-local -DwarningAsError=true WiderStrip/References.lean > verification/widerstrip.tsv
+  ./lean-local -DwarningAsError=true TripleCode/References.lean > verification/triplecode.tsv
+  ./lean-local -DwarningAsError=true TripleChart/References.lean > verification/triplechart.tsv
+  ./lean-local -DwarningAsError=true DoubleEuler/References.lean > verification/doubleeuler.tsv
+  ./lean-local -DwarningAsError=true CubeBand/References.lean > verification/cubeband.tsv
+  ./lean-local -DwarningAsError=true RankLayer/References.lean > verification/ranklayer.tsv
+  ./lean-local -DwarningAsError=true LowerSeed/References.lean > verification/lowerseed.tsv
+  ./lean-local -DwarningAsError=true LowerCost/References.lean > verification/lowercost.tsv
+  ./lean-local -DwarningAsError=true WideRank/References.lean > verification/widerank.tsv
+  ./lean-local -DwarningAsError=true ManyEuler/References.lean > verification/manyeuler.tsv
+  ./lean-local -DwarningAsError=true TailScale/References.lean > verification/tailscale.tsv
+  ./lean-local -DwarningAsError=true CubicTail/References.lean > verification/cubictail.tsv
+  ./lean-local -DwarningAsError=true ColumnGrid/References.lean > verification/columngrid.tsv
+  ./lean-local -DwarningAsError=true SitePad/References.lean > verification/sitepad.tsv
+  python3 inventory.py
+
+The inventory reads Lean declarations and their direct references.
+The status table is a manual assessment of the paper-to-formalization
+correspondence. A name in the list does not certify any broader claim.
+
+The core and embedding builds use fresh directories. The extension uses
+the specified core build. All builds treat warnings as errors. The extension
+audit covers the five Quadratic modules and Library/PartitionSeries.
+Layers/Audit.lean checks another 41 modules in Series and Layers.
+Hooks/Audit.lean checks 297 declarations in 24 modules.
+Boundary/Audit.lean checks 282 declarations in 25 modules.
+Thin/Audit.lean checks 177 declarations in 22 modules.
+Errors/Audit.lean checks 234 declarations in 19 modules.
+Placement/Audit.lean checks 209 declarations in 23 modules.
+Capture/Audit.lean checks 298 declarations in 39 modules, bringing the
+nine audits to 2,878 declarations in 275 modules. The separate
+Transition/Check.lean audit adds 11 declarations in two modules,
+for 2,889 declarations across 277 modules. Arc/Audit.lean adds
+259 declarations in 40 modules. The eleven audits cover 3,148
+declarations across 317 modules. Tilt/Audit.lean adds 136 declarations in 23 modules.
+The twelve audits cover 3,284 declarations in 340 modules. SourceMode/Audit.lean adds 53 declarations in 8 modules.
+The thirteen audits cover 3,337 declarations in 348 modules.
+Concentration/Audit.lean adds 219 declarations in 32 modules.
+The fourteen audits cover 3,556 declarations in 380 modules.
+Extraction/Audit.lean adds 221 declarations in 30 modules.
+The fifteen audits cover 3,777 declarations in 410 modules.
+RareCells/Audit.lean adds 148 declarations in 14 modules.
+The sixteen audits cover 3,925 declarations in 424 modules.
+Coupling/Audit.lean adds 95 declarations in 10 modules.
+The seventeen audits cover 4,020 declarations in 434 modules.
+Saddle/Audit.lean adds 118 declarations in 12 modules.
+The eighteen audits cover 4,138 declarations in 446 modules.
+Conditioned/Audit.lean adds 99 declarations in 15 modules.
+The nineteen audits cover 4,237 declarations in 461 modules.
+Walls/Audit.lean adds 41 declarations in 8 modules.
+The twenty audits cover 4,278 declarations in 469 modules.
+Proxy/Audit.lean adds 45 declarations in 10 modules.
+The twenty-one audits cover 4,323 declarations in 479 modules.
+Cycles/Audit.lean adds 45 declarations in 9 modules.
+The twenty-two audits cover 4,368 declarations in 488 modules.
+Decay/Audit.lean adds 49 declarations in 8 modules.
+The twenty-three audits cover 4,417 declarations in 496 modules.
+Weighted/Audit.lean adds 26 declarations in 8 modules.
+The twenty-four audits cover 4,443 declarations in 504 modules.
+Moments/Audit.lean adds 53 declarations in 7 modules.
+The twenty-five audits cover 4,496 declarations in 511 modules.
+Central/Audit.lean adds 22 declarations in 6 modules.
+The twenty-six audits cover 4,518 declarations in 517 modules.
+Diagonal/Audit.lean adds 59 declarations in 13 modules.
+The twenty-seven audits cover 4,577 declarations in 530 modules.
+Growth/Audit.lean adds 34 declarations in 5 modules.
+The twenty-eight audits cover 4,611 declarations in 535 modules.
+Window/Audit.lean adds 65 declarations in 5 modules.
+The twenty-nine audits cover 4,676 declarations in 540 modules.
+TiltGain/Audit.lean adds 24 declarations in 3 modules.
+The thirty audits cover 4,700 declarations in 543 modules.
+WeightedCycles/Audit.lean adds 22 declarations in 5 modules.
+The thirty-one audits cover 4,722 declarations in 548 modules.
+TiltMean/Audit.lean adds 24 declarations in 4 modules.
+The thirty-two audits cover 4,746 declarations in 552 modules.
+TiltGaussian/Audit.lean adds 18 declarations in 4 modules.
+The thirty-three audits cover 4,764 declarations in 556 modules.
+TiltIntegral/Audit.lean adds 42 declarations in 8 modules.
+The thirty-four audits cover 4,806 declarations in 564 modules.
+Separated/Audit.lean adds 79 declarations in 6 modules.
+The thirty-five audits cover 4,885 declarations in 570 modules.
+BoxFlux/Audit.lean adds 23 declarations in 3 modules.
+The thirty-six audits cover 4,908 declarations in 573 modules.
+Contrast/Audit.lean adds 47 declarations in 2 modules.
+The thirty-seven audits cover 4,955 declarations in 575 modules.
+Blocks/Audit.lean adds 90 declarations in 4 modules.
+The thirty-eight audits cover 5,045 declarations in 579 modules.
+Cluster/Audit.lean adds 62 declarations in 4 modules.
+The thirty-nine audits cover 5,107 declarations in 583 modules.
+Grouping/Audit.lean adds 42 declarations in 3 modules.
+The forty audits cover 5,149 declarations in 586 modules.
+Semigroup/Audit.lean adds 39 declarations in 2 modules.
+The forty-one audits cover 5,188 declarations in 588 modules.
+Abundance/Audit.lean adds 29 declarations in 2 modules.
+The forty-two audits cover 5,217 declarations in 590 modules.
+Pieces/Audit.lean adds 44 declarations in 3 modules.
+The forty-three audits cover 5,261 declarations in 593 modules.
+Packets/Audit.lean adds 34 declarations in 2 modules.
+The forty-four audits cover 5,295 declarations in 595 modules.
+Support/Audit.lean adds 33 declarations in 4 modules.
+The forty-five audits cover 5,328 declarations in 599 modules.
+Separator/Audit.lean adds 64 declarations in 7 modules.
+The forty-six audits cover 5,392 declarations in 606 modules.
+LargeGap/Audit.lean adds 87 declarations in 7 modules.
+The forty-seven audits cover 5,479 declarations in 613 modules.
+Margin/Audit.lean adds 42 declarations in 3 modules.
+The forty-eight audits cover 5,521 declarations in 616 modules.
+Shells/Audit.lean adds 46 declarations in 3 modules.
+The forty-nine audits cover 5,567 declarations in 619 modules.
+CompactEdge/Audit.lean adds 43 declarations in 9 modules.
+The fifty audits cover 5,610 declarations in 628 modules.
+Variation/Audit.lean adds 16 declarations in 3 modules.
+The fifty-one audits cover 5,626 declarations in 631 modules.
+EdgeEnergy/Audit.lean adds 20 declarations in 6 modules.
+The fifty-two audits cover 5,646 declarations in 637 modules.
+EdgeNormal/Audit.lean adds 24 declarations in 5 modules.
+The fifty-three audits cover 5,670 declarations in 642 modules.
+EdgeWall/Audit.lean adds 43 declarations in 8 modules.
+The fifty-four audits cover 5,713 declarations in 650 modules.
+EdgeProfile/Audit.lean adds 34 declarations in 8 modules.
+The fifty-five audits cover 5,747 declarations in 658 modules.
+EdgeTransfer/Audit.lean adds 35 declarations in 8 modules.
+The fifty-six audits cover 5,782 declarations in 666 modules.
+EdgeError/Audit.lean adds 21 declarations in 5 modules.
+The fifty-seven audits cover 5,803 declarations in 671 modules.
+RealBox/Audit.lean adds 60 declarations in 6 modules.
+The fifty-eight audits cover 5,863 declarations in 677 modules.
+EdgeOrdinary/Audit.lean adds 47 declarations in 9 modules.
+The fifty-nine audits cover 5,910 declarations in 686 modules.
+BinaryTilt/Audit.lean adds 53 declarations in 10 modules.
+The sixty audits cover 5,963 declarations in 696 modules.
+TiltBridge/Audit.lean adds 15 declarations in 5 modules.
+The sixty-one audits cover 5,978 declarations in 701 modules.
+EdgeTarget/Audit.lean adds 27 declarations in 5 modules.
+The sixty-two audits cover 6,005 declarations in 706 modules.
+WideEdge/Audit.lean adds 48 declarations in 8 modules.
+The sixty-three audits cover 6,053 declarations in 714 modules.
+MovingScale/Audit.lean adds 30 declarations in 9 modules.
+The sixty-four audits cover 6,083 declarations in 723 modules.
+ScaleBox/Audit.lean adds 39 declarations in 9 modules.
+The sixty-five audits cover 6,122 declarations in 732 modules.
+ScaleWeyl/Audit.lean adds 108 declarations in 21 modules.
+The sixty-six audits cover 6,230 declarations in 753 modules.
+LongEdge/Audit.lean adds 51 declarations in 12 modules.
+The sixty-seven audits cover 6,281 declarations in 765 modules.
+LongScale/Audit.lean adds 25 declarations in 6 modules.
+The sixty-eight audits cover 6,306 declarations in 771 modules.
+PowerEdge/Audit.lean adds 68 declarations in 4 modules.
+The sixty-nine audits cover 6,374 declarations in 775 modules.
+BinaryBridge/Audit.lean adds 123 declarations in 7 modules.
+The seventy audits cover 6,497 declarations in 782 modules.
+AnchorClasses/Audit.lean adds 60 declarations in 6 modules.
+The seventy-one audits cover 6,557 declarations in 788 modules.
+DegreePad/Audit.lean adds 60 declarations in 5 modules.
+The seventy-two audits cover 6,617 declarations in 793 modules.
+BinaryLift/Audit.lean adds 71 declarations in 7 modules.
+The seventy-three audits cover 6,688 declarations in 800 modules.
+OrderedCount/Audit.lean adds 93 declarations in 6 modules.
+The seventy-four audits cover 6,781 declarations in 806 modules.
+BinaryLoss/Audit.lean adds 25 declarations in 3 modules.
+The seventy-five audits cover 6,806 declarations in 809 modules.
+TagProduct/Audit.lean adds 45 declarations in 6 modules.
+The seventy-six audits cover 6,851 declarations in 815 modules.
+BinarySource/Audit.lean adds 29 declarations in 4 modules.
+The seventy-seven audits cover 6,880 declarations in 819 modules.
+BinaryGain/Audit.lean adds 12 declarations in 1 modules.
+The seventy-eight audits cover 6,892 declarations in 820 modules.
+BoundedGain/Audit.lean adds 35 declarations in 7 modules.
+The seventy-nine audits cover 6,927 declarations in 827 modules.
+CapSlice/Audit.lean adds 100 declarations in 12 modules.
+The eighty audits cover 7,027 declarations in 839 modules.
+FreeLayer/Audit.lean adds 46 declarations in 6 modules.
+The eighty-one audits cover 7,073 declarations in 845 modules.
+FirstStrip/Audit.lean adds 67 declarations in 9 modules.
+The eighty-two audits cover 7,140 declarations in 854 modules.
+WiderStrip/Audit.lean adds 63 declarations in 6 modules.
+The eighty-three audits cover 7,203 declarations in 860 modules.
+TripleCode/Audit.lean adds 59 declarations in 4 modules.
+The eighty-four audits cover 7,262 declarations in 864 modules.
+TripleChart/Audit.lean adds 76 declarations in 15 modules.
+The eighty-five audits cover 7,338 declarations in 879 modules.
+DoubleEuler/Audit.lean adds 31 declarations in 4 modules.
+The eighty-six audits cover 7,369 declarations in 883 modules.
+CubeBand/Audit.lean adds 72 declarations in 6 modules.
+The eighty-seven audits cover 7,441 declarations in 889 modules.
+RankLayer/Audit.lean adds 55 declarations in 6 modules.
+The eighty-eight audits cover 7,496 declarations in 895 modules.
+LowerSeed/Audit.lean adds 48 declarations in 4 modules.
+The eighty-nine audits cover 7,544 declarations in 899 modules.
+LowerCost/Audit.lean adds 33 declarations in 4 modules.
+The ninety audits cover 7,577 declarations in 903 modules.
+WideRank/Audit.lean adds 43 declarations in 3 modules.
+The ninety-one audits cover 7,620 declarations in 906 modules.
+ManyEuler/Audit.lean adds 28 declarations in 4 modules.
+The ninety-two audits cover 7,648 declarations in 910 modules.
+TailScale/Audit.lean adds 51 declarations in 6 modules.
+The ninety-three audits cover 7,699 declarations in 916 modules.
+CubicTail/Audit.lean adds 49 declarations in 4 modules.
+The ninety-four audits cover 7,748 declarations in 920 modules.
+ColumnGrid/Audit.lean adds 20 declarations in 4 modules.
+The ninety-five audits cover 7,768 declarations in 924 modules.
+SitePad/Audit.lean adds 23 declarations in 3 modules.
+The ninety-six audits cover 7,791 declarations in 927 modules. Joint results have
+separate dependency reports in verification/reduction.log and verification/joint.log. This
+snapshot uses a fresh build of the core and independent incremental
+builds of the extensions against the same core sources. The core audit checks every imported project theorem
+declaration and prints selected statements and dependencies. The
+separate embedding audit checks three named results. The allowed Lean
+foundations are propext, Classical.choice and Quot.sound. No new project
+axioms are introduced. The hypotheses of an implication appear in its
+type. They need not appear in the list of foundational dependencies. Checking these dependencies does not establish that the
+paper and its formal interpretation agree or supply missing hypotheses.

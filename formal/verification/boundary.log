@@ -1,0 +1,65 @@
+FixedRank.Square.square_coeff {d : ℕ} (k : ℕ) (m : FixedRank.Shape d) (hm : FixedRank.IsShape k 2 m) :
+  FixedRank.coeff k 2 m = if FixedRank.Square.AllEven m then 1 else 0
+'FixedRank.Square.square_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Boundary.edge_total {a b d : ℕ} {l : FixedRank.Shape (d + 2)} (hb : 2 ≤ b) (hl : Antitone l)
+  (ht : FixedRank.mass (FixedRank.tail l) + l 2 = 2 * a + 3) (hu : 2 ≤ l 2) :
+  ∑ s, FixedRank.Boundary.edgeSum a l ↑s =
+    FixedRank.coeff (FixedRank.Boundary.edgeDegree a l) 2 (FixedRank.Boundary.edgeShape l)
+'FixedRank.Boundary.edge_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Boundary.corrected_gap {d a b : ℕ} {l : FixedRank.Shape (d + 2)} (ha : 1 ≤ a) (hab : a < b) (hl : Antitone l)
+  (ht : FixedRank.mass (FixedRank.tail l) + l 2 = 2 * a + 3) (hu : 2 ≤ l 2) :
+  FixedRank.coeff b a l - FixedRank.coeff a b l =
+    (∑ p,
+        if FixedRank.Layers.active a b (l 1) ((↑p.1).sum 0) (↑p.2).card then
+          FixedRank.Layers.weightTerm (FixedRank.tail (FixedRank.tail l)) (FixedRank.Layers.pairWeight p)
+        else 0) -
+      FixedRank.coeff (FixedRank.Boundary.edgeDegree a l) 2 (FixedRank.Boundary.edgeShape l)
+'FixedRank.Boundary.corrected_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Boundary.gain_one {T d a b c j m w : ℕ} (hac : FixedRank.Layers.active a b w c m) (hlo : 2 ≤ c + j)
+  (hhi : c + j ≤ T) (hm : m * 2 ≤ T) {t : FixedRank.Shape d} (ht : Antitone t)
+  (hex :
+    ∃ μ,
+      Antitone μ ∧
+        FixedRank.mass μ = 2 * m ∧
+          (∀ (i : Fin (d + 1)), Even (μ i)) ∧ FixedRank.Interlaces t μ ∧ FixedRank.mass t = FixedRank.mass μ + j) :
+  1 ≤ FixedRank.Boundary.gainSum T a b w t
+'FixedRank.Boundary.gain_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Boundary.boundary_compare {d a b : ℕ} {l : FixedRank.Shape (d + 2)} (ha : 3 ≤ a) (hab : a < b) (hw : b ≤ l 1)
+  (hl : Antitone l) (ht : FixedRank.mass (FixedRank.tail l) + l 2 = 2 * a + 3) (hu : 2 ≤ l 2) : FixedRank.Compare a b l
+'FixedRank.Boundary.boundary_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Boundary.schur_boundary {d a b : ℕ} {l : FixedRank.Shape (d + 2)} {S U : Finset (FixedRank.Shape (d + 2))}
+  {c e : FixedRank.Shape (d + 2) → ℤ} (hc : FixedRank.SchurExpansion a b S c) (he : FixedRank.SchurExpansion b a U e)
+  (ha : 3 ≤ a) (hab : a < b) (hw : b ≤ l 1) (hl : FixedRank.IsShape a b l)
+  (ht : FixedRank.mass (FixedRank.tail l) + l 2 = 2 * a + 3) (hu : 2 ≤ l 2) : c l ≤ e l
+'FixedRank.Boundary.schur_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.failing_beyond {d : ℕ} {P : FixedRank.Sample d → Prop}
+  (hp :
+    ∀ (x : FixedRank.Sample d), P x → x.Frontier ∧ 2 * x.a + 3 ≤ FixedRank.mass (FixedRank.tail x.l) + x.s ∧ 2 ≤ x.s) :
+  FixedRank.Failing P = FixedRank.Failing (FixedRank.Sample.Beyond P)
+'FixedRank.failing_beyond' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Square.Base, 2 theorem declarations
+Audited Square.BranchUnique, 5 theorem declarations
+Audited Square.SliceBranch, 5 theorem declarations
+Audited Square.Pieri, 2 theorem declarations
+Audited Square.Fibers, 4 theorem declarations
+Audited Square.Reflect, 53 theorem declarations
+Audited Square.Split, 15 theorem declarations
+Audited Square.Rows, 3 theorem declarations
+Audited Square.Triangle, 6 theorem declarations
+Audited Boundary.Parameters, 15 theorem declarations
+Audited Boundary.Perm, 16 theorem declarations
+Audited Boundary.Support, 10 theorem declarations
+Audited Boundary.Erase, 24 theorem declarations
+Audited Boundary.Profile, 7 theorem declarations
+Audited Square.Restrict, 12 theorem declarations
+Audited Square.Slack, 17 theorem declarations
+Audited Boundary.Correction, 8 theorem declarations
+Audited Boundary.Equations, 18 theorem declarations
+Audited Boundary.Family, 15 theorem declarations
+Audited Square.Decomposition, 5 theorem declarations
+Audited Boundary.Term, 16 theorem declarations
+Audited Boundary.Pay, 9 theorem declarations
+Audited Boundary.Gap, 10 theorem declarations
+Audited Boundary.Compare, 3 theorem declarations
+Audited Boundary.Exclusion, 2 theorem declarations
+Boundary audit passed for 282 theorem declarations in 25 modules

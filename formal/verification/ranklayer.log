@@ -1,0 +1,129 @@
+FixedRank.RankLayer.transport {a b m n d : ℕ} {p q : FixedRank.Exponent d}
+  (F : ↥(FixedRank.Radial.Words.HighGrid a b p) →ₗ[ℂ] ↥(FixedRank.Radial.Words.HighGrid m n q))
+  (h :
+    ∀ (f : ↥(FixedRank.Radial.Words.HighGrid a b p)),
+      (FixedRank.RankLayer.view a b p) f ≠ 0 → (FixedRank.RankLayer.view m n q) (F f) ≠ 0) :
+  FixedRank.RankLayer.dim a b p ≤ FixedRank.RankLayer.dim m n q
+'FixedRank.RankLayer.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RankLayer.witness {a b d : ℕ} {p : FixedRank.Exponent d} (h : 0 < FixedRank.RankLayer.dim a b p) :
+  ∃ f, (FixedRank.RankLayer.view a b p) f ≠ 0
+'FixedRank.RankLayer.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RankLayer.multiply {a b c d : ℕ} {p q : FixedRank.Exponent d} (h : 0 < FixedRank.RankLayer.dim c b q) :
+  FixedRank.RankLayer.dim a b p ≤ FixedRank.RankLayer.dim (a + c) b (p + q)
+'FixedRank.RankLayer.multiply' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RankLayer.pad_missing {a b d : ℕ} (w : FixedRank.Radial.Words.Grid a b d)
+  (h : FixedRank.Radial.Words.pureRow b d ∉ FixedRank.Radial.Words.pack w) :
+  FixedRank.Radial.Words.pureRow (b + 1) d ∉ FixedRank.Radial.Words.pack (FixedRank.CapSlice.padGrid w)
+'FixedRank.RankLayer.pad_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RankLayer.raise_degree {d : ℕ} (a b : ℕ) (p : FixedRank.Exponent d) :
+  FixedRank.RankLayer.dim a b p ≤ FixedRank.RankLayer.dim a (b + 1) (FixedRank.CapSlice.shift a p)
+'FixedRank.RankLayer.raise_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RankLayer.rows_mass {d : ℕ} (r s : ℕ) (v : Fin d → ℕ) :
+  FixedRank.mass (FixedRank.RankLayer.rows r s v) = r + (s + FixedRank.mass v)
+'FixedRank.RankLayer.rows_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RankLayer.rows_add {d : ℕ} (r s r' s' : ℕ) (v w : Fin d → ℕ) :
+  FixedRank.RankLayer.rows r s v + FixedRank.RankLayer.rows r' s' w = FixedRank.RankLayer.rows (r + r') (s + s') (v + w)
+'FixedRank.RankLayer.rows_add' depends on axioms: [propext, Quot.sound]
+FixedRank.RankLayer.rows_smul {d : ℕ} (r s k : ℕ) (v : Fin d → ℕ) :
+  k • FixedRank.RankLayer.rows r s v = FixedRank.RankLayer.rows (k * r) (k * s) (k • v)
+'FixedRank.RankLayer.rows_smul' depends on axioms: [propext, Quot.sound]
+FixedRank.RankLayer.cons_anti {d r : ℕ} {v : Fin d → ℕ} (hv : Antitone v) (hr : ∀ (i : Fin d), v i ≤ r) :
+  Antitone (Fin.cons r v)
+'FixedRank.RankLayer.cons_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RankLayer.rows_anti {d r s : ℕ} {v : Fin d → ℕ} (hv : Antitone v) (hr : s ≤ r) (hs : ∀ (i : Fin d), v i ≤ s) :
+  Antitone (FixedRank.RankLayer.rows r s v)
+'FixedRank.RankLayer.rows_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RankLayer.rows_shape {a b r s : ℕ} (d : ℕ) (hr : s ≤ r) (ht : r + s + r ≤ a * b) :
+  FixedRank.IsShape a b (FixedRank.completeSlot (a * b) (FixedRank.RankLayer.rows r s 0))
+'FixedRank.RankLayer.rows_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RankLayer.pad_coeff {a b r s : ℕ} (d : ℕ) (hr : s ≤ r) (ht : r + s + r ≤ a * b) :
+  FixedRank.coeff a b (FixedRank.completeSlot (a * b) (FixedRank.RankLayer.rows r s 0)) =
+    FixedRank.coeff a b (FixedRank.completeSlot (a * b) (FixedRank.RankLayer.rows r s 0))
+'FixedRank.RankLayer.pad_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RankLayer.pad_block {a b r s : ℕ} (d : ℕ) (hr : s ≤ r) (ht : r + s + r ≤ a * b) :
+  FixedRank.RankLayer.block (a + 1) b (FixedRank.RankLayer.rows r s 0) = FixedRank.FreeLayer.block (a + 1) b r s
+'FixedRank.RankLayer.pad_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RankLayer.chop_invariant.{u_1} {a b d : ℕ} {ι : Type u_1} [DecidableEq ι]
+  (t : Multiset (FixedRank.Shape d) → ι) (i : ι) {f : FixedRank.Radial.Words.GridFun a b d}
+  (hf : f ∈ FixedRank.Radial.Words.invariant a b d) :
+  FixedRank.RankLayer.chop t i f ∈ FixedRank.Radial.Words.invariant a b d
+'FixedRank.RankLayer.chop_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RankLayer.chop_sym.{u_1} {a b d : ℕ} {ι : Type u_1} [DecidableEq ι] (t : Multiset (FixedRank.Shape d) → ι)
+  (i : ι) (f : FixedRank.Radial.Words.GridFun a b d) :
+  FixedRank.RankLayer.chop t i (FixedRank.Radial.Words.symGrid f) =
+    FixedRank.Radial.Words.symGrid (FixedRank.RankLayer.chop t i f)
+'FixedRank.RankLayer.chop_sym' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RankLayer.view_iff {a b d : ℕ} {p : FixedRank.Exponent d} (f : ↥(FixedRank.Radial.Words.HighGrid a b p)) :
+  (FixedRank.RankLayer.view a b p) f = 0 ↔
+    ∀ (w : FixedRank.Radial.Words.Grid a b d),
+      FixedRank.Radial.Words.pureRow b d ∉ FixedRank.Radial.Words.pack w → ↑↑↑f w = 0
+'FixedRank.RankLayer.view_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RankLayer.view_tensor {a b c d : ℕ} (f : FixedRank.Radial.Words.GridFun a b d)
+  (g : FixedRank.Radial.Words.GridFun c b d) :
+  FixedRank.RankLayer.chop (FixedRank.RankLayer.mark b) 0 (FixedRank.Radial.Words.tensorGrid f g) =
+    FixedRank.Radial.Words.tensorGrid (FixedRank.RankLayer.chop (FixedRank.RankLayer.mark b) 0 f)
+      (FixedRank.RankLayer.chop (FixedRank.RankLayer.mark b) 0 g)
+'FixedRank.RankLayer.view_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RankLayer.view_product {a b c d : ℕ} {p q : FixedRank.Exponent d}
+  (f : ↥(FixedRank.Radial.Words.HighGrid a b p)) (g : ↥(FixedRank.Radial.Words.HighGrid c b q))
+  (hf : (FixedRank.RankLayer.view a b p) f ≠ 0) (hg : (FixedRank.RankLayer.view c b q) g ≠ 0) :
+  (FixedRank.RankLayer.view (a + c) b (p + q)) (FixedRank.Radial.Words.highProduct f g) ≠ 0
+'FixedRank.RankLayer.view_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RankLayer.pull_weight {a b d : ℕ} {p : FixedRank.Exponent d}
+  (f : ↥(FixedRank.Radial.Words.HighGrid (a + 1) b (FixedRank.Radial.Words.grow b p)))
+  (g : ↥(FixedRank.Radial.Words.invariant a b d)) (he : FixedRank.Radial.Words.push ↑g = ↑↑↑f) :
+  g ∈ (FixedRank.Radial.Words.gridAction a b d).weight p
+'FixedRank.RankLayer.pull_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RankLayer.view_kernel {d : ℕ} (a b : ℕ) (p : FixedRank.Exponent d) :
+  (FixedRank.RankLayer.view (a + 1) b (FixedRank.Radial.Words.grow b p)).ker =
+    (FixedRank.Radial.Words.highestPush a b p).range
+'FixedRank.RankLayer.view_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RankLayer.split {d : ℕ} (a b : ℕ) (p : FixedRank.Exponent d) :
+  Module.finrank ℂ ↥(FixedRank.Radial.Words.HighGrid (a + 1) b (FixedRank.Radial.Words.grow b p)) =
+    FixedRank.RankLayer.dim (a + 1) b (FixedRank.Radial.Words.grow b p) +
+      Module.finrank ℂ ↥(FixedRank.Radial.Words.HighGrid a b p)
+'FixedRank.RankLayer.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RankLayer.full {d : ℕ} (a b : ℕ) (p : FixedRank.Exponent d) (i : FixedRank.Radial.Ix d) (hi : i ≠ 0)
+  (hp : p 0 < p i + ↑b) :
+  FixedRank.RankLayer.dim (a + 1) b p = Module.finrank ℂ ↥(FixedRank.Radial.Words.HighGrid (a + 1) b p)
+'FixedRank.RankLayer.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RankLayer.wt_add {d : ℕ} (a b c : ℕ) (v w : FixedRank.Slot d) :
+  FixedRank.RankLayer.wt (a + c) b (v + w) = FixedRank.RankLayer.wt a b v + FixedRank.RankLayer.wt c b w
+'FixedRank.RankLayer.wt_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RankLayer.block_add {d a b c : ℕ} {v w : FixedRank.Slot d} (h : 0 < FixedRank.RankLayer.block c b w) :
+  FixedRank.RankLayer.block a b v ≤ FixedRank.RankLayer.block (a + c) b (v + w)
+'FixedRank.RankLayer.block_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RankLayer.block_add_many {d b c : ℕ} {w : FixedRank.Slot d} (a k : ℕ) (v : FixedRank.Slot d)
+  (h : 0 < FixedRank.RankLayer.block c b w) :
+  FixedRank.RankLayer.block a b v ≤ FixedRank.RankLayer.block (a + k * c) b (v + k • w)
+'FixedRank.RankLayer.block_add_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RankLayer.wt_succ {d : ℕ} (a b : ℕ) (v : FixedRank.Slot d) :
+  FixedRank.RankLayer.wt a (b + 1) v = FixedRank.CapSlice.shift a (FixedRank.RankLayer.wt a b v)
+'FixedRank.RankLayer.wt_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RankLayer.block_raise {d b n : ℕ} (a : ℕ) (v : FixedRank.Slot d) (h : b ≤ n) :
+  FixedRank.RankLayer.block a b v ≤ FixedRank.RankLayer.block a n v
+'FixedRank.RankLayer.block_raise' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RankLayer.wt_shape {d a b : ℕ} {l : FixedRank.Shape d} (hl : FixedRank.IsShape a b l) :
+  FixedRank.RankLayer.wt a b (FixedRank.tail l) = fun i => ↑(l i)
+'FixedRank.RankLayer.wt_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RankLayer.block_full {d a b : ℕ} {l : FixedRank.Shape d} (hl : FixedRank.IsShape (a + 1) b l)
+  (i : FixedRank.Radial.Ix d) (hi : i ≠ 0) (hp : l 0 < l i + b) :
+  ↑(FixedRank.RankLayer.block (a + 1) b (FixedRank.tail l)) = FixedRank.coeff (a + 1) b l
+'FixedRank.RankLayer.block_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RankLayer.wt_grow {d : ℕ} (a b : ℕ) (v : FixedRank.Slot d) :
+  FixedRank.RankLayer.wt (a + 1) b v = FixedRank.Radial.Words.grow b (FixedRank.RankLayer.wt a b v)
+'FixedRank.RankLayer.wt_grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RankLayer.block_gap {d a b : ℕ} {l : FixedRank.Shape d} (hl : FixedRank.IsShape a b l) :
+  ↑(FixedRank.RankLayer.block (a + 1) b (FixedRank.tail l)) = FixedRank.coeff (a + 1) b l - FixedRank.coeff a b l
+'FixedRank.RankLayer.block_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RankLayer.block_tail {d a b : ℕ} {l : FixedRank.Shape (d + 1)} (hl : Antitone (FixedRank.tail l))
+  (ht : FixedRank.mass (FixedRank.tail l) + FixedRank.tail l 0 ≤ a * b) :
+  ↑(FixedRank.RankLayer.block (a + 1) b (FixedRank.tail l)) = FixedRank.coeff (a + 1) b l - FixedRank.coeff a b l
+'FixedRank.RankLayer.block_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited RankLayer.Parts, 6 theorem declarations
+Audited RankLayer.Project, 6 theorem declarations
+Audited RankLayer.Range, 5 theorem declarations
+Audited RankLayer.Lift, 18 theorem declarations
+Audited RankLayer.Slots, 11 theorem declarations
+Audited RankLayer.More, 9 theorem declarations
+RankLayer audit passed for 55 theorem declarations in 6 modules

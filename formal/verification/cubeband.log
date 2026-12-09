@@ -1,0 +1,74 @@
+FixedRank.CubeBand.fill {L D n t s : ℕ} (hD : 10 ≤ D) (hDL : D ≤ L) (hL : 10 ≤ L) (hs : 1000 * L ^ 3 ≤ s)
+  (hsn : s ≤ n + t) (ht : 100 * t ≤ s) :
+  have M := 2 * L ^ 2 * (4 * L + 1);
+  ∃ m u g i j k,
+    6 * D ≤ m ∧
+      m ≤ 8 * D ∧
+        3 * u + 2 * g ≤ m * D ∧
+          m * D < 3 * u + 2 * g + D ∧
+            m * D ≤ 6 * u ∧
+              D ≤ n + t ∧
+                3 * M ≤ n + t ∧
+                  3 + 2 * L ^ 2 + m + i * 3 + j * 3 + k * 2 = n ∧
+                    4 * M + (u + g) + i * 2 + j * 4 + k * 2 = n + t ∧ 4 * M + u + i * 2 + j * 4 = s
+'FixedRank.CubeBand.fill' depends on axioms: [propext, Quot.sound]
+FixedRank.CubeBand.margin {L a s t : ℕ} (hL : 10 ^ 12 ≤ L) (hs : s ≤ 10000 * L ^ 3) (ha : a ≤ 3 * s)
+  (ht : 10 ^ 15 * t ≤ s) :
+  ∃ D E, 0 < D ∧ 0 < E ∧ (↑t + 1) * (↑a + 1) * Real.exp (↑t / ↑D + ↑s / ↑E + 4 * ↑D + (↑D + 1) * (4 * ↑E)) < 2 ^ L ^ 2
+'FixedRank.CubeBand.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CubeBand.scale (N : ℕ) : ∃ S, ∀ (s : ℕ), S ≤ s → ∃ L, N ≤ L ∧ 1000 * L ^ 3 ≤ s ∧ s ≤ 10000 * L ^ 3
+'FixedRank.CubeBand.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CubeBand.lower :
+  ∃ N,
+    ∀ (L n t s : ℕ),
+      N ≤ L → 1000 * L ^ 3 ≤ s → s ≤ n + t → 100 * t ≤ s → 2 ^ L ^ 2 ≤ FixedRank.FreeLayer.block n (n + t) (n + t) s
+'FixedRank.CubeBand.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CubeBand.total {n t L : ℕ} {l : FixedRank.Shape 2} (hr : l 1 = n + t) (hs : l 2 ≤ 10000 * L ^ 3)
+  (hn : n ≤ 3 * l 2) (hn' : 0 < n) (hL : 10 ^ 12 ≤ L) (ht : 10 ^ 15 * t ≤ l 2) :
+  ∑ k ∈ Finset.Ioc (n - 1) (n + t), ↑(FixedRank.CapSlice.cost (n - 1) k l) < 2 ^ L ^ 2
+'FixedRank.CubeBand.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CubeBand.wins :
+  ∃ S,
+    ∀ (n t : ℕ) (l : FixedRank.Shape 2),
+      l 1 = n + t →
+        S ≤ l 2 →
+          l 2 ≤ n + t →
+            n ≤ 3 * l 2 →
+              3000000000000000 * t ≤ n →
+                ∑ k ∈ Finset.Ioc (n - 1) (n + t), ↑(FixedRank.CapSlice.cost (n - 1) k l) <
+                  ↑(FixedRank.FreeLayer.block n (n + t) (n + t) (l 2))
+'FixedRank.CubeBand.wins' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CubeBand.strict :
+  ∃ N,
+    ∀ (a b t : ℕ),
+      N ≤ a →
+        a < b →
+          3000000000000000 * t ≤ a + 1 →
+            ∀ (l : FixedRank.Shape 2),
+              Antitone l → l 1 = a + 1 + t → a + 1 ≤ 3 * l 2 → FixedRank.coeff a b l < FixedRank.coeff b a l
+'FixedRank.CubeBand.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CubeBand.band :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        a ≤ b →
+          ∀ (l : FixedRank.Shape 2), Antitone l → 3000000000000000 * (l 1 - (a + 1)) ≤ a + 1 → FixedRank.Compare a b l
+'FixedRank.CubeBand.band' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CubeBand.schur_band :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        a ≤ b →
+          ∀ (S T : Finset (FixedRank.Shape 2)) (m n : FixedRank.Shape 2 → ℤ),
+            FixedRank.SchurExpansion a b S m →
+              FixedRank.SchurExpansion b a T n →
+                ∀ (l : FixedRank.Shape 2),
+                  FixedRank.IsShape a b l → 3000000000000000 * (l 1 - (a + 1)) ≤ a + 1 → m l ≤ n l
+'FixedRank.CubeBand.schur_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited CubeBand.CubeFill, 20 theorem declarations
+Audited CubeBand.CubeMargin, 11 theorem declarations
+Audited CubeBand.CubeScale, 9 theorem declarations
+Audited CubeBand.CubeSeed, 6 theorem declarations
+Audited CubeBand.CubeTotal, 12 theorem declarations
+Audited CubeBand.LinearBand, 14 theorem declarations
+CubeBand audit passed for 72 theorem declarations in 6 modules

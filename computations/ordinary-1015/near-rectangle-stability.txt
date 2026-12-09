@@ -1,0 +1,97 @@
+Near-rectangle ordinary Foulkes coefficients at adjacent degrees
+
+Work over C. Let m>=4, a=m-1, b=m. Consider a partition lambda of
+m(m-1), with length at most m-1, first row m+c and second row at most
+m. Pad lambda to m-1 rows. Write rho for the decreasing sequence of
+deficits from m in the other m-2 rows, suppressing zeros. Thus rho
+is a partition of c with length at most m-2 and first part at most m.
+The ordinary source is Sym^(m-1)(Sym^m), the target Sym^m(Sym^(m-1)).
+
+Theorem. For even m>=2c, let X be a variable space in sufficiently
+large dimension. Form the following bigraded polynomial algebras,
+in which a generator Sym^r X at index s has bidegree (s,r).
+
+ S = Sym( sum_(s>=2) Sym^s X in bidegree (s,s) ),
+ T = Sym( sum_(s>=1, 0<=r<=s+1) Sym^r X in bidegree (s,r),
+          omitting the two pairs (1,0) and (1,1) ).
+
+The multiplicities of lambda in the ordinary source and target are the
+Schur multiplicities of rho in S_(c,c) and T_(c,c), respectively.
+In particular the inclusion S -> T proves the Foulkes inequality for
+this family. For odd m>=c+3 the ordinary source is zero. In the even
+range the gaps for all rho of c=0,1,2 vanish. At c=3 the gap
+character is s_(3)+s_(2,1).
+
+Proof of the character comparison. For n outer slots of common degree
+d, Cauchy's identity on X tensor C^n identifies the plethysm
+multiplicity of lambda with the dimension of the S_n-fixed subspace
+of weight (d^n) in S_lambda(C^n). The group acts by permutation
+matrices. For L=lambda_1, the complementary shape is
+mu=(L-lambda_n,...,L-lambda_1), and S_lambda identifies with the
+dual of S_mu twisted by det^L. Taking duals preserves the multiplicity
+of the sign character. In our situation L=m+c. Removing det^c from
+both complements leaves a sign^m multiplicity on each side. The
+source has zero common weight in the rational GL_(m-1) representation
+with bipartition (rho;(c)). The target has common weight (1^m) in the
+rational GL_m representation with bipartition ((m,rho);(c)).
+
+Write e_i,h_i for the elementary and complete characters, with h_0=1.
+For either positive partition alpha the rational character is
+
+ sum_(i=0)^c (-1)^i s_(alpha/(1^i))(V) h_(c-i)(V*).
+
+This is the Littlewood--Koike rational character formula specialized
+to a single-row negative partition. The rank conditions hold since
+positive length plus negative length does not exceed n.
+Reference: https://www.sciencedirect.com/science/article/pii/0001870889900042 .
+
+Let k=c-i. The monomial basis in Sym^k(V*) gives coordinate-deficit
+orbits indexed by tau partitioning k, with ell=length(tau)<=n. A
+representative has n_s parts s>=1 and n_0=n-ell zero coordinates.
+When m is even we take trivial multiplicity under the stabilizer
+product of the symmetric groups S_(n_s). At common target weight
+(1^m) the corresponding polynomial factor has weight 1+s on each
+such block. By the same Cauchy weight description, its Frobenius
+character against S_(alpha/(1^i)) is the product
+
+ h_(m-ell)(X) Q_tau(X),  Q_tau=product_(s>=1) h_(n_s)[h_(s+1)(X)].
+
+At common source weight zero the character is
+ R_tau=product_(s>=1) h_(n_s)[h_s(X)].
+If m is odd, the required sign restricts nontrivially to the
+unused coordinates of the source whenever n-ell>=2. The group on
+those coordinates acts trivially on the weight space. Each term
+then vanishes, giving the odd assertion.
+
+For even m the source coefficient is
+ sum_i (-1)^i sum_(tau partitioning c-i) <s_rho, e_i R_tau>,
+by skew adjunction. Packing partitions tau using the symmetric algebra
+and canceling the s=1 symmetric-power factor against the exterior
+series sum_i(-t)^i e_i gives the asserted S.
+
+On the target the analogous pairing is
+ <s_(m,rho), h_(m-ell) e_i Q_tau>.
+By horizontal Pieri, partitions eta contributing after removal of
+m-ell cells have size c+ell. Their interlacing conditions consist
+of eta/rho a horizontal ell-strip together with eta_1<=m. The latter
+is automatic because c+ell<=2c<=m. The pairing therefore equals
+ <h_ell s_rho, e_i Q_tau> = <s_rho, h_ell^perp(e_i Q_tau)>.
+The identity h_ell^perp F(X)=[z^ell]F(X+z) evaluates this last
+operator. Thus the target generation in finite degree is
+
+ CT_z E_t(X+z) Sym( sum_(s>=1) t^s z^(-1) h_(s+1)(X+z) ),
+ E_t(X)=sum_i(-t)^i e_i(X).
+
+Here CT denotes constant term in z, and Sym denotes total symmetric
+algebra with the indicated graded letters. In degree t^c the allowed
+tau all have ell<=n. Expand h_(s+1)(X+z) as sum_(r=0)^(s+1)
+z^(s+1-r)h_r(X). The factor E_t(X+z)=E_t(X)(1-tz) cancels exactly
+the symmetric-algebra factors for (s,r)=(1,1) and (1,0). The z-weight
+of every remaining generator is s-r. Its constant term at t^c is
+precisely the bidegree-(c,c) part of T. This proves both formulas.
+The first complementary generators in bidegree (3,3) give h_1 h_2.
+
+The source vanishing argument for odd m also works beyond adjacent
+parameters. For b odd, a>=c+2 and lambda_1=b+c, lambda_2<=b with
+length at most a, the ordinary source multiplicity is zero, by the
+same common-weight-zero stabilizer argument.

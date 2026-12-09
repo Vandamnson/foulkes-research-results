@@ -1,0 +1,100 @@
+8 December. Thin three-row case. Research argument, not Lean-checked.
+Use U_d=Sym^d C^2, [d]=ch U_(d-1), G(N,i)=ch exterior^i U_(N-1),
+all centered. Write >= for ordinary SL2 multiplicity order. Take b>a,
+2<=s<=a and lambda=(ab-r-s,r,s). Transition/Restriction leaves
+a log 2 < 3180 sqrt(r) log(a+2) on a thin escape. Thus errors needed
+only near small r would be harmless. The obstruction below survives
+even at r of quadratic size.
+
+1. An exact increase for the matched raw profiles at every binary weight
+
+For a partition of s with multiplicities m_j, k=sum m_j, set
+ A=G(a+b-k,a) product_j Sym^(m_j) U_(a-j),   B=A with a,b exchanged.
+Let the k numbers j-v+1 (1<=v<=m_j) have increasing rearrangement
+c_1,...,c_k. If c_i<=i for all i and b-a is even, then A>=B.
+This is precisely the matching condition of Matched/Ratio.lean. It
+strengthens comparison at positive real q to an equivariant surjection.
+
+Proof. Put u=a-k, v=b-k and S=Sym(U_k^*). On X=product_j P^(m_j)
+(omit m_j=0) pull S back by multiplying the binary forms. The graded
+module M_e=H^0(X,O(e+k-j : j)) is generated from M_0 for e>=0.
+Indeed U_k^* is base-point-free in O(1,...,1). Tensor its Koszul
+complex with O(e+k-j : j), e>=1. For the multiplication cokernel
+the possible obstruction in degree p>=1 is
+ H^p(X,O(e+k-j-p-1 : j)) tensor exterior^(p+1) U_k^*.
+Kunneth requires a set of factors of total dimension p on which
+j>=e+k-p+m_j. Their p entries j-v'+1 are all >=k-p+2, impossible.
+The Koszul criterion follows by chasing successive image sheaves as
+in occupied-ternary.txt Section 3. Hermite reciprocity identifies M_u
+and M_v with the marked factors. Now scalar-interpolation.txt Sections
+1-3 give a surjection from exterior^v U_(k+u+v-1) tensored with M_u
+onto exterior^u of the same space tensored with M_v. This proves the
+claim. The even-gap hypothesis enters only in this last transfer.
+
+2. Regroup the two Weyl corrections by increasing the largest part
+
+For each orientation and each fixed k>=2 assign the negative [2]
+term for each profile of size s-1 to the profile of size s obtained
+by increasing its largest part by one, and the positive term of
+size s-2 by increasing its largest part by two. These maps are
+injective with images exactly the profiles with top gap >=1 and >=2.
+Suppress the common G(a+b-k,a). This gives the following full list.
+
+* Top gap >=3 cancels by U_(p-2)-[2]U_(p-1)+U_p=0.
+* Pair (j+2,j^h,rho) with ((j+1)^2,j^(h-1),rho), where h>=1 and
+  all parts of rho are <j. With p=a-j their sum, omitting rho, is
+     Sym^2 U_(p-1) Sym^(h-1) U_p - U_p Sym^h U_p + Sym^(h+1) U_p
+       = S_(h-1,1,1) U_p,
+  interpreted as zero at h=1. Use Sym^2 U_(p-1)=exterior^2 U_p
+  and Pieri. This uses every repeated maximum of multiplicity two
+  and value >=2 exactly once. Other repeated maxima remain raw.
+* The gap-one profile (j+1,j^(t-1),rho), t>=2, leaves
+     U_(p-1) Sym^(t-1) U_p - [2] Sym^t U_p = C_t(p) - U_(tp+1).
+  Here C_t(p) is genuine. Contract the auxiliary letter in
+  U_1 tensor Sym^t U_p against one letter in the first block.
+  Its kernel consists exactly of fully symmetric tensors: vanishing
+  means symmetry under this swap, and block and internal permutations
+  give every swap involving the auxiliary letter. C_t is the cokernel.
+  In particular C_2=0 by dimensions.
+At k=1 and s>=3 cancellation follows directly from the same bracket
+recurrence. At s=2 keep the raw one-slot difference since the
+orientation differences at lower weights vanish.
+
+This leaves one fused binary string per gap-one group as the only
+negative term before orientation subtraction. In particular the
+all-singleton block is now entirely positive for even gaps, with no
+signed corrections. The same transfer applies to the Schur block
+above whenever the expanded slot list obeys sorted j_i<=i (use h+1
+copies of j and the parts of rho). Indeed on (P^1)^k the same
+Koszul proof applies, then project by a Young idempotent commuting
+with S. A sufficient condition is at least max j_i singleton slots.
+For C_t a sufficient variant uses three j+1's, t-3 copies of j and
+rho when t>=3. In the dual, C_t^* consists of polynomial relations
+sum_i y_i f_i=0 among the t binary column vectors, invariant under
+slot permutations, f_i of degree p-1 at i and p elsewhere. The
+standard first syzygies of a generic 2 by t matrix (Buchsbaum-Rim)
+are [y_j,y_l] e_i plus the cyclic terms. Their coefficient has
+degree p-1 at i,j,l and p elsewhere. Average these generators times
+their coefficients. This is a graded quotient of the specified
+ordered-slot module, so generation and transfer descend.
+
+3. Counterexample to discarding the fused term in the escape regime
+
+At s=3, k=2, b=a+2 the exact grouped contribution is
+       -F = -[2a] G(2a,a) + [2a+4] G(2a,a-2).
+Even the raw profile (2,1) is matched with equality. Yet for all
+large a some r>=a^2/8 in the dominant half has strictly negative
+grouped contribution. In fact F(1)=4a/(a+1) binom(2a,a). Both
+products are centered at total degree ab-1. At length ab-2-2r
+the first product has multiplicity bounded by its weight at depth
+r+1, at most 2a times the partition count at r+1. For r<a^2/8
+this is <=2a exp(a+4/a): put q=exp(-4/a) and bound the log of
+the infinite partition product by sum_l 1/(l(exp(4l/a)-1))<=a/2.
+Even summing dimensions over all such lengths (starting at r=-1)
+gives only poly(a) exp(a), whereas F(1) grows like 4^a/poly(a).
+Thus some central F multiplicity is positive. This is a failure of
+independent occupied-count comparison, not of Foulkes. In particular
+a proof based only on the new raw surjection must still compare
+different occupied counts. The remaining concrete target is to pay
+the fused strings and unmatched profiles from the kernels of the
+positive transfers, with odd degree gaps requiring a further idea.

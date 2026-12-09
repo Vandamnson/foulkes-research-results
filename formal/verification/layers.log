@@ -1,0 +1,92 @@
+FixedRank.schur_tail_third {d a b : ℕ} {l : FixedRank.Shape (d + 2)} {S T : Finset (FixedRank.Shape (d + 2))}
+  {c e : FixedRank.Shape (d + 2) → ℤ} (hc : FixedRank.SchurExpansion a b S c) (he : FixedRank.SchurExpansion b a T e)
+  (ha : 1 ≤ a) (hab : a ≤ b) (hl : FixedRank.IsShape a b l) (hu : FixedRank.mass (FixedRank.tail l) + l 2 ≤ 2 * a + 2) :
+  c l ≤ e l
+'FixedRank.schur_tail_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Sample.deep_of_bad {d : ℕ} {x : FixedRank.Sample d} (h : x.Bad) : x.Deep
+'FixedRank.Sample.deep_of_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Sample.deep_thin {d : ℕ} {x : FixedRank.Sample d} (h : x.Deep) (k : ℕ) (hs : 2 * k * x.belowTwo < x.a) :
+  k * (2 * x.a + 3) < k * x.r + x.a
+'FixedRank.Sample.deep_thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Layers.interior_compare {d a b : ℕ} {l : FixedRank.Shape (d + 2)} (ha : 1 ≤ a) (hab : a < b) (hl : Antitone l)
+  (ht : FixedRank.mass (FixedRank.tail l) ≤ 2 * a + 1) (hu : FixedRank.mass (FixedRank.tail l) + l 2 ≤ 2 * a + 2) :
+  FixedRank.Compare a b l
+'FixedRank.Layers.interior_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Layers.interior_gap {d a b : ℕ} {l : FixedRank.Shape (d + 2)} (ha : 1 ≤ a) (hab : a < b) (hl : Antitone l)
+  (ht : FixedRank.mass (FixedRank.tail l) ≤ 2 * a + 1) (hu : FixedRank.mass (FixedRank.tail l) + l 2 ≤ 2 * a + 2) :
+  FixedRank.coeff b a l - FixedRank.coeff a b l =
+    ∑ p,
+      if FixedRank.Layers.active a b (l 1) ((↑p.1).sum 0) (↑p.2).card then
+        FixedRank.Layers.weightTerm (FixedRank.tail (FixedRank.tail l)) (FixedRank.Layers.pairWeight p)
+      else 0
+'FixedRank.Layers.interior_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Series.long_strip {d n j : ℕ} {F : FixedRank.Exponent (d + 1) → ℤ} (hs : FixedRank.Series.Symmetric F)
+  (hn : FixedRank.Series.Homogeneous n F) (l : FixedRank.Shape (d + 1)) (hl : Antitone l)
+  (ht : FixedRank.mass l = n + j) (h : FixedRank.tail l 0 ≤ j) :
+  FixedRank.timesH j (FixedRank.Series.clear F) (FixedRank.shifted l) =
+    FixedRank.Series.clear (FixedRank.Series.slice n F) (FixedRank.shifted (FixedRank.tail l))
+'FixedRank.Series.long_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Series.pair_coefficient {d : ℕ} (α : Type) [Fintype α] [DecidableEq α] (l : FixedRank.Shape d)
+  (hl : Antitone l) (h : 2 ≤ l 0) :
+  FixedRank.Radial.Words.fiberSchur FixedRank.Series.wordWt l ≤
+    ↑(Fintype.card α + 2) ^ 2 *
+      FixedRank.timesH 2 (FixedRank.Series.clear (FixedRank.Series.counts FixedRank.Series.wordWt))
+        (FixedRank.shifted l)
+'FixedRank.Series.pair_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Series.coeff_eq_reciprocal_sum.{u_1} {R : Type u_1} [CommRing R] (f g : PowerSeries R) (h : g * f = 1)
+  (hf : (PowerSeries.coeff 0) f = 1) (n : ℕ) :
+  (PowerSeries.coeff n) g = ∑ c, FixedRank.Series.reciprocalTerm (fun k => (PowerSeries.coeff k) f) c
+'FixedRank.Series.coeff_eq_reciprocal_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.split_block {ι : Type} {d : ℕ} [Fintype ι] [DecidableEq ι] (m j : ℕ) (a b : ι → ℕ)
+  (l : FixedRank.Shape d) (hl : Antitone l) :
+  FixedRank.Radial.Words.fiberSchur
+      (FixedRank.Radial.Words.prodWt (FixedRank.Radial.Words.addFactor (m + 1) a)
+        (FixedRank.Radial.Words.addFactor j b))
+      l ≤
+    FixedRank.Radial.Words.fiberSchur
+      (FixedRank.Radial.Words.prodWt (FixedRank.Radial.Words.addFactor 1 (FixedRank.Radial.Words.addFactor m a))
+        (FixedRank.Radial.Words.addFactor j (FixedRank.Radial.Words.addFactor j b)))
+      l
+'FixedRank.Radial.Words.split_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Series.Threshold, 10 theorem declarations
+Audited Series.Expansion, 5 theorem declarations
+Audited Series.Reciprocal, 12 theorem declarations
+Audited Series.Fibers, 9 theorem declarations
+Audited Series.PieriRule, 22 theorem declarations
+Audited Series.RelabelPair, 6 theorem declarations
+Audited Layers.Core, 14 theorem declarations
+Audited Series.TailKernel, 6 theorem declarations
+Audited Series.Convolution, 7 theorem declarations
+Audited Series.Select, 4 theorem declarations
+Audited Series.Slice, 5 theorem declarations
+Audited Series.Inverse, 1 theorem declarations
+Audited Series.Products, 8 theorem declarations
+Audited Series.Refine, 9 theorem declarations
+Audited Series.PairWeight, 5 theorem declarations
+Audited Series.Branch, 11 theorem declarations
+Audited Layers.Uncharge, 45 theorem declarations
+Audited Layers.Gate, 17 theorem declarations
+Audited Series.ProdChar, 16 theorem declarations
+Audited Layers.Tagged, 12 theorem declarations
+Audited Series.Adjoin, 5 theorem declarations
+Audited Series.SplitBlock, 7 theorem declarations
+Audited Series.PairMap, 10 theorem declarations
+Audited Series.Weight, 6 theorem declarations
+Audited Series.Stable, 11 theorem declarations
+Audited Layers.Formula, 8 theorem declarations
+Audited Series.LinearSlots, 8 theorem declarations
+Audited Layers.PairTags, 21 theorem declarations
+Audited Layers.Clipped, 24 theorem declarations
+Audited Layers.OversizeSplit, 15 theorem declarations
+Audited Series.PairCoefficient, 8 theorem declarations
+Audited Layers.Interior, 15 theorem declarations
+Audited Layers.Oversize, 22 theorem declarations
+Audited Layers.Exceptional, 20 theorem declarations
+Audited Layers.TwoTerms, 7 theorem declarations
+Audited Layers.PairGate, 32 theorem declarations
+Audited Layers.ChargeSum, 10 theorem declarations
+Audited Layers.Gap, 28 theorem declarations
+Audited Layers.Positive, 3 theorem declarations
+Audited Layers.Restriction, 8 theorem declarations
+Audited Layers.Schur, 4 theorem declarations
+Series and layers audit passed for 496 theorem declarations in 41 modules

@@ -1,0 +1,19 @@
+# Exact computations and computer-assisted arguments
+
+| Degrees | Size | Partitions with at most ten rows | Strict | Equal | Violations |
+|---|---:|---:|---:|---:|---:|
+| $(10,15)$ | 150 | 128,005,367 | 128,002,147 | 3,220 | 0 |
+| $(10,16)$ | 160 | 210,440,370 | 210,437,106 | 3,264 | 0 |
+
+These are recorded exhaustive comparisons of ordinary Schur multiplicities. For more than ten rows the source multiplicity vanishes by the Pieri rule. The totals above count only partitions through ten rows. Code, bounds, verification methods and expected outputs are included for [the first case](ordinary-1015/full/README.txt) and [the second case](ordinary-1016/README.txt). Run the cases in that order, keeping the two directories as siblings. [Full reproduction instructions](ordinary-1016/REPRODUCE.txt) describe the compiler, dependencies, disk requirements and independent checks. The generated multi-gigabyte coefficient tables are omitted.
+
+## Written arguments with finite checks
+
+The following folders contain the original proof notes, scripts and expected transcripts. The finite checks can be replayed separately from assessing the deductions covering infinitely many degrees. These packages have not been formalized here as Lean theorems.
+
+- [Two-row parity unimodality](two-row-parity/README.txt)
+- [Three rows with third part 8](third-part-8/README.txt), [9](third-part-9/README.txt) and [10](third-part-10/README.txt)
+- [Three rows with third parts 11 through 16](third-parts-11-16/README.txt)
+- [Further families and propagation results in the degree-150 package](ordinary-1015/README.txt)
+
+Each package retains its original checksum manifest. The repository-wide quick check verifies these manifests and the two recorded exhaustive totals. A fresh exhaustive comparison requires the arithmetic reproduction steps.

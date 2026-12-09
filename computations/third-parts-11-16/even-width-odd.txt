@@ -1,0 +1,187 @@
+Odd exterior dimensions for third parts 12, 14 and 16
+6 December 2026 | Computer-assisted research draft
+
+Let a<b, a>=c and M=a+b-2c odd. The following ranges give a
+nonnegative coefficient of s_(ab-j-w,j,w) in h_b[h_a]-h_a[h_b]
+for every w<=j<=(ab-w)/2.
+
+       w    c    M>=M0
+      12   17      39
+      14   19      43
+      16   23      51
+
+1. Sufficient conditions
+
+Use the strip expansion in odd_width.txt Section 1, with the c
+above, u=a-c, v=b-c, u+v=M, and [n]=(x^n-x^(-n))/(x-x^(-1)).
+Write G(n,j) for the centered exterior character. For z=c-i put
+    Q_z=G(M,u+z)-G(M,u-z),   T_z=[M-z+1]Q_(z-1)-[z]Q_z,
+    R_i=D_z+[z]Y_i-[M-z]Y_(i-1),   Y_(-1)=Y_(c-1)=0.
+Here D_z is determined by the virtual splits
+    Z(l)=sum_(i=0)^l G(M,l-i)D_(c-i),     0<=l<c.
+The strip identity gives the character
+    Z(a)=sum_(i=0)^(c-1) R_i Q_(c-i) + sum_(i=0)^(c-2) Y_i T_(c-i).
+The desired coefficient is its first difference at ab-w-2j.
+The Newton expansion and the strip change of basis used here apply
+at c>=w, independently of the parity of c and M.
+
+Put M=2m+1. Write A for the odd member of {m+1,m+2}. For each
+row i consider its bracket multiplicities a_h=mu_(2h+1)(R_i)
+and define L_h=a_h-a_(h-1)+...+(-1)^h a_0 and
+U_h=a_h-a_(h+1)+a_(h+2)-..., a finite sum. We prove
+    a_h>=0   for h>=0,
+    L_h>=0   for 0<=2h<=m+1,
+    U_h>=0   for h>=2m-1.                                       (1)
+All R_i have even exponents, by the parity w+i+iM of D_z
+together with the parity iM of Y_i. The last two ranges in
+(1) are precisely 2h+1<=A and 2h+1>=2M-3. Pair from below,
+using L_h pairs [2h+1]+[2h+3] when 2h+1<A, and from above,
+using U_h pairs [2h-1]+[2h+1] when 2h+1>2M-3. The remaining
+multiplicities at the two endpoints are L_h and U_h. Thus
+the result is a sum of adjacent pairs and singles in [A,2M-3].
+
+Each pair is [2] times a bracket, so multiplication by Q_z
+is genuine by two-row-parity.txt Section 3. Each single times Q_z
+is genuine by strip-odd-effective.txt, whose only exception
+would require z=m-1. Also T_z for 2<=z<=c is genuine by
+odd-strip-transfer.txt, whose exception requires M=2z-1.
+Here M>=2c+5 gives m>=c+2 and excludes both. All Y_i used below
+are genuine, so (1) proves the assertion.
+
+2. Choice of transfers
+
+In the table a list at i=0 or i=1 denotes a sum of [iM+e]
+for the offsets e listed, with repetitions. At i=2 and 3 a
+pair (b,k) denotes b copies of G(M+k,i).
+
+ w    i=0              i=1
+12    3,13,13,17       9,-13,-21,-23,-23,-29
+14    3,13,13,17       23,19,19,-23,-25,-27,-33,-37
+16    1,15,15,15,23    29,27,25,25,25,21,21,-23,-23,-23,-33,-43
+
+ w    i=2       i=3
+12    (8,22)    (20,29)
+14    (8,24)    (26,41)
+16    (8,23)    (44,35)
+
+For i=4,...,c-2 in order, start with Y_i=0. At each of the
+six sample values M=M0+s, s=0,2,6,12,24,50 in that order,
+retain all previous offsets. Read the upper alternating sums
+in descending order of the odd length H from the current top
+through 2M-3. At a deficit t>0 put b=H-z+1, and add t copies
+of both [b] and [b-2] to Y_i, recording offsets b-iM and
+b-2-iM. The checker verifies b-2>=z at these operations. Their
+credit in R_i is t at H and H-2z and 2t at intervening lengths
+in steps of two. In particular the upper sum at H becomes zero.
+
+The procedure only selects a finite list of offsets. The signs
+for every M are checked separately in Section 3. Every offset e
+is odd and satisfies iM0+e>0, and every Gaussian has k>=i
+and i(k-i) even. These tests give the required genuineness
+and parity of the transfers.
+
+3. A common finite difference certificate for (1)
+
+Run python3 -B even_width_odd.py with assertions enabled.
+The output is in even-width-odd-checks.txt. The program uses
+the packed Strip(w,c), project, reduced and transform routines
+described in odd_width.txt Sections 3-4, with the same integer
+bounds and exact divisions. The split calculations use M=0
+through i+1 before imposing odd parity. Brackets of nonpositive
+length in these calculations are interpreted by the signed
+definition of [n]. Their two slopes are still valid.
+
+Row zero is constant and the checker verifies it is fully paired
+and supported below 2M0-3. For row d=i>=1 write q=x^(-2).
+Project R_d onto the slopes s=d,d-2,...,-d in M. This gives
+the terms
+    x^(sM) p_s(x) / (prod_(j=1)^r(1-q^j) prod_(j=1)^(d-r)(1-q^j)),
+    r=(d-s)/2.
+The slope bound follows from the virtual cycle index, the
+triangular inversion and the stated transfers as in odd_width.txt.
+Remove one factor 1-q in the denominator to take first differences.
+For D=min(d,w-1)<d rewrite the denominator as prod_(j=2)^D(1-q^j)
+by exact division, verifying all remainders vanish. In either
+case call the resulting rational function, without x^(sM), F_s.
+
+Let b_s be the largest exponent in p_s before rewriting. All
+exponents there are congruent to d modulo two, as checked. Put
+    V_s(q)=x^(-b_s) F_s,       W_s(q)=V_s(q)/(1+q).
+Each numerator in q has support at nonnegative indices. Use
+V_s[t], W_s[t] for coefficients, both zero at negative indices.
+Substituting M=2m+1 and setting t_s=(b_s+s)/2+sm-h gives
+    a_h=sum_s V_s[t_s],         U_h=sum_s W_s[t_s],
+    L_h=U_(h+1)+(-1)^h U_0.                                    (2)
+Increasing h by one decreases t_s by one, proving the upper
+identity, and a_h=U_h+U_(h+1) proves the lower one by telescoping.
+
+The ordinary and upper sectors use respectively (t,b)=(0,0)
+and (2,-1). Take the ordered distinct rays of slopes t and all
+s>t. For consecutive slopes l<j use
+    m=x+y,   h=b+lx+jy+r,   0<=r<j-l,
+and for the last slope l use m=x, h=b+lx+y. Here and below
+x,y denote nonnegative integer grid coordinates, independent
+of the Laurent variable. Division of h-b-lm by j-l proves
+coverage of the sector between l and j, and the last sector
+continues to infinity. For the lower test use
+    h=2x+r,   m=4x+2r-1+y,   r=0,1,
+which parametrizes 2h<=m+1 and fixes the sign in (2).
+Discard points with m<m0=(M0-1)/2 by setting their value to zero.
+
+Every argument of V_s or W_s now has the form e+Ax+By with
+AB>=0. For the first two tests this follows since no slope s
+lies strictly between consecutive rays. In the lower test the
+two pairs of increments are (4s-2,s) and (4s,s). For each
+coordinate take the least nonnegative cutoff C making all
+arguments of positive increment at least the corresponding
+numerator array length, and those of negative increment strictly
+negative, on that coordinate's tail. It suffices to test the
+other coordinate at zero. Increase C if necessary so that
+advancing a coordinate that increases m always reaches m>=m0
+by its cutoff. For the vertical sector the y tail vanishes and
+a discarded value of m discards that whole line.
+
+For V_s the pole orders are at most D-1 at 1 and floor(D/r)
+at a primitive r-th root with r>=2. Count the multiples of r
+in the two lists of denominator factors, or in 2,...,D after
+rewriting. For W_s only the bound at -1 increases, by one.
+After the cutoff each term in an advancing coordinate is
+constant, zero, or a sum of root powers multiplied by polynomials
+of degree less than the respective pole orders. Passing to any
+positive arithmetic progression preserves these upper bounds
+since root orders can only decrease to divisors.
+
+Use forward differences E^j-1 with E the unit advance. For
+D<=4 use step 12 repeated max(1,D-1) times, with one further
+copy for either alternating test. For D>=5 take the list
+    D,D-1,...,4,   6,12
+with the odd entries doubled, using this order in x and its
+reverse in y. The D-1 entries are all even, and
+D-1>=floor(D/2)+1. For each r>=3 there are at least floor(D/r)
+multiples of r, because 4 through D are represented by multiples
+of themselves and 6 also represents 3. Hence the product of the
+differences annihilates the entire tail in that coordinate.
+This includes constants and the extra pole at -1 in both
+alternating tests. For D<=4 the same conclusion follows at once
+from the common period 12 and the number of copies.
+
+In each coordinate retain the first C values. For each step j
+retain the first j entries of the current tail, then replace
+that tail by its forward j-difference. No steps are needed on
+the vanishing vertical y tail. The checker calculates the
+retained rectangle using y first and then x. These operations
+are linear in the respective other variable and preserve its
+annihilating identity. Nonnegative retained entries imply the
+sign everywhere by reconstructing x first, then y, using
+f(n+j)=f(n)+(E^j-1)f(n) from the final zero difference.
+This proves (1) without enumerating a common period for large D.
+
+The supplementary comparisons use the virtual cycle index at
+M=0,3 and compare the three projected expressions on retained
+grids at M=M0,M0+2,M0+10 with the multiplicities obtained by
+applying Clebsch-Gordan to the separately projected raw rows.
+All calculations are over the integers.
+
+The retained entry counts for the ordinary, upper and lower tests
+combined, excluding the separately checked constant row, are
+5,793,327 at w=12, 12,101,177 at w=14 and 33,608,474 at w=16.

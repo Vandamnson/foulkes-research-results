@@ -1,0 +1,117 @@
+FixedRank.OrderedCount.reflect (c : List ℕ) (x : ℤ) :
+  FixedRank.OrderedCount.W c (↑c.sum - x) = FixedRank.OrderedCount.W c x
+'FixedRank.OrderedCount.reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.OrderedCount.shift (d : ℕ) (c : List ℕ) (x : ℤ) :
+  FixedRank.OrderedCount.W (d :: c) x + FixedRank.OrderedCount.W c (x + 1) =
+    FixedRank.OrderedCount.W (d :: c) (x + 1) + FixedRank.OrderedCount.W c (x - ↑d)
+'FixedRank.OrderedCount.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.OrderedCount.monotone_left {c : List ℕ}
+  (h : ∀ (x : ℤ), 2 * x + 1 ≤ ↑c.sum → FixedRank.OrderedCount.W c x ≤ FixedRank.OrderedCount.W c (x + 1)) {x y : ℤ}
+  (hxy : x ≤ y) (hy : 2 * y ≤ ↑c.sum) : FixedRank.OrderedCount.W c x ≤ FixedRank.OrderedCount.W c y
+'FixedRank.OrderedCount.monotone_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.OrderedCount.unimodal (c : List ℕ) {x y : ℤ} (hxy : x ≤ y) (hs : x + y ≤ ↑c.sum) :
+  FixedRank.OrderedCount.W c x ≤ FixedRank.OrderedCount.W c y
+'FixedRank.OrderedCount.unimodal' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.OrderedCount.enlarge {d D : ℕ} (hd : d ≤ D) (c : List ℕ) (k : ℤ) (hk : 2 * k ≤ ↑d + ↑c.sum) :
+  (d + 1) * FixedRank.OrderedCount.W (D :: c) k ≤ (D + 1) * FixedRank.OrderedCount.W (d :: c) k
+'FixedRank.OrderedCount.enlarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.OrderedCount.move (p c : List ℕ) (d : ℕ) (k : ℤ) :
+  FixedRank.OrderedCount.W (p ++ d :: c) k = FixedRank.OrderedCount.W (d :: (p ++ c)) k
+'FixedRank.OrderedCount.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.OrderedCount.enlarge_many {d D : ℕ} (hd : d ≤ D) (n : ℕ) (c : List ℕ) (k : ℤ)
+  (hk : 2 * k ≤ ↑(n * d + c.sum)) :
+  (d + 1) ^ n * FixedRank.OrderedCount.W (List.replicate n D ++ c) k ≤
+    (D + 1) ^ n * FixedRank.OrderedCount.W (List.replicate n d ++ c) k
+'FixedRank.OrderedCount.enlarge_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.OrderedCount.enlarge_uniform {d D : ℕ} (hd : d ≤ D) (n : ℕ) (k : ℤ) (hk : 2 * k ≤ ↑(n * d)) :
+  (d + 1) ^ n * FixedRank.OrderedCount.W (List.replicate n D) k ≤
+    (D + 1) ^ n * FixedRank.OrderedCount.W (List.replicate n d) k
+'FixedRank.OrderedCount.enlarge_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.OrderedCount.empty_count (d : ℕ) (k : ℤ) :
+  Nat.card (FixedRank.OrderedCount.IntWord d 0 k) = FixedRank.OrderedCount.W [] k
+'FixedRank.OrderedCount.empty_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.OrderedCount.push_bijective (d n : ℕ) (k : ℤ) : Function.Bijective (FixedRank.OrderedCount.push d n k)
+'FixedRank.OrderedCount.push_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.OrderedCount.count_int (d n : ℕ) (k : ℤ) :
+  Nat.card (FixedRank.OrderedCount.IntWord d n k) = FixedRank.OrderedCount.W (List.replicate n d) k
+'FixedRank.OrderedCount.count_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.OrderedCount.count_word (d n k : ℕ) :
+  Nat.card (FixedRank.BinaryBridge.Word d n k) = FixedRank.OrderedCount.W (List.replicate n d) ↑k
+'FixedRank.OrderedCount.count_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.OrderedCount.word_unimodal {d n x y : ℕ} (hxy : x ≤ y) (hs : x + y ≤ n * d) :
+  Nat.card (FixedRank.BinaryBridge.Word d n x) ≤ Nat.card (FixedRank.BinaryBridge.Word d n y)
+'FixedRank.OrderedCount.word_unimodal' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.OrderedCount.word_enlarge {d D n k : ℕ} (hd : d ≤ D) (hk : 2 * k ≤ n * d) :
+  (d + 1) ^ n * Nat.card (FixedRank.BinaryBridge.Word D n k) ≤
+    (D + 1) ^ n * Nat.card (FixedRank.BinaryBridge.Word d n k)
+'FixedRank.OrderedCount.word_enlarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.OrderedCount.word_step {d n k C M : ℕ} (h : ∀ j ≤ k, C * Nat.card (FixedRank.BinaryBridge.Word d n j) ≤ M) :
+  C * Nat.card (FixedRank.BinaryBridge.Word d (n + 1) k) ≤ (d + 1) * M
+'FixedRank.OrderedCount.word_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.OrderedCount.word_delete {d n k C M : ℕ} (r : ℕ)
+  (h : ∀ j ≤ k, C * Nat.card (FixedRank.BinaryBridge.Word d n j) ≤ M) :
+  C * Nat.card (FixedRank.BinaryBridge.Word d (r + n) k) ≤ (d + 1) ^ r * M
+'FixedRank.OrderedCount.word_delete' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.OrderedCount.sorted_rows {a b : ℕ} (s : Sym (Fin (b + 1)) a) : ∃ f, Monotone f ∧ ↑(List.ofFn f) = ↑s
+'FixedRank.OrderedCount.sorted_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.OrderedCount.order_rank {a : ℕ} (f : Fin a → ℕ) (hf : StrictMono f) (σ : Equiv.Perm (Fin a)) (i : Fin a) :
+  (∑ j, if f (σ j) < f (σ i) then 1 else 0) = ↑(σ i)
+'FixedRank.OrderedCount.order_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.OrderedCount.rank_unique {a : ℕ} (f g : Fin a → ℕ) (hf : StrictMono f) (hg : StrictMono g)
+  (σ τ : Equiv.Perm (Fin a)) (he : (fun i => f (σ i)) = fun i => g (τ i)) : σ = τ ∧ f = g
+'FixedRank.OrderedCount.rank_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.OrderedCount.stairs_strict {a b : ℕ} {f : Fin a → Fin (b + 1)} (hf : Monotone f) :
+  StrictMono (FixedRank.OrderedCount.stairs f)
+'FixedRank.OrderedCount.stairs_strict' depends on axioms: [propext]
+FixedRank.OrderedCount.stairs_weight {a b : ℕ} {s : Sym (Fin (b + 1)) a} {f : Fin a → Fin (b + 1)}
+  (he : ↑(List.ofFn f) = ↑s) (σ : Equiv.Perm (Fin a)) :
+  (List.ofFn fun i => FixedRank.OrderedCount.stairs f (σ i)).sum = FixedRank.binaryWeight s + a * (a - 1) / 2
+'FixedRank.OrderedCount.stairs_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.OrderedCount.staircase (a b r : ℕ) :
+  a.factorial * FixedRank.binaryCount a b r ≤ Nat.card (FixedRank.BinaryBridge.Word (b + a) a (r + a * (a - 1) / 2))
+'FixedRank.OrderedCount.staircase' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.OrderedCount.remove_marked {d : ℕ} (w : List ℕ) (hw : ∀ x ∈ w, x ≤ d) (i : ℕ) (hi : i < w.sum) :
+  ∃ v j,
+    v.length = w.length ∧
+      (∀ x ∈ v, x ≤ d) ∧ v.sum + 1 = w.sum ∧ j < v.sum + v.length ∧ FixedRank.OrderedCount.insertMarked v j = (i, w)
+'FixedRank.OrderedCount.remove_marked' depends on axioms: [propext, Quot.sound]
+FixedRank.OrderedCount.decrement {h d k : ℕ} (hk : 0 < k) :
+  k * Nat.card (FixedRank.BinaryBridge.Word d h k) ≤ (k - 1 + h) * Nat.card (FixedRank.BinaryBridge.Word d h (k - 1))
+'FixedRank.OrderedCount.decrement' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.OrderedCount.decrement_steps {h d j : ℕ} (hh : 1 ≤ h) (m : ℕ) :
+  (j + 1) ^ m * Nat.card (FixedRank.BinaryBridge.Word d h (j + m)) ≤
+    (j + h) ^ m * Nat.card (FixedRank.BinaryBridge.Word d h j)
+'FixedRank.OrderedCount.decrement_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.OrderedCount.below {h D j k m : ℕ} (hh : 1 ≤ h) (hj : 2 * j ≤ h * D) (hk : k ≤ j + m) :
+  (j + 1) ^ m * Nat.card (FixedRank.BinaryBridge.Word D h k) ≤
+    (j + h) ^ m * Nat.card (FixedRank.BinaryBridge.Word D h j)
+'FixedRank.OrderedCount.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.OrderedCount.ordered_transfer {h d D j k m : ℕ} (hh : 1 ≤ h) (hd : d ≤ D) (hj : 2 * j ≤ h * d)
+  (hk : k ≤ j + m) (s : ℕ) :
+  (d + 1) ^ h * (j + 1) ^ m * Nat.card (FixedRank.BinaryBridge.Word D (s + h) k) ≤
+    (D + 1) ^ s * (j + h) ^ m * (D + 1) ^ h * Nat.card (FixedRank.BinaryBridge.Word d h j)
+'FixedRank.OrderedCount.ordered_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.OrderedCount.partition_transfer {h d j m a b r : ℕ} (ha : a = h + 16) (hh : 1 ≤ h) (hd : d ≤ b + a)
+  (hj : 2 * j ≤ h * d) (hk : r + a * (a - 1) / 2 ≤ j + m) :
+  (d + 1) ^ h * (j + 1) ^ m * (a.factorial * FixedRank.binaryCount a b r) ≤
+    (b + a + 1) ^ 16 * (j + h) ^ m * (b + a + 1) ^ h * Nat.card (FixedRank.BinaryBridge.Word d h j)
+'FixedRank.OrderedCount.partition_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.OrderedCount.cancel_cost {a h : ℕ} (ha : a = h + 16) : (h + 1) * (h + 4).factorial ≤ a.factorial
+'FixedRank.OrderedCount.cancel_cost' depends on axioms: [propext, Quot.sound]
+FixedRank.OrderedCount.cancel {a h : ℕ} (A C P W M : ℕ) (ha : a = h + 16) (hp : A * (a.factorial * P) ≤ C * W)
+  (hw : W ≤ (h + 1) * ((h + 4).factorial * M)) : A * P ≤ C * M
+'FixedRank.OrderedCount.cancel' depends on axioms: [propext, Quot.sound]
+FixedRank.OrderedCount.binary_compare {a b h d B r s j m : ℕ} (ha : a = h + 16) (hh : 1 ≤ h) (hd : d + 8 * a = B)
+  (hB : 36 * a ≤ B) (hb : B ≤ b) {l : FixedRank.Shape 2} (hl : FixedRank.IsShape B a l) (hz : l 2 = 0)
+  (hl1 : l 1 = s + FixedRank.BinaryLift.twist (h + 4) B) (hj : j = min s (h * d / 2))
+  (hk : r + a * (a - 1) / 2 ≤ j + m) :
+  ↑((d + 1) ^ h * (j + 1) ^ m) * ↑(FixedRank.binaryCount a b r) ≤
+    ↑((b + a + 1) ^ 16 * (j + h) ^ m * (b + a + 1) ^ h) * FixedRank.coeff B a l
+'FixedRank.OrderedCount.binary_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited OrderedCount.Box, 33 theorem declarations
+Audited OrderedCount.Decrement, 21 theorem declarations
+Audited OrderedCount.Stair, 7 theorem declarations
+Audited OrderedCount.BoxWord, 17 theorem declarations
+Audited OrderedCount.Transfer, 8 theorem declarations
+Audited OrderedCount.Compare, 7 theorem declarations
+OrderedCount audit passed for 93 theorem declarations in 6 modules

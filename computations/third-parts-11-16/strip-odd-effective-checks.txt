@@ -1,0 +1,2 @@
+Direct comparison for 19<=M<=349: 14857 pairs and 2622053 odd lengths
+For M>=351, shifted polynomial bounds at r=3 through 31: 87

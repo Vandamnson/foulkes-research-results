@@ -1,0 +1,50 @@
+Ordinary Foulkes inequality at (10,15)
+5 December 2026
+
+For every partition lambda of 150, its coefficient in h15[h10] is at
+least its coefficient in h10[h15] over the complex numbers.
+
+The exhaustive comparison covered all 128,005,367 partitions of length
+at most ten. It gave 128,002,147 strict inequalities, 3,220 equalities
+and zero violations. Both multiplicities vanish in 1,998 of the
+equalities and both are positive in 1,222. In 28,351 strict cases only
+the target multiplicity is positive. In the other 127,973,796 strict
+cases both are positive.
+
+For longer partitions the source vanishes. It is a summand of the
+tensor product of ten one-row representations, so the Pieri rule bounds
+its length by ten. The target is a representation and has nonnegative
+Schur multiplicities in every length.
+
+  rows        compared          strict       equal    violations
+     1               1               0           1             0
+     2              75               0          75             0
+     3           1,875           1,774         101             0
+     4          23,906          23,760         146             0
+     5         187,572         187,372         200             0
+     6       1,015,691       1,015,438         253             0
+     7       4,097,732       4,097,409         323             0
+     8      13,026,135      13,025,693         442             0
+     9      34,040,565      34,039,907         658             0
+    10      75,611,815      75,610,794       1,021             0
+
+The main program computed every coefficient by the signed-strip Newton
+recurrence. The proven coefficient bounds in bounds.py make its
+128-bit recovery exact. An independent GMP program enumerated all
+partitions directly, repeated all comparisons and obtained the same
+counts in every length. It also recovered the exact dimensions of
+both representations in ten variables by summing Schur dimensions.
+The results match the two nested binomial coefficients.
+
+  h10[h15]   4024224267735002667128034049307252448267967909146102536
+  h15[h10]   233089295340513946302921123367892178019629148130648595663520736
+
+A further full-character comparison at (1,37,...,37^9) agreed modulo
+2,147,483,647 for the source and target. Additional checks comprised
+1,979 coefficients from Gaussian characters, 230 exact weighted sums
+from symmetric-group characters, and deterministic samples evaluated
+with the pinned upstream recurrence. See README.txt for reproduction,
+run.log for the main results, and exact-checks.txt, character-checks.txt,
+gaussian-checks.txt, slice-checks.txt and reference.log for the audits.
+The .done files in tables store the layer receipts. The two .sha256
+files identify the final coefficient tables.

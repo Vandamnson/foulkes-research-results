@@ -1,0 +1,157 @@
+Audit of third part eight at odd gaps 1 through 21
+6 December 2026 | Mathematical and implementation review
+
+Verdict. I found no gap in the stated range. The two-variable
+identity, pole corrections, first-difference estimates and two
+programs agree. The proof uses exact finite certificates for the
+specified eleven odd gaps. It does not address arbitrary odd gaps
+or establish a general sign for every central rational summand.
+
+1. Normalization and rational identity
+
+I checked the dependencies ternary_gaussian.py and the Laurent
+helpers in check_sixth_fixed.py. For inner degree a, outer degree
+b, and k positive slots with multiplicities m_j, the uncentered
+raw term is
+ D_(a+b-k)/(D_a D_(b-k)) product_j Gaussian(a-j+m_j,m_j).
+Multiplying by D_8 D_a D_b/D_(a+b-8) gives exactly raw(0,d,s,8)
+at T=t^a. Its factors with T^4 and T^2 are respectively the
+empty-slot top ratio and the falling product from D_b/D_(b-k).
+The positive-slot Gaussians account for the remaining products.
+The reversed orientation swaps x,y. At (1,q,z) the cross factor
+is (1-z)(1-z/q), giving precisely slice_poly.
+
+Dividing the centered H_i by the centering of Z contributes
+ t^(ab-8-(a-i)(b-8+i)) = T^8 t^(-8-i(8-i-d)).
+The two Gaussian denominator ratios then give the falling factors
+in base. Finally (1-q)[2a+j]=t^(1-j) T^(-2)-t^(1+j) T^2.
+Consequently verify tests the right cross-multiplied identity
+as an equality of Laurent polynomials in independent variables.
+The interval search and its derivative choices only produce
+candidates. No inference depends on extrapolating evaluations
+of that search. The cutoff formula is the ceiling of -j/2 or
+35, whichever is larger. The tests also give the asserted even
+support and T bound and reciprocal symmetry of E.
+
+2. Transfers and residues
+
+The successive ratios H_(4+i)/H_4 and H_(4-i)/H_4 are the listed
+products, directly from the centered factorials. In the numerator
+over D_6 a cost at i=1 is shifted by n+1-u-L in t and has factors
+(1-q^u)(1-q^L). At i=2 its shift before [L] is n+2-2u and
+the factors are (1-q^u)(1-q^(u-1)). Both expressions also
+contain D_6/((1-q^n)(1-q)). This agrees with cost. For the bonus,
+the least translate of [L] at i=1 has its first negative difference
+at exponent L+1-(v-n)>=1. At i=2 the corresponding exponent for
+[v] is n>0. Reflection and multiplication by the remaining genuine
+factor prove the bonus sign.
+
+At q order n the multiplicity of the denominator root is floor(6/n).
+The operator t d/dt is valid for testing order on the nonzero
+roots and the even exponents make reduction in q sufficient.
+The adjacent coefficient differences at n=3,5 vanish exactly
+when all coefficients are equal. At n=4 opposite coefficients
+must agree. The n=6 formula is the remainder modulo q^2-q+1.
+The other two cases are evaluation at 1 and -1. On each class
+mod n the moment of order r for E is polynomial of degree <=r.
+The raw checks take r+1 full periods for every required moment
+except the deliberately retained first moment at order three.
+
+There is no hidden dependence on a in the matching rules. At
+i=1 increasing a by n increments u and L by n, moving the
+initial t exponent by -2n. At i=2 the shift also changes by
+-2n while L remains fixed. The binomial factors change by the
+same periods. Thus the order 4 and 5 matches and the order 6
+matches are valid throughout their respective classes. The
+order 4 and 6 costs are regular at order two because u is even
+there. Order 5 has no other nontrivial denominator divisor.
+The order 6 numerator still vanishes at order 3 because it
+retains 1-q^3, so only its first moment at order 3 needs tracking.
+After this correction the moment is affine on each class mod 6.
+The order 3 numerator contains 1-q^6, and its first moment at
+order 3 is constant within each class. Matching at a and a+6
+and requiring a nonnegative increment therefore works for the
+whole ray. Exact divisibility in the integer Laurent ring follows
+by the monic cyclotomic factors. Reciprocity follows from D_6
+and E both having reciprocal exponent 42 and the bracket costs
+being symmetric.
+
+3. Chamber certificate
+
+After multiplying the costs by 1-q the far positive monomial
+cannot reach a nonpositive exponent. At i=1 its exponent is
+n+1+u+L. At i=2 its minimum, even after translation by [L],
+is n+1+2u-L, positive here. So the first differences cost at
+most 1 or L respectively. Their initial exponents are at least
+-2(a+d+6) by u,v<=a+d, j<2n and the stated length choices.
+The charge bound includes orders 4 and 5 via the reserve 11,
+order 6 via charge, and order 3 via its multiplicity, increasing
+by at most 2 per six steps. If order 3 needs no rule the maximum
+12 is smaller than the allowed bound. This also explains why
+the support bound used for the penalty extends beyond the
+sample representatives in options.
+
+The index into g_i in the first difference at t^(-2h) is ia-h.
+Its denominator has part sizes 2,...,6, giving period dividing
+60 and polynomial degree <=4 in the indicated tail. The doubled
+array places v at index 2(v+R), and v=R at index 4R. The routine
+takes the even lower envelope and evaluates it at 2(v-R).
+Dividing by 16 gives exactly the common scale 4! 60^4. Each
+coefficient minimum is a lower bound for a nonnegative argument.
+The penalty divides exactly by 3 at this scale.
+
+For the first three sectors the coefficients in ia-h are
+i-ell and i-ell-1, sharing a weak sign. The final sector has
+coefficients i-3 and -1. Thus a moving argument is on the
+stated side of the cutoff for its entire grid. The mask in
+value uses exactly these coefficients. The penalty is always
+active in sector zero, active at y<=d+6 in sector one, and
+inactive in the other sectors since A>d+6. The cutoff K freezes
+this decision and the test a>=A on each infinite grid. Exact
+indices fit the constructed arrays. The two passes of diffs
+test all mixed initial differences of the polynomial lower bound,
+including its constant. Newton expansion in the two free grid
+coordinates proves the infinite assertion.
+
+4. GMP prefix
+
+The positive-slot update runs through monomials, with increasing
+third degree inside each monomial, so repetitions are allowed.
+There is no k=0 contribution at z degrees 6,7,8. The array G is
+the Gaussian rectangle by Pascal recursion. The first orientation
+uses G[a][b-k], the second G[a-k][b]. The polynomial stored in
+positive is q times the cross-factor slice, and out multiplies by
+1-q. Thus the desired coefficient at j is digit j+1.
+
+The number of positive monomial types is below 2^9 and the empty
+factor is bounded by 2^93. Even summing eight choices of k, both
+orientations and eight signed terms gives a coefficient bounded
+by 2^(72+93+7)=2^172, safely below 2^191. The bias covers digits
+0 through end+1 inclusive. No signed digit can borrow from or
+carry into an adjacent digit in this prefix. Higher terms do not
+affect it, even when the whole integer is negative, because GMP
+bit operations agree with reduction modulo powers of two. The
+highest bit checks nonnegativity. Once it is set, scan1 starting
+at the digit boundary reaches it first exactly for a tie. The
+finite range meets or overlaps every cutoff, including d=21.
+For a<=2 the tensor-product row bound suffices.
+
+5. Reproduction
+
+Both original programs reproduced the saved output byte for byte.
+The C++17 build used the indicated Homebrew include and library
+paths. The only compiler diagnostics were deprecation warnings
+in the installed gmpxx.h literal operators.
+
+The separate eight_fixed_audit.py expands the positive alphabets
+by Newton power sums, with a different integer base and centered
+digit extraction. It independently confirms all 371 pairs,
+125,111 eligible labels and 3,578 ties. It also takes the identified
+row decomposition and proposed correction rules as input, rebuilds
+the costs by literal bracket convolution, and divides by the six
+binomials directly. Across the first complete 60 classes at each
+of the 11 cutoffs, all 660 corrected quotients were integral,
+symmetric and genuine. These are cross-checks of the analytic
+continuation and chamber argument. The latter remain necessary
+for the infinite ranges. Run python3 -B eight_fixed_audit.py and
+compare eight-fixed-audit-checks.txt.

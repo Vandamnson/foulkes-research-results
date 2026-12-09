@@ -1,0 +1,111 @@
+The next total-defect layer for ordinary ternary Foulkes
+
+Theorem. For 1<=a<=b every partition (ab-w-s,w,s) with w+s=2a+2
+satisfies the ordinary Foulkes inequality. Combined with the preceding
+result this gives the full range w+s<=2a+2.
+
+Reduction. For a<=5 one may use the known ordinary Foulkes theorem.
+For a>=6 and s<=a, the identity in ordinary-adjacent-transfer.txt
+applies because (w+s)+s<=3a+2. Every adjacent term (n-1,n) with
+n>=a+2 is covered by ternary-total-defect.txt. At s=a+1 one has
+w=s=a+1, so the adjacent boundary and width propagation suffice.
+It remains to check (a,b)=(m-1,m), w+s=2m, w=m+l, s=m-l. The case
+l=0 is proved in ternary-adjacent-width.txt, and s<=4 is known by
+the binary and fixed-third-row results. Assume l>=1,s>=5 below.
+
+The exact edge correction. Use the G and P of ternary-total-defect.txt
+and let F_m(l)=[t^m]([u^l]-[u^(-l-1)])(G-P). The true gap equals
+        F_m(l) + 1_(l=0) + 1_(s odd).                           (1)
+In capping the target, the sole two-excluded-slot term at total degree
+2m is e_2[h_m]. Its two-row constituents (2m-j,j) have j odd, by
+the swap sign in the binary Clebsch--Gordan rule. The terms with one
+excluded slot use A_(m-1) in the target and A_(m-2) in the source
+in the notation of ternary-total-defect.txt. Replacing these by A is
+valid except in the top residual degree. As A-A_N begins with h_(N+1)
+in degree N+1, the net corrected character is h_m^2-h_(m+1)h_(m-1)
+=s_(m,m), explaining the other term. The remaining G-P identity still
+applies since its split index obeys k<=m. We prove F_m(l)>=0 here.
+
+Keeping only quadratic and cubic contributions. Split the degree-one
+singleton parity as before. The quadratic alphabet in G is now
+U_4=[-2,2], and the cubic one is [-1,3]=u U_4, with charges in unit
+steps. In P these two alphabets are [0,2] and [0,3]. Temporarily
+keep only configurations with no higher generator, or exactly one
+cubic generator and none of degree >=4. All discarded configurations
+have nonnegative l-versus-(-l-1) difference after subtracting P.
+For the odd parity term their charge center is at least -1/2.
+For the even term reserve its first negative generator in the order
+used in ternary-total-defect.txt. If the reserved charge is -2, the
+additional nonquadratic generators contribute center at least 3/2
+(one degree >=4, or at least two cubics). If the reserved charge is
+-1, every other nonconstant block has center at least 1/2, unless
+it is the unrestricted quadratic alphabet. An unrestricted quadratic
+can occur here only after reserving -2, by the stated order. Thus
+the only other possibility is a lone generator of charge -1, which
+contributes zero since l>=1. Strings centered at least -1/2 give
+nonnegative differences.
+
+Let mu(k,j) be the multiplicity of U_(2j) in Sym^k U_4, and let
+p(k,j)=min(j,2k-j)//2+1 for 0<=j<=2k, zero outside. This p is the
+weight j multiplicity of Sym^k[0,2] by the two-row Gaussian formula.
+Denote by cg(k,j) the multiplicity of U_(2j) in U_4 tensor Sym^k U_4,
+so cg(k,j)=sum_(h=abs(j-2))^(j+2)mu(k,h). At even m=2k the retained
+G character is Sym^k U_4 plus U_4 tensor Sym^(k-2) U_4. Its lower
+bound for F_m(l) is therefore
+    mu(k,l)+cg(k-2,l)-p(k,l).                                  (2)
+At odd m=2k+1 it is u^(-1) Sym^k U_4 plus
+u U_4 tensor Sym^(k-1)U_4. At l>=1 its difference is
+ -mu(k,l)+cg(k-1,l-1)+cg(k-1,l)+cg(k-1,l+1).
+Polarization bounds cg(k-1,l)>=mu(k,l), so a lower bound is
+    cg(k-1,l-1)+cg(k-1,l+1)-sum_(i=0)^3 p(k-1,l-i).           (3)
+For odd m and s=5 include one more discarded block, the odd singleton
+with one degree-four generator and k-2 quadratic generators. Writing
+l=2k-4, its character is [-2,3] Sym^(k-2) U_4 and contains the
+product [-2,3][-l,l]. In this product the Clebsch shifts 2 and 3
+both cover l and miss -l-1; they exist since l>=2. This adds 2 to
+(3) in that case.
+
+An elementary uniform bound on quartic covariants. If j=2v+e,
+e=0 or 1, put u=v-e, h=k-v-2e. Then
+ mu(k,j)>= L(k,j) = max(0,min(u,h)+1)-1_(0<=h-1<=u).          (4)
+Here is a direct construction that requires no completeness theorem
+for covariants. Let f be the generic quartic, H its Hessian and T
+their first Jacobian. They have binary orders 4,4,6 and coefficient
+degrees 1,2,3 respectively. For 0<=i<=u use f^(u-i) H^i T^e
+times a nonzero scalar invariant of degree h-i. The scalar exists
+for degree 0 or any degree >=2 by products of the nonzero quadratic
+and cubic quartic invariants. These covariants have degree k and
+order 2j. Distinct i give linearly independent covariants since
+H/f is a nonconstant rational function in the binary projective
+variable over the field of quartic coefficients. The generic
+Jacobian T is nonzero, as is seen already on f=x^4+y^4. Counting
+the allowed indices proves (4).
+
+Finite arithmetic certificate for all parameters. Replace mu everywhere
+on the positive sides of (2),(3) by L, and add the exceptional 2 in (3)
+as above. Call the resulting lower bound Q. Put v=floor(l/2), g=k-v
+and fix the parities of m,l. Only l>0 and s=m-l>=5 need checking.
+It suffices to check 0<=v,g<=25. For precision, when l is large every
+summed mu-index is l+j, |j|<=3, and k is shifted by at most 2. Thus
+the two affine arguments of min in (4) are v+A and g+B with
+|A|<=3, |B|<=6. All p terms have the same form before a maximum at
+zero, with shifts at most four. If v,g>=10, increasing each by one
+increases every L and p by one, leaving the isolated missing-index
+indicator unchanged. In (2) there are six positive terms and one
+negative; in (3) there are ten positive terms and four negative.
+The exceptional s=5 is outside this region. A simultaneous increment
+therefore increases Q by 5 or 6, respectively. Reduce until the
+smaller coordinate is at most 10. When the smaller is <=10 and
+the larger >25, reducing the larger to 25 changes no bound: throughout
+that strip the smaller affine argument controls every minimum, and
+each missing-index comparison stays on the same side. If l is small
+the absolute-value endpoint of cg is unchanged when g is capped.
+For every remaining point in the finite square, check_ternary_next_defect.py
+evaluates the displayed integer expressions directly. All are nonnegative.
+This proves (1) in the desired range.
+
+The raw term F_m(l) does not have to be nonnegative for smaller third
+parts. For every m>=2 take l=m-1,s=1. At total degree m the only
+monomial at charge -m is the m-th power of the negative singleton.
+A degree-m monomial with any negative generator has charge at most m-2.
+Thus F_m(m-1)=-1; the degree-two exterior correction in (1) is essential.

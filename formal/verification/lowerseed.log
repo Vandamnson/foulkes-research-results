@@ -1,0 +1,51 @@
+FixedRank.LowerSeed.fraction {w C n : ℕ} (hn : 400 * C ^ 2 ≤ n) (hw : w ^ 2 < n) : 10 * (C * (w + 1)) ≤ n
+'FixedRank.LowerSeed.fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LowerSeed.lower (d P : ℕ) :
+  ∃ N,
+    ∀ (n t s : ℕ) (v : Fin d → ℕ),
+      Antitone v →
+        N ≤ n →
+          n ≤ 3 * s →
+            s ≤ n + t →
+              FixedRank.mass v ^ 2 < n →
+                200 * t ≤ s →
+                  ∃ L,
+                    P ≤ L ∧
+                      s ≤ 20000 * L ^ 3 ∧
+                        2 ^ L ^ 2 ≤ FixedRank.RankLayer.block n (n + t) (FixedRank.RankLayer.rows (n + t) s v)
+'FixedRank.LowerSeed.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LowerSeed.correction (d : ℕ) :
+  ∃ C,
+    ∀ (v : Fin d → ℕ),
+      Antitone v →
+        ∃ k D u,
+          1 ≤ k ∧
+            k ≤ u ∧
+              D ≤ C * (FixedRank.mass v + 1) ∧
+                u ≤ C * (FixedRank.mass v + 1) ∧
+                  FixedRank.LowerSeed.correctionShape v k D u 0 < FixedRank.LowerSeed.correctionShape v k D u 1 + D ∧
+                    FixedRank.IsShape k D (FixedRank.LowerSeed.correctionShape v k D u) ∧
+                      0 < FixedRank.coeff k D (FixedRank.LowerSeed.correctionShape v k D u)
+'FixedRank.LowerSeed.correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LowerSeed.pay {d n t s L h : ℕ} {v : Fin d → ℕ}
+  (hres : 0 < FixedRank.RankLayer.block h (n + t) (FixedRank.RankLayer.rows h h v)) (hn : h + 4 ≤ n) (hs : h ≤ s)
+  (hsn : s ≤ n + t) (hgain : 2 ^ L ^ 2 ≤ FixedRank.FreeLayer.block (n - h) (n - h + t) (n - h + t) (s - h)) :
+  2 ^ L ^ 2 ≤ FixedRank.RankLayer.block n (n + t) (FixedRank.RankLayer.rows (n + t) s v)
+'FixedRank.LowerSeed.pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LowerSeed.small {b : ℕ} (d : ℕ) (hb : 4 ≤ b) :
+  0 < FixedRank.RankLayer.block 3 b (FixedRank.RankLayer.rows 2 2 0)
+'FixedRank.LowerSeed.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LowerSeed.reserve (d : ℕ) :
+  ∃ C,
+    ∀ (v : Fin d → ℕ),
+      Antitone v →
+        ∀ (b : ℕ),
+          4 ≤ b →
+            C * (FixedRank.mass v + 1) ≤ b →
+              ∃ h ≤ C * (FixedRank.mass v + 1), 0 < FixedRank.RankLayer.block h b (FixedRank.RankLayer.rows h h v)
+'FixedRank.LowerSeed.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited LowerSeed.Correction, 19 theorem declarations
+Audited LowerSeed.Reserve, 8 theorem declarations
+Audited LowerSeed.Pay, 8 theorem declarations
+Audited LowerSeed.AnyRank, 13 theorem declarations
+LowerSeed audit passed for 48 theorem declarations in 4 modules

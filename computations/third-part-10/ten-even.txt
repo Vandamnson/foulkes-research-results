@@ -1,0 +1,142 @@
+Third part ten at even gaps and at small inner degrees
+6 December 2026 | Computer-assisted proof draft
+
+Let a<b be positive, N=a+b, and let (ab-j-10,j,10) be a partition.
+The coefficient of its Schur function in h_b[h_a]-h_a[h_b] is
+nonnegative throughout both of the following ranges.
+
+  * 3<=a<=12, N>=36, either parity of N.
+  * a>=13, N>=54, N even.
+
+The cases a<=2 follow from Pieri and a=b gives zero. Smaller N
+and the remaining odd N require separate checks or arguments.
+
+1. The even strip
+
+Use c=13, M=N-26>=28 even, u=a-13, v=b-13. Then
+  Q_z=G(M,u+z)-G(M,u-z),
+  T_z=[M-z+1]Q_(z-1)-[z]Q_z
+are genuine for 1<=z<=13 and 2<=z<=13 respectively, by
+newton-alt-eight.txt Section 1. Its change of basis and the virtual
+Newton formula of newton-tail.txt apply here since a>=13. The
+ternary slice at the split a is
+                    sum_(i=0)^12 D_(13-i) Q_(13-i).
+In ten_even.py, layers(M)[i] is D_(13-i). To verify its computation
+take the virtual split l=0,...,12. At that split Q_(13-j)=G(M,l-j),
+the other index being negative. Thus the raw coefficients are
+recovered by the triangular recursion
+  D_(13-l)=Z(l)-sum_(j<l) G(M,l-j)D_(13-j).
+The virtual Z(l) of newton-tail.txt (3) uses the routine g for a
+one-row tail of size 10. The swapped orientation uses
+G(N-I,N-l)=G(N-I,l-I), so only I<=l is required in that sum.
+
+Index transfers here by i=13-z. Take Y_(-1)=Y_12=0 and put
+ R_i=D_(13-i)+[13-i]Y_i-[M-13+i]Y_(i-1).                      (1)
+The original slice equals
+       sum_(i=0)^12 R_i Q_(13-i) + sum_(i=0)^11 Y_i T_(13-i).
+We will prove every factor genuine. This implies the desired sign
+by taking the binary multiplicity at weight ab-10-2j.
+
+The first three transfers have the following formulas.
+ Y_0=[11],
+ Y_1=[M+7]+[M-17],
+ Y_2=3G(M+17,2)+[11].
+For 3<=i<=11 the transfer is a finite sum of brackets [iM+e]
+with constant integer multiplicities. The deterministic construction
+of their table works as follows. Proceed in increasing i. Begin
+each Y_i as zero and visit M=28,32,36,40 in that order, retaining
+all offsets chosen at earlier samples. At a sample compute (1)
+with the current list, including the full preceding transfer. Visit
+its deficient lengths l in descending order. At a remaining deficit
+of size t, put t copies of the bracket of length b=|l-z|+1,
+where z=13-i, into Y_i. This adds t to the whole interval of
+lengths |b-z|+1, |b-z|+3,...,b+z-1 in (1). Record the offsets
+e=b-iM. This is the Clebsch-Gordan cover of newton-nine.txt.
+Every recorded length is positive at M=28, as checked explicitly,
+hence at all larger M. There are 86 nonzero offsets with 905
+brackets, in addition to the displayed first three transfers.
+The sample rule only selects the table. The independent grid
+checks below prove the signs for all M in the stated range.
+
+2. Small a
+
+For each a=3,...,12 and N>=36 compute the actual ternary slice
+      slicez(N-a,a,10)-slicez(a,N-a,10)
+of check_occupied_ternary.py. As in newton-alt-eight.txt Section 3
+this uses the true occupied slots and the two cross factors of
+the Weyl alternant. The routine small in ten_small.py adds
+            5000 sum_(r=0)^9 [a(N-a)-10-2r+1].
+The added lengths are positive and correspond only to r<10.
+They leave every eligible multiplicity at j>=10 unchanged. The
+grid certificate proves that the entire modified slice is genuine.
+
+3. Infinite grid certificate
+
+The common function grids of ten_small.py uses the projection
+and lower-envelope argument of newton-alt-eight.txt Section 4.
+Here are the exact input bounds and the changes to its use.
+
+In Section 1 take the varying parameter m=M-28 and slope bound
+d=i. In Section 2 take m=N-36 and d=a. Each family is a linear
+combination of x^(s m), s=-d,-d+2,...,d, with coefficients
+rational in x. For the virtual recursion this follows from
+the Gaussian factorial formula and the cycle index. At split l
+the direct Gaussian has bound l, and the swapped Gaussian of
+index l-I has bound l-I while the I occupied slots contribute I.
+Triangular inversion preserves the bound l. All transfers in
+(1) preserve it as well. In particular G(M+17,2) has slopes
+-2,0,2. For small a the direct occupied alphabet has fixed
+truncation. In the other orientation N-a>=24 covers all slot
+sizes through ten, so the same bound a applies. Each added
+bracket has slopes a,-a. The algebraic slope statement holds
+at consecutive m, even where the sign test will use only even m.
+
+The generating function has denominator product_s(1-t x^s).
+The routine project multiplies by it and checks that the extra
+coefficient at degree d+1 vanishes. At s=d-2b the corresponding
+partial fraction has a Laurent numerator p_s and denominator
+    product_(j=1)^b (1-x^(-2j)) product_(j=1)^(d-b)(1-x^(-2j)).
+For d>=1 remove one factor 1-x^(-2) to take first differences.
+Write R=2+max |k| over exponents of the p_s. The expansion about
+x=infinity has entries v_s(t) at exponent R-t, zero for t<0.
+For t>=2R it is quasipolynomial of degree at most D=max(d-2,0),
+with period dividing the output P_s of minper after cyclotomic
+cancellations. The common P=lcm_s P_s is even. At d=0 the family
+is constant and is checked directly.
+
+For the multiplicity at weight l>=0 sum v_s(R+s m-l). Subdivide
+the (m,l) lattice into consecutive nonnegative slope rays, adding
+the zero ray and a final vertical ray. If the two adjacent rays
+are (i,j),(k,h), write m=iX+kY and l=jX+hY+r. In a finite-slope
+sector take 0<=r<h-j. At the last pair (1,d),(0,1) take r=0.
+These sectors cover the quadrant. Cut both X,Y at R+2. Each
+bounded box is checked pointwise. On a remaining grid a moving
+argument is either negative or at least 2R, because the two
+directional coefficients have the same weak sign and r<=1.
+Arguments fixed along the grid are evaluated exactly.
+
+For the strip rows i=3,4, the option residues=True uses step P
+in each unbounded coordinate. Every moving argument then stays
+on a single exact polynomial. For all other rows use step two
+and replace each moving polynomial by the coefficientwise minimum
+over residues of that parity, expanded in t-2R as in the cited
+proof. This gives a lower polynomial since t-2R>=0. The code
+uses the common positive scale D! P^D. For the even strip we
+test only grids with m even, and only those points in finite
+boxes. Both choices of grid step preserve the required parity.
+For small a no such restriction is used. Checking the initial
+mixed forward differences through order D in each unbounded
+coordinate proves the sign on the whole grid by the binomial
+expansion. The tabulated array lengths include all sample
+arguments, including the larger step in exact-residue mode.
+
+4. Reproduction
+
+From this directory run with assertions enabled
+    python3 -B ten_small.py
+    python3 -B ten_even.py
+Compare ten_small_checks.txt and ten_even_checks.txt. Each
+nonconstant row reports (R,P,number of infinite grids). The
+small-a run checks 104,860 infinite grids, and the even-strip
+run checks 105,225, besides the finite boxes. The latter prints
+the full offset table before its sign checks.

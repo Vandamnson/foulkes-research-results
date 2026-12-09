@@ -1,0 +1,74 @@
+Ordinary Foulkes for all partitions with second part at most 13
+5 December 2026
+
+Theorem. For every a<=b and partition lambda of ab with lambda_2<=13,
+the multiplicity in Sym^a(Sym^b) is at most the one in Sym^b(Sym^a)
+over C. This is a finite-verification theorem for an infinite family.
+
+Reduction. More than a rows gives zero source. If lambda_2<=a the
+diagonal and width-propagation.txt give the inequality. When a=1,2,
+the cases with nonzero source are covered by binary Hermite reciprocity.
+For all other parameters with second part w<=13, the propagation proof
+reduces b>w to b=w, leaving 3<=a<b<=13. For these 55 pairs we checked
+all admissible tails with at most a-1 parts and width at most 13, allowing
+all possible first rows. Of 7,672,553 comparisons, 55,332 were equal and
+7,617,221 were strict. The complete output is width-13-full-results.txt.
+
+Computing the two ordinary multiplicities. Let k=a-1, W=13. At
+lambda=(ab-|nu|,nu), first-row extraction for outer degree n and inner
+degree d in { (a,b),(b,a) } means taking the coefficient of s_nu(X) in
+
+   product_i (1-x_i)  times
+   (1/n!) sum_(pi in S_n) product_(cycles of length l in pi)
+                             sum_(j=0)^d h_j(x_1^l,...,x_k^l).
+
+This follows by tracing permutations on n tensor factors of Sym^d(1+X).
+It directly computes each orientation of the plethysm.
+
+Use the exterior basis I of k positions among 0,...,W+k-1, initialized
+at 0,...,k-1. The row positions of the shape nu are nu_i+k-i. The
+one-position shift is S. Under the usual alternant identification,
+the exterior action of (1-z S^l)^(-1) is multiplication by
+product_i (1-z x_i^l)^(-1). Discarding positions past W+k-1 is exact:
+all single-particle moves preserve or increase their position, and
+irreversible moves past the box cannot reenter. The desired cycle
+operator is this exterior action summed through z-degree d. The
+preliminary exterior factor 1-S implements product_i (1-x_i).
+
+The untruncated cycle acts by a succession of elementary shears, as
+described in adjacent-width-boundary.txt. For the truncation, Jacobi's
+complementary-minor identity expresses the I-to-J coefficient as
+
+   (-1)^(sum I+sum J) det (1-z S^l)_(complement I,complement J).
+
+Each initial hole at h therefore either stays put or moves to h-l.
+Holes landing below zero or on one another contribute zero. If e move
+and t pairs of holes cross, the sign is (-1)^(e(l+1)+t) and the power
+is z^e. The untruncated result is corrected by removing the terms with
+e>d, so at most W-d-1 stationary holes are chosen. Permutation cycle
+types are weighted by n!/product_l(l^m_l m_l!) as usual. All final
+numerators are recovered exactly: the argument bounding n! I(n,nu) in
+adjacent-width-boundary.txt applies also to the capped inner degree at
+admissible shapes. Indeed increasing the inner degree by one injects
+highest vectors after adding n first-row boxes, by multiplying each of
+the n slots by the same first basis vector. The eventual coefficient is
+I(n,nu). The audit checks the integer bound for W=13 and every n<=13.
+
+Independent checks. audit_bounded_width.py verifies the entire list of
+parameter pairs and all 55 shape counts using Gaussian binomials. It
+recomputes every coefficient on both sides at a=3 by counting ternary
+monomial weights and alternating over S_3 (657 shapes). A separate
+formula at (12,13) gives the same equality count and 64-bit checksum on
+the 1,144,066 shapes of exact width 13. These checks support the proof
+and the computation; the checksum is not the basis for exactness.
+
+Reproduction (run inside this directory)
+
+    clang++ -std=c++20 -O3 check_width_boundary.cpp -o /tmp/width-boundary
+    for a in 12 11 10 3 4 5 6 7 8 9; do
+        for b in $(seq $((a+1)) 13); do
+            /tmp/width-boundary "$a" "$b" 13 || exit 1
+        done
+    done > /tmp/width-13-full-results.txt
+    cmp /tmp/width-13-full-results.txt width-13-full-results.txt
+    python3 audit_bounded_width.py

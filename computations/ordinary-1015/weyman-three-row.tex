@@ -1,0 +1,126 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools}
+\usepackage[letterpaper,margin=0.93in]{geometry}
+\usepackage[colorlinks=true,urlcolor=blue!50!black,linkcolor=black,citecolor=black]{hyperref}
+\usepackage{xcolor}
+\usepackage{microtype}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\GL}{\operatorname{GL}}
+\newcommand{\ch}{\operatorname{ch}}
+\newcommand{\G}[2]{\genfrac{[}{]}{0pt}{}{#1}{#2}_{\!q}}
+\newcommand{\coef}[1]{[q^{#1}]}
+\newtheorem*{thm}{Theorem}
+\pagestyle{plain}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries A Weyman module for a three-row\\[3pt] Foulkes multiplicity difference}\\[8pt]
+{\small Research note \(\,\cdot\,\) 5 December 2026}
+\end{center}
+Work over \(\mathbb C\). For \(\lambda\vdash ab\), let
+\[
+d_{a,b}(\lambda)=[s_\lambda]\bigl(h_b[h_a]-h_a[h_b]\bigr).
+\]
+This is the multiplicity in \(\Sym^b(\Sym^a)\) less the multiplicity in
+\(\Sym^a(\Sym^b)\). We identify this difference for a three-row shape
+with a multiplicity in a binary representation.
+
+\begin{thm}
+Let \(2\le a\le b\), let \(2\le r\le\lfloor(ab-2)/2\rfloor\), and put
+\(\lambda=(ab-r-2,r,2)\). If \(U=\mathbb C^2\) and \(W\) is the Weyman
+module constructed below, then
+\[
+ d_{a,b}(\lambda)=
+ \operatorname{mult}_{S_{(ab-r-1,r+1)}U} W_{a-2}\ \ge 0 .
+\]
+\end{thm}
+The diagonal \(a=b\) also follows directly from the definition.
+For \(a=1\) the two plethysms coincide. Together with binary Hermite
+reciprocity and the known equality for third part one, the result covers
+every partition with at most three rows and third part at most two.
+
+\subsection*{1. The coefficient to realize}
+Write \([m]=(1-q^m)/(1-q)\), and let \(\G{n}{k}\) denote the Gaussian
+binomial coefficient. Put \(C=\G{a+b-2}{a-2}\). The coefficient formula
+of D\"orfler, Ikenmeyer and Panova \cite[Prop.~4.7 in the arXiv version]{dip}
+is equivalent to
+\begin{equation}
+d_{a,b}(\lambda)=\coef{r}(1-q)\,G(q),\qquad
+G(q)=q^a C\frac{[b-a][b-1]}{[a]}. \label{gap}
+\end{equation}
+Indeed, their rational expression is
+\(\G{a+b-2}{a-1}(q^a-q^b)(1-q^{b-1})(1-q^{a-1})/
+((1-q^b)(1-q^a))\).
+Use \(\G{a+b-2}{a-1}/C=[b]/[a-1]\) to obtain \eqref{gap}.
+Their Corollary 4.8 treats \(b=a+1\).
+
+\subsection*{2. An injective restricted Koszul differential}
+Let \(V=\Sym^b U\), \(n=\dim V=b+1\), and take the highest summand
+\[
+ K=(\det U)\otimes\Sym^{2b-2}U \ \subset\ \bigwedge^2V .
+\]
+The dual projection is the binary Wronskian, up to a nonzero scalar.
+In an affine coordinate it sends \(f\wedge g\) to \(fg'-f'g\).
+If this vanishes for \(g\ne0\), the rational function \(f/g\) has zero
+derivative and hence is constant. Thus \(K^\perp\) contains no nonzero
+decomposable bivector, and \(\dim K=2b-1=2n-3\).
+
+\newpage
+The Cayley--Chow criterion of Aprodu, Farkas, Papadima, Raicu and
+Weyman \cite[Thm.~1.5]{afprw} now gives injectivity at \(j=n-3=b-2\)
+of the first map in the complex
+\begin{equation}
+K\otimes\Sym^j V
+ \xrightarrow{\ \delta_2\ } V\otimes\Sym^{j+1}V
+ \xrightarrow{\ \delta_1\ }\Sym^{j+2} V. \label{koszul}
+\end{equation}
+Explicitly, their criterion applies to subspaces of dimension \(2n-3\)
+and identifies failure of this injectivity with
+\(\mathbb P(K^\perp)\cap\operatorname{Gr}(2,V^*)\ne\varnothing\).
+Injectivity descends to each \(0\le j\le b-2\). A nonzero kernel
+element at a lower degree would remain nonzero after multiplying by a
+nonzero homogeneous element of \(\Sym V\) of the required degree, and
+the Koszul differential commutes with that multiplication.
+
+Take \(j=a-2\) and define \(W_j=\ker\delta_1/\operatorname{im}\delta_2\).
+Since \(\delta_1\) is multiplication and is onto, its character on
+\(\operatorname{diag}(1,q)\) gives
+\begin{align*}
+\ch W_{a-2}(1,q)
+ &=[b+1]\G{a+b-1}{a-1}-\G{a+b}{a}
+           -q[2b-1]C\\
+ &=qC\left(\frac{[a+b-1][b]}{[a]}-[2b-1]\right)\\
+ &=q^{a+1} C\,\frac{[b-a][b-1]}{[a]}=qG(q).
+\end{align*}
+The second and third lines use
+\([a][b+1]-[a+b]=q[a-1][b]\) and
+\([a+b-1][b]-[a][2b-1]=q^a[b-a][b-1]\).
+The factor \(q\) in the contribution of \(K\) records the determinant twist.
+
+\subsection*{3. Extract the multiplicity}
+Every constituent of \(W_{a-2}\) has total degree \(ab\). For a binary
+polynomial representation \(M\) of degree \(N\), the multiplicity of
+\(S_{(N-t,t)}U\) is
+\(\coef{t}(1-q)\ch M(1,q)\) for \(0\le 2t\le N\). This follows by subtracting
+consecutive weights in each irreducible binary character. Apply this
+identity to \(t=r+1\), use \(\ch W_{a-2}=qG\) at \((1,q)\), and then apply
+\eqref{gap}. This proves the theorem. \(\square\)
+
+For \(a<b\), the \(q\)-hook formula also gives
+\(qG(q)=\sum_T q^{\operatorname{maj}(T)}\) for standard Young tableaux
+of shape \((b-2,a-1,1)\). The polynomial is therefore symmetric and
+unimodal on its support, because each irreducible binary character of
+degree \(ab\) contributes an interval centered at \(ab/2\).
+
+\begin{thebibliography}{9}\small
+\bibitem{dip} J. D\"orfler, C. Ikenmeyer and G. Panova.
+\emph{On geometric complexity theory: Multiplicity obstructions are
+stronger than occurrence obstructions}, \S4.
+\href{https://arxiv.org/pdf/1901.04576}{arXiv:1901.04576}.
+\bibitem{afprw} M. Aprodu, G. Farkas, S. Papadima, C. Raicu and
+J. Weyman. \emph{Koszul modules and Green's conjecture}, Theorem 1.5.
+\href{https://arxiv.org/pdf/1810.11635}{arXiv:1810.11635}.
+\end{thebibliography}
+\end{document}

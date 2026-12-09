@@ -1,0 +1,2 @@
+2371 finite sign cases passed, minimum lower bound 0.
+139 original ordinary character-gap comparisons passed.

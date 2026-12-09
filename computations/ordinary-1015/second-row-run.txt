@@ -1,0 +1,18 @@
+deficit shape 135 15 | old F 35 old T 35 new F 36 new T 36
+rows valid deficits equalities
+2 1 1 1
+3 15 0 1
+4 120 0 1
+5 680 0 1
+6 3060 0 2
+7 11628 0 3
+8 38760 0 5
+9 116280 0 10
+10 319674 0 17
+valid 490218 covered by old surplus 490217 deficits 1 source grew 481042 strict 490177 equal 41
+without predecessor 96 equal 0
+ordinary violations (all shapes) 0 source identity failures 0 target gain below source gain 0
+tail at most 16, valid 794 deficits 1
+
+111 weighted source traces agree. Total 21666151326558018746910574009
+64 individual multiplicities agree with independent GL3 weight counts.

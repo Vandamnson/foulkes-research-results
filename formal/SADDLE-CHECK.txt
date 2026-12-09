@@ -1,0 +1,71 @@
+The cutoff error occurs at actual rank-three saddles
+7 December 2026
+
+The question
+
+In the large-cutoff branch of the local fixed-bulk.tex research draft, could
+one take a numerical constant C independent of B in a v₂ ≤ C/B? The answer
+is no, even if the threshold for a can depend arbitrarily on B. This is a
+statement about an estimate used in a proposed proof of asymptotic Foulkes.
+
+The example
+
+Take any integers a > B ≥ 18. The outer degree is b=(B+1)a and the reduced
+count is n=Ba. The original partition is (ab−a²−a, a², a). After the reduction
+its first part becomes an−a²−a. Both are dominant partitions. The alphabet is
+all pairs (i,k) with i,k≥0 and i+k≤a. Put
+
+        f(i,k) = 1/(exp(u + i v₂ + k v₃) − 1).
+
+There exist u>0 and v₂,v₃≥0 whose expected count and whose two coordinate
+moments are Ba, a² and a. For every such solution, a v₂ > 1/8. For B≥24
+one has the stronger bounds Bu≤4 and 1/6≤a v₂≤3. Thus no single C can
+make a v₂≤C/B on this family. A threshold for a depending on B does not help.
+
+Why the lower bound holds
+
+At most a of the expected count is off the line k=0, since every such cell
+has k≥1 and the mean of the third coordinate is a. The line therefore carries at least
+(B−1)a. This gives u<1/8. If u+a v₂<1/4, the mean at each of the a+1 line
+cells is at least 3, forcing the mean of the second coordinate above a². Combining the
+inequalities gives a v₂>1/8. Bulk/Family.lean proves the sharper two-sided
+bound directly from the saddle equations.
+
+Why the saddle exists
+
+For a degree-a monomial let c_i denote its i-th exponent divided by a.
+Use separate positive costs t_i for the pure monomials, so the cost of
+a cell is the weighted sum of the t_i with weights c_i. Prescribe the
+positive normalized row means w_i. Minimize the function
+
+        sum_i w_i t_i − sum_cells log(1 − exp(−sum_i c_i t_i)).
+
+On a sufficiently large compact box, at any lower face the barrier from a
+pure monomial exceeds the function value at t=(1,1,1). At an upper face
+one term w_i t_i is already too large. The minimum is interior. Its three
+partial derivatives set the normalized row moments equal to w. Uniqueness
+follows from strict decrease of 1/(exp(t)−1) and the presence of the pure
+monomials. Permuting the letters orders the costs oppositely to the means.
+Here w=((B−1)a−1,a,1). Subtracting the first cost and dividing by a gives
+the nonnegative slopes v₂,v₃, with u=t₁. The first normalized exponent is
+the complement of i+k, so these are exactly the three triangular moment sums.
+
+Effect on the Foulkes comparison
+
+The variance also loses uniformity. If B=2K+1 and a=Km>B, the count
+variance is at least K³a. Consequently the ratio to B²a is at least K/9,
+which grows without bound. The proposed estimates with absolute constants
+cannot both serve as inputs to the proof.
+
+Allowing the target constants to depend on a cutoff fixed in advance is a
+possible repair. A polynomial loss of this type can be absorbed by the
+exponential gain in the reduced-count range. The remaining argument needs
+the appropriate source and profile rates and control of the signed, fully
+conditioned Schur coefficient. In particular, a statement about a marginal
+with other angles fixed at zero does not supply that last estimate. No pair
+of plethysms is shown here to violate the Foulkes inequality.
+
+The main Lean statements are exists_bulk_saddle, exists_cost_lower and
+exists_repaired in Saddle/Counterfamily.lean, Saddle.variance_lower in
+Capture/Variance.lean and the arithmetic cutoff result in Capture/Cutoff.lean.
+The earlier BULK-CHECK.txt contains the original calculations and context.

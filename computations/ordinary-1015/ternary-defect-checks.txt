@@ -1,0 +1,2 @@
+1311 termwise-defect formula comparisons
+96 full adjacent-boundary comparisons, including small degrees

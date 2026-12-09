@@ -1,0 +1,142 @@
+FixedRank.Concentration.charSum_alphabet (xs : List ℝ) (a : ℕ) :
+  FixedRank.Concentration.charSum (FixedRank.Concentration.alphabet xs) a = FixedRank.SourceMode.coeffs xs a
+'FixedRank.Concentration.charSum_alphabet' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Concentration.profile_sum.{u_1, u_2} {ι : Type u_1} [Fintype ι] [DecidableEq ι] (κ : ι → Type u_2)
+  [(i : ι) → Fintype (κ i)] [(i : ι) → DecidableEq (κ i)] (w : (i : ι) × κ i → ℝ) (a : ℕ)
+  (P : FixedRank.Concentration.Counts ι a → Prop) [DecidablePred P] :
+  ∑ s with P ((FixedRank.Concentration.splitSym κ a) s).fst, FixedRank.Concentration.mass w ↑s =
+    ∑ m with P m, FixedRank.Concentration.fiberWeight κ w m
+'FixedRank.Concentration.profile_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Concentration.retained_any.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {a : ℕ} (o : ι) (P T : Finset ι)
+  (w : ι → ℝ) (hw : ∀ (i : ι), 0 ≤ w i ∧ w i ≤ 1) (h1 : w o = 1) (ho : o ∉ P) (ha : 0 < a) (m : ℕ) :
+  (1 - FixedRank.Concentration.lowError (FixedRank.Concentration.tiltAt o w a) (∑ i ∈ P, w i) (Fintype.card ι) a m -
+        (∑ i ∈ T, w i) * FixedRank.Concentration.tiltAt o w a) *
+      FixedRank.Concentration.charSum w a ≤
+    ∑ s with FixedRank.Concentration.Retained P T m s, FixedRank.Concentration.mass w ↑s
+'FixedRank.Concentration.retained_any' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Concentration.tilt_marked.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {a : ℕ} (o : ι) (w : ι → ℝ)
+  (hw : ∀ (i : ι), 0 ≤ w i ∧ w i ≤ 1) (h1 : w o = 1) (ha : 0 < a) (P : Finset ι) {C : ℝ}
+  (H : ∑ i, w i + ↑a - 1 ≤ C * ∑ i ∈ P, w i) : ↑a ≤ C * (FixedRank.Concentration.tiltAt o w a * ∑ i ∈ P, w i)
+'FixedRank.Concentration.tilt_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Concentration.profile_weight_gain.{u_1} {ι : Type u_1} [Fintype ι] {a D : ℕ} {q δ : ℝ} (hq : 0 < q)
+  (hu : q ≤ 1) (ha : 0 < a) (x : ι → ℝ) (hx : ∀ (i : ι), 0 ≤ x i) (t : ι → ℕ) (u : ι)
+  (m : FixedRank.Concentration.Counts (Option ι) a) (ht : ∀ (i : ι), 0 < ↑(↑m (some i)) → t i ≤ a)
+  (ht' : ∀ (i : ι), 0 < ↑(↑m (some i)) → t i ≤ ↑(↑m (some u)) + 1) (hone : t u = 1)
+  (hm : δ * ↑a ^ 2 ≤ ↑↑(↑m (some u)) * (↑↑(↑m (some u)) - 1)) :
+  Real.exp (δ * q ^ (4 * a) * ↑(min D a) / 6) * FixedRank.Concentration.profileWeight (a + D) q x t m ≤
+    FixedRank.Concentration.profileWeight a q x t (FixedRank.Concentration.pad D m)
+'FixedRank.Concentration.profile_weight_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Concentration.compare_good.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {a D h : ℕ} {q δ : ℝ} (hq : 0 < q)
+  (hu : q ≤ 1) (ha : 0 < a) (x : ι → ℝ) (hx : ∀ (i : ι), 0 ≤ x i) (t : ι → ℕ) (u : ι) (hone : t u = 1)
+  (hδ : δ * ↑a ^ 2 ≤ ↑h * (↑h + 1)) :
+  Real.exp (δ * q ^ (4 * a) * ↑(min D a) / 6) *
+      ∑ m with FixedRank.Concentration.Good t u h m, FixedRank.Concentration.profileWeight (a + D) q x t m ≤
+    FixedRank.Concentration.charSum (FixedRank.Concentration.cellWeight a q x t) (a + D)
+'FixedRank.Concentration.compare_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Concentration.character_transfer.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {a D h : ℕ} {q δ : ℝ}
+  (hq : 0 < q) (hu : q ≤ 1) (ha : 0 < a) (x : ι → ℝ) (hx : ∀ (i : ι), 0 ≤ x i ∧ x i ≤ 1) (t : ι → ℕ) (u : ι)
+  (hone : t u = 1) (hδ : δ * ↑a ^ 2 ≤ ↑h * (↑h + 1)) :
+  Real.exp (δ * q ^ (4 * a) * ↑(min D a) / 6) *
+      (FixedRank.Concentration.retainedFraction (a + D) a h q x t u *
+        FixedRank.Concentration.charSum (FixedRank.Concentration.cellWeight (a + D) q x t) a) ≤
+    FixedRank.Concentration.charSum (FixedRank.Concentration.cellWeight a q x t) (a + D)
+'FixedRank.Concentration.character_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Concentration.errors_eventually (d : ℕ) {ε c η : ℝ} (hε : 0 < ε) (hc : 0 < c) (hη : 0 < η) :
+  ∀ᶠ (a : ℕ) in Filter.atTop,
+    ∀ (n h : ℕ) (z S H : ℝ),
+      n ≤ (a + 1) ^ d →
+        ε * ↑a ≤ z * S →
+          ↑h ≤ ε * ↑a / 16 →
+            z ≤ 1 →
+              0 ≤ H → H ≤ (↑a + 1) ^ d * Real.exp (-c * ↑a) → FixedRank.Concentration.lowError z S n a h + H * z < η
+'FixedRank.Concentration.errors_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Concentration.ordinary_character_transfer {d a D h : ℕ} {q δ : ℝ} (hq : 0 < q) (hu : q ≤ 1) (ha : 0 < a)
+  (y : Fin d → ℝ) (hy : ∀ (j : Fin d), 0 ≤ y j ∧ y j ≤ 1) (u : FixedRank.Concentration.Beta d (a + D))
+  (hone : FixedRank.Concentration.betaDegree u = 1) (hδ : δ * ↑a ^ 2 ≤ ↑h * (↑h + 1)) :
+  Real.exp (δ * q ^ (4 * a) * ↑(min D a) / 6) *
+      (FixedRank.Concentration.retainedFraction (a + D) a h q (FixedRank.Concentration.betaAmp y)
+          FixedRank.Concentration.betaDegree u *
+        FixedRank.Concentration.charSum (FixedRank.Concentration.letterWeight q y) a) ≤
+    FixedRank.Concentration.charSum (FixedRank.Concentration.letterWeight q y) (a + D)
+'FixedRank.Concentration.ordinary_character_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Concentration.ordinary_retained_eventually (d : ℕ) {p c v η : ℝ} (hp : 0 < p) (hp1 : p < 1) (hc : 0 < c)
+  (hv : 0 < v) (hη : 0 < η) :
+  ∀ᶠ (a : ℕ) in Filter.atTop,
+    ∀ (D : ℕ) (q : ℝ) (y : Fin d → ℝ) (u : FixedRank.Concentration.Beta d (a + D)),
+      a + D ≤ a ^ 2 →
+        0 < q →
+          q ≤ 1 →
+            v ≤ q ^ a →
+              (∀ (j : Fin d), 0 ≤ y j ∧ y j ≤ p ^ 2) →
+                FixedRank.Concentration.betaDegree u = 1 →
+                  c ≤ FixedRank.Concentration.betaAmp y u →
+                    1 - η ≤
+                      FixedRank.Concentration.retainedFraction (a + D) a
+                        ⌊FixedRank.Concentration.lineEpsilon d p c v * ↑a / 32⌋₊ q (FixedRank.Concentration.betaAmp y)
+                        FixedRank.Concentration.betaDegree u
+'FixedRank.Concentration.ordinary_retained_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Concentration.ordinary_character_gain (d : ℕ) {p c v : ℝ} (hp : 0 < p) (hp1 : p < 1) (hc : 0 < c)
+  (hv : 0 < v) :
+  ∃ s,
+    0 < s ∧
+      ∀ᶠ (a : ℕ) in Filter.atTop,
+        ∀ (D : ℕ) (q : ℝ) (y : Fin d → ℝ) (u : FixedRank.Concentration.Beta d (a + D)),
+          0 < D →
+            a + D ≤ a ^ 2 →
+              0 < q →
+                q ≤ 1 →
+                  v ≤ q ^ a →
+                    (∀ (j : Fin d), 0 ≤ y j ∧ y j ≤ p ^ 2) →
+                      FixedRank.Concentration.betaDegree u = 1 →
+                        c ≤ FixedRank.Concentration.betaAmp y u →
+                          Real.exp (s * ↑(min D a)) *
+                              FixedRank.Concentration.charSum (FixedRank.Concentration.letterWeight q y) a ≤
+                            FixedRank.Concentration.charSum (FixedRank.Concentration.letterWeight q y) (a + D)
+'FixedRank.Concentration.ordinary_character_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Concentration.letterWeight_equiv {d g : ℕ} (q : ℝ) (y : Fin d → ℝ)
+  (c : FixedRank.Concentration.Cells g FixedRank.Concentration.betaDegree) :
+  FixedRank.Concentration.letterWeight q y ((FixedRank.Concentration.lettersEquiv d g) c) =
+    FixedRank.Concentration.cellWeight g q (FixedRank.Concentration.betaAmp y) FixedRank.Concentration.betaDegree c
+'FixedRank.Concentration.letterWeight_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Concentration.charSum_restrict {d n g : ℕ} (h : n ≤ g) (q : ℝ) (y : Fin d → ℝ) (a : ℕ) :
+  FixedRank.Concentration.charSum
+      (FixedRank.Concentration.cellWeight n q (FixedRank.Concentration.betaAmp y) FixedRank.Concentration.betaDegree)
+      a =
+    FixedRank.Concentration.charSum (FixedRank.Concentration.letterWeight q y) a
+'FixedRank.Concentration.charSum_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Concentration.geometric_tail {d h : ℕ} {p : ℝ} (hp : 0 ≤ p) (hl : p < 1) (s : Finset (Fin d → ℕ))
+  (hs : ∀ t ∈ s, h ≤ ∑ j, t j) : ∑ t ∈ s, (p ^ 2) ^ ∑ j, t j ≤ p ^ h * (1 / (1 - p)) ^ d
+'FixedRank.Concentration.geometric_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Concentration.Box, 3 theorem declarations
+Audited Concentration.Character, 7 theorem declarations
+Audited Concentration.Shrink, 6 theorem declarations
+Audited Concentration.TiltLine, 4 theorem declarations
+Audited Concentration.Binary, 12 theorem declarations
+Audited Concentration.Enumerate, 6 theorem declarations
+Audited Concentration.Fibers, 12 theorem declarations
+Audited Concentration.Large, 5 theorem declarations
+Audited Concentration.Marked, 7 theorem declarations
+Audited Concentration.Origin, 5 theorem declarations
+Audited Concentration.Zero, 1 theorem declarations
+Audited Concentration.Pad, 12 theorem declarations
+Audited Concentration.Profile, 3 theorem declarations
+Audited Concentration.Factors, 5 theorem declarations
+Audited Concentration.ProfileWeight, 7 theorem declarations
+Audited Concentration.Bounds, 5 theorem declarations
+Audited Concentration.Gain, 3 theorem declarations
+Audited Concentration.Monomials, 29 theorem declarations
+Audited Concentration.Retain, 8 theorem declarations
+Audited Concentration.BetaBounds, 5 theorem declarations
+Audited Concentration.Restriction, 13 theorem declarations
+Audited Concentration.Error, 6 theorem declarations
+Audited Concentration.Events, 11 theorem declarations
+Audited Concentration.Transport, 7 theorem declarations
+Audited Concentration.Cut, 1 theorem declarations
+Audited Concentration.Compare, 7 theorem declarations
+Audited Concentration.Lines, 9 theorem declarations
+Audited Concentration.Mass, 3 theorem declarations
+Audited Concentration.Transfer, 6 theorem declarations
+Audited Concentration.LineMass, 2 theorem declarations
+Audited Concentration.Plethysm, 1 theorem declarations
+Audited Concentration.Asymptotic, 8 theorem declarations
+Concentration audit passed for 219 theorem declarations in 32 modules

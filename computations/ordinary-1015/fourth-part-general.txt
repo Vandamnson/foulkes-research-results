@@ -1,0 +1,103 @@
+Ordinary Foulkes multiplicities for all three-row shapes with third part four
+5 December 2026
+
+Theorem. Let a<=b and let (ab-r-4,r,4) be a partition. Its coefficient
+in h_b[h_a]-h_a[h_b] is nonnegative over C. Together with the proofs
+for third parts two and three, binary Hermite reciprocity and the known
+equality at third part one, this gives every three-row shape with third
+part at most four. The result concerns ordinary multiplicities.
+
+The diagonal follows by equality. The full conjecture for a<=5 follows
+from Cheung, Ikenmeyer and Mkrtchyan and the earlier results they cite:
+https://arxiv.org/pdf/1509.03944#page=2 . For b=a+1 see the independent
+proof in fourth-part-adjacent.txt, which also supplies its finite small
+cases. Hereafter a>=6 and d=b-a>=2. Put n=a-2, M=a+b-4=2n+d and
+U_j=Sym^j C^2. Define W=U_(M-1), H=exterior^n W, B=exterior^(n-1) W
+and C=exterior^(n+1) W.
+
+1. Character identity. Write [k]=(1-q^k)/(1-q). For any exterior
+power exterior^i W, put G_i=Gaussian(M,i), the binomial with top M
+and bottom i. Its coefficient string, centered, gives its SL_2
+character. Let D_j=[z^j](h_b[h_a]-h_a[h_b])(1,q,z). By the three
+Weyl factors, the required coefficient is [q^r](1-q)Z_4, where
+
+    Z_4=D_4-(1+1/q)D_3+D_2/q.
+
+Set x=q^a, y=q^b, P=1-q+q^3-q^5+q^6, and define the rational function
+
+    L=q^(a-5) (q^4(1+q-q^2)-(x+y)P+xy(q^2+q-1))/((1-q)(1-q^2)).
+
+The exact uncentered formula is
+
+    Z_4=[d] (L G_n - q^(a+b-3)G_(n-1) - q^(2a-3)G_(n+1)).    (1)
+
+For a direct derivation let (q)_i=product_(h=1)^i(1-q^h) and divide
+the coefficient [z^j]h_b[h_a](1,q,z) by (q)_M/((q)_a(q)_b).
+The result is the following short sum R_j(x,y) over partitions mu
+of j with length k and m_i occurrences of i:
+
+  sum_mu product_(t=k)^3(1-xy/q^t) product_(t=0)^(k-1)(1-y/q^t)
+         times product_i product_(h=1)^(m_i)(1-x q^(h-i))/(1-q^h).
+
+Indeed the degree-zero transverse slots contribute Gaussian(a+b-k,a);
+the m_i slots of positive degree i contribute Gaussian(a-i+m_i,m_i).
+Form R_4-(1+1/q)R_3+R_2/q and subtract its x,y interchange. With the
+same normalization G_n becomes (1-x)(1-x/q)(1-y)(1-y/q). Now use
+G_(n-1)/G_n=(1-x/q^2)/(1-y/q) and G_(n+1)/G_n=(1-y/q^2)/(1-x/q).
+Bringing the two sides to a common denominator gives (1). These
+rational operations are independently verified in three indeterminates
+by symbolic() in check_fourth_part_general.py.
+
+Although L need not be a polynomial, [d]L is. The numerator inside
+its parentheses is reciprocal of degree a+b+6 and vanishes at one;
+reciprocity implies its first derivative vanishes there too. At minus
+one the numerator vanishes when a and b have opposite parity, and [d]
+vanishes when they have the same parity. After division the result
+has midpoint a+b-4. Define the centered virtual character E by the
+polynomial [d](L-q^(a-1)[M]). Schur extraction is valid because its
+coefficients are integers and the string is symmetric. Multiplying
+out (1) and centering each summand identifies Z_4 with
+
+        U_(d-1) tensor (W tensor H - B - C) + E tensor H.       (2)
+
+For example, the exponent spans of G_(n-1) and G_(n+1) are respectively
+(a-3)(b-1) and (a-1)(b-3); their shifts in (1) give both terms
+midpoint (ab-4)/2. Formula (2) is a representation-ring identity.
+
+2. Positivity. The elementary coefficient argument in fourth-part-signs.txt
+proves that E has nonnegative binary multiplicities if d is even or a
+is odd. If d is odd and a is even, its only negative term is one copy
+of the trivial character, and both U_2 and U_6 occur in E with positive
+multiplicity.
+
+When d is odd, W is orthogonal. Exterior multiplication and metric
+contraction together give a surjection W tensor H -> C plus B, so the
+first summand of (2) is an actual module. In the exceptional sign case,
+the principal U_2 and the U_6 inside so(W) generate that Lie algebra:
+if e,f are the principal raising and lowering operators, their brackets
+satisfy [e^3,[f,e^k]]=6k e^(k+2), generating all the odd powers.
+Each odd power is the highest vector of a distinct skew-adjoint
+summand. As H has no SO(W) invariants, applying these generators gives
+an injection H -> (U_2 plus U_6) tensor H. This absorbs the single
+negative H in E tensor H.
+
+When d is even, W is symplectic. The primitive exterior decomposition
+shows that W tensor H contains B plus C when n is even. For odd n the
+only possible deficit is one trivial summand, and an unused copy of
+sp(W) contains U_2. Since U_(d-1) is nontrivial, its Lie algebra action
+embeds it in U_2 tensor U_(d-1). Thus the first summand of (2) is again
+an actual binary character. The precise exterior-power counts, Lie
+brackets and kernels for both arguments are in fourth-part-absorption.txt.
+
+This proves (2) has nonnegative irreducible multiplicities. Every
+binary irreducible contributes one symmetric interval of weights, so
+the first differences of Z_4 are nonnegative up to its center. The
+partition requirement r<=floor((ab-4)/2) is precisely the needed
+range. This proves the theorem.
+
+Verification. Run python3 check_fourth_part_general.py with SymPy.
+In addition to the formal rational identity, it compares all 8,083
+eligible third-part-four multiplicities across 94 parameter pairs
+against direct ternary weight enumeration and six-term Weyl alternation.
+Tests include (10,15), two widely separated parameters (6,45), and
+both parities at a=20. The proof covers the unrestricted parameters.

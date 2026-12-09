@@ -1,0 +1,222 @@
+FixedRank.LongEdge.point {q z : ℝ} (hq : 0 < q) (hq1 : q ≤ 1) (hz : 0 < z) (hz1 : z < 1) (i : ℕ) :
+  (1 - q) * (↑i * FixedRank.Margin.occ (q ^ i * z)) ≤ q
+'FixedRank.LongEdge.point' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongEdge.count_free {z q t : ℝ} (hz : 0 < z) (hz1 : z < 1) (hq : 0 < q) (hq1 : q ≤ 1) (ht : 0 < t)
+  (ht1 : t ≤ 1) (a : ℕ) :
+  ((1 - q) * FixedRank.CompactEdge.tri a fun i j => ↑i * FixedRank.CompactEdge.weight z q t i j) ≤
+    q * (↑a + 1 + FixedRank.CompactEdge.tri a fun i j => ↑j * FixedRank.CompactEdge.weight z q t i j)
+'FixedRank.LongEdge.count_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongEdge.extend_target {a b m : ℕ} (hb : m ≤ b) (l : FixedRank.Shape 2) (hl : FixedRank.IsShape a b l)
+  (hsize : 2 * l 1 + l 2 ≤ m * a) :
+  ∃ μ,
+    FixedRank.IsShape m a μ ∧
+      FixedRank.tail μ = FixedRank.tail l ∧ μ 1 = l 1 ∧ μ 2 = l 2 ∧ FixedRank.coeff m a μ ≤ FixedRank.coeff b a l
+'FixedRank.LongEdge.extend_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongEdge.shift (n : ℕ) (z q t : ℝ) :
+  FixedRank.CompactEdge.tri (n + 1) (FixedRank.CompactEdge.weight z q t) =
+      FixedRank.CompactEdge.tri n (FixedRank.CompactEdge.weight (z * t) q t) + FixedRank.Margin.total q z (n + 1 + 1) ∧
+    (FixedRank.CompactEdge.tri (n + 1) fun i j => ↑j * FixedRank.CompactEdge.weight z q t i j) =
+      (FixedRank.CompactEdge.tri n fun i j => ↑j * FixedRank.CompactEdge.weight (z * t) q t i j) +
+        FixedRank.CompactEdge.tri n (FixedRank.CompactEdge.weight (z * t) q t)
+'FixedRank.LongEdge.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongEdge.shifted_le {z q t : ℝ} (hz : 0 < z) (hz1 : z < 1) (hq : 0 < q) (hq1 : q ≤ 1) (ht : 0 < t)
+  (ht1 : t ≤ 1) (n : ℕ) :
+  FixedRank.CompactEdge.tri n (FixedRank.CompactEdge.weight (z * t) q t) ≤
+    FixedRank.CompactEdge.tri (n + 1) fun i j => ↑j * FixedRank.CompactEdge.weight z q t i j
+'FixedRank.LongEdge.shifted_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongEdge.small_t {z q t : ℝ} (hz : 0 < z) (hz1 : z < 1) (hq : 0 < q) (hq1 : q ≤ 1) (ht : 0 < t)
+  (ht2 : t ≤ 1 / 2) (n : ℕ) :
+  (FixedRank.CompactEdge.tri (n + 1) fun i j => ↑j * FixedRank.CompactEdge.weight z q t i j) ≤ 8 * (↑n + 1) * (z * t)
+'FixedRank.LongEdge.small_t' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongEdge.force_z {a : ℕ} (ha : 0 < a) {z q t C σ : ℝ} (hz : 0 < z) (hz1 : z < 1) (hq : 0 < q) (hq1 : q ≤ 1)
+  (ht : 0 < t) (ht1 : t ≤ 1) (hσ1 : σ < 1)
+  (hm : (C + 2 / (1 - σ)) * ↑a ≤ FixedRank.CompactEdge.tri a (FixedRank.CompactEdge.weight z q t))
+  (hs : (FixedRank.CompactEdge.tri a fun i j => ↑j * FixedRank.CompactEdge.weight z q t i j) ≤ C * ↑a) : σ ≤ z
+'FixedRank.LongEdge.force_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongEdge.endpoint {a : ℕ} (ha : 0 < a) {C z q : ℝ} (hc : 0 < C) (hz : 0 < z) (hz1 : z < 1) (hq : 0 < q)
+  (hq1 : q ≤ 1) (hr : ∑ i ∈ Finset.range (a + 1), ↑i * (q ^ i * z / (1 - q ^ i * z)) ≤ C * ↑a ^ 2) :
+  q ^ a * z ≤ 2 * C / (1 + 2 * C)
+'FixedRank.LongEdge.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongEdge.end_bound {a : ℕ} (ha : 0 < a) {C z q t : ℝ} (hc : 0 < C) (hz : 0 < z) (hz1 : z < 1) (hq : 0 < q)
+  (hq1 : q ≤ 1) (ht : 0 < t) (ht1 : t ≤ 1)
+  (hr : (FixedRank.CompactEdge.tri a fun i j => ↑i * FixedRank.CompactEdge.weight z q t i j) ≤ C * ↑a ^ 2) :
+  q ^ a * z ≤ 2 * C / (1 + 2 * C)
+'FixedRank.LongEdge.end_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongEdge.slope {a : ℕ} (ha : 0 < a) {c C z q t : ℝ} (hc : 0 < c) (hC : 0 < C) (hz : 0 < z) (hz1 : z < 1)
+  (hq : 0 < q) (hq1 : q ≤ 1) (ht : 0 < t) (ht1 : t ≤ 1)
+  (hr : c * ↑a ^ 2 ≤ FixedRank.CompactEdge.tri a fun i j => ↑i * FixedRank.CompactEdge.weight z q t i j)
+  (hs : (FixedRank.CompactEdge.tri a fun i j => ↑j * FixedRank.CompactEdge.weight z q t i j) ≤ C * ↑a) :
+  Real.exp (-(2 * 1) / (c / (C + 2))) ≤ q ^ (a + 1)
+'FixedRank.LongEdge.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongEdge.uniform {c C : ℝ} (hc : 0 < c) (hC : 0 < C) :
+  ∃ L ε ρ θ,
+    0 < L ∧
+      0 < ε ∧
+        0 < ρ ∧
+          ρ < 1 ∧
+            0 < θ ∧
+              θ < 1 ∧
+                ∃ N,
+                  ∀ (a : ℕ),
+                    N ≤ a →
+                      ∀ (z q t : ℝ),
+                        0 < z →
+                          z < 1 →
+                            0 < q →
+                              q ≤ 1 →
+                                0 < t →
+                                  t ≤ 1 →
+                                    L * ↑a ≤ FixedRank.CompactEdge.tri a (FixedRank.CompactEdge.weight z q t) →
+                                      (c * ↑a ^ 2 ≤
+                                          FixedRank.CompactEdge.tri a fun i j =>
+                                            ↑i * FixedRank.CompactEdge.weight z q t i j) →
+                                        (FixedRank.CompactEdge.tri a fun i j =>
+                                              ↑i * FixedRank.CompactEdge.weight z q t i j) ≤
+                                            C * ↑a ^ 2 →
+                                          (c * ↑a ≤
+                                              FixedRank.CompactEdge.tri a fun i j =>
+                                                ↑j * FixedRank.CompactEdge.weight z q t i j) →
+                                            (FixedRank.CompactEdge.tri a fun i j =>
+                                                  ↑j * FixedRank.CompactEdge.weight z q t i j) ≤
+                                                C * ↑a →
+                                              ε ≤ q ^ (a + 1) ∧ ε ≤ z * t ∧ t ≤ ρ ∧ t / q ≤ ρ ∧ q ^ a ≤ θ
+'FixedRank.LongEdge.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongEdge.log_eq (a : ℕ) {z : ℝ} {x : Fin 3 → ℝ} (hz : 0 < z) (hz1 : z < 1)
+  (hx : ∀ (i : Fin 3), 0 < x i ∧ x i ≤ 1) (hx0 : x 0 = 1) :
+  -Real.log (FixedRank.Conditioned.prefactor a z x) =
+    FixedRank.CompactEdge.tri a fun i j => -Real.log (1 - x 1 ^ i * (z * x 2 ^ j))
+'FixedRank.LongEdge.log_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongEdge.diagonal_step (f : ℕ → ℕ → ℝ) (n : ℕ) :
+  FixedRank.CompactEdge.tri (n + 1) f = FixedRank.CompactEdge.tri n f + ∑ j ∈ Finset.range (n + 1 + 1), f (n + 1 - j) j
+'FixedRank.LongEdge.diagonal_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongEdge.geometric {x ρ : ℝ} (hx : 0 ≤ x) (hr : x ≤ ρ) (hr1 : ρ < 1) (n : ℕ) :
+  ∑ j ∈ Finset.range n, x ^ j ≤ 1 / (1 - ρ)
+'FixedRank.LongEdge.geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongEdge.diagonal_cost {z q t ρ : ℝ} (hz : 0 < z) (hz1 : z < 1) (hq : 0 < q) (ht : 0 < t) (hr : t / q ≤ ρ)
+  (hr1 : ρ < 1) {r : ℕ} (hs : q ^ r ≤ 1 / 2) :
+  ∑ j ∈ Finset.range (r + 1), -Real.log (1 - q ^ (r - j) * (z * t ^ j)) ≤ 2 / (1 - ρ) * q ^ r
+'FixedRank.LongEdge.diagonal_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongEdge.deficit {a : ℕ} {θ q : ℝ} (hq : 0 < q) (hθ : q ^ a ≤ θ) : 1 - θ ≤ ↑a * (1 - q)
+'FixedRank.LongEdge.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongEdge.series_bound {a : ℕ} {θ q : ℝ} (hq : 0 < q) (hθ : q ^ a ≤ θ) (hθ1 : θ < 1) (d : ℕ) :
+  ∑ i ∈ Finset.range d, q ^ i ≤ ↑a / (1 - θ)
+'FixedRank.LongEdge.series_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongEdge.log_tail {m b : ℕ} (hm : m ≤ b) {z ρ : ℝ} {x : Fin 3 → ℝ} (hz : 0 < z) (hz1 : z < 1)
+  (hx : ∀ (i : Fin 3), 0 < x i ∧ x i ≤ 1) (hx0 : x 0 = 1) (hr : x 2 / x 1 ≤ ρ) (hr1 : ρ < 1) (hs : x 1 ^ m ≤ 1 / 2) :
+  -Real.log (FixedRank.Conditioned.prefactor b z x) ≤
+    -Real.log (FixedRank.Conditioned.prefactor m z x) + 2 / (1 - ρ) * x 1 ^ m * ∑ i ∈ Finset.range (b - m), x 1 ^ i
+'FixedRank.LongEdge.log_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongEdge.extension {ρ θ δ : ℝ} (hr1 : ρ < 1) (hθ : 0 < θ) (hθ1 : θ < 1) (hd : 0 < δ) :
+  ∃ P,
+    ∀ (a b J : ℕ),
+      P ≤ J →
+        J * a ≤ b →
+          ∀ (z : ℝ) (x : Fin 3 → ℝ),
+            0 < z →
+              z < 1 →
+                (∀ (i : Fin 3), 0 < x i ∧ x i ≤ 1) →
+                  x 0 = 1 →
+                    x 2 / x 1 ≤ ρ →
+                      x 1 ^ a ≤ θ →
+                        FixedRank.Conditioned.prefactor (J * a) z x ≤
+                          FixedRank.Conditioned.prefactor b z x * Real.exp (δ * ↑a)
+'FixedRank.LongEdge.extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongEdge.ratio {ρ ε θ : ℝ} (hr : 0 ≤ ρ) (hr1 : ρ < 1) (he : 0 < ε) (hθ : 0 < θ) (hθ1 : θ < 1) :
+  ∃ γ,
+    0 < γ ∧
+      ∃ P A,
+        ∀ (a b J : ℕ),
+          A ≤ a →
+            P ≤ J →
+              (1 + 1) * ↑a ≤ ↑(J * a) →
+                J * a ≤ b →
+                  ∀ (z : ℝ) (x : Fin 3 → ℝ),
+                    0 < z →
+                      z < 1 →
+                        (∀ (i : Fin 3), 0 < x i ∧ x i ≤ 1) →
+                          x 0 = 1 →
+                            x 2 ≤ ρ →
+                              ε ≤ x 1 ^ (a + 1) →
+                                ε ≤ z * x 2 →
+                                  x 2 / x 1 ≤ ρ →
+                                    x 1 ^ a ≤ θ →
+                                      ∃ w,
+                                        0 < w ∧
+                                          w < 1 ∧
+                                            FixedRank.Conditioned.prefactor a z x * z ^ (J * a) ≤
+                                              FixedRank.Conditioned.prefactor b w x * w ^ a * Real.exp (-γ * ↑a)
+'FixedRank.LongEdge.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongEdge.criterion {a b m : ℕ} {l μ : FixedRank.Shape 2} (hl : FixedRank.IsShape a b l)
+  (hu : FixedRank.IsShape m a μ) (h1 : μ 1 = l 1) (h2 : μ 2 = l 2)
+  (hmono : FixedRank.coeff m a μ ≤ FixedRank.coeff b a l) {x : Fin 3 → ℝ} {z w R : ℝ} (hz : 0 < z) (hz1 : z < 1)
+  (hw : 0 < w) (hw1 : w < 1) (hx : ∀ (i : Fin 3), 0 < x i ∧ x i ≤ 1) (hx0 : x 0 = 1) (hR : 0 ≤ R)
+  (hr : FixedRank.Conditioned.prefactor a z x * z ^ m ≤ FixedRank.Conditioned.prefactor b w x * w ^ a * R)
+  (ht : R ≤ (FixedRank.Extraction.average 3 (FixedRank.Shells.corrected a m μ z x {1})).re) : FixedRank.Compare a b l
+'FixedRank.LongEdge.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongEdge.target {ε ρ c : ℝ} (hε : 0 < ε) (hr : 0 ≤ ρ) (hr1 : ρ < 1) (hc : 0 < c) :
+  ∃ T,
+    0 < T ∧
+      ∃ N,
+        ∀ (a b : ℕ),
+          N ≤ a →
+            ∀ (l : FixedRank.Shape 2) (z : ℝ) (x : Fin 3 → ℝ),
+              0 < z →
+                z ≤ ρ →
+                  x 0 = 1 →
+                    (∀ (i : Fin 3), 0 < x i ∧ x i ≤ 1) →
+                      x 2 ≤ ρ →
+                        x 2 ≤ x 1 →
+                          ε ≤ x 1 ^ (a + 1) →
+                            ε ≤ z * x 2 →
+                              T ≤ ↑a * √↑a * (1 - x 1) →
+                                FixedRank.CompactEdge.tri a (FixedRank.CompactEdge.weight z (x 1) (x 2)) = ↑b →
+                                  (FixedRank.CompactEdge.tri a fun i j =>
+                                        ↑i * FixedRank.CompactEdge.weight z (x 1) (x 2) i j) =
+                                      ↑(l 1) →
+                                    (FixedRank.CompactEdge.tri a fun i j =>
+                                          ↑j * FixedRank.CompactEdge.weight z (x 1) (x 2) i j) =
+                                        ↑(l 2) →
+                                      Real.exp (-c * ↑a) ≤
+                                        (FixedRank.Extraction.average 3 (FixedRank.Shells.corrected a b l z x {1})).re
+'FixedRank.LongEdge.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongEdge.large_gap {T θ : ℝ} (hT : 0 < T) (hθ1 : θ < 1) :
+  ∃ N, ∀ (a : ℕ), N ≤ a → ∀ (q : ℝ), 0 < q → q ^ a ≤ θ → T ≤ ↑a * √↑a * (1 - q)
+'FixedRank.LongEdge.large_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongEdge.dense {c C : ℝ} (hc : 0 < c) (hC : 0 < C) :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        a ≤ b →
+          ∀ (l : FixedRank.Shape 2),
+            FixedRank.IsShape a b l →
+              c * ↑a ^ 2 ≤ ↑(l 1) → ↑(l 1) ≤ C * ↑a ^ 2 → c * ↑a ≤ ↑(l 2) → ↑(l 2) ≤ C * ↑a → FixedRank.Compare a b l
+'FixedRank.LongEdge.dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongEdge.schur_dense {c C : ℝ} (hc : 0 < c) (hC : 0 < C) :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        a ≤ b →
+          ∀ (S T : Finset (FixedRank.Shape 2)) (m n : FixedRank.Shape 2 → ℤ),
+            FixedRank.SchurExpansion a b S m →
+              FixedRank.SchurExpansion b a T n →
+                ∀ (l : FixedRank.Shape 2),
+                  FixedRank.IsShape a b l →
+                    c * ↑a ^ 2 ≤ ↑(l 1) → ↑(l 1) ≤ C * ↑a ^ 2 → c * ↑a ≤ ↑(l 2) → ↑(l 2) ≤ C * ↑a → m l ≤ n l
+'FixedRank.LongEdge.schur_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongEdge.bulk_escape {k l : ℕ} (hk : 0 < k) (hl : 0 < l) (x : ℕ → FixedRank.Sample 0)
+  (hx : ∀ (n : ℕ), (x n).Bad ∧ n ≤ (x n).a ∧ (x n).a ≤ k * (x n).s ∧ (x n).a ^ 2 ≤ l * (x n).r) (B : ℝ) :
+  ∃ N, ∀ (n : ℕ), N ≤ n → B * ↑(x n).a ^ 2 < ↑(x n).r ∨ B * ↑(x n).a < ↑(x n).s
+'FixedRank.LongEdge.bulk_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited LongEdge.Target, 6 theorem declarations
+Audited LongEdge.Diagonal, 5 theorem declarations
+Audited LongEdge.Endpoint, 3 theorem declarations
+Audited LongEdge.Extend, 3 theorem declarations
+Audited LongEdge.First, 3 theorem declarations
+Audited LongEdge.Tail, 6 theorem declarations
+Audited LongEdge.Test, 1 theorem declarations
+Audited LongEdge.Strip, 5 theorem declarations
+Audited LongEdge.Ratio, 2 theorem declarations
+Audited LongEdge.Radii, 7 theorem declarations
+Audited LongEdge.Dense, 9 theorem declarations
+Audited LongEdge.Escape, 1 theorem declarations
+LongEdge audit passed for 51 theorem declarations in 12 modules

@@ -1,0 +1,185 @@
+8 December. A candidate proof of a positive linear band at every fixed rank
+
+This is a paper argument to check and formalize. No Lean verification is claimed.
+The scope is r ≤ (1+ε_d)(a+1), uniformly in b>a, with no lower-row restriction.
+It leaves the region of larger r open.
+
+Write n=a+1, u=(u₁,…,u_d)=(r,s,…), u_{d+1}=0, g_q=u_q−u_{q+1}.
+Here d≥2 is the number of tail coordinates. Assume r=n+t with 0≤t≤ε_d n.
+The cases r≤a and r+s+…+s ≤ 2n (i.e. sum(u)+s ≤ 2n) already have
+narrow_rank and tail_third_compare. Otherwise s≥n/(2d) if ε_d≤1/2.
+All eventual estimates below are uniform in u. By CapSlice.one_layer at c=r
+it suffices to beat the sum of the t+1 costs by the single projected outer
+increment on n slots of common inner degree r. The shape-size hypothesis there
+holds for large n since sum(u)+r≤2(d+1)n. Use the arbitrary-rank versions of
+the FreeLayer projection, raising and product results as in FurtherRows.txt.
+
+1. Choosing a scale
+
+Let H be the largest positive integer such that H^(p+1)≤u₁⋯u_p for some
+1≤p≤d. Then H≥floor((n²/(2d))^(1/3)), H≤(2n)^(d/(d+1)). Thus H=o(n),
+n/H²=o(1), and H dominates log n. Define P=∏_{i=1}^d max(1,u_i/H).
+Since u decreases, P is the largest normalized prefix product (or 1), whence
+                 H ≤ P ≤ 2^(d+1) H.
+Indeed every prefix is <(H+1)^(p+1)/H^p. All comparisons here can be
+expressed in integer powers, e.g. (H+1)^3>n²/(2d).
+
+Let m be the last index with g_m≥H. There is such an index ≥2 since
+u₂≥n/(2d) and H=o(n). For j≤m put L_j=floor(u_j/H)≥1. Every discarded
+u_j is ≤dH. Consequently ∏_{j≤m} L_j ≥ H/(2d)^d. Choose q(j) in [j,m]
+maximizing g_q. Then
+                u_j ≤ d(d+1) g_{q(j)}.
+In fact sum_{q=j}^m g_q ≥H and the omitted suffix is ≤dH. This allows
+equal adjacent rows and arbitrarily different scales, with no need to choose
+asymptotic subsequences.
+
+Take η=(100(d+1))^(−d−5), B=floor(η H), and M=8d² L₁. For large n we have
+B≥ηH/2, 7M≤ηH and M even. Select any B distinct cells z of the box
+0≤z_j<L_j, j=1,…,m.
+
+2. The code and its weights
+
+A code assigns one bit b_z to each selected cell. It uses two ordinary slots
+w_{z,h} per cell, h=0,1. In slot w=w_{z,h} use the positive even labels
+          e_j(w)=2[d(2z_j+h_j)+j],   h₂=h XOR b_z,   h_j=h otherwise.
+Thus e_j≤4d L_j, the ordinary slot degree ∑e_j is <M, and E_j=∑_w e_j(w)
+is code independent and ≤8d B L_j. After division by 2, residues modulo d
+distinguish the columns j∈{1,…,m}, including residue 0. The unordered
+multiset of label vectors recovers z from each vector, and the bit from h₁ XOR h₂.
+
+Use m+1 anchors C,A₁,…,A_m, and seven further marker slots V. Every variable
+denotes a vector with d+1 coordinates starting at index 0. A bracket on q+1
+vectors means the determinant in their FIRST q+1 coordinates. Form the product
+
+  ∏_{ordinary w} ∏_{j≤m} [w,C,A₁,…,A_{q(j)} omitting A_j]^{e_j(w)}
+    × ∏_{four distinct V} [V,A₁,…,A_m]^M
+    × ∏_{three other V}    [V,C,A₂,…,A_m]^M.
+
+Pad each slot with its coordinate 0 to common degree r, then symmetrize all
+slots. There are p₀=2B+m+8 slots. The seed consumes tail gaps
+       c_q = ∑_{j:q(j)=q} E_j + 7M·1_{q=m}.
+The maximal unpadded degree of any slot is at most c=∑c_q. For q≤m,
+c_q≤(8d³(d+1)+1)η g_q, using B≤ηH, L_j≤u_j/H and 7M≤ηH≤η g_m.
+All c_q=0 for q>m. In particular c≪n/d² with an explicit constant as small
+as 1/(1000d²), and padding is legal. Every bracket contributes one to each
+part through its height; padding contributes only to the first part. Hence
+the product realizes the stated highest weight by the usual bracket rule.
+
+3. Isolating the code by seven markers
+
+Set coordinate 0 equal to 1 in every slot and use transverse coordinates.
+Substitute C=h e₁, A_i=R_i e_i, with independent variables h,R₁,…,R_m.
+Use separate transverse indeterminates X_{w,j} in the ordinary slots and
+Y_{V,j} in the marker slots, setting unused coordinates above m to zero.
+Take the coefficient of the following single monomial.
+
+  In each ordinary w use ∏_j X_{w,j}^{e_j(w)} for the code to be detected.
+  In each marker V use Y_{V,1}^{M/2} Y_{V,2}^{M/2}.
+  In the anchors use
+        h^{3M/2} R₁^{2M} R₂^{7M/2} ∏_{i=3}^m R_i^{7M}
+        × ∏_{ordinary w} ∏_{j≤m} (∏_{i≤q(j),i≠j} R_i)^{e_j(w)}.
+
+Every slot has positive transverse degree here. The coefficient vanishes on
+any pure-first-row term and is well defined on the projected space. All
+anchor degrees exceed M, whereas unpadded nonanchor degrees are ≤M. Thus only
+permutations preserving the anchor set contribute. Next all seven marker
+degrees equal M, strictly greater than every ordinary degree, so those roles
+are also preserved as a set. These deductions are valid termwise before
+doing any coefficient extraction. Padding is 1 throughout this chart.
+
+Each marker determinant uses every anchor except one. If the omitted point
+is R_i e_i for i≥2, all included points have transverse coordinate i zero,
+so the determinant is a multiple of Y_{V,i} independent of any other Y.
+The mixed monomial is impossible. Thus the two omitted roles C and A₁ must
+go to the two collinear points h e₁ and R₁ e₁, in some order. If the INCLUDED
+collinear point is x e₁, the other included points are R_i e_i, i≥2. Up to
+sign the determinant is
+        x ∏_{i≥2}R_i − Y₁∏_{i≥2}R_i − x ∑_{i≥2}Y_i ∏_{k≥2,k≠i}R_k.
+The mixed marker coefficient in its M-th power is exactly
+        binom(M,M/2) (x R₂)^{M/2} ∏_{i=3}^m R_i^M,
+with positive sign. The four markers omitting role C and three omitting role
+A₁ therefore contribute the first line of anchor powers above up to a
+positive scalar, or its version interchanging h and R₁. The latter has
+h-degree 2M>3M/2 and is killed. The former saturates the h-degree. Thus
+C is at h e₁, A₁ at R₁ e₁, and every ordinary determinant is now evaluated
+at h=0. This last conclusion needs no cancellation or derivative argument.
+
+For an anchor permutation π left over on 2,…,m, put
+S_j={π(i):i≤q(j),i≠j}, extending π(1)=1. If some element exceeds q(j),
+the corresponding ordinary minor is zero (one projected point equals C).
+Otherwise there is precisely one missing coordinate f(j) in [1,q(j)] and the
+minor is ±X_{w,f(j)}∏_{i∈S_j}R_i. Powers are even. Since every target ordinary
+monomial uses all m coordinates, f must be a permutation. Residues of the
+labels force f(j)=j for every j. Then the ordinary slot permutation must
+preserve the multiset of label vectors, so the detected code is the input code.
+The identity contributes positively, and every additional matching term has
+positive coefficient. This proves diagonal detection and dimension at least
+2^B in the projected seed. Equivalently one may evaluate with all other grid
+coordinates fixed and extract the indicated multidegree in successive steps.
+
+4. Filling the remaining shape exactly
+
+Take p≥2 maximizing g_p among p≥2. Thus g_p≥n/(2d²). Put g'_q=g_q−c_q.
+A bounded correction carries the congruences. Let K≥1 and B₀ be the constants
+from Separator/Occurrence.lean, outer_support, at rank d+1. Choose integers
+b_q=g'_q mod 2(q+1), then add to b_p a fixed multiple of 2(p+1) greater
+than (K+d+1)^2+(K+d+1)B₀. This is feasible uniformly for large n. The gaps
+G_q=g'_q−b_q are nonnegative multiples of 2(q+1). Choose k∈[K,K+p] so
+        A=n−p₀−k−∑_{q≠p}G_q    is divisible by p+1.
+
+To realize the correction, take tail y_i=∑_{q≥i}b_q and degree
+D=ceil((∑_{q≥1}(q+1)b_q)/k). Then the first part kD−∑y_i exceeds or equals
+y₁ by less than k<D. The p-th gap is b_p≥k B₀. Thus outer_support gives a
+positive coefficient and the small first gap makes projection injective.
+All these parameters are bounded independently of n, so raise D to r.
+
+For q≠p a positive residual gap G_q uses G_q/(q+1) determinant blocks on
+q+1 slots each. Use power 2 in all except the last block and give the last
+the remaining even power ≥2. This uses exactly G_q slots. Skip zero gaps.
+For p do the same with A/(p+1) blocks. This works because
+        A−G_p = c+∑b_q−p₀−k−t,
+whose absolute value is at most G_p/3 for all large n and ε_d sufficiently
+small, e.g. ε_d≤1/(1000d²). Hence 0<A≤(p+1)G_p/2 since p≥2. All powers
+are ≤r and even. Each block is nonzero after symmetrization at the standard
+basis, has first gap zero, and can be raised to r after projection. Multiplying
+all the blocks preserves the projected seed dimension and gives exactly n
+slots and tail u. This step does not require a lower bound on any individual
+gap other than g_p.
+
+5. Matching upper bound for the cap
+
+The d-coordinate extension of DoubleEuler gives, for positive integers D_i,
+   cost(a,k,l) ≤ (a+1) exp(t/D₁ + ∑_{i≥2}u_i/D_i + 4(∏_i(1+D_i)−1)).
+The residual first tail coordinate r−k is ≤t. Negative leading exponents give
+zero cost. To prove the displayed estimate record all d-tuples of transverse
+letter counts in {0,…,k}^d as in DoubleEuler.Record. Separate the last
+coordinate using geom_row and row_le. Its additional exponent is at most
+4D_d ∏_{i<d}(1+D_i) by the powers bound in each earlier direction. Induction
+then telescopes exactly. This avoids estimating small rows as independent
+ordered words, which would introduce a logarithmic loss.
+
+Let β=η log(2)/2, δ=β/(8d),
+        ρ=(β/(100·2^(d+1))) (δ/4)^(d−1).
+Choose ε_d≤min(1/(1000d²), βρ/8). Put D₁=ceil(ρ r/H) and
+D_i=1+ceil(u_i/(δH)) for i≥2. Uniformly for large n, 1+D₁≤3ρ r/H and
+1+D_i≤(4/δ)max(1,u_i/H). Thus
+  t/D₁ ≤ (β/8)H,       ∑_{i≥2}u_i/D_i ≤ (β/8)H,
+  4∏(1+D_i) ≤ 12ρ(4/δ)^(d−1) P ≤ (12β/100)H.
+The remaining polynomial (a+1)(t+1) is exp(o(H)). Hence the total cap
+cost is <exp(βH)≤2^B. This completes the proposed argument for the band.
+
+Checks run locally, separate from any formal proof
+
+Exact symbolic determinants gave 36 successful marker tests for m=2,3,4,
+all omitted positions and M=2,4,8, and 75 ordinary determinant tests across
+the surviving permutations, all j and all j≤q≤m. A seeded integer stress
+test (seed 1779) ran 1,400 random tails for d=2,…,8 with n=10^95, including
+equal rows and zero suffixes. Every active dimension from 2 through d occurred.
+The test checked box capacity, assigned-gap bounds, gap consumption using
+the upper estimates for E_j, and correction and slot divisibilities and ranges.
+It used a sample B₀=1000 and K=(d+4)! for arithmetic only. It did not test
+the support theorem, compute multiplicities or establish the formal statement.
+
+Priority for independent review: the marker chart in section 3, then the
+leanest way to turn the one-coordinate DoubleEuler bound into the recursive
+d-dimensional box bound. No literature search or outside tools were used.

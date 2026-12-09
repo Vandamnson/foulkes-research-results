@@ -1,0 +1,70 @@
+FixedRank.Diagonal.atom_integral {t : ℝ} (ht : 0 < t) (u : ℝ) :
+  (∫ (x : ℝ), FixedRank.Diagonal.atom t u x) / (2 * ↑Real.pi) =
+    ↑(FixedRank.Diagonal.mass t) * ↑(Real.exp (-u ^ 2 / (2 * t)))
+'FixedRank.Diagonal.atom_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Diagonal.tail_bound {t L R b : ℝ} (ht : 0 < t) (hb : 0 ≤ b) (hl : L ≤ -b) (hr : b ≤ R) (F : ℝ → ℂ)
+  (hi : MeasureTheory.Integrable F MeasureTheory.volume) (hF : ∀ (x : ℝ), ‖F x‖ ≤ Real.exp (-(t / 2) * x ^ 2)) :
+  ‖(∫ (x : ℝ) in L..R, F x) - ∫ (x : ℝ), F x‖ ≤ Real.exp (-(t / 4) * b ^ 2) * √(Real.pi / (t / 4))
+'FixedRank.Diagonal.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Diagonal.part_bound {t b : ℝ} (ht : 0 < t) (hb : 0 ≤ b) (u s : ℝ) (hs : |s| ≤ Real.pi - b) :
+  ‖FixedRank.Diagonal.part t u s - FixedRank.Diagonal.full t u‖ ≤ FixedRank.Diagonal.err t b
+'FixedRank.Diagonal.part_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Diagonal.split_atom {n : ℕ} [NeZero n] (t μ : ℝ) (k : Fin n → ℤ) (hk : ∑ i, ↑(k i) = ↑n * μ) (φ : Fin n → ℝ)
+  (s : ℝ) :
+  ∏ i, FixedRank.Diagonal.atom t (↑(k i) - μ) (φ i + s) =
+    FixedRank.Diagonal.kernel t μ φ * FixedRank.Extraction.shiftMode k φ *
+      FixedRank.Diagonal.atom (↑n * t) 0 (s + FixedRank.Moments.avg φ)
+'FixedRank.Diagonal.split_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Diagonal.box_average {r : ℕ} (t : ℝ) (u : Fin (r + 1) → ℝ) :
+  (FixedRank.Extraction.average r fun θ => FixedRank.Extraction.mean fun s => FixedRank.Diagonal.box t u s θ) =
+    FixedRank.Extraction.mean fun s =>
+      FixedRank.Diagonal.atom t (u 0) s *
+        ∏ i, FixedRank.Extraction.mean fun x => FixedRank.Diagonal.atom t (u i.succ) (x + s)
+'FixedRank.Diagonal.box_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Diagonal.separate {r : ℕ} {t : ℝ} (ht : 1 ≤ t) (u : Fin (r + 1) → ℝ) :
+  ‖(FixedRank.Extraction.average r fun θ => FixedRank.Extraction.mean fun s => FixedRank.Diagonal.box t u s θ) -
+        ∏ i, FixedRank.Diagonal.full t (u i)‖ ≤
+    FixedRank.Diagonal.freeError r t
+'FixedRank.Diagonal.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Diagonal.project {r : ℕ} {t : ℝ} (ht : 0 < t) (μ : ℝ) (k : Fin (r + 1) → ℤ)
+  (hk : ∑ i, ↑(k i) = ↑(r + 1) * μ) :
+  ‖(FixedRank.Extraction.average r fun θ =>
+          FixedRank.Extraction.mean fun s => FixedRank.Diagonal.box t (fun i => ↑(k i) - μ) s θ) -
+        ↑(FixedRank.Diagonal.mass (↑(r + 1) * t)) *
+          FixedRank.Extraction.average r (FixedRank.Diagonal.projected t μ k)‖ ≤
+    FixedRank.Diagonal.err (↑(r + 1) * t) (Real.pi / ↑(r + 1))
+'FixedRank.Diagonal.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Diagonal.projected_frequency {r : ℕ} {t : ℝ} (ht : 1 ≤ t) (μ : ℝ) (k : Fin (r + 1) → ℤ)
+  (hk : ∑ i, ↑(k i) = ↑(r + 1) * μ) :
+  ‖↑(FixedRank.Diagonal.mass (↑(r + 1) * t)) * FixedRank.Extraction.average r (FixedRank.Diagonal.projected t μ k) -
+        ↑(FixedRank.Diagonal.mass t) ^ (r + 1) * ↑(FixedRank.Proxy.gauss k μ t)‖ ≤
+    FixedRank.Diagonal.diagonalError r t
+'FixedRank.Diagonal.projected_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Diagonal.alternating_bound {n : ℕ} (l : Fin n → ℕ) (A B : (Fin n → ℤ) → ℂ) {E : ℝ}
+  (h : ∀ (π σ : Equiv.Perm (Fin n)), ‖A (FixedRank.Proxy.atom l π σ) - B (FixedRank.Proxy.atom l π σ)‖ ≤ E) :
+  ‖FixedRank.Diagonal.alternating l A - FixedRank.Diagonal.alternating l B‖ ≤ ↑(Fintype.card (Equiv.Perm (Fin n))) * E
+'FixedRank.Diagonal.alternating_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Diagonal.signed_integral {d a g : ℕ} {l : FixedRank.Shape (d + 1)} (hl : FixedRank.IsShape a g l)
+  (ht : 1 ≤ ↑a * FixedRank.Moments.variance (d + 2) g) :
+  have t := ↑a * FixedRank.Moments.variance (d + 2) g;
+  have μ := ↑a * ↑g / ↑(d + 2);
+  ‖↑(FixedRank.Diagonal.mass (↑(d + 2) * t)) * FixedRank.Central.gaussianIntegral a g l -
+        ↑(FixedRank.Diagonal.mass t) ^ (d + 2) *
+          ↑(FixedRank.Extraction.gaussShift (fun i => ↑(l i)) μ t 1 *
+              FixedRank.Extraction.gaussianProduct (fun i => ↑(l i)) t)‖ ≤
+    ↑(Fintype.card (Equiv.Perm (Fin (d + 2)))) * FixedRank.Diagonal.diagonalError (d + 1) t
+'FixedRank.Diagonal.signed_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Diagonal.Scalar, 7 theorem declarations
+Audited Diagonal.Swap, 3 theorem declarations
+Audited Diagonal.Squares, 5 theorem declarations
+Audited Diagonal.SignedSum, 4 theorem declarations
+Audited Diagonal.Tail, 1 theorem declarations
+Audited Diagonal.Box, 5 theorem declarations
+Audited Diagonal.Formula, 8 theorem declarations
+Audited Diagonal.Truncate, 9 theorem declarations
+Audited Diagonal.Product, 4 theorem declarations
+Audited Diagonal.Project, 5 theorem declarations
+Audited Diagonal.Separate, 4 theorem declarations
+Audited Diagonal.Frequency, 1 theorem declarations
+Audited Diagonal.Signed, 3 theorem declarations
+Diagonal audit passed for 59 theorem declarations in 13 modules

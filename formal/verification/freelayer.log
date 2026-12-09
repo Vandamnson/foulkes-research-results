@@ -1,0 +1,109 @@
+FixedRank.FreeLayer.view_iff {a b : ℕ} {p : FixedRank.Exponent 2} (f : ↥(FixedRank.Radial.Words.HighGrid a b p)) :
+  (FixedRank.FreeLayer.view a b p) f = 0 ↔
+    ∀ (w : FixedRank.Radial.Words.Grid a b 2),
+      FixedRank.Radial.Words.pureRow b 2 ∉ FixedRank.Radial.Words.pack w → ↑↑↑f w = 0
+'FixedRank.FreeLayer.view_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FreeLayer.view_tensor {a b c : ℕ} (f : FixedRank.Radial.Words.GridFun a b 2)
+  (g : FixedRank.Radial.Words.GridFun c b 2) :
+  FixedRank.TagProduct.chop (FixedRank.FreeLayer.mark b) 0 (FixedRank.Radial.Words.tensorGrid f g) =
+    FixedRank.Radial.Words.tensorGrid (FixedRank.TagProduct.chop (FixedRank.FreeLayer.mark b) 0 f)
+      (FixedRank.TagProduct.chop (FixedRank.FreeLayer.mark b) 0 g)
+'FixedRank.FreeLayer.view_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FreeLayer.view_product {a b c : ℕ} {p q : FixedRank.Exponent 2} (f : ↥(FixedRank.Radial.Words.HighGrid a b p))
+  (g : ↥(FixedRank.Radial.Words.HighGrid c b q)) (hf : (FixedRank.FreeLayer.view a b p) f ≠ 0)
+  (hg : (FixedRank.FreeLayer.view c b q) g ≠ 0) :
+  (FixedRank.FreeLayer.view (a + c) b (p + q)) (FixedRank.Radial.Words.highProduct f g) ≠ 0
+'FixedRank.FreeLayer.view_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FreeLayer.pack_insertZero {a b d : ℕ} (u : FixedRank.Radial.Words.Grid a b d) :
+  FixedRank.Radial.Words.pack (FixedRank.FreeLayer.insertZero u) =
+    FixedRank.Radial.Words.pureRow b d ::ₘ FixedRank.Radial.Words.pack u
+'FixedRank.FreeLayer.pack_insertZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FreeLayer.decompose {a b d : ℕ} (f : FixedRank.Radial.Words.GridFun (a + 1) b d)
+  (hf : f ∈ FixedRank.Radial.Words.invariant (a + 1) b d)
+  (hz :
+    ∀ (w : FixedRank.Radial.Words.Grid (a + 1) b d),
+      FixedRank.Radial.Words.pureRow b d ∉ FixedRank.Radial.Words.pack w → f w = 0) :
+  ∃ g ∈ FixedRank.Radial.Words.invariant a b d, FixedRank.Radial.Words.push g = f
+'FixedRank.FreeLayer.decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FreeLayer.form_dominant.{u_1} {d : ℕ} {V : Type u_1} [AddCommGroup V] [Module ℂ V]
+  {A : FixedRank.Radial.Action d V} (P : A.PositiveForm) {p : FixedRank.Exponent d} (f : ↥(A.highest p)) (hf : f ≠ 0) :
+  Antitone p
+'FixedRank.FreeLayer.form_dominant' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FreeLayer.dominant {a b d : ℕ} {p : FixedRank.Exponent d}
+  (f : ↥((FixedRank.Radial.Words.gridAction a b d).highest p)) (hf : f ≠ 0) : Antitone p
+'FixedRank.FreeLayer.dominant' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FreeLayer.pull_weight {a b : ℕ} {p : FixedRank.Exponent 2}
+  (f : ↥(FixedRank.Radial.Words.HighGrid (a + 1) b (FixedRank.Radial.Words.grow b p)))
+  (g : ↥(FixedRank.Radial.Words.invariant a b 2)) (he : FixedRank.Radial.Words.push ↑g = ↑↑↑f) :
+  g ∈ (FixedRank.Radial.Words.gridAction a b 2).weight p
+'FixedRank.FreeLayer.pull_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FreeLayer.view_kernel (a b : ℕ) (p : FixedRank.Exponent 2) :
+  (FixedRank.FreeLayer.view (a + 1) b (FixedRank.Radial.Words.grow b p)).ker =
+    (FixedRank.Radial.Words.highestPush a b p).range
+'FixedRank.FreeLayer.view_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FreeLayer.split (a b : ℕ) (p : FixedRank.Exponent 2) :
+  Module.finrank ℂ ↥(FixedRank.Radial.Words.HighGrid (a + 1) b (FixedRank.Radial.Words.grow b p)) =
+    FixedRank.FreeLayer.dim (a + 1) b (FixedRank.Radial.Words.grow b p) +
+      Module.finrank ℂ ↥(FixedRank.Radial.Words.HighGrid a b p)
+'FixedRank.FreeLayer.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FreeLayer.full (a b : ℕ) (p : FixedRank.Exponent 2) (hp : p 0 < p 1 + ↑b) :
+  FixedRank.FreeLayer.dim (a + 1) b p = Module.finrank ℂ ↥(FixedRank.Radial.Words.HighGrid (a + 1) b p)
+'FixedRank.FreeLayer.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FreeLayer.transport {a b m n : ℕ} {p q : FixedRank.Exponent 2}
+  (F : ↥(FixedRank.Radial.Words.HighGrid a b p) →ₗ[ℂ] ↥(FixedRank.Radial.Words.HighGrid m n q))
+  (h :
+    ∀ (f : ↥(FixedRank.Radial.Words.HighGrid a b p)),
+      (FixedRank.FreeLayer.view a b p) f ≠ 0 → (FixedRank.FreeLayer.view m n q) (F f) ≠ 0) :
+  FixedRank.FreeLayer.dim a b p ≤ FixedRank.FreeLayer.dim m n q
+'FixedRank.FreeLayer.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FreeLayer.witness {a b : ℕ} {p : FixedRank.Exponent 2} (h : 0 < FixedRank.FreeLayer.dim a b p) :
+  ∃ f, (FixedRank.FreeLayer.view a b p) f ≠ 0
+'FixedRank.FreeLayer.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FreeLayer.multiply {a b c : ℕ} {p q : FixedRank.Exponent 2} (h : 0 < FixedRank.FreeLayer.dim c b q) :
+  FixedRank.FreeLayer.dim a b p ≤ FixedRank.FreeLayer.dim (a + c) b (p + q)
+'FixedRank.FreeLayer.multiply' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FreeLayer.pad_missing {a b : ℕ} (w : FixedRank.Radial.Words.Grid a b 2)
+  (h : FixedRank.Radial.Words.pureRow b 2 ∉ FixedRank.Radial.Words.pack w) :
+  FixedRank.Radial.Words.pureRow (b + 1) 2 ∉ FixedRank.Radial.Words.pack (FixedRank.CapSlice.padGrid w)
+'FixedRank.FreeLayer.pad_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FreeLayer.raise_degree (a b : ℕ) (p : FixedRank.Exponent 2) :
+  FixedRank.FreeLayer.dim a b p ≤ FixedRank.FreeLayer.dim a (b + 1) (FixedRank.CapSlice.shift a p)
+'FixedRank.FreeLayer.raise_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FreeLayer.wt_add (a b c r s u v : ℕ) :
+  FixedRank.FreeLayer.wt (a + c) b (r + u) (s + v) = FixedRank.FreeLayer.wt a b r s + FixedRank.FreeLayer.wt c b u v
+'FixedRank.FreeLayer.wt_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FreeLayer.block_add {a b c r s u v : ℕ} (h : 0 < FixedRank.FreeLayer.block c b u v) :
+  FixedRank.FreeLayer.block a b r s ≤ FixedRank.FreeLayer.block (a + c) b (r + u) (s + v)
+'FixedRank.FreeLayer.block_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FreeLayer.wt_succ (a b r s : ℕ) :
+  FixedRank.FreeLayer.wt a (b + 1) r s = FixedRank.CapSlice.shift a (FixedRank.FreeLayer.wt a b r s)
+'FixedRank.FreeLayer.wt_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FreeLayer.block_raise {b n : ℕ} (a r s : ℕ) (h : b ≤ n) :
+  FixedRank.FreeLayer.block a b r s ≤ FixedRank.FreeLayer.block a n r s
+'FixedRank.FreeLayer.block_raise' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FreeLayer.block_add_many {b c u v : ℕ} (a r s k : ℕ) (h : 0 < FixedRank.FreeLayer.block c b u v) :
+  FixedRank.FreeLayer.block a b r s ≤ FixedRank.FreeLayer.block (a + k * c) b (r + k * u) (s + k * v)
+'FixedRank.FreeLayer.block_add_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FreeLayer.wt_shape {a b : ℕ} {l : FixedRank.Shape 2} (hl : FixedRank.IsShape a b l) :
+  FixedRank.FreeLayer.wt a b (l 1) (l 2) = fun i => ↑(l i)
+'FixedRank.FreeLayer.wt_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FreeLayer.block_full {a b : ℕ} {l : FixedRank.Shape 2} (hl : FixedRank.IsShape (a + 1) b l)
+  (hp : l 0 < l 1 + b) : ↑(FixedRank.FreeLayer.block (a + 1) b (l 1) (l 2)) = FixedRank.coeff (a + 1) b l
+'FixedRank.FreeLayer.block_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FreeLayer.wt_grow (a b r s : ℕ) :
+  FixedRank.FreeLayer.wt (a + 1) b r s = FixedRank.Radial.Words.grow b (FixedRank.FreeLayer.wt a b r s)
+'FixedRank.FreeLayer.wt_grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FreeLayer.block_gap {a b : ℕ} {l : FixedRank.Shape 2} (hl : FixedRank.IsShape a b l) :
+  ↑(FixedRank.FreeLayer.block (a + 1) b (l 1) (l 2)) = FixedRank.coeff (a + 1) b l - FixedRank.coeff a b l
+'FixedRank.FreeLayer.block_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FreeLayer.block_tail {a b : ℕ} {l : FixedRank.Shape 2} (hl : Antitone (FixedRank.tail l))
+  (ht : FixedRank.mass (FixedRank.tail l) + FixedRank.tail l 0 ≤ a * b) :
+  ↑(FixedRank.FreeLayer.block (a + 1) b (l 1) (l 2)) = FixedRank.coeff (a + 1) b l - FixedRank.coeff a b l
+'FixedRank.FreeLayer.block_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited FreeLayer.Decompose, 3 theorem declarations
+Audited FreeLayer.Dominance, 2 theorem declarations
+Audited FreeLayer.View, 6 theorem declarations
+Audited FreeLayer.Kernel, 5 theorem declarations
+Audited FreeLayer.Transport, 18 theorem declarations
+Audited FreeLayer.Blocks, 12 theorem declarations
+FreeLayer audit passed for 46 theorem declarations in 6 modules

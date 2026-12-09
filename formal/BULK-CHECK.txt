@@ -1,0 +1,182 @@
+A rank-three check on the uniformity in fixed-bulk.tex
+7 December 2026
+
+What fails
+==========
+
+Section 6, line 254, includes a v₂ = O(1/L) in regime (L).
+Section 14, line 605, correctly writes O_B(1/L). Lines 612–616 then
+say that all constants except the lower bound on uL can be taken
+independent of large B when n < b. If this includes the preceding
+regime-(L) estimate for a v₂, the assertion is false.
+
+Let B ≥ 18 be any integer. For every integer a > B take
+
+    b = (B+1)a,    n = Ba,    λ = (ab−a²−a, a², a).
+
+This has b ≤ a², n < b, K = λ₂/a² = 1, y = λ₃/a = 1, L = B.
+Both the original and the reduced label (an−a²−a, a², a) are
+dominant, even for the smallest allowed a. The branch n < b of
+sections 13–16 applies. This test allows B to be fixed first and
+a to exceed any threshold depending on B.
+
+Write f(i,k) = 1/(exp(u + i v₂ + k v₃) − 1) on i+k ≤ a. These
+are the geometric means in §2. At a saddle, the three sums of f,
+i f and k f are Ba, a² and a. Each off-line cell has k ≥ 1, so
+
+    Σ_i f(i,0) ≥ (B−1)a,       Σ_i i f(i,0) ≤ a².
+
+As u f(i,0) ≤ 1, the first gives u ≤ (a+1)/((B−1)a) < 1/8.
+If u+a v₂ < 1/4, every f(i,0) is at least 3 by exp(x) ≤ 1/(1−x)
+on 0 ≤ x < 1. The second sum is then at least 3a(a+1)/2 > a².
+Consequently a v₂ > 1/8. Any constant in a v₂ ≤ C/L has C > B/8.
+
+The Lean theorem BulkCheck.no_uniform_L rules out the joint assertion
+of saddle existence and that uniform upper bound. BulkCheck.Saddle.cost_lower
+is the pointwise estimate for every solution of the three mean equations.
+No existence theorem for the saddle is needed for this refutation.
+BulkCheck.family checks the two labels and degree constraints separately.
+
+A second obstruction in the count variance
+===========================================
+
+The issue propagates into the estimates for the target distribution.
+Section 6 assigns A = L sqrt(a) to the count in (L). The line
+estimates in §7, lines 304–306, would imply Var(N) = O(L² a) if
+their constants were independent of B. Here is a direct test that
+does not use the estimate for v₂.
+
+Keep the same family and set B = 2k+1 and a = km. Take k large and
+let m increase without bound. The k here is an auxiliary integer,
+distinct from the draft's K = 1. Write f_i = f(i,0). The two line
+inequalities above give
+
+    Σ f_i ≥ 2ka,       Σ_{i ≥ m} f_i ≤ a²/m = ka.
+
+At least ka of the expected count lies in the first m cells. As
+each independent geometric cell contributes f_i(1+f_i) to the
+variance, the sum of the variances in these cells alone satisfies
+
+    Var(N) ≥ Σ_{i < m} f_i² ≥ (ka)²/m = k³a.
+
+Thus Var(N)/(L²a) ≥ k³/(2k+1)² ≥ k/9. A threshold for a that
+depends on B cannot prevent this. In Capture/Variance.lean the
+proof sums 2k² f_i − k⁴ ≤ f_i(1+f_i). Capture/VarianceFailure.lean
+rules out joint saddle existence and a uniform variance bound.
+For fixed B the lower bound is compatible with Var(N) = O_B(L²a).
+
+Effect and proposed repair
+==========================
+
+Neither obstruction reverses a Schur coefficient inequality. The
+quantifiers in the uniformity sentence matter. I would replace it
+with the following more limited assertion, to be justified by the
+source and profile estimates.
+
+    When n < b, the upper bound on uL, the upper and lower bounds on
+    K a v₂, and the upper and lower bounds on v₃ can be chosen
+    independently of large B. The lower bound on uL, the estimate
+    a v₂ = O_B(1/L), and the constants in the target moment and
+    local limit estimates may depend on the fixed cutoff B.
+
+Section 15, lines 666–674, needs a v₂ = O(1) for the derivative.
+For the extra source cells in lines 675–678 it uses v₂ bounded below
+by a constant times 1/(aK), with v₃ bounded away from zero. The
+source concentration estimates in lines 621–646 must likewise have
+uniform constants. With n < b we have n ≥ 2a, so the gain in (14)
+is exponential in a. The use of (3) in lines 682–685 can tolerate
+a polynomial loss with constants depending on the chosen B.
+
+Capture/Cutoff.lean makes the last arithmetic step precise. For
+fixed c, δ > 0 and C, all sufficiently large integer B have the
+following property. For every M > 0 and natural p, for all
+sufficiently large a,
+
+    M a^p exp(C exp(−δB) a) ≤ exp(ca).
+
+The threshold for a depends on B, M and p. The cutoff threshold
+is independent of M and p. Thus B can be chosen first from the
+uniform source and profile rates. The target constants and polynomial
+exponent can be fixed afterwards.
+
+This last implication does not establish the analytic inputs. The
+identification of which bounds §§14–16 use is a review of the draft.
+A complete verification still needs the uniform rates on the source
+side and the target estimates for each fixed B, including the effect
+of adjusting the radii. The manuscript has been left unchanged.
+
+Finite estimates for the repair
+===============================
+
+The uniformity failure concerns the scale 1/L. The original saddle
+does satisfy a useful estimate on a different scale. The following
+bounds refer to the original radii, before any averaging. All assume
+the displayed moment conditions. They do not assert existence.
+
+For each transverse exponent vector, let m be the last allowed
+second exponent and let U be the cost at second exponent zero.
+Its expected occupancies are f_i = 1/(exp(U+i v₂)−1) for 0 ≤ i ≤ m.
+Bulk/Off.lean proves
+
+    v₂ Σ i f_i + (m+1) f_m ≤ Σ f_i
+
+by summing (1+v₂) f_{i+1} ≤ f_i. The zero transverse vector has
+m=a and U=u. For this line its count C and second-exponent sum I
+satisfy u C + v₂ I ≤ a+1. If I ≤ K a², monotonicity gives
+
+    a(a+1) / (2(exp(u+a v₂)−1)) ≤ K a².
+
+Bulk/Line.lean deduces 1 ≤ (2K+1)(u+a v₂). Bulk/Rates.lean uses
+only the following data for the full finite set of lines.
+
+    total expected count ≥ B K a
+    expected count off the two-letter line ≤ D a
+    total second-exponent sum = K a²
+    B K ≥ max(8(2K+1), 2D),   K>0,   a≥1.
+
+Then B K u ≤ 4, (2K+1) a v₂ ≥ 1/2 and K a v₂ ≤ 2+D.
+In particular, if K is bounded below and D bounded above,
+K a v₂ stays between two positive constants independent of B.
+For the rank-three family, Bulk/Family.lean proves directly from
+the three moment equations that B≥24 implies
+
+    B u ≤ 4,     1/6 ≤ a v₂ ≤ 3.
+
+Bulk/Third.lean uses the M lines with transverse exponents 1 to M
+in a single direction. Suppose 2M≤a, u+a v₂≤U and their expected
+count is at most D a. Then M > 2D exp(U+1) forces M v₃ > 1.
+Bulk/Upper.lean treats d transverse coordinates. If all transverse
+costs are at least w≥2, each line ends by a, and the total expected
+transverse degree is at least c a, then w c ≤ 4 · 2^d. The geometric
+box estimate used here is uniform over every finite transverse set.
+
+Bulk/Harmonic.lean supplies a lower bound that is deliberately allowed
+to depend on the cutoff. If a v₂ ≤ W with W>0 and the expected count
+on the two-letter line is at most L a, then
+
+    W ≤ u exp(W(L+1)).
+
+The finite proof compares successive values u+i W/a using
+1/(u+i v₂) ≤ 1+f_i. Bulk/Count.lean specializes this to W=3, L=B
+on the rank-three family. For B≥24, its count variance satisfies
+
+    Var(N) ≤ (1 + exp(3(B+1))/3) B a.
+
+The dependence on B is essential. This resolves the order of the
+count variance on that test family at each fixed cutoff. The rest of
+the covariance estimates, the effect of adjusting the radii and the
+local probability estimates require separate proofs.
+
+The fixed-cutoff variance estimate also has a version in arbitrary
+rank. In Bulk/Normalized.lean, assume L≥1, C≥1, L a v₂ ≤ C and
+line count at most L a. Then u L ≥ exp(−2C). For any finite set
+of independent geometric cells with costs at least u and expected
+total count at most L a, the variance sum is at most
+
+    (1 + exp(2C)) L² a.
+
+This follows by bounding each expected occupancy by L exp(2C).
+The constant C may depend on the chosen cutoff. For example, if
+L ≤ BK + 1/a and K ≥ c > 0, the bound from Bulk/Rates.lean gives
+L a v₂ ≤ (B + 1/c)(2+D). No assumption on the number of cells
+enters the variance estimate.

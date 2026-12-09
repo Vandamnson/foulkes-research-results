@@ -1,0 +1,2 @@
+Determinant twist matched 2193175 stored precursor coefficients
+Determinant twist matched all 6292069 final source coefficients with tenth row at least six

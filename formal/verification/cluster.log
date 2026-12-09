@@ -1,0 +1,178 @@
+FixedRank.Cluster.weight_pos {n : ℕ} {x : Fin n → ℝ} {l : Fin n → ℕ} {s : ℝ} (hl : Antitone l) (hs : 0 < s) :
+  0 < FixedRank.Cluster.weight x l s
+'FixedRank.Cluster.weight_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Cluster.wall_bound {d : ℕ} {x : Fin (d + 2) → ℝ} {l : FixedRank.Shape (d + 1)} {s : ℝ}
+  (hx : ∀ (i : Fin (d + 2)), 0 < x i) (hl : Antitone l) (hs : 0 < s) (θ : Fin (d + 1) → ℝ) :
+  ‖FixedRank.Blocks.wall x l (Fin.cons 0 θ)‖ ≤
+    4 ^ FixedRank.Weighted.pairs (d + 2) * FixedRank.Cluster.weight x l s *
+      FixedRank.TiltIntegral.poly (FixedRank.Weighted.pairs (d + 2)) (s * FixedRank.Decay.radius θ)
+'FixedRank.Cluster.wall_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Cluster.crossPerturb_bounds {n : ℕ} {x : Fin n → ℝ} (hx : ∀ (i : Fin n), 0 < x i) (ho : Antitone x)
+  {s ε t : ℝ} (hs : 0 ≤ s) (he : 0 ≤ ε) (hg : FixedRank.Cluster.Gap x s ε) (ht : 0 ≤ t) (φ : Fin n → ℝ)
+  (hφ : ∀ (i : Fin n), |φ i| ≤ t) :
+  ‖FixedRank.Blocks.crossPerturb x φ‖ ≤ (1 + ε * (s * t)) ^ FixedRank.Weighted.pairs n ∧
+    ‖FixedRank.Blocks.crossPerturb x φ - 1‖ ≤
+      ↑(FixedRank.Weighted.pairs n) * (ε * (s * t)) * (1 + ε * (s * t)) ^ FixedRank.Weighted.pairs n
+'FixedRank.Cluster.crossPerturb_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Cluster.controlled {d a g : ℕ} {x : Fin (d + 2) → ℝ} {l : FixedRank.Shape (d + 1)}
+  (hx : ∀ (i : Fin (d + 2)), 0 < x i) (ho : Antitone x) (hl : Antitone l) (hs : 0 < FixedRank.Weighted.scale d a g)
+  {ε : ℝ} (he : 0 ≤ ε) (he1 : ε ≤ 1) (hg : FixedRank.Cluster.Gap x (FixedRank.Weighted.scale d a g) ε) :
+  FixedRank.TiltIntegral.Controlled a g (2 * FixedRank.Weighted.pairs (d + 2))
+      (FixedRank.Cluster.weight x l (FixedRank.Weighted.scale d a g) * 4 ^ FixedRank.Weighted.pairs (d + 2) *
+        FixedRank.Separated.amp d)
+      (FixedRank.Cluster.U x l) ∧
+    FixedRank.TiltIntegral.Controlled a g (1 + 2 * FixedRank.Weighted.pairs (d + 2))
+      (ε * FixedRank.Cluster.weight x l (FixedRank.Weighted.scale d a g) * 4 ^ FixedRank.Weighted.pairs (d + 2) *
+        FixedRank.Separated.drift d)
+      (FixedRank.Cluster.V x l)
+'FixedRank.Cluster.controlled' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Cluster.direction_bound {d a g : ℕ} {l : FixedRank.Shape (d + 1)} {x w t : Fin (d + 2) → ℝ} {c : ℝ}
+  (hc : 0 < c) (ha : 1 ≤ a) (hg : d + 2 ≤ g) (hl : FixedRank.IsShape a g l)
+  (hw : FixedRank.TiltIntegral.Calibrated g x w) (ht : FixedRank.Contrast.Spectrum a g x w t c)
+  (π σ : Equiv.Perm (Fin (d + 2))) :
+  ∑ i,
+      |FixedRank.Contrast.relative (FixedRank.Contrast.dual (FixedRank.Blocks.centered l (fun j => ↑a * w j) π σ) t)
+          i| ≤
+    8 * (↑d + 1) / FixedRank.Contrast.floorRate d c
+'FixedRank.Cluster.direction_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Cluster.spectrum_rates {d a g : ℕ} {x w t : Fin (d + 2) → ℝ} {c : ℝ} (hc : 0 < c) (ha : 1 ≤ a)
+  (hg : d + 2 ≤ g) (ht : FixedRank.Contrast.Spectrum a g x w t c) :
+  1 ≤ FixedRank.Weighted.scale d a g ∧
+    ∀ (i : Fin (d + 2)),
+      FixedRank.Contrast.floorRate d c * FixedRank.Weighted.scale d a g ^ 2 ≤ t i ∧
+        t i ≤ ↑(FixedRank.Decay.factor d) ^ 2 * FixedRank.Weighted.scale d a g ^ 2
+'FixedRank.Cluster.spectrum_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Cluster.combine_main {n : ℕ} {x m t : Fin n → ℝ} (l : Fin n → ℕ) (hx : Antitone x)
+  (hm : ∀ (i j : Fin n), x i = x j → m i = m j) (ht : ∀ (i j : Fin n), x i = x j → t i = t j) (z : ℂ) :
+  (FixedRank.Cluster.combine x fun π σ =>
+      ↑(Real.exp (-FixedRank.Contrast.normSq (FixedRank.Blocks.centered l m π σ) t / 2)) * z) =
+    ↑(FixedRank.Blocks.mainTerm x (fun i => ↑(l i)) m t) * z
+'FixedRank.Cluster.combine_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Cluster.average_principal {d : ℕ} (a g : ℕ) {x : Fin (d + 2) → ℝ} (hx : ∀ (i : Fin (d + 2)), 0 < x i)
+  (ho : Antitone x) (w : Fin (d + 2) → ℝ) (l : Fin (d + 2) → ℕ) :
+  FixedRank.Extraction.average (d + 1) (FixedRank.Cluster.principal a g x w l) =
+    FixedRank.Cluster.combine x fun π σ =>
+      FixedRank.Extraction.average (d + 1)
+        (FixedRank.Cluster.kernel a g x w (FixedRank.Blocks.centered l (fun i => ↑a * w i) π σ))
+'FixedRank.Cluster.average_principal' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Cluster.principal_error {d a g : ℕ} {c K : ℝ} (hc : 0 < c) (ha : 1 ≤ a) {x w t : Fin (d + 2) → ℝ}
+  {l : FixedRank.Shape (d + 1)} (hl : FixedRank.IsShape a g l) (hx : ∀ (i : Fin (d + 2)), 0 < x i) (ho : Antitone x)
+  (hr : FixedRank.TiltIntegral.Regular a g x c K) (hw : FixedRank.TiltIntegral.Calibrated g x w)
+  (ht : FixedRank.Contrast.Spectrum a g x w t c) (hb : FixedRank.Contrast.Balanced x fun i => ↑a * w i - ↑(l i)) :
+  ‖FixedRank.Extraction.average (d + 1) (FixedRank.Cluster.principal a g x w l) -
+        ↑(FixedRank.Blocks.mainTerm x (fun i => ↑(l i)) (fun i => ↑a * w i) t) *
+          FixedRank.Extraction.average (d + 1) (FixedRank.Separated.gaussian a g x w)‖ ≤
+    FixedRank.Cluster.surface d c * Real.exp (-(↑a * (c * FixedRank.Decay.rate d)))
+'FixedRank.Cluster.principal_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Cluster.surface_small (d A : ℕ) {c η : ℝ} (hc : 0 < c) (hη : 0 < η) :
+  ∃ N,
+    ∀ (a g k : ℕ),
+      N ≤ a →
+        1 ≤ a →
+          g ≤ A * a →
+            1 ≤ FixedRank.Weighted.scale d a g →
+              k ≤ FixedRank.Weighted.pairs (d + 2) →
+                FixedRank.Cluster.surface d c * Real.exp (-(↑a * (c * FixedRank.Decay.rate d))) *
+                      FixedRank.Weighted.scale d a g ^ (d + 1) *
+                    FixedRank.Weighted.scale d a g ^ (2 * k) ≤
+                  η
+'FixedRank.Cluster.surface_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Cluster.mainTerm_floor {n : ℕ} {D f F s : ℝ} {x m t : Fin n → ℝ} {l : Fin n → ℕ} (hD : 0 ≤ D) (hf : 0 < f)
+  (hF : 1 ≤ F) (hs : 1 ≤ s) (hl : Antitone l) (hm : ∀ (i j : Fin n), x i = x j → m i = m j)
+  (hd : ∀ (i : Fin n), |m i - ↑(l i)| ≤ D * s) (htlo : ∀ (i : Fin n), f * s ^ 2 ≤ t i)
+  (hthi : ∀ (i : Fin n), t i ≤ F * s ^ 2) :
+  FixedRank.Cluster.floorConst n D f F * FixedRank.Cluster.weight x l s ≤
+    FixedRank.Blocks.mainTerm x (fun i => ↑(l i)) m t
+'FixedRank.Cluster.mainTerm_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Cluster.value_eq {d a g : ℕ} {x : Fin (d + 2) → ℝ} (hx : ∀ (i : Fin (d + 2)), 0 < x i) (_ho : Antitone x)
+  {l : FixedRank.Shape (d + 1)} (hl : FixedRank.IsShape a g l) :
+  FixedRank.Blocks.crossBase x * FixedRank.Cluster.value a g l x =
+    FixedRank.Extraction.mon x l * ↑(FixedRank.coeff a g l)
+'FixedRank.Cluster.value_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Cluster.compare_values {d a g : ℕ} {x : Fin (d + 2) → ℝ} (hx : ∀ (i : Fin (d + 2)), 0 < x i) (ho : Antitone x)
+  {l : FixedRank.Shape (d + 1)} (hl : FixedRank.IsShape a g l)
+  (h : FixedRank.Cluster.value a g l x < FixedRank.Cluster.value g a l x) :
+  FixedRank.coeff a g l < FixedRank.coeff g a l
+'FixedRank.Cluster.compare_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Cluster.principal_lower (d A : ℕ) {c D : ℝ} (hc : 0 < c) (hD : 0 ≤ D) :
+  ∃ q,
+    0 < q ∧
+      ∃ N,
+        ∀ (a g : ℕ),
+          N ≤ a →
+            1 ≤ a →
+              g ≤ A * a →
+                ∀ (l : FixedRank.Shape (d + 1)) (x w : Fin (d + 2) → ℝ) (K : ℝ),
+                  FixedRank.IsShape a g l →
+                    (∀ (i : Fin (d + 2)), 0 < x i) →
+                      Antitone x →
+                        FixedRank.TiltIntegral.Regular a g x c K →
+                          FixedRank.TiltIntegral.Calibrated g x w →
+                            (FixedRank.Contrast.Balanced x fun i => ↑a * w i - ↑(l i)) →
+                              (∀ (i : Fin (d + 2)), |↑a * w i - ↑(l i)| ≤ D * FixedRank.Weighted.scale d a g) →
+                                q * FixedRank.Cluster.weight x l (FixedRank.Weighted.scale d a g) ≤
+                                  (FixedRank.Extraction.average (d + 1) (FixedRank.Cluster.principal a g x w l)).re *
+                                    FixedRank.Weighted.scale d a g ^ (d + 1)
+'FixedRank.Cluster.principal_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Cluster.split_average {d : ℕ} {x : Fin (d + 2) → ℝ} (hx : ∀ (i : Fin (d + 2)), 0 < x i) (ho : Antitone x)
+  (a g : ℕ) (w : Fin (d + 2) → ℝ) (l : FixedRank.Shape (d + 1)) :
+  FixedRank.Extraction.average (d + 1) (FixedRank.Cluster.integrand a g l x) =
+    (FixedRank.Extraction.average (d + 1) fun θ =>
+        FixedRank.TiltIntegral.difference a g x w θ * FixedRank.Cluster.U x l θ) +
+      ↑(FixedRank.Extraction.H a g x) *
+        (FixedRank.Extraction.average (d + 1) (FixedRank.Cluster.principal a g x w l) +
+          FixedRank.Extraction.average (d + 1) fun θ =>
+            FixedRank.Separated.gaussian a g x w θ *
+              (FixedRank.Conditioned.wave (FixedRank.TiltGaussian.coord w (Fin.cons 0 θ)) ^ a *
+                FixedRank.Cluster.V x l θ))
+'FixedRank.Cluster.split_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Cluster.source_upper (d A : ℕ) {c : ℝ} (hc : 0 < c) (K : ℝ) :
+  ∃ C,
+    0 < C ∧
+      ∀ (a g : ℕ),
+        1 ≤ a →
+          g ≤ A * a →
+            ∀ (l : FixedRank.Shape (d + 1)) (x : Fin (d + 2) → ℝ),
+              Antitone l →
+                (∀ (i : Fin (d + 2)), 0 < x i) →
+                  Antitone x →
+                    FixedRank.TiltIntegral.Regular a g x c K →
+                      ∀ (ε : ℝ),
+                        0 ≤ ε →
+                          ε ≤ 1 →
+                            FixedRank.Cluster.Gap x (FixedRank.Weighted.scale d a g) ε →
+                              FixedRank.Cluster.value a g l x * FixedRank.Weighted.scale d a g ^ (d + 1) ≤
+                                C * FixedRank.Cluster.weight x l (FixedRank.Weighted.scale d a g) *
+                                  FixedRank.Extraction.H a g x
+'FixedRank.Cluster.source_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Cluster.target_lower (d A : ℕ) {c B : ℝ} (hc : 0 < c) (hB : 0 ≤ B) (K : ℝ) :
+  ∃ M,
+    0 < M ∧
+      ∃ η,
+        0 < η ∧
+          η ≤ 1 ∧
+            ∃ N,
+              ∀ (a g : ℕ),
+                N ≤ a →
+                  g ≤ A * a →
+                    ∀ (l : FixedRank.Shape (d + 1)) (x w : Fin (d + 2) → ℝ),
+                      FixedRank.IsShape a g l →
+                        (∀ (i : Fin (d + 2)), 0 < x i) →
+                          Antitone x →
+                            FixedRank.TiltIntegral.Regular a g x c K →
+                              FixedRank.TiltIntegral.Calibrated g x w →
+                                (FixedRank.Contrast.Balanced x fun i => ↑a * w i - ↑(l i)) →
+                                  (∀ (i : Fin (d + 2)), |↑a * w i - ↑(l i)| ≤ B * FixedRank.Weighted.scale d a g) →
+                                    ∀ (ε : ℝ),
+                                      0 ≤ ε →
+                                        ε ≤ η →
+                                          FixedRank.Cluster.Gap x (FixedRank.Weighted.scale d a g) ε →
+                                            M * FixedRank.Cluster.weight x l (FixedRank.Weighted.scale d a g) *
+                                                FixedRank.Extraction.H a g x ≤
+                                              FixedRank.Cluster.value a g l x * FixedRank.Weighted.scale d a g ^ (d + 1)
+'FixedRank.Cluster.target_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Cluster.Transform, 21 theorem declarations
+Audited Cluster.Factors, 13 theorem declarations
+Audited Cluster.Lower, 15 theorem declarations
+Audited Cluster.Comparison, 13 theorem declarations
+Cluster audit passed for 62 theorem declarations in 4 modules

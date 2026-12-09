@@ -1,0 +1,251 @@
+Odd third parts 11, 13 and 15 at all degrees and gaps
+6 December 2026 | Computer-assisted research draft
+
+For w in {11,13,15}, a<b positive and w<=j<=(ab-w)/2, the
+coefficient of s_(ab-j-w,j,w) in h_b[h_a]-h_a[h_b] is nonnegative.
+The proof uses the odd transfer and two-row parity comparison
+cited in Section 1. Its remaining infinite sign tests use a common
+finite difference argument in Section 4.
+
+Use [l]=(x^l-x^(-l))/(x-x^(-1)), with arbitrary integer l, and
+G(n,k) the centered character of the k-th exterior power of [n],
+zero outside 0<=k<=n. A symmetric integral Laurent polynomial is
+genuine if its first differences at every exponent H>=0 are
+nonnegative, where the first difference is its coefficient at H
+minus its coefficient at H+2. These are multiplicities of [H+1].
+
+1. Strip and transfers
+
+Set c=3(w-1)/2, N=a+b, M=N-2c, M0=2c+4. Assume a>=c and M>=M0.
+Let u=a-c and v=b-c, so u<v and u+v=M. Write
+ Q_z=G(M,u+z)-G(M,u-z),   T_z=[M-z+1]Q_(z-1)-[z]Q_z.
+
+Use Z(l) of newton-tail.txt (3) at the one-row tail (w), including
+the virtual splits l<c. Its Newton expansion and the algebraic
+change of basis in newton-alt-eight.txt Section 1 give
+ Z(a)=sum_(i=0)^(c-1) D_(c-i) Q_(c-i).
+The algebra works for either parity of M and also for M>=0 in
+the virtual evaluations used below. At split l<c the second
+Gaussian of each Q_(c-i) vanishes. Thus
+ Z(l)=sum_(i=0)^l G(M,l-i) D_(c-i).                              (1)
+The desired coefficient is the first difference of Z(a) at
+H=ab-w-2j, by the ternary Weyl formula in newton-tail.txt.
+
+Choose Y_(-1)=Y_(c-1)=0, and put
+ R_i=D_(c-i)+[c-i]Y_i-[M-c+i]Y_(i-1).
+Then
+ Z(a)=sum_(i=0)^(c-1) R_i Q_(c-i)
+           +sum_(i=0)^(c-2) Y_i T_(c-i).                         (2)
+For even M all the Q and T here are genuine by newton-alt-eight.txt
+Section 1. For odd M the T are genuine by odd-strip-transfer.txt,
+and [2b]Q_z is genuine for every b>=1 by two-row-parity.txt
+Section 3. The exceptions would require M=2z-1 or M=2z+1,
+excluded here by z<=c and M>=M0. We check all R_i and Y_i genuine.
+The exponents of R_i have parity w+i+iM, odd at odd M. Thus in
+that case every irreducible of R_i is an even-length bracket,
+which proves the sign of (2) in both parities.
+
+Here are the transfers at i=0,1,2,3, respectively.
+ w=11   [12], [M+8]+2[M-20], [4]G(M+21,2), [8]G(M+29,3)
+ w=13   [13], [M+9]+2[M-25], G(M+15,2)+G(M+16,2), [16]G(M+30,3)
+ w=15   [12]+[14], 3[M+20]+[M+24]+2[M-30]+[M-28], 0, [32]G(M+31,3)
+
+At i=4 through c-2, take a sum of [iM+e] with fixed offsets e.
+Rule.setup chooses their finite table deterministically. Process
+these i in increasing order, starting Y_i at zero. Visit
+M=M0,M0+1,M0+4,M0+8,M0+12 in order, retaining all offsets already
+selected. For z=c-i take the current R_i. Visit its lengths L in
+decreasing order. At a remaining deficit t>0 set b=abs(L-z)+1.
+Add t copies of [b] to Y_i at the sample, recording e=b-iM.
+This credits t at each length abs(b-z)+1,...,b+z-1 in steps of
+two. The samples only determine the table. For every offset the
+checker verifies nonnegative multiplicity, iM0+e>0 and
+e=w+c modulo two. For [b]G(M+k,i) it verifies b>0, k>=i and
+b+i(k-i)=w+c modulo two. These tests give genuineness of Y_i
+and the asserted parity for R_i, using (1). The sign of R_i is
+proved independently over the whole infinite range in Section 4.
+
+2. Remaining ranges
+
+For a<=2 the subtracted plethysm has at most two rows by Pieri.
+For 3<=a<c and b>=w, use the true ternary slice Z_true(a,b),
+obtained by omitting every unavailable occupied slot, as in
+newton-alt-eight.txt Section 3. Add the genuine character
+        10^w sum_(r=0)^(w-1) [ab-w-2r+1].
+All lengths are positive, and only multiplicities with j<w
+change. Section 4 proves genuineness of this modified character
+for all b>=max(w,a+1). The two remaining finite triangles are
+  3<=a<b<w,       and       c<=a<b with a+b<=4c+3.
+Strip.finite checks their true first differences at every
+w<=j<=(ab-w)/2. Cases with ab<3w have no eligible labels.
+
+3. Exact polynomial packing
+
+Write q=x^(-2). For inner degree m and outer degree n compute
+a single orientation of the slice as x^(mn+w) times
+ [t^w u^n] (1-t)(1-qt) prod_(j=0)^m (1-u q^j)^(-1)
+                 prod_(s=1)^w prod_(j=s)^m (1-u t^s q^j)^(-1).    (3)
+Indeed a slot of third degree s has binary weights m+s-2j,
+s<=j<=m, and the cross factors give 1-[2]t+t^2 before centering.
+For true slots omit s>m. For virtual slots the product at s=m+1
+is empty and at s>=m+2 use prod_(j=m+1)^(s-1) (1-u t^s q^j).
+This is exactly the negative alphabet [m-s+1]. The two orientations
+are subtracted in the order (m,n)=(a,b) then (b,a).
+
+Strip builds the occupied part first. In the virtual version it
+starts with the numerator factors at m=0 and on increasing m adds
+the reciprocal letter u t^s q^m for every s. For true slots it
+starts at 1 and adds these letters only at s<=m. The checker
+compares both versions from m=w-1 onward. The ascending recurrence
+in n in sides supplies all the factors of third degree zero.
+
+To recover D_(c-i) as in (1), let F_i(q) be the packed polynomial
+for Z(i), whose reference exponent is i(N-i)+w. Set
+ k_i=ci-i(i-1)/2, K=k_(c-1).
+The polynomial for D_(c-i) with the same reference exponent is
+ q^(-(K-k_i)) [u^i] (sum_l u^l q^(K-k_l) F_l(q))
+                          prod_(r=0)^(M-1) (1+u q^r)^(-1).       (4)
+Indeed G(M,j) in (1) contributes its ordinary q-Gaussian times
+q^(j(c-i)+j^2) at reference i(N-i)+w. After the change by
+q^(K-k_i) the remaining shift is j(j-1)/2, giving the exterior
+product inverted in (4). The checker uses exact shifts and checks
+divisibility and Laurent symmetry on unpacking.
+
+For T=3c+3 substitute q=2^B with B=5T+w+16. All arithmetic in
+(3)-(4) takes place in the integers. To justify signed digit
+extraction, first bound the sum of absolute coefficients of the
+occupied part, including cross factors, in t-degree w and over all
+u. Substitute t=1/2 and replace numerator minus signs by plus.
+The bound is
+ 2^w (9/4) exp(sum_(s>=2)(s-1)2^(-s)) prod_(s>=1)(1-2^(-s))^(-m)
+     < 2^(w+2m+3).
+Here the product for m=1 is less than 4 by taking the first four
+factors and bounding the remaining log by (32/31) sum_(s>=5)2^(-s).
+Empty slots cost at most 2^(m+n), from the binomial dimension.
+We use m,n<=T, and in (4) have m+n<=3c+1 and M<=c+1. Inversion
+costs at most sum_(j=0)^(c-1) binom(M+j-1,j)<=2^(M+c), with
+the empty product understood at M=0. The two orientations and a
+possible first difference cost a further factor at most 4.
+Hence each extracted absolute digit is strictly less than 2^(B-1).
+
+For the finite triangles multiply the packed difference by 1-q.
+Digit j+w now gives the multiplicity at ab-w-2j. Adding 2^(B-1)
+in each digit up to the last required digit makes every such digit
+unsigned, with its high bit set exactly for nonnegative original
+digits. There are no carries. The mask checks these high bits
+from digit 2w through floor((ab-w)/2)+w inclusive.
+
+4. Period-free infinite certificate
+
+For strip row i use parameter m=M, lower bound m0=M0 and slope
+bound d=i. For a fixed small a use m=b-w, m0=max(0,a+1-w), d=a.
+In each case the character is a linear combination of x^(s m)
+for s=-d,-d+2,...,d with rational functions of x as coefficients.
+For (1) at split l the first Gaussian has bound l and its slot
+factor is fixed. In the other orientation use the Gaussian of
+index l-I at I occupied slots, zero if I>l. The cycle index gives
+bound I for its varying slot factor, by the Adams operation on
+[m+constant]. Triangular inversion and the transfer formulas
+preserve the indicated bounds. For small a the varying inner
+degree b>=w uses all slots through w. The same argument applies,
+and the added brackets have slopes plus or minus a.
+
+For each family check_third_hook.project uses values at m=0,...,d+1.
+Multiplying the generating series in t by prod_s(1-t x^s) gives
+a polynomial of degree at most d, with the extra coefficient
+checked to vanish. Partial fractions give the slope s=d-2r term
+  x^(sm) p_s(x) / (prod_(j=1)^r(1-q^j) prod_(j=1)^(d-r)(1-q^j)).
+For d=0 check genuineness directly. For d>0 remove one 1-q from
+the denominator to take first differences. Put D=d for small a
+and D=min(d,w-1) for the strip. If D<d the checker rewrites each
+term over prod_(j=2)^D(1-q^j) by exact polynomial division, checking
+zero remainders. The resulting denominator in every case has pole
+order at most D-1 at 1 and floor(D/r) at a primitive r-th root of
+order r>=2. This follows by counting the multiples of r in the
+two lists above, or in 2,...,D after reduction.
+
+Let hi_s=max supp(p_s). Index each first-difference numerator by
+depth from hi_s in x, including any denominator rewrite, and write
+L_s for the length of this coefficient array. The denominator
+expansion gives v_s(t), zero at t<0. The desired multiplicity at
+H>=0 is
+                 sum_s v_s(hi_s+s m-H).                          (5)
+The checker verifies the exponents of p_s have parity delta,
+where delta=w+i for strip rows and delta=aw-w for small a.
+Thus only H=d m+delta modulo two is required.
+
+Take consecutive rays (i,l),(k,h) among (1,0), the distinct
+(1,s) at positive slopes in increasing order, and (0,1).
+Cover the quadrant by
+   (m,H)=(iX+kY,lX+hY+r),   X,Y>=0 integers.
+For finite slopes take 0<=r<h-l, using division of H-lm by h-l.
+For the vertical pair take r=0. Split X=x0+ax*x and Y=y0+ay*y
+into residue classes, with ax=2 if di-l is odd and 1 otherwise,
+and ay defined likewise with dk-h. Keep the required parity.
+Each argument in (5) now has the form t0+A x+B y, where A,B
+are even with the same weak sign, since no slope is strictly
+between the two rays.
+
+Cut the x axis at Cx>=m0 large enough for every A>0 to give
+t>=L_s and every A<0 to give t<0 on x>=Cx, uniformly for y>=0.
+The sign condition makes it enough to check y=0. Choose Cy
+analogously, imposing Cy>=m0 only if k>0. For the vertical pair
+all terms vanish on y>=Cy. Set the function to zero wherever
+m<m0. This change never affects an advancing tail, and a fixed
+m<m0 along a vertical line makes the whole line zero.
+
+On either tail each term with positive increment is a sum of
+polynomials times roots of unity in that coordinate. Indeed after
+the numerator support the coefficient sequence is given by the
+proper partial fractions of its denominator in q, on the fixed
+parity. A step by A or B in x-exponent depth advances the q-index
+by half that increment, so root orders can only divide their
+original orders and polynomial degrees do not increase. Terms
+with zero increment are constant and negative increments give zero.
+
+For D>=3 use the following lists of forward difference steps.
+  x axis     D,D-1,...,4,6,1
+  y axis     6,4,5,...,D,1
+The range 4 through D is empty at D=3. Include 6 twice at D>=6.
+Each list has D-1 entries. It contains at least floor(D/r) multiples
+of each r>=2 because it replaces 2 and 3 in 2,...,D by 6 and 1.
+Thus the product of the operators E^s-1 over a list annihilates
+the tail, where E advances by one. A term at a root of order r
+is killed once enough steps divisible by r have lowered its
+polynomial degree. At D=2 use just step 2, and at D=1 use step 1
+since moving numerators have finite support there.
+
+The routine transform retains the first C entries, then for each
+step s retains the first s entries of the current tail and replaces
+it by its forward s-difference. Only C+sum(steps) input entries
+are needed, since the final difference is identically zero. If
+all retained entries are nonnegative, reconstruct backwards using
+ f(n+s)=f(n)+(E^s-1)f(n)
+to prove the whole sequence nonnegative. Apply the y transform
+first and then the x transform to each retained y component.
+The y components are fixed linear combinations in y, so the x
+annihilator remains valid. Reconstruct x first, then y. For the
+vertical pair use no y steps beyond the cutoff since that tail
+already vanishes. The checker verifies every retained entry using
+integer arithmetic. This proves (5) for the full quadrant required.
+
+5. Reproduction
+
+Run from this directory with Python 3 and assertions enabled
+    python3 -B odd_width.py
+Compare odd_width_checks.txt. Per row the two counts are sector
+records before splitting by parity and retained array entries.
+The constant row has a separate direct test. The finite triangle
+and infinite certificate totals are
+
+  w     finite pairs     finite labels     retained entries
+ 11         305              88,894           1,695,229
+ 13         429             176,661           5,100,134
+ 15         573             317,367          12,794,381
+
+The optional flag --compare cross-checks three ordinary slices
+per width against check_occupied_ternary.slicez, then all c rows
+at M=0,3 against the cycle-index formula check_newton_tail.val
+and triangular inversion (1). These comparisons are supplementary.
+The proof also requires the cited general strip, odd transfer and
+two-row parity results, with their own checks.

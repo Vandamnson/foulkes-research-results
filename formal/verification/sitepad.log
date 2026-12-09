@@ -1,0 +1,69 @@
+FixedRank.SitePad.uniform {R α : Type} [Fintype R] [DecidableEq R] [Fintype α] {b : ℕ} {s : α → R}
+  (hs : ∀ (r : R), FixedRank.SitePad.load s r ≤ b) (r : R) : FixedRank.SitePad.load (FixedRank.SitePad.extend s b) r = b
+'FixedRank.SitePad.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.SitePad.load_total {R α : Type} [Fintype R] [DecidableEq R] [Fintype α] (s : α → R) :
+  ∑ r, FixedRank.SitePad.load s r = Fintype.card α
+'FixedRank.SitePad.load_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.SitePad.card_pads {R α : Type} [Fintype R] [DecidableEq R] [Fintype α] {b : ℕ} {s : α → R}
+  (hs : ∀ (r : R), FixedRank.SitePad.load s r ≤ b) :
+  Fintype.card (FixedRank.SitePad.Pads s b) + Fintype.card α = Fintype.card R * b
+'FixedRank.SitePad.card_pads' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.SitePad.counts_extend {R α : Type} [Fintype R] [DecidableEq R] [Fintype α] {d : ℕ} (s : α → R) (b : ℕ)
+  (w : FixedRank.Radial.Words.Word (α ⊕ FixedRank.SitePad.Pads s b) d)
+  (hw : ∀ (z : FixedRank.SitePad.Pads s b), w (Sum.inr z) = 0) (r : R) :
+  FixedRank.tail (FixedRank.ColumnGrid.counts (FixedRank.SitePad.extend s b) w r) =
+    FixedRank.tail (FixedRank.ColumnGrid.counts s (w ∘ Sum.inl) r)
+'FixedRank.SitePad.counts_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.SitePad.pure_high (β : Type) [Fintype β] [DecidableEq β] (d : ℕ) :
+  FixedRank.Radial.Words.RawHighest (FixedRank.Radial.Words.pureRow (Fintype.card β) d)
+    (FixedRank.SitePad.spike fun x => 0)
+'FixedRank.SitePad.pure_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.SitePad.join_high {α β : Type} [Fintype α] [Fintype β] [DecidableEq α] [DecidableEq β] {d : ℕ}
+  {l p : FixedRank.Shape d} {f : FixedRank.Radial.Words.Space α d} {g : FixedRank.Radial.Words.Space β d}
+  (hf : FixedRank.Radial.Words.RawHighest l f) (hg : FixedRank.Radial.Words.RawHighest p g) :
+  FixedRank.Radial.Words.RawHighest (l + p) (FixedRank.Radial.Words.joinSites f g)
+'FixedRank.SitePad.join_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.SitePad.padded_high {α : Type} [Fintype α] [DecidableEq α] (β : Type) [Fintype β] [DecidableEq β] {d : ℕ}
+  {l : FixedRank.Shape d} {f : FixedRank.Radial.Words.Space α d} (hf : FixedRank.Radial.Words.RawHighest l f) :
+  FixedRank.Radial.Words.RawHighest (l + FixedRank.Radial.Words.pureRow (Fintype.card β) d)
+    (FixedRank.Radial.Words.joinSites f (FixedRank.SitePad.spike fun x => 0))
+'FixedRank.SitePad.padded_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.SitePad.weight_eq {d b : ℕ} {R α : Type} [Fintype R] [DecidableEq R] [Fintype α] {l : FixedRank.Shape d}
+  {s : α → R} (hs : ∀ (r : R), FixedRank.SitePad.load s r ≤ b) (hm : Fintype.card α = FixedRank.mass l) :
+  FixedRank.RankLayer.wt (Fintype.card R) b (FixedRank.tail l) = fun i =>
+    ↑((l + FixedRank.Radial.Words.pureRow (Fintype.card (FixedRank.SitePad.Pads s b)) d) i)
+'FixedRank.SitePad.weight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.SitePad.padded_counts {d : ℕ} {R α : Type} [Fintype R] [DecidableEq R] [Fintype α] (s : α → R) (b : ℕ)
+  (w : FixedRank.Radial.Words.Word α d) (r : R) :
+  FixedRank.tail (FixedRank.ColumnGrid.counts (FixedRank.SitePad.extend s b) (FixedRank.SitePad.paddedWord s b w) r) =
+    FixedRank.tail (FixedRank.ColumnGrid.counts s w r)
+'FixedRank.SitePad.padded_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.SitePad.own {d : ℕ} {R α : Type} [Fintype R] [DecidableEq R] [Fintype α] (s : α → R) (b : ℕ)
+  (f : FixedRank.Radial.Words.Space α d) (w : FixedRank.Radial.Words.Word α d) :
+  FixedRank.SitePad.paddedFun s b f (FixedRank.SitePad.paddedWord s b w) = f w
+'FixedRank.SitePad.own' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.SitePad.supported {d b : ℕ} {R α : Type} [Fintype R] [DecidableEq R] [Fintype α] {s : α → R}
+  {f : FixedRank.Radial.Words.Space α d} {x : FixedRank.Radial.Words.Word (α ⊕ FixedRank.SitePad.Pads s b) d}
+  (h : FixedRank.SitePad.paddedFun s b f x ≠ 0) :
+  (∀ (z : FixedRank.SitePad.Pads s b), x (Sum.inr z) = 0) ∧ FixedRank.SitePad.paddedFun s b f x = f (x ∘ Sum.inl)
+'FixedRank.SitePad.supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.SitePad.result {d b : ℕ} {R : Type} [Fintype R] [DecidableEq R] {ι : Type} [Fintype ι] {A : ι → Type}
+  [(i : ι) → Fintype (A i)] [(i : ι) → DecidableEq (A i)] {l : FixedRank.Shape d} (s : (i : ι) → A i → R)
+  (f : (i : ι) → FixedRank.Radial.Words.Space (A i) d) (w : (i : ι) → FixedRank.Radial.Words.Word (A i) d)
+  (hs : ∀ (i : ι) (r : R), FixedRank.SitePad.load (s i) r ≤ b) (hm : ∀ (i : ι), Fintype.card (A i) = FixedRank.mass l)
+  (hf : ∀ (i : ι), FixedRank.Radial.Words.RawHighest l (f i))
+  (hw : ∀ (j : ι) (r : R), FixedRank.tail (FixedRank.ColumnGrid.counts (s j) (w j) r) ≠ 0)
+  (hp : ∀ (i : ι), f i (w i) ≠ 0)
+  (ht :
+    ∀ (i j : ι) (π : Equiv.Perm R) (x : FixedRank.Radial.Words.Word (A i) d),
+      f i x ≠ 0 →
+        (∀ (r : R),
+            FixedRank.tail (FixedRank.ColumnGrid.counts (s i) x r) =
+              FixedRank.tail (FixedRank.ColumnGrid.counts (s j) (w j) (π r))) →
+          i = j ∧ f i x = 1) :
+  Fintype.card ι ≤ FixedRank.RankLayer.block (Fintype.card R) b (FixedRank.tail l)
+'FixedRank.SitePad.result' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited SitePad.Fibers, 7 theorem declarations
+Audited SitePad.PurePad, 4 theorem declarations
+Audited SitePad.Result, 12 theorem declarations
+SitePad audit passed for 23 theorem declarations in 3 modules

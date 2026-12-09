@@ -1,0 +1,112 @@
+FixedRank.EdgeError.basic (x y w : ℝ) :
+  1 ≤ FixedRank.EdgeError.poly x y w ∧
+    y ^ 2 ≤ FixedRank.EdgeError.poly x y w ∧ |x| + |y| + |w| ≤ 3 * FixedRank.EdgeError.poly x y w
+'FixedRank.EdgeError.basic' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeError.combine {U P L E s C η : ℝ} (hu : 0 ≤ U) (hp : 1 ≤ P) (hl : 0 ≤ L) (he : 0 ≤ E) (hs : 0 < s)
+  (hc : 0 < C) (hη : 0 < η) (hsmall : U * s ≤ C * L * P ^ 4) (hlarge : U ≤ 4 * L * P * E ^ 2)
+  (hsave : 4 * C ≤ η ^ 2 * s) : U ≤ η * L * P ^ 3 * E
+'FixedRank.EdgeError.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeError.threshold {C η : ℝ} (hη : 0 < η) : ∃ N, ∀ (a : ℕ), N ≤ a → 4 * C ≤ η ^ 2 * √↑a
+'FixedRank.EdgeError.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeError.central {a C L d U y P : ℝ} (ha : 1 ≤ a) (hC : 0 < C) (hl : 0 ≤ L) (hd : 0 ≤ d) (hp : 1 ≤ P)
+  (hy : a ^ 3 * y ^ 2 ≤ P) (hr : √a * d ≤ 3 * P) (hu : U ≤ L * y ^ 2 / 2 * (C * (a + 1) * d ^ 3 * 4 + 4 * d)) :
+  U * a ^ 3 * √a ≤ (108 * C + 6) * L * P ^ 4
+'FixedRank.EdgeError.central' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeError.envelope {a : ℕ} (ha : 1 ≤ a) {C L U c η : ℝ} (hC : 0 < C) (hl : 0 ≤ L) (hu : 0 ≤ U) (hc : 0 < c)
+  (hη : 0 < η) (hsave : 4 * (108 * C + 6) ≤ η ^ 2 * √↑a) (ψ : Fin 3 → ℝ)
+  (hsmall :
+    U ≤
+      L * ψ 1 ^ 2 / 2 *
+        (C * (↑a + 1) * FixedRank.EdgeNormal.distance a (ψ 0) (ψ 1) (ψ 2) ^ 3 * 4 + 4 * (|ψ 1| + |ψ 2|)))
+  (hlarge : U ≤ 4 * L * ψ 1 ^ 2 * Real.exp (-c * ↑a * (ψ 0 ^ 2 + ψ 2 ^ 2 + min ((↑a * ψ 1) ^ 2) 1)) ^ 2) :
+  U * ↑a ^ 3 ≤ η * L * ∏ i, FixedRank.EdgeTransfer.kernel (↑a) c (FixedRank.EdgeTransfer.scales (↑a) i) (ψ i) 3
+'FixedRank.EdgeError.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeError.model_decay {a : ℕ} (ha : 2 ≤ a) {z t ε L : ℝ} (hz : 0 < z) (hz1 : z < 1) (ht : 0 < t) (ht1 : t ≤ 1)
+  (hε : 0 < ε) (hzt : ε ≤ z * t) (hL : 0 ≤ L) (u y w : ℝ) :
+  ‖↑(FixedRank.EdgeTransfer.leading a z t L u y w)‖ ≤
+    Real.exp (-(ε ^ 2 / 600000) * ↑a * (u ^ 2 + w ^ 2 + min ((↑a * y) ^ 2) 1)) * (L * y ^ 2 / 2) * 4
+'FixedRank.EdgeError.model_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeError.difference_decay {A G : ℂ} {a c L u y w : ℝ}
+  (hA : ‖A‖ ≤ Real.exp (-c * a * (u ^ 2 + w ^ 2 + min ((a * y) ^ 2) 1)) * (L * y ^ 2 / 2) * 4)
+  (hG : ‖G‖ ≤ Real.exp (-c * a * (u ^ 2 + w ^ 2 + min ((a * y) ^ 2) 1)) * (L * y ^ 2 / 2) * 4) :
+  ‖A - G‖ ≤ 4 * L * y ^ 2 * Real.exp (-(c / 2) * a * (u ^ 2 + w ^ 2 + min ((a * y) ^ 2) 1)) ^ 2
+'FixedRank.EdgeError.difference_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeError.continuous_proxy (a : ℕ) (z t L : ℝ) : Continuous (FixedRank.EdgeError.proxy a z t L)
+'FixedRank.EdgeError.continuous_proxy' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeError.discrepancy {ε ρ η : ℝ} (hε : 0 < ε) (hr : 0 ≤ ρ) (hr1 : ρ < 1) (hη : 0 < η) :
+  ∃ N,
+    ∀ {a b : ℕ},
+      N ≤ a →
+        ∀ (l : FixedRank.Shape 2),
+          Antitone l →
+            ∀ (z : ℝ) (x : Fin 3 → ℝ),
+              0 < z →
+                z ≤ ρ →
+                  x 0 = 1 →
+                    x 1 = 1 →
+                      (∀ (i : Fin 3), 0 < x i ∧ x i ≤ 1) →
+                        x 2 ≤ ρ →
+                          ε ≤ x 1 ^ (a + 1) →
+                            ε ≤ z * x 2 →
+                              FixedRank.CompactEdge.tri a (FixedRank.CompactEdge.weight z (x 1) (x 2)) = ↑b →
+                                (FixedRank.CompactEdge.tri a fun i j =>
+                                      ↑i * FixedRank.CompactEdge.weight z (x 1) (x 2) i j) =
+                                    (↑(l 0) + ↑(l 1)) / 2 →
+                                  (FixedRank.CompactEdge.tri a fun i j =>
+                                        ↑j * FixedRank.CompactEdge.weight z (x 1) (x 2) i j) =
+                                      ↑(l 2) →
+                                    ‖FixedRank.Extraction.average 3
+                                            (FixedRank.Shells.corrected a b l z x FixedRank.EdgeWall.swaps) -
+                                          FixedRank.Extraction.average 3
+                                            (FixedRank.EdgeError.proxy a z (x 2) (FixedRank.EdgeWall.width l))‖ ≤
+                                      η * FixedRank.EdgeWall.width l * √↑a / ↑a ^ 6
+'FixedRank.EdgeError.discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeError.sufficient {ε ρ κ B : ℝ} (hε : 0 < ε) (hr : 0 ≤ ρ) (hr1 : ρ < 1) (hk : 0 < κ) (hB : 0 < B) :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        a < b →
+          b ≤ 2 * a →
+            ∀ (l : FixedRank.Shape 2),
+              FixedRank.IsShape a b l →
+                ∀ (z : ℝ) (x : Fin 3 → ℝ),
+                  0 < z →
+                    z ≤ ρ →
+                      x 0 = 1 →
+                        x 1 = 1 →
+                          (∀ (i : Fin 3), 0 < x i ∧ x i ≤ 1) →
+                            x 2 ≤ ρ →
+                              ε ≤ x 1 ^ (a + 1) →
+                                ε ≤ z * x 2 →
+                                  FixedRank.CompactEdge.tri a (FixedRank.CompactEdge.weight z (x 1) (x 2)) = ↑b →
+                                    (FixedRank.CompactEdge.tri a fun i j =>
+                                          ↑i * FixedRank.CompactEdge.weight z (x 1) (x 2) i j) =
+                                        (↑(l 0) + ↑(l 1)) / 2 →
+                                      (FixedRank.CompactEdge.tri a fun i j =>
+                                            ↑j * FixedRank.CompactEdge.weight z (x 1) (x 2) i j) =
+                                          ↑(l 2) →
+                                        (∀ r ∈ Finset.Ioc a b,
+                                            FixedRank.Shells.scalar z (x 1) (x 2) r ≤ Real.exp (-κ)) →
+                                          B * FixedRank.EdgeWall.width l * √↑a / ↑a ^ 6 ≤
+                                              (FixedRank.Extraction.average 3
+                                                  (FixedRank.EdgeError.proxy a z (x 2)
+                                                    (FixedRank.EdgeWall.width l))).re →
+                                            FixedRank.Compare a b l
+'FixedRank.EdgeError.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeError.continuous_density (a : ℕ) (z t L : ℝ) :
+  Continuous (Function.uncurry fun p u => FixedRank.EdgeError.density a z t L p.1 p.2 u)
+'FixedRank.EdgeError.continuous_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeError.swap_box (a : ℕ) (z t L : ℝ) :
+  ∫ (w : ℝ) (y : ℝ) (u : ℝ) in -Real.pi..Real.pi, FixedRank.EdgeError.density a z t L y w u =
+    FixedRank.EdgeError.box a z t L
+'FixedRank.EdgeError.swap_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeError.proxy_re (a : ℕ) (z t L : ℝ) :
+  (FixedRank.Extraction.average 3 (FixedRank.EdgeError.proxy a z t L)).re =
+    FixedRank.EdgeError.box a z t L * (1 - t) ^ 2 / (2 * Real.pi) ^ 3
+'FixedRank.EdgeError.proxy_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited EdgeError.Interpolation, 5 theorem declarations
+Audited EdgeError.Decay, 2 theorem declarations
+Audited EdgeError.Average, 7 theorem declarations
+Audited EdgeError.Box, 4 theorem declarations
+Audited EdgeError.Comparison, 3 theorem declarations
+EdgeError audit passed for 21 theorem declarations in 5 modules

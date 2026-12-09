@@ -1,0 +1,26 @@
+FixedRank.Transition.residual (d : ℕ) :
+  ∃ N,
+    ∀ (x : FixedRank.Sample d),
+      x.Admissible →
+        N ≤ x.a →
+          ¬x.Gain → x.belowTwo * (3 * (FixedRank.Allocation.width d + 5)) ≤ x.a → FixedRank.Transition.LargeSecond x
+FixedRank.Transition.thin_failure {d : ℕ} (x : ℕ → FixedRank.Sample d)
+  (hx : ∀ (n : ℕ), (x n).Admissible ∧ n ≤ (x n).a ∧ ¬(x n).Gain)
+  (hv : ∀ (k n : ℕ), k * (d + 1) ≤ n → k * (x n).belowTwo < (x n).a) :
+  ∀ᶠ (n : ℕ) in Filter.atTop, FixedRank.Transition.LargeSecond (x n)
+FixedRank.Transition.restrict_remaining {d : ℕ} {P : FixedRank.Sample d → Prop}
+  (hp : ∀ (x : FixedRank.Sample d), P x → x.Admissible) :
+  ¬FixedRank.Escape (FixedRank.Failing P) FixedRank.Sample.a FixedRank.Sample.r FixedRank.Sample.s ↔
+    ¬FixedRank.Escape (FixedRank.Failing (FixedRank.Transition.Remaining P)) FixedRank.Sample.a FixedRank.Sample.r
+        FixedRank.Sample.s
+FixedRank.Transition.no_escape_of_remaining {d : ℕ} {P : FixedRank.Sample d → Prop}
+  (hp : ∀ (x : FixedRank.Sample d), P x → x.Admissible)
+  (h : FixedRank.RestrictedEstimates (FixedRank.Transition.Remaining P)) :
+  ¬FixedRank.Escape (FixedRank.Failing P) FixedRank.Sample.a FixedRank.Sample.r FixedRank.Sample.s
+'FixedRank.Transition.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.Transition.thin_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.Transition.restrict_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.Transition.no_escape_of_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Transition.Restriction, 9 theorem declarations
+Audited Transition.Reduction, 2 theorem declarations
+Transition audit passed for 11 theorem declarations in 2 modules

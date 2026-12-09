@@ -1,0 +1,99 @@
+An exact multiplicity difference at a three-row partition
+
+Work over C. For 2<=a<b and 2<=r<=floor((ab-2)/2), let D(r) be the
+coefficient of s_(ab-r-2,r,2) in h_b[h_a]-h_a[h_b]. Let f^mu(q)
+be the major-index generating polynomial for standard Young tableaux
+of shape mu. Then
+
+    D(r) = [q^(r+1)] (1-q) f^(b-2,a-1,1)(q).
+
+In particular, for 3<=a<b and r<=a+b-2, D(r) counts partitions of r-a
+into parts from 1 through a, omitting a-1 and using at most b-a-1
+ones. The empty partition counts once, and a negative size counts zero.
+This proves the ordinary Foulkes inequality throughout that range.
+For a=2 every three-row source coefficient is zero by Pieri.
+
+1. Eliminate the constituents with third row at most one
+
+For a two-letter alphabet X and a formal subtracted letter z, the
+specialization h_m[X-z] equals h_m[X]-z*h_(m-1)[X]. In the plethysm
+h_n[h_m[X-z]], the coefficient of (-z)^j equals
+
+    h_(n-j)[h_m[X]] e_j[h_(m-1)[X]].
+
+On X=(1,q) this is a product of Gaussian binomials,
+
+    q^binom(j,2) * Gaussian(m+n-j,n-j) * Gaussian(m,j).
+
+It vanishes for j>min(m,n). Writing (q)_s=prod_{i=1}^s(1-q^i),
+the product without the q shift equals
+
+    (q)_(m+n-j) / ((q)_j (q)_(m-j) (q)_(n-j)).
+
+This is symmetric in m,n. Homogeneity restores the general two-letter
+alphabet. The Schur functions on two even letters and one subtracted
+letter vanish for lambda_3>1, and the survivors are linearly independent
+(the hook Schur basis). Hence the ordinary multiplicities agree on
+every lambda with lambda_3<=1, including all shapes (u,v,1^k).
+For related hook and near-hook coefficient formulas, see Langley and
+Remmel, doi:10.37236/1764.
+
+2. Extract a binary character at degree two in a third letter
+
+Now use three ordinary letters (1,q,z). Write [k]=(1-q^k)/(1-q)
+and use Gaussian(N,k) for the Gaussian binomial. The coefficient of
+z^2 in h_b[h_a] is
+
+    R(a,b) = Gaussian(a+b-1,a) [a-1]
+             + Gaussian(a+b-2,a) Gaussian(a+1,2).
+
+The two terms respectively use one inner monomial with z-degree two
+and two inner monomials with z-degree one. Subtracting R(b,a) gives a
+polynomial G. The interlacing rule for restriction from GL3 to GL2
+shows that a three-row partition contributes at least its third part
+in z-degree. At z-degree two the terms with smaller third part have
+canceled by step 1. For a third part exactly two the remaining GL2
+character is s_(ab-r-2,r). The binary Weyl factor therefore gives
+
+    D(r) = [q^r](1-q)G.
+
+3. Simplify and prove positivity near the first row
+
+Set N=a+b-2. Simplifying the two Gaussian products gives
+
+    G = q^a (1-q^(b-a))(1-q^(a-1))(1-q^(b-1)) (q)_N
+        / ((1-q)(q)_a(q)_b).
+
+For instance, after division by C=[N]!/([a-1]![b-1]!), the difference
+R(a,b)-R(b,a) is
+
+    [N+1]([a-1]/[a]-[b-1]/[b])
+       + ([b-1][a+1]-[a-1][b+1])/[2]
+    = q^a [b-a][a-1][b-1]/([a][b]).
+
+The q-hook formula with mu=(b-2,a-1,1) gives exactly f^mu(q)=qG.
+This proves the first statement for all admissible r. For r<=a+b-2
+we only need terms through degree b-2 after taking out q^a. In
+(1-q)G/q^a the numerator factors of degrees b-1 and b+1 through
+a+b-2 can therefore be omitted. The coefficient becomes
+
+    [q^(r-a)] (1+q+...+q^(b-a-1))
+                   / prod_{2<=i<=a, i!=a-1}(1-q^i).
+
+Here a>=3 ensures the factor canceled against 1-q^(b-a) was present.
+This proves the claimed partition count. At (a,b,r)=(10,15,16) it
+counts the ten partitions of six other than six ones. Direct
+multiplicities at (132,16,2) are 255 in the source and 265 in the target.
+
+For fixed a,b the larger-r questions in this three-row family are
+equivalent to the remaining increases up to the middle of f^mu. Indeed
+the binary character G is symmetric about exponent (ab-2)/2, and
+the lowest power in f^mu is a+1. The companion proof in
+weyman-three-row.tex establishes that f^mu is the binary character
+of an actual Weyman module. Consequently D(r)>=0 for every admissible
+r. Its input coefficient formula also follows from Doerfler,
+Ikenmeyer and Panova, arXiv:1901.04576, Proposition 4.7 of that version.
+
+Independent exact weight counts and the hook product are in
+check_three_row_gap.py. The script also compares the positive formula
+throughout its stated range for all 3<=a<b<=16.

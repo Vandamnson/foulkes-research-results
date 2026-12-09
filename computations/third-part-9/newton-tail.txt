@@ -1,0 +1,110 @@
+A finite Newton expansion for arbitrary Foulkes tails
+6 December 2026 | Research draft for independent review
+
+Write [k]=(x^k-x^(-k))/(x-x^(-1)) for every integer k and G for
+the centered Gaussian, zero at invalid indices. Put N=a+b, a<=b.
+Fix a partition tau of size w>=2, and suppose N>=2w. The result
+concerns arbitrary numbers of rows. It changes the variable from
+the number of occupied slots to the split a of the fixed sum N.
+
+For 0<=k<w set
+ P_k(N,a) = G(N-2k-2,a-k)-G(N-2k-2,a-k-2).
+There are unique symmetric Laurent polynomials B_k(N,tau) over
+the integers in the virtual identity below, independent of a.
+For a>=tau_1-1 and every valid partition (ab-j-w,j,tau) the
+ordinary Foulkes gap is the binary multiplicity at U_(ab-w-2j) in
+               sum_(k=0)^(w-1) P_k(N,a) B_k(N,tau).             (1)
+Here the multiplicity of U_h in a Laurent polynomial is its
+coefficient at h minus its coefficient at h+2. When N is even
+each P_k is genuine by the primitive exterior decomposition on
+U_(N-2k-3), with the trivial zero-dimensional ambient case at
+N-2k-2=0 interpreted directly. In fact at a=b the answer is zero.
+For a<b the exterior degree a-k is at most half the dimension.
+B_k can be signed. Positivity in (1) remains a problem.
+
+The top coefficient has a uniform formula. Put
+ n(tau)=sum_i (i-1) tau_i with i starting at 1,
+ L=binom(w,2)+n(tau')-n(tau).
+Let f_tau be the centered fake degree, [w]! divided by the
+product of the hook brackets of tau. Then
+         B_(w-1)=[L] f_tau G(N-w,w-1)/[w].                       (2)
+See newton-top.txt for its sign when gcd(w,N+1)=1 and the
+infinite obstruction to dropping coprimality for the row case.
+
+1. Virtual values for interpolation
+
+Use ordinary extra letters Y and let
+ F_I(m)=[s_tau(Y)] prod_(y in Y)(1-xy)(1-y/x)
+                      h_I[sum_(s>=1) [m-s+1] h_s(Y)].
+Brackets here are virtual alphabets with the usual Adams action
+x -> x^r. Only s<=w is relevant. For 0<=a<=N define
+ Z(a)=sum_(I=0)^w ( G(N-I,a)F_I(a)-G(N-I,b)F_I(b) ).            (3)
+These are symmetric integer Laurent polynomials. In ordinary inner
+degree m, branching out the slots using Y yields exactly the
+truncated alphabet 1<=s<=m, with G(N-I,m) from the empty slots.
+The extra s=m+1 term is zero. All larger s contribute only widths
+>=s before Schur extraction. Indeed a homogeneous symmetric or
+exterior power of positive degree in h_s is a summand of tensor
+powers of h_s. This reasoning also works for virtual alphabets by
+expanding positive and negative summands separately, and products
+cannot decrease the width. Consequently the continuation agrees
+with the true formula when tau_1<=m+1. The two cross factors and
+the binary first difference are the remaining Weyl alternant,
+so (3) gives the ordinary coefficients in the stated range. A
+virtual continuation at a smaller a is not a Foulkes assertion.
+
+2. Newton basis
+
+Write R_I(m)=[m][m-1]...[m-I+1] and Q_i=[a-i][b-i].
+Factor G(N,a) from (3) using the factorial identity. The remaining
+I term is
+   (R_I(b)F_I(a)-R_I(a)F_I(b))/R_I(N).                           (4)
+This also holds at I>a or I>b, since the falling product vanishes.
+Both R_I(m) and F_I(m) have powers I,I-2,...,-I in x^m, with
+coefficients rational in x. For the latter use the cycle-index
+formula, since the r-th Adams operation contributes powers r,-r.
+Thus the numerator in (4) is antisymmetric and has only powers
+-I,...,I in z=x^(a-b), after using x^a x^b=x^N. Dividing by
+[b-a] gives a polynomial of degree at most I-1 in z+1/z.
+The I=0 term cancels identically. All identities are over the
+rational function field with z first treated as an indeterminate.
+
+With delta=x-x^(-1),
+ Q_i=(x^(N-2i)+x^(-N+2i)-z-1/z)/delta^2.
+The products of the first k of these for k=0,...,w-1 form a
+basis. Moreover
+ P_k=G(N,a)[b-a] prod_(i=0)^(k-1) Q_i / R_(2k+1)(N).
+Indeed, with p=a-k and q=b-k use
+ [q][q-1]-[p][p-1]=[q-p][q+p-1]
+and simplify Gaussian factorials. The same identity holds at
+p=0,1 by omission of invalid Gaussians and at p<0 by vanishing.
+This proves the expansion Z(a)=sum P_k B_k. Integrality and
+uniqueness follow by evaluating at a=0,...,w-1 in order:
+        B_k=Z(k)-sum_(i<k) P_i(N,k) B_i
+because the diagonal is one and higher entries vanish. This is
+a short triangular recovery requiring no polynomial division.
+
+3. The leading coefficient
+
+Only I=w contributes to degree w-1. Then all slots use one Y
+letter and the cross factors have degree zero. The Cauchy
+identity gives F_w(m)=s_tau(U_(m-1)), with hook-content formula
+         prod_(cells c) [m+content(c)] / prod_(cells c) [hook(c)].
+The formula at positive integers m suffices as a Laurent polynomial
+identity in x^m. Write C=sum content(c)=n(tau')-n(tau), S=binom(w,2).
+In the limit z large, the coefficient of z^w in
+ R_w(b)F_w(a)-R_w(a)F_w(b)
+is
+ (-1)^w (x^(S+C)-x^(-S-C))/(delta^(2w) prod [hook(c)]).
+Indeed take the positive power of x^a and the negative power of
+x^b in all 2w factors, accounting for the falling shifts and
+the contents. Divide by [b-a], with leading term -z/delta.
+The basis product Q_0...Q_(w-2) has leading coefficient
+(-1)^(w-1)/delta^(2w-2). Restoring R_(2w-1)(N)/R_w(N) gives
+ [S+C] R_(w-1)(N-w) / prod [hook(c)],
+which is (2). A column has L=0, consistent with hook equality.
+
+Reproduce with python3 -B check_newton_tail.py. The script computes
+F by Newton recursion on virtual weights, and f_tau separately by
+branching standard tableaux. It verifies (1) at splits outside the
+recovery set and checks ordinary ternary slices independently.

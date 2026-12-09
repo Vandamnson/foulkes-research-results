@@ -1,0 +1,159 @@
+A convolution lemma for odd Gaussian comparisons
+6 December 2026
+
+Theorem. Use moment-range.txt notation. Let M=2s+1=m+n where
+m=2t and n are the even and odd numbers among s,s+1, and put
+h=floor((n+1)/4). For both parities of t one has
+     [2] P(M,k) >= 0,   P(M,k)=G(M,k+2)-G(M,k),
+     0<=k<=s-1,        k<=t+h-2.                                (1)
+As there, [2b] works for every positive integer b. This removes
+the odd-t condition from the longer range of moment-range.txt.
+It leaves the range nearer the middle open. In particular the
+argument does not justify reflecting an exterior index across the
+middle of an odd dimension and then telescoping solely by twos.
+
+1. A cone of symmetric Laurent polynomials
+
+Let F have only even exponents and suppose [2]F and [N]F are
+genuine, with N positive odd. Write d_j for its coefficient at
+x^(2j), so d_j=d_(-j). For j>=0 we have
+            d_j >= d_(j+2),    d_j >= d_(j+N).                  (2)
+These are bracket multiplicities of [2]F and [N]F at lengths
+2j+2 and 2j+N. In particular d_j>=0. Decompose F into its layers
+by taking the indicator of d_j>=a at each positive integer a.
+Every layer consists of an even interval -E,-E+2,...,E and an
+odd interval -O,-O+2,...,O in the index j, either possibly empty.
+
+Put C_d=x^d+x^(-d). If only one interval occurs then its endpoint
+is <N by (2), so the layer is [b+1]_(x^2) for 0<=b<N. Otherwise
+put S=E+O+2, d=|E-O|. Then d<=N by (2), since an endpoint at
+least N forces the opposite parity to reach that endpoint minus N.
+The layer has the exact expression
+       [E+1]_(x^2)+[O+1]_(x^2) = [S] C_d/[2].                    (3)
+Both S,d are odd and S>d.
+
+Here is a useful multiplier criterion. Let V be genuine with only
+even exponents. Suppose the following products are genuine,
+   V [b+1]_(x^2)             for 0<=b<N,
+   V C_d                     for 1<=d<=N odd,
+   V [a] C_d/[2]             for 1<=d<=a<=N both odd.            (4)
+Then every bracket multiplicity at length j>=N in V F is
+nonnegative. For (3) with S<=N, this follows at once. For S>N,
+let X=V C_d/[2], a symmetric Laurent polynomial since d is odd.
+Both [2]X and [N]X are genuine by (4). Hence the coefficients
+of X in nonnegative exponents decrease weakly at steps 4 and 2N,
+by the same first-difference argument as in (2). For j>=N odd,
+the coefficient at [j] in [S]X is
+             X_(|j-S|)-X_(j+S) >= 0,
+where subscripts denote x exponents. The intervening distance
+2 min(j,S) is 2N plus a nonnegative multiple of 4. Even j vanish
+by parity. This proves the criterion. The low lengths j<N need
+a separate argument. For instance take V=G(32,14)-G(32,12),
+d=3, S=253. The coefficient of [1] in V [S] C_d/[2] is -1,
+from the top two weights of V and C_3/[2]=x^2-1+x^(-2).
+
+2. Application after regrading
+
+Take k>=t since moment-range.txt Section 1 proves the result below
+t. We can assume m>=64 by Section 4 below. After dividing every
+exponent by two, P(M,k) is the sum
+      sum_(i=0)^t V_i (G(n,U)-G(n,L)),
+      V_i=G(m,i)-G(m,i-2),      L=q-j,   U=q+j+2,
+      q=k-t,    j=t-i.                                          (5)
+This is moment-range.txt equation (1). Each V_i is genuine by
+symplectic Lefschetz. Terms with L<0 are genuine directly.
+For L>=0 we have i>=t-q>=m/4, and q<=h-2.
+
+If j is odd, U-L is divisible by four. The quartic comparison
+in moment-range.txt Section 2 applies with midpoint q+1. For j
+even use it from L+2 to U, with midpoint q+2, leaving just
+                   V_i F,    F=P(n,L).
+Here [2]F is genuine because L<h, by the elementary first range
+of moment-range.txt at the smaller odd rank n. The even dimension
+in its regrading is 2h. Moreover
+          [N]F=[n-2L-2]G(n+2,L+2),   N=n+2,
+is genuine by the Gaussian ratios. For i odd the multiplier V_i
+is a sum of even brackets, so [2]F suffices. For i even we invoke
+the criterion in Section 1, verified in Sections 3-4 below.
+
+Consequently the regraded sum in (5) has nonnegative multiplicities
+above and including length N. The omitted odd lengths l<N,
+equivalently l<=n, are checked on the total. The coefficient
+of [l] after regrading is the coefficient of [2l] in [2]P(M,k)
+before regrading. Since 2n<=M+1 this involves lengths at most
+M+2 in P(M,k). These central coefficients are handled below.
+Only odd l need this test because the potentially problematic
+terms in (5) all have even i.
+
+3. Analytic ranges for the multipliers and central coefficients
+
+Here are details of the slight extension of odd-midpoint.txt
+that we need. Let D=G(u,r)-G(u,r-2), r>=77 and 2<=u/r<=4.
+The same conclusions hold if u/r slightly exceeds 4, provided
+u/(r-2)<=25. We only use these estimates with u>=154.
+The normalized sign integral of that note proves nonnegative
+multiplicity at [l] in D W in the following cases.
+
+ * W=1 and l<=u+2.
+ * W=C_d with d<=u+3.
+ * W=[b+1]_(x^2) with b<u+3.
+ * W=[a] C_d/[2] with both a,d odd and 1<=d<=a<=u+3.
+
+In the last three cases we only need l<=2u+4 when D itself is
+genuine. Indeed W has nonnegative weights and highest exponent
+at most 2u+4, so for any larger l the multiplicity is a sum of
+ordinary nonnegative multiplicities of D, with positive indices.
+To check the weight assertion for the last case use
+              [a] C_d/[2]=[a+d]/[2]+[a-d]/[2].
+For b<u+3 the largest exponent of [b+1]_(x^2) is 2b.
+
+Normalize the integral as in odd-midpoint.txt with u in place of
+n and divide further by W(1). The added factor W(exp(i theta))/W(1)
+has absolute value at most one. It is nonnegative for
+0<=u theta<=1.5. For the last case it is
+     sinc(a theta) cos(d theta) / sinc(2 theta).
+For the single string the factor is sinc(2(b+1)theta)/sinc(2 theta).
+Indeed 1.5(u+3)/u<pi/2 and 1.5(2u+6)/u<pi for u>=154.
+The sine for length l is also nonnegative there. The same holds
+for the ratio defining D in odd-midpoint.txt.
+
+For (u+2)theta<=2/sqrt(r), each normalized weight sum W/W(1)
+is at least 0.88 by bounding its individual cosines, and
+sinc(l theta)>=0.96, sinc(theta)>=0.99. Thus the contribution
+of this smaller interval is greater than
+   (1-B)(u/(u+2))^3 (8/3) exp(-4/5) (0.88)(0.96)(0.99)
+         > 0.8(1-B),
+where B=r(r-1)/((u-r+1)(u-r+2)). In particular 1-B>=2/r.
+
+For k=r,r-2, the absolute tail bound E(u,k) there, now starting
+at u theta=1.5, is at most the sum
+      6(Y+6/Y) exp(-Y^2/12),  Y=1.5 sqrt(k),
+      k^2 32^3 exp(-k/3),    k^2(25 pi k/2)^3 (0.526)^k.
+This is below 0.2/k for k>=75, by evaluating at 75 and noting
+that each summand times k decreases. The total normalized tail
+is at most 0.2/r+1.11(0.2)/(r-2)<0.44/r. This proves the stated
+signs.
+
+For the multipliers use u=m, r=i in this argument. The conditions
+i>=m/4, i<=m/2 guarantee the required ratios. For the total use
+u=M, r=k+2. We have M<=4r and r<=M/2 when m>=64 and
+t<=k<=t+h-2. Thus all cases with r>=77 are covered.
+
+4. Exact bounded checks
+
+Run python3 -B check_moment_cone.py with assertions enabled.
+For m<64 it tests the required comparisons directly. For larger
+ranks it checks the low-length conditions on the total when
+k+2<=76 and the multipliers for m/4<=i<=76, i even. These are
+bounded since M<=4(k+2) and m<=4i, respectively. The code uses
+integer Gaussian Pascal recurrence and first differences. The
+total checks use step two in ordinary Gaussian array indices,
+which tests the bracket coefficients after regrading.
+
+For primitive multipliers in the bounded range it proves the
+stronger C_a V_i>=0 for every 1<=a<=2m+4. This implies (4)
+by weight expansion. The comparison is exactly that of Section 6
+in odd-gaussian.txt with V_i in place of the Gaussian and 2m+4
+in place of the maximum shift. The running minimum uses odd
+bracket lengths since i is even. See moment-cone-checks.txt for
+the counts.

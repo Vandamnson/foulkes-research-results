@@ -1,0 +1,131 @@
+The remaining odd-strip comparisons at small ranks
+6 December 2026
+
+Theorem. In the notation of odd-strip-transfer.txt, suppose
+m is even, 2<=r<30, t>=1 and r+t<m/2. Set d=m-r. Then
+              F_t=[r+t]G(m,r+1)-[d-t-1]G(m,r) >= 0.              (1)
+This is an ordinary binary character inequality. Together with
+odd-gaussian.txt and the r=0,1 analysis of odd-strip-transfer.txt,
+it proves T_z>=0 except for the stated r=0,s=1 exception. The
+separate question of the signs of the Q_z is unaffected.
+
+1. A reduction independent of t
+
+As in odd-gaussian.txt, F_1>=0 follows from one of
+gcd(m-1,r)=1, gcd(m,r)=1, gcd(m+1,r)=1. The three consecutive
+integers are pairwise coprime since m is even, and r<30.
+
+Put P=F_1 and D=[d-r-1]G(m,r)/[r+1]. The Gaussian ratio
+G(m,r+1)/G(m,r)=[d]/[r+1] gives D=-F_0. Hence
+          F_t=[t]P+[t-1]D,
+          x^(-1)P+D=x^(-r-1)G(m,r+1)+x^(d-2)G(m,r).             (2)
+The first identity is the bracket recurrence. The second uses
+x^(-1)[r+1]-[r]=x^(-r-1) and [d-1]-x^(-1)[d-2]=x^(d-2).
+
+For a symmetric Laurent character H write
+mu_l(H)=coeff_(x^(l-1)) H - coeff_(x^(l+1)) H for all integers l.
+At positive l this is the multiplicity of [l]. In particular
+mu_0=0 and mu_(-l)=-mu_l. It is enough to prove
+                  mu_(l+1)(P)+mu_l(D)>=0  for l>=1.              (3)
+Indeed, each negative copy of [l] in D can then be matched with a
+different copy of [l+1] in P. Their contribution to F_t is
+                 [t][l+1]-[t-1][l]=[t+l].
+All other contributions are genuine. By (2), the left side of (3)
+equals mu_(l+r+1)(G(m,r+1))+mu_(l-d+2)(G(m,r)).
+Both terms are nonnegative if l>=d-2, and both vanish for l even.
+Thus we need only the following two Gaussian multiplicities, with
+k=r+1, l odd and 1<=l<d-2,
+         A=mu_a(G(m,k))-mu_b(G(m,k-1)) >= 0,
+         a=l+k,  b=m-k-1-l,  a+b=m-1.                           (4)
+
+2. A low-degree quasipolynomial description
+
+Parametrize (4) by
+    T=floor((k+2)/2),  l=2q+1,  p=q+v+T,  m=2p+2.
+The exact domain is q,v>=0, p>=k. Here b=2p-k-2q, so v>=0
+amounts to positivity of b. All parameters are integers.
+
+Let h=k or k-1, L=a or b respectively, and
+          Q_h(z)=product_(i=2)^h (1-z^i).
+For X>=0 write P_h(X)=[z^X]1/Q_h(z), with its quasipolynomial
+continuation used below. Then
+  mu_L(G(m,h))=sum_(S subset {0,...,h-1}, |S|<h/2)
+                       (-1)^|S| P_h(X_S),
+  X_S=(h(m-h)+1-L)/2-|S|m+sum_(i in S) i.                        (5)
+Indeed take the first difference in the ordinary Gaussian product.
+For |S|>=h/2 the index is negative, since sum S<=h(h-1)/2
+and L>=1. For |S|<h/2 and L<=m, X_S> -deg Q_h because
+X_S>=(1-h^2)/2 and deg Q_h=h(h+1)/2-1, with h>=2.
+The quasipolynomial continuation vanishes at all the negative
+integers strictly greater than -deg Q_h. To see this, the
+continuation by partial fractions satisfies the homogeneous
+recurrence with polynomial Q_h at every integer. This follows
+from the root multiplicities or by quasipolynomial identity from
+the recurrence at sufficiently large integers. Run it backwards
+at indices deg Q_h-1 down to 1 and compare with the coefficient
+sequence extended by zero. This proves (5), including edge values.
+
+3. Certificate at k=3,4
+
+The period in (5) divides H=lcm(2,...,k), and the degree in q,v
+is at most k-2 on each residue pair. Here p>=k means q+v>=1.
+For each residue pair other than (0,0) start at its least
+nonnegative representative. For residue (0,0) use both (H,0)
+and (0,H) as starting points. Increment the coordinates by H.
+The script checks the forward differences of every order (i,j)
+with i+j<=k-2 at each starting point, using direct Gaussian
+coefficients. All are nonnegative. These are exactly the
+coefficients in the product binomial basis in the two increments.
+This proves (4) throughout these residue classes.
+
+4. A period-independent lower polynomial at 5<=k<=30
+
+For each h in (5) and 1<=e<=h, set
+   c=floor(h/e)-[e=1],     J=Phi_e(z)^c.
+Compute the inverse R of Q_h/J modulo J, with deg R<deg J.
+The partial fraction for the roots of order e is
+       R/J=V(z)/(1-z^e)^c,    V=R(1-z^e)^c/J.
+The congruences at every factor J and properness prove that the
+partial fractions add to 1/Q_h. For X congruent to i modulo e
+this fraction contributes the following polynomial in X,
+        B_(e,i)(X) = sum_(j=i mod e) V_j
+                              binom((X-j)/e+c-1,c-1).             (6)
+Here V_j is the coefficient of z^j. Since deg V<ec, the binomial
+polynomial gives zero for 0<=X<j on the same residue class.
+Thus this is the quasipolynomial continuation in Section 2.
+
+Use the e=1 polynomial exactly in (5) for the two terms of (4).
+In the script the subsets are counted by their size s and sum.
+For clarity, writing u=sum S, their arguments X_S are
+
+  h=k     (h-2s-1)q+(h-2s)v+(h-2s)T-2s-h(h-1)/2+u,
+  h=k-1   (h-2s)q+(h-2s-1)v+(h-2s-1)T-2s+(3h-h^2+2)/2+u.
+
+For each e>=2 subtract from the result the following error bound
+for each h, regardless of the sign of its contribution to (4),
+         2^(h-1) sum_t max_i |[X^t]B_(e,i)| (h(p+1))^t.
+Indeed (5) uses at most 2^(h-1) subsets, and |X_S|<=h(p+1).
+For the upper bound on X_S drop -|S|m+sum S<=0, and for the
+lower bound use X_S> -deg Q_h and p>=k. Thus the resulting
+bivariate polynomial Z(q,v) is a lower bound for A.
+
+For the following thresholds Q,V the script expands both
+Z(q+Q,v) and Z(q,v+V) and verifies that all their ordinary
+monomial coefficients are nonnegative in exact arithmetic.
+
+            k             Q        V
+            5            20      320
+            6            20      640
+            7            20      100
+            8            20      160
+            9 through 30 100     100
+
+This leaves only 0<=q<Q, 0<=v<V, q+v+T>=k. Each such point is
+checked directly by integer Gaussian Pascal recurrence. The
+script also checks the domain count separately at each k.
+
+5. Reproduction
+
+Run python3 -B check_small_odd_transfer.py with SymPy installed
+and assertions enabled. The transcript is small-odd-transfer-checks.txt.
+No numerical approximations enter this certificate.

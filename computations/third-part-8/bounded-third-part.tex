@@ -1,0 +1,288 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype,xcolor}
+\usepackage[letterpaper,margin=0.86in]{geometry}
+\usepackage[colorlinks=true,urlcolor=blue!45!black]{hyperref}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\CC}{\mathbb C}
+\newtheorem*{theorem}{Theorem}
+\newtheorem*{lemma}{Lemma}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4.5pt}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Foulkes maps with bounded third part}\\[5pt]
+{\large A linear range from collisions of binary roots}\\[6pt]
+{\small Research note, 5 December 2026}
+\end{center}
+
+\begin{theorem}
+Let \(a,s\ge2\) be integers. Set
+\[
+ B(a,s)=\max\{2s(a-1),(s-1)(3a-2)\}.
+\]
+If \(b\ge B(a,s)\), the canonical map
+\(\Psi_{a,b}\colon\Sym^a(\Sym^b V)\to\Sym^b(\Sym^a V)\)
+over \(\CC\) is injective on all multiplicity spaces indexed by
+\(\lambda\vdash ab\) with \(\lambda_3\le s\). Consequently
+\[
+ [s_\lambda]\,h_a[h_b]\ \le\ [s_\lambda]\,h_b[h_a]
+ \qquad(\lambda_3\le s,\ b\ge B(a,s)).
+\]
+\end{theorem}
+The bound is \(4a-4\) for \(s=2\) and \((s-1)(3a-2)\) for \(s\ge3\).
+The number of rows is unrestricted. This proves a range of the ordinary
+conjecture. The range leaves the general comparison, including growing
+third parts near the diagonal, open.
+
+\subsection*{1. A single root of arbitrary order}
+Write \(U_j=\Sym^j\CC^2\), viewing elements as binary forms. We first
+show that one can recover a polynomial that is linear in one marked
+form by evaluating it at a repeated root of the base form.
+
+\begin{lemma}
+Let \(d\ge2,\ q\ge0,\ N\ge d\). The map
+\[
+ \Sym^q U_N^*\otimes U_{N-d}^*
+ \ \longrightarrow\ U_{dq}^*\otimes\Sym^{q+1}U_{N-d}^*,
+ \qquad A\longmapsto A(\ell^d F;F)                         \tag{1}
+\]
+is injective when \(N\ge(2d-3)q+d-1\).
+\end{lemma}
+\begin{proof}
+The case \(q=0\) is immediate. Put \(t=N-d\), and let
+\[
+ \pi\colon\PP^q\times\PP^1\longrightarrow\PP^{q+1},
+       \qquad(P,v)\longmapsto Pv,\qquad M=\pi_*\OO(d,0).
+\]
+Here a projective space of dimension \(j\) parametrizes binary forms
+of degree \(j\), up to scale. Identify the source of \(\pi\) with the
+universal degree-\((q+1)\) divisor by specifying the linear factor \(v\).
+The map is finite flat of degree \(q+1\), as is also seen on a monic
+chart by adjoining one root of a monic polynomial.
+
+Let \(W\) be the space of coefficients of \(P^d\), of dimension
+\(dq+1\). Equivalently it is spanned by \(P\mapsto P(x)^d\) as the
+evaluation point \(x\) varies. The dual of (1) is identified with
+\[
+ W\otimes H^0(\PP^{q+1},\OO(t))\longrightarrow H^0(M(t)) .   \tag{2}
+\]
+Indeed a degree-\(j\) form evaluated at each of \(m\) points and
+multiplied gives a degree-\(j\) section on \(\Sym^m\PP^1=\PP^m\).
+This identifies \(\Sym^m U_j\) with \(H^0(\PP^m,\OO(j))\), by
+symmetric multilinear polarization and binary duality.
+\newpage
+\subsection*{2. Surjectivity on sections}
+To make the identification in (2) explicit, the dual map sends
+\(\ell^{dq}\otimes F^{q+1}\) to \((\ell^d F)^q\otimes F\).
+On the \(q\) points defining \(P\) and the extra point \(v\), this
+multiplies the section from \(F^{q+1}\) evaluated on \(Pv\) by
+the \(d\)-th power of the product of the \(q\) evaluations of \(\ell\).
+The latter is a coefficient functional of \(P^d\) by binary duality.
+Pure powers span the source.
+
+The bundle map \(W\otimes\OO\to M\) is onto. On the fiber over a
+monic form \(H\), let \(c_i\) be its roots of multiplicities \(m_i\).
+The coefficient sections on the fiber are the coefficients of
+\((H(X)/(X-v))^d\), with \(v\) the specified root. At \(c_i\) the
+jet of order \(j<m_i\) corresponds, up to a nonzero scalar, to
+\[
+               H(X)^d/(X-c_i)^{d+j}.
+\]
+These are polynomials since \(d+j\le dm_i\). They are linearly
+independent after division by \(H^d\), by their distinct principal
+parts. Coordinates can put any finite root set in the monic chart.
+
+Put \(K=\ker(W\otimes\OO\to M)\). On the universal divisor inside
+\(\PP^{q+1}\times\PP^1\), the line bundle defining \(M\) is the
+restriction of \(\OO(d,-d)\). Twist the defining divisor sequence
+by it and take cohomology along \(\PP^1\). This gives
+\[
+ 0\to M\to\OO(d-1)^{q+d}\to\OO(d)^{d-1}\to0 .
+\]
+Thus \(h=\operatorname{rank}K=(d-1)q\) and
+\(\det K=\OO(-h)\), up to a constant line. Resolve
+\(K=\bigwedge^{h-1}K^*\otimes\det K\) using
+\(0\to M^*\to W^*\otimes\OO\to K^*\to0\).
+The term in homological position \(m\) is
+\[
+  \Sym^m M^*\otimes\bigwedge^{h-1-m}W^*\otimes\OO(-h),
+       \qquad 0\le m\le h-1 .
+\]
+The displayed presentation of \(M\), dualized, in turn resolves
+\(\Sym^m M^*\) with summands \(\OO(-m(d-1)-i)\) in position \(i\).
+Both complexes are the usual exterior and symmetric power resolutions
+of a quotient bundle. Exactness can be checked after splitting the
+sequences locally, where it is the exactness of the Koszul complex.
+
+To prove \(H^1(K(t))=0\) it suffices by these two resolutions to
+kill the groups
+\[
+ H^{1+m+i}\big(\PP^{q+1},\OO(t-h-m(d-1)-i)\big).
+\]
+Only \(m+i=q\) could contribute, by line bundle cohomology.
+At those indices the degree is at least \(-q-1\) if
+\(t\ge h+m(d-2)-1\). This holds because
+\(t\ge (2d-3)q-1\) and \(m\le q\). Consequently (2) is onto,
+proving the lemma.
+\end{proof}
+
+\newpage
+\subsection*{3. Several roots with prescribed multiplicities}
+Let \(r=q+p+t\). Consider a polynomial \(A\) of degree \(q\) in
+\(f\in U_N\), multilinear in \(p\) marked arguments of degrees
+\(N-d_i\), \(2\le d_i\le s\), and in \(t\) further arguments of
+degree \(N-1\). No permutation symmetry is needed. Suppose
+\[
+  A\big(f;f/\ell_1^{d_1},\ldots,f/\ell_p^{d_p};w_1,\ldots,w_t\big)=0,
+  \qquad f=F\prod_i\ell_i^{d_i},                            \tag{3}
+\]
+whenever all \(w_j\) vanish at all the specified roots.
+We show \(A=0\) for \(N\ge B(r,s)\) at the initial stage, keeping
+track of the weaker numerical conditions at subsequent stages.
+
+Induct on \(p\), the case \(p=0\) being immediate.
+Fix one factor \(\ell^d\) and put \(G=f/\ell^d\). In \(A\) use
+\(\ell^dG\) as the base, \(G\) for this mark, and multiply every
+other argument by \(\ell^d\). The new tensor satisfies (3) at
+the remaining roots with parameters
+\((N-d,q+1,p-1,t)\). Induction then gives
+\[
+ A(\ell^dG;G,\ell^dH_2,\ldots,\ell^dH_p;
+                       \ell^du_1,\ldots,\ell^du_t)=0            \tag{4}
+\]
+for independent \(G,H_i,u_j\), labeling the chosen mark first.
+
+Fix \(G\) and vary \(\ell\) in \(\PP^1\). For each of the
+\(m=p-1+t\) auxiliary arguments its degree \(D\) is at least \(N-s\).
+Restriction to forms divisible by \(\ell^d\) gives a surjection
+\[
+ U_D^*\otimes\OO\longrightarrow U_{D-d}^*\otimes\OO(d)
+ \quad\text{with kernel}\quad \OO(d-1-D)^{d}.
+\]
+Indeed the \(d\) partial derivatives of order \(d-1\), evaluated at
+the root, are independent and their common kernel is the space of
+forms divisible by \(\ell^d\). Apply these restrictions one factor at
+a time. The kernel of their tensor product has a filtration with
+successive quotients consisting of one kernel, earlier targets and
+subsequent trivial factors. By (4) the original coefficient tensor is
+a section of this kernel twisted by \(\OO(dq)\). If \(m>0\), each
+line summand in the filtration has degree at most
+\[
+ dq+d-1-N+s+d(m-1)=d(r-1)+s-1-N\le sr-1-N .
+\]
+Thus \(N\ge sr\) frees every auxiliary argument, since negative
+line bundles have no sections. When \(m=0\) there is nothing to free.
+Apply (1) to the single remaining mark to conclude \(A=0\).
+
+After \(i\) removals \(N_i\ge N-is,\ q_i=q+i\). Stages with
+auxiliary arguments have \(i\le r-2\), so \(N_i\ge sr\) follows from
+\(N\ge2s(r-1)\). For the single-mark lemma \(i\le r-1,\ q_i\le r-1\).
+Since \(N\ge(s-1)(3r-2)\) we have
+\(N_i\ge(2s-3)(r-1)+s-1\). This is at least \(s\) for \(r,s\ge2\),
+and suffices for (1) at every stage.
+
+\newpage
+\subsection*{4. Extracting the mixed incidence tensor}
+Evaluate the canonical pullback on two even and \(s\) odd variables.
+The universal degree-\(b\) form has a coefficient form \(f_S\in
+U_{b-|S|}\) for each subset \(S\) of the odd variables. Its coefficient
+variables have parity \(|S|\bmod2\). Write \(f=f_\varnothing\),
+\(g_j=f_{\{j\}}\). On a monic chart with distinct roots \(z_i\)
+of \(f\), the odd coefficient of color \(j\) in factor \(i\) is
+\(g_j(z_i)/f'(z_i)\), by interpolation. Thus the \(g_j\) are free
+exterior variables. Up to a sign depending only on \(S\), multiplication
+of the factors gives, in increasing color order,
+\[
+ f_S(x)=f(x)\!\sum_{\sigma:S\hookrightarrow\{1,\ldots,b\}}
+          \prod_{j\in S}\frac{g_j(z_{\sigma(j)})}
+          {(x-z_{\sigma(j)})f'(z_{\sigma(j)})}.                 \tag{5}
+\]
+Reordering odd variables and their odd coefficients cancels both
+permutation signs. The remaining overall sign is immaterial.
+
+Assume there is a degree-\(a\) relation in a fixed multidegree in
+the colors. For a monomial let \(W\) count colors with multiplicity
+in factors \(f_S\) of size at least two, and \(p\) count those factors.
+Among terms with nonzero coefficients choose \emph{maximal \(W\), then
+minimal \(p\)}. Fix one such multiset \(S_1,\ldots,S_p\), and polarize
+its coefficient to obtain the tensor \(A\) of Section 3, with
+\(q\) copies of \(f\), marks \(d_i=|S_i|\), and \(t\) singleton slots.
+Repeated odd slots are alternated and even ones symmetrized.
+
+Coalesce \(d_i\) roots at each of \(p\) distinct centers \(c_i\)
+as \(c_i+\epsilon_i\zeta\), where \(\zeta^{d_i}=1\).
+The remaining roots are generic. The bound on \(b\) ensures there
+are enough slots. Extract the Laurent coefficient at
+\(\prod_i\epsilon_i^{-d_i(d_i-1)}\). A selection of one slot at
+center \(i\) in (5) costs at most \(d_i-1\) orders of pole there.
+The free singletons have no poles. Hence at least \(d_i\) selections
+are needed at every center. Maximality of \(W=\sum_i d_i\) forces
+equality everywhere, with every selection contributing its top pole.
+
+Group (5) by the number \(k\) of selections at a given center within
+one factor. Each group is invariant under multiplying \(\epsilon_i\)
+by a primitive \(d_i\)-th root, which just permutes the cluster.
+Its top pole of order \(k(d_i-1)\) therefore vanishes unless
+\(d_i\mid k\). Thus an entire cluster must come from a single factor.
+Minimality of \(p\) excludes a factor supplying several clusters,
+since every factor must be used. This proves a bijection between
+the marks and clusters, even for marks of size four or larger.
+
+\newpage
+\subsection*{5. Separating the colors and concluding the proof}
+For the mark \(S_i\) matched to center \(c_i\), the top coefficient
+in (5) is a nonzero scalar times
+\[
+        K_i(x)\prod_{j\in S_i}g_j(c_i),\qquad
+        K_i=f_0/(x-c_i)^{d_i},\quad
+        f_0=F\prod_i(x-c_i)^{d_i}.
+\]
+Indeed the leading derivative at a root in the cluster is
+\(d_i\epsilon_i^{d_i-1}\zeta^{d_i-1}K_i(c_i)\), with \(K_i(c_i)\ne0\).
+The \(d_i!\) assignments inside a full cluster give identical products
+in the prescribed color order. Assignments between repeated marks
+give the usual polarization, including its alternating signs for
+odd marks. Equivalently, substitute the sum of the cluster leading
+forms into each homogeneous block in the superalgebra and take its
+multilinear component. The factorial factors are nonzero over \(\CC\).
+
+For each color extend the independent evaluations at \(c_1,\ldots,c_p\)
+to a basis of \(U_{b-1}^*\). In the exterior algebra take the component
+using exactly the indicated \(W\) evaluation generators, with the
+remaining generators drawn from their chosen complements. A different
+assignment of color sets has a different list of \(W\) required
+generators, so cannot contribute. The complement coordinates are
+linear functions on the common kernel of all the evaluations. Thus
+the relation gives precisely
+\[
+              A(f_0;K_1,\ldots,K_p;w_1,\ldots,w_t)=0
+ \quad\text{for every } w_j \text{ vanishing at all }c_i .
+\]
+This extends from the monic chart and generic distinct centers by
+homogeneity and polynomial continuation. Section 3 gives \(A=0\),
+contradicting the choice of its nonzero coefficient. If \(p=0\),
+independence of \(f\) and the singletons gives the contradiction
+directly.
+
+Finally, the canonical map is a place permutation between the two
+averaging projections in the tensor power. In the decomposition for
+the symmetric group, evaluation on a super vector space changes the
+Schur factor and preserves the multiplicity matrix. The nonzero Schur
+factors on \(\CC^{2|s}\) are exactly those satisfying \(\lambda_3\le s\).
+Indeed even entries form a subdiagram with at most two rows and the
+odd part has strictly increasing rows. Conversely one may fill the
+first two rows by their even row indices and all remaining rows by
+their odd column indices. This is the hook Schur rule. Injectivity of
+the pullback just proved gives the stated result. \hfill\(\square\)
+
+\subsection*{Independent finite checks}
+The companion script \texttt{check\_higher\_incidence.py} tests the
+incidence tensors directly by modular evaluation at characteristic
+\(1009\). Four scalar examples of orders \(3,3,4,5\) have full ranks
+\(18,270,1050,1836\). Five examples involving multiple marks have
+full ranks \(792,99,15,504,990\), including a repeated odd mark and
+an auxiliary singleton. These computations check examples of the
+incidence assertion. The argument above establishes the uniform bound.
+\end{document}

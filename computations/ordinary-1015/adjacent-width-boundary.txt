@@ -1,0 +1,97 @@
+An exact character formula for all tails of width a+1
+5 December 2026
+
+Over C let I(n,eta) be the multiplicity of the trivial S_n-module in
+S_eta(Std_n), where Std_n is the sum-zero subspace in the n-dimensional
+permutation representation. Let m=a+1 and nu=(m,tau) have at most a-1
+parts. At (a,m) consider lambda=(am-|nu|,nu), necessarily a partition.
+The source h_a[h_m] has coefficient I(m-1,nu). Write nu^(j) for nu
+with its first j rows deleted and t for the number of leading rows m.
+The target h_m[h_a] has coefficient
+
+    I(m,nu)-I(m-1,nu^(1))                            for m even,
+    sum_{j=0}^t (-1)^j I(m-j,nu^(j))                  for m odd.
+
+Proof. Put H=sum_{k>=0}h_k(X) and E=prod_(x in X)(1-x), and take the
+coefficient of s_nu after first-row extraction, as in width-propagation.txt.
+In the homogeneous-degree completion, E h_n[H] is the character of
+Sym(Std_n tensor X)^{S_n}. Indeed, h_n[H] is the invariant part of
+the n-fold tensor power of Sym(X), i.e. the symmetric algebra on n copies
+of X. The permutation representation splits as Std_n plus its trivial
+line. The trivial factor in its symmetric algebra has character 1/E.
+The Cauchy formula gives [s_eta] E h_n[H]=I(n,eta).
+
+For the source, replacing sum_{k=0}^m h_k by H has no effect at width m:
+every omitted contribution contains a constituent of width greater than m.
+The target inner alphabet is sum_{k=0}^{m-1} h_k. In the coefficient of
+s_nu the generating series in its outer degree is obtained from the one
+for H by multiplying by sum_{j>=0} (-z)^j e_j[h_m]. Indeed this inverts
+the complete-symmetric series on h_m; the factors for every h_k with
+k>m disappear at width m. Any contributor from e_j[h_m] lies inside
+nu, has size jm and at most j rows. It must be the rectangle (m^j).
+Its multiplicity in (Sym^m)^{tensor j} is one by Pieri. In j variables
+its line is the m-th power of the determinant of the j vectors, so that
+permuting the j slots acts by sign^m. Its multiplicity in the exterior
+power e_j[h_m] is one if m is odd or j<=1, and otherwise zero. Removing
+this rectangle leaves precisely nu^(j) for j<=t. Littlewood–Richardson
+and the formula for E h_(m-j)[H] give the two target formulas.
+
+Finite computation and consequence
+
+At m=12 all 293,930 partitions in this family satisfy the inequality. Of
+them 293,338 are strict and 592 are equalities. The maximum difference
+is 382,507,449,904. Longer partitions have zero source. Therefore by
+width-propagation.txt the ordinary conjecture holds at (11,b) on all
+partitions of second part 12 for every b>=12. Second parts at most 11
+already follow from the diagonal. At m=13 the same computation covers
+all 1,144,066 tails. There are 1,142,996 strict inequalities and 1,070
+equalities. The maximum gap is 212,954,459,550,105. The inequality
+therefore also holds at every (12,b), b>=13, for second part 13. No
+canonical map enters this argument.
+
+The calculation is by exact character averaging. In an exterior basis
+of k=m-2 particles at positions 0,...,m+k-1, start in positions
+0,...,k-1. A shape eta corresponds to the set of shifted exponents
+eta_i+k-i. If S is the nilpotent one-position shift, and a permutation
+has cycle lengths c, let L=(1-S) product_c (1-S^c)^(-1). Its single
+particle matrix entries are h_(i-j)(Std_n evaluated at the permutation).
+The coefficient of eta in the k-th exterior power of L on the initial
+vector is their Jacobi–Trudi determinant, namely the character of
+S_eta(Std_n) at that permutation. All needed shapes are evaluated at once.
+To apply (1-S^c)^(-1), successively add position i to i+c in order of
+increasing i. To apply 1-S, subtract position i from i+1 in decreasing
+order. Each shear moves an occupied particle into an empty position with
+the sign given by the intervening particles. The last possible position
+accounts exactly for the width bound. Sum with each conjugacy class size.
+
+The computation uses residues modulo 2^128 only before the character
+average is divided by n!. The numerator equals n! I(n,eta) and is
+nonnegative. To certify exact recovery take d=n-1. Branching the rectangle
+(m^d) from GL_(2d) to GL_d times GL_d gives
+
+    sum_{eta inside (m^d)} (dim S_eta(C^d))^2 = dim S_(m^d)(C^(2d)).
+
+Complementary shapes have equal dimension by duality. For longer eta
+the character is zero. The right side is the Weyl product
+product_{0<=i<d<=j<2d}(m+j-i)/(j-i). The independent audit checks with
+exact integers that (n!)^2 times this product is below 2^256 for all
+group orders used. Thus the residue is the exact numerator. Final
+alternating combinations also recover the exact value: they are actual
+multiplicities bounded by I(m,nu), since the capped representation embeds
+in its inner-stable version by highest-vector multiplication across
+inner degree (equivalently, the translation-invariant homogeneous
+polynomials with bounded degree in each of m slots are a subspace of all
+centered multisymmetric polynomials).
+
+Reproduce from this directory:
+
+    clang++ -std=c++20 -O3 check_width_boundary.cpp -o /tmp/width-boundary
+    /tmp/width-boundary 12 > /tmp/width-12.txt
+    /tmp/width-boundary 13 > /tmp/width-13.txt
+    python3 audit_width_boundary.py /tmp/width-12.txt /tmp/width-13.txt
+
+The number of shapes with first tail row m in a k-by-m rectangle is
+binomial(m+k-1,k-1). The audit also checks sampled coefficients with a
+separate arbitrary-precision Jacobi–Trudi determinant, summing conjugacy
+classes independently. It checks small ternary samples against direct
+weight counts in the two original plethysms.

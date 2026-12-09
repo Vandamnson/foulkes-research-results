@@ -1,0 +1,344 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.86in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,microtype,booktabs,xcolor,fancyhdr}
+\usepackage[colorlinks=true,urlcolor=blue!50!black]{hyperref}
+\definecolor{ink}{HTML}{163B56}
+\newcommand{\secx}[1]{\subsection*{\color{ink}#1}}
+\newcommand{\gn}[2]{\genfrac{[}{]}{0pt}{}{#1}{#2}_q}
+\newcommand{\ind}{\boldsymbol{1}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\file}[1]{{\small\texttt{\detokenize{#1}}}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\color{ink} Ordinary Foulkes multiplicities}
+\fancyhead[R]{\small\color{ink} Three rows}\fancyfoot[C]{\thepage}
+\setlength{\headheight}{14pt}
+\newtheorem*{thm}{Theorem}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries\color{ink} Three-row Foulkes at third part seven}\\[5pt]
+{\small A computer-assisted proof with a uniform estimate for the periodic terms}
+\end{center}
+\begin{thm}
+For $1\le a\le b$ and every partition $\lambda=(ab-r-7,r,7)$,
+\[
+        [s_\lambda]\big(h_b[h_a]-h_a[h_b]\big)\ge0.
+\]
+\end{thm}
+The argument concerns ordinary multiplicities over $\mathbb C$.
+Its main step is a lower bound on the multiplicities of a binary
+character. The lower bound has period four even though individual
+partition counts have period sixty in $q$.
+
+\secx{1. Range and binary reduction}
+Write $d=b-a$. For $d=0$ there is equality. For $d=1$ use
+\file{seventh-part-adjacent.txt}. The incidence theorem of
+\file{incidence-threshold.tex} with $s=T=7$ covers
+$b\ge11(a-1)+1$ for $a\ge3$, and for $a\le2$ the source vanishes by
+Pieri. The remaining range is
+\[
+                       2\le d\le10a-11.                         \tag{1}
+\]
+For $a\le13$ we check it directly in Section 7. Assume $a\ge14$ below.
+
+Put $q=t^2$, $T=t^a$, $Y=t^d$, $D_j=\prod_{k=1}^j(1-q^k)$ and
+$K=(1-q)D_5$. Let $I_c=(t^c-t^{-c})/(t-t^{-1})$.
+For $c>0$ this is the character of the irreducible binary module
+$U_{c-1}=\Sym^{c-1}\mathbb C^2$, with $I_{-c}=-I_c$ and $I_0=0$.
+Set $w=a+b-7$, $W=U_{w-1}$, and $H_i=\bigwedge^{a-i}W$.
+We use the same symbols for modules and their characters. Thus
+$H_i=t^{-(a-i)(b-7+i)}\gn{w}{a-i}$.
+Define
+\[
+ Z=t^{-ab+7}[z^7](1-z)(1-z/q)(h_b[h_a]-h_a[h_b])(1,q,z).
+\]
+The ternary Weyl formula gives the desired coefficient as
+$[t^{-ab+7+2r}](1-q)Z$. We prove that $Z$ is a genuine binary
+character in the specified range. Our decomposition is
+\[
+             Z=\frac{R}{K}H_3+\sum_{0\le i\le7,\ i\ne3}P_iH_i.       \tag{2}
+\]
+Some intervals in $P_i$ are negative and $R/K$ can have poles.
+The next sections give the exact identity, remove the poles and
+account for the negative intervals by exterior comultiplication.
+
+\newpage
+\secx{2. Certifying the decomposition}
+Write $P_i=\sum_{j\in S_i} I_{a+j}$ using multisets of shifts.
+Use the following lists, retaining repetitions.
+\begin{align*}
+ S_0&=(4),& S_7&=(d-4),\\
+ S_1&=(2-d,2-d,4-d,6-d,8-d,d),&
+ S_6&=(-8,-6,-4,-4,2d-2,2d),\\
+ S_5&=(-d-14,-d-10,-d-10,-d-8,&&\phantom{S_6={}}\\[-6pt]
+ &\quad -d-6,-d-6,-d-6,d).
+\end{align*}
+Append two copies of $d+2,d+4,\ldots,3d-4$ to $S_5$, empty for $d=2$.
+Take two copies of $-2d-2,-2d,\ldots,-4$ for $S_2$, delete one $-4$
+and append $-8$. Also append $-2d+2j$ for $0\le j\le5$ with respective
+multiplicities $1,4,3,3,1,2$.
+
+For $S_4$ and $R$ use the tables $C_{vk}$ and $R_{ivk}$ specified
+algorithmically below, one pair of tables per $d\bmod4$. They give
+\[
+ \sum_{j\in S_4}t^j=\frac{\sum C_{vk}Y^vt^k}{(1-t^4)(1-t^6)},
+ \qquad R=\sum R_{ivk} T^iY^vt^k.
+\]
+Here $1\le v\le4$ and $-8\le k\le22$ in $C$. In $R$ the bounds are
+$|i|\le5$, $|v|\le3$, $-15\le k\le47$ and $|R_{ivk}|\le27$.
+
+To construct the tables put $x=T^2,y=T^2Y^2$ and normalize the
+uncentered slice by multiplying by $D_7D_aD_b/D_w$. Each partition
+of $s$ into $k$ positive parts with multiplicities $m_j$ gives the term
+\[
+ D_7\prod_{l=k}^6(1-xy/q^l)\prod_{l=0}^{k-1}(1-y/q^l)
+       \prod_j\prod_{l=1}^{m_j}\frac{1-xq^{l-j}}{1-q^l}.
+\]
+Indeed each positive transverse size gives one Gaussian, and the
+zero slots give $\gn{a+b-k}{a}$. Subtract the swapped term and combine
+$s=7,6,5$ with weights $1,-1-1/q,1/q$ to obtain $P$.
+In this normalization $H_i$ contributes $D_7B_i$ where
+\[
+ B_i=T^7 t^{-7-i(7-i-d)}
+  \prod_{l=0}^{i-1}(1-x/q^l)\prod_{l=0}^{6-i}(1-y/q^l).
+\]
+The normalized identity to be checked is
+\[
+ (1-q)P=D_7\sum_{i\ne3}B_i(1-q)P_i+B_3(1-q^6)(1-q^7)R.          \tag{3}
+\]
+
+\newpage
+\secx{3. Constructing and checking the tables}
+In \file{ternary_gaussian.py} take $d=116,117,118,119$ with $t,T$
+independent. Starting at $P$, remove $D_7 B_iP_i$ in the order
+$0,1,2,7,6,5,4$. At each step evaluate the current remainder divided
+by $D_7 B_i$ at $T=t^{a_0}$ where $a_0=i$ for $i<3$ and
+$a_0=7-i-d$ otherwise. Write the resulting character as a signed sum
+of intervals. Lift each signed length $l$ to $a+l-a_0$, counting a
+negative interval by a negative length. This gives candidate $P_i$.
+Multiply the shift polynomial for $P_4$ by $(1-t^4)(1-t^6)$.
+Obtain $R$ by (3). In both outputs split each $t$-exponent $e$ into
+$vd+k$ by rounding $e/d$ to the nearest integer $v$. This specifies
+the tables completely.
+
+The construction only proposes coefficients. The checker verifies
+(3) independently at $d=2,\ldots,101$. For each residue class this
+gives 25 evaluations at distinct $Y=t^d$. Both sides are polynomials
+in $Y$ of degree at most 14 over $\mathbb Q(t,T)$. The raw terms
+have at most seven factors containing $y$, also after swapping.
+The $Y$-exponents in $B_i$ range from $i$ to $14-i$.
+The two step-two lists are geometric series with endpoint slopes
+of absolute value at most two and three, respectively. The $P_4$
+formula and its reciprocal have slopes bounded by four. Combining
+these bounds gives the claimed degree range. Hence (3) holds for
+all $d\ge2$.
+
+The shift polynomial for $P_4$ has nonnegative integer coefficients
+supported at $j\ge-2$. To see polynomiality up to a Laurent shift,
+the denominator has roots of order dividing 12 with multiplicity at
+most two. On a class modulo 12, evaluation of the numerator and its
+first derivative there is affine in $d$. Two exact divisions per
+class suffice. The checker divides and checks signs for $2\le d<60$.
+
+For larger $d$ put $f(n)=[t^n]\big((1-t^4)(1-t^6)\big)^{-1}$, meaning the
+coefficient of $t^n$ in the reciprocal product, zero for $n<0$.
+On nonnegative classes modulo 12 this is affine. Thus between
+successive breakpoints $vd+k$ the sum
+$\sum C_{vk} f(j-vd-k)$ is affine in $(j,d)$ for fixed residues.
+The breakpoints have fixed order for $d\ge36$. On each half-open
+interval check the first and last $j$ of each residue at the first
+eligible $d\ge36$ in each class, and their increments at $d+12$.
+All are nonnegative. If an interval initially omits a residue, it
+has constant length or grows by at least 12 on the next step. Above
+the final breakpoint the coefficients vanish by exact divisibility
+and the degree bound. Below the first they vanish by definition.
+
+\newpage
+\secx{4. Removing the poles}
+Set $E=R/K$. The table has $R_{ivk}=R_{-i,-v,32-k}$ and every
+exponent after substitution has parity $a+d+1$. Thus $E$ is
+reciprocal and has this parity. For each $n=3,4,5$ we use at most
+one correction. Choose either of the following directions
+\[
+ (\epsilon,u,v)=(1,a-3,b-3)\quad\text{or}\quad(-1,b-4,a-2).
+\]
+For $i=1,2$ the Gaussian ratio is
+$H_{3+\epsilon i}/H_3=\prod_{j=0}^{i-1} I_{u-j}/I_{v+j}$.
+Subtract from $E$ the cost on the left and add to $P_{3+\epsilon i}$
+the bonus on the right,
+\[
+     \frac{I_L}{I_n}\prod_{j=0}^{i-1}I_{u-j},
+       \qquad \frac{I_L}{I_n}\prod_{j=0}^{i-1}I_{v+j}.               \tag{4}
+\]
+This preserves (2). Take $i=1+((-v)\bmod n)$, retaining $i\le2$
+and $u\bmod n\ge i$. For $i=1$ take $L=v-n+j$, $0\le j<2n$.
+For $i=2$ take $L=1+j$, $0\le j<\min(6,2n)$. Retain the required
+parity. Every bonus is genuine. For $i=1$, $I_v/I_n$ is a symmetric
+string of weights with extreme centers $\pm(v-n)$. Each translate
+of $I_L$ ends at or above $-1$, so no negative first difference
+occurs at a nonpositive weight. For $i=2$ use the same argument
+on $I_{v+1}I_v/I_n$, then tensor with $I_L$.
+
+The following rule selects the corrections reproducibly. Multiply
+the cost by $K$, remove the common parity from it and $R$, and
+compare their residues modulo $\Phi_n(q)$. If $R$ has zero residue
+use no correction. Otherwise take the first match in the displayed
+direction order and increasing $j$. This works in every class of
+$a\bmod 2n$, $d\bmod\operatorname{lcm}(4,2n)$, since each exponent
+depends affinely on $a,d$. There are 64 nonzero rules, all with $i=1$
+for $n=3$. Other orders in this list are regular at the selected root.
+
+At $q=-1$ only the order-four cost can matter. Check the alternating
+moments of orders zero and one of the corrected numerator on two
+values per variable per class modulo eight. At $q=1$ the costs are
+regular. Check moments of $R$ through order five at six values of
+$a$ and six values of $d$ per class of $d$ modulo four. These tests
+suffice by polynomial interpolation in each variable. Explicitly
+the moment of order $h$ uses $c k^h$ for each term $ct^k$, with
+factor $(-1)^{\lfloor k/2\rfloor}$ at $-1$. These are exactly the
+orders required by $K$. Monic division up to a unit gives a reciprocal
+Laurent polynomial $E'$ over the integers after the corrections.
+
+\newpage
+\secx{5. Paying for negative intervals}
+A negative interval $I_{-r}$ in $P_2$ can be paid for by subtracting
+$I_r W$ from $E'$. In $P_1$ or $P_5$ subtract
+$I_r\bigwedge^2W$ instead. Indeed $H_2$ embeds in $W\otimes H_3$ and
+$H_1$ in $\bigwedge^2W\otimes H_3$ by exterior comultiplication.
+Composition with multiplication is a nonzero scalar. For $H_5$ use
+the dual inclusion, since exterior multiplication onto $H_3$ is
+surjective and these binary modules are self-dual. These are all
+possible negative intervals. Denote the remaining central coefficient
+by $F$. If $F$ is genuine, so is $Z$.
+
+For $m\ge0$ of parity $a+d+1$ define
+\[
+ G_m=\sum_{i,v,k} R_{ivk}\,p\big((-ia-vd-m-k)/2\big),
+ \qquad p(n)=[q^n]D_5^{-1},
+\]
+with $p(n)=0$ at negative or nonintegral arguments.
+This gives $[t^{-m}](1-q)E$ before costs and charges.
+For $I_u I_L/I_n$ the corresponding coefficient is
+\[
+ \delta(h)-\delta(h-2u)-\delta(h-2L)+\delta(h-2u-2L),
+ \quad h=u+L-n-1-m,
+\]
+where $\delta$ indicates nonnegative multiples of $2n$.
+The last term vanishes. For $i=2$ replace $L$ in this formula
+by $u-1$ and sum over shifts of $m$ by the weights of $I_L$.
+Even then the last term vanishes since $L\le6$ and $u\ge11$.
+Thus all costs together subtract at most $1+6+6=13$.
+
+A charge at $P_1,P_5$ counts the values
+$z=2w-4,2w-8,\ldots\ge0$ with
+$|m-r+1|\le z\le m+r-1$, by Clebsch--Gordan and the swap sign.
+There are at most twelve charges, each with $r\le d-a+14$.
+For $P_2$ a charge contributes one exactly when
+\[
+                  \max(w-m,m+2-w)\le r\le w+m.
+\]
+The candidate lengths are $2d+2-a-2j$ for $j\ge0$, counted twice,
+and the fourteen extra lengths $2d-a-2j$ from Section 2. Only positive
+lengths contribute, so the extended progression adds nothing.
+
+Put $M=3a+3d$. All charges and costs vanish for $m>M$.
+For $0\le m\le M$ put $h=M-m$. Each exterior-square count is at
+most $m+1$ by the width of its interval, and at most $h+1$ since
+$2w-4-(m-r+1)\le h$. The doubled progression contributes at most
+$2(m+1)$ and at most $2(h+1)$ by its upper endpoint $2d+2-a$.
+Hence the total to subtract is at most
+$14\min(m,h)+50$, including the fourteen extras and the costs.
+
+\newpage
+\secx{6. Proof of the sign on unbounded ranges}
+Group the preceding sum as $G_m=\sum g_{uv}(ua+vd-m)$, where
+$g_{uv}(z)=\sum_k R_{-u,-v,k}p((z-k)/2)$, for each class of $d$
+modulo four. Terms with $u,v\le0$ vanish in our range. By partial
+fractions each group is polynomial of degree at most four on each
+class of $z$ modulo 120 for $z\ge47$. It is zero for $z<-15$.
+
+For $m>M$ only $(5,3),(5,1),(3,3)$ can contribute, as checked by
+the least $k$ of each group. The first two contribute
+$g(z)-g(z-2d)$ with $g=g_{5,3}$ and $z=5a+3d-m$ odd. The function
+$g$ vanishes below 15 and $g(z)-g(z-2)\ge1$ for odd $z\ge15$.
+The checker verifies this directly through 47 and then by nonnegative
+forward differences through degree four on 60 progressions of
+step 120. The last group contributes at least $-1$ and vanishes
+unless $m=M+1,M+3$. In those two cases $z\ge2a-3\ge25$.
+This proves nonnegativity above $M$.
+
+For $m\le M$ and $a\ge80$ we bound each group separately. Fix
+$e\in\{47,48,49,50\}$ and write $z=e+4j$ for $j\ge0$.
+Interpolate the quartic $Q(j)$ at $j=0,30,60,90,120$ from the group.
+The difference $g_{uv}(e+4j)-Q(j)$ is constant on each class
+modulo 30. Indeed it has degree at most four there, and the checker
+compares its first five values. Replace the difference by the smallest
+of the 30 constants. This gives a polynomial lower bound on each
+class modulo four, integral after scaling by 2880. Below 47 use the
+exact values.
+
+Cut the cone $0\le d\le10a$, $0\le m\le M$ by $m=ua+vd$ for all
+active groups, including $m=a+d$. In the section $a=1$ split at
+every intersection in $d/a$ and triangulate each strip between
+successive lines. This gives 99 simplicial cones. For each cone
+enumerate the lattice points of its half-open fundamental
+parallelepiped by determinants and check the count against its volume.
+Split the coefficients of the primitive rays modulo four. This fixes
+all residues. Subtract $14m+50$ on $m\le a+d$ and $14(M-m)+50$
+on the other side. Both bounds are valid by Section 5.
+
+Split off initial slices of each free ray until $a\ge80,d\ge2$
+hold or are impossible, and every varying form $ua+vd-m$ has absolute
+value at least 48. Each form has a fixed weak sign on each cone,
+so a cut either drops one direction or advances toward its threshold.
+Constant forms are evaluated exactly or with the stated bound.
+
+\newpage
+\secx{7. Verification and reproduction}
+The resulting lower bounds are polynomials of total degree at most
+four in the nonnegative ray steps. The checker evaluates every
+polynomial through total step four and recovers the coefficients
+in the product binomial basis by triangular subtraction.
+All coefficients are nonnegative on all 4,440,817 regions
+(20,658,175 evaluations). This proves $[t^{-m}](1-q)F\ge0$ for
+$a\ge80$. The opposite parity is absent.
+
+For $14\le a<80$ and (1), compute $G_m$ minus the exact charges
+for every $m\le M$ of the specified parity. In 29,898 pairs there
+are 14,473,701 labels. All except 19 give at least 13, covering
+the costs. For those 19 use exact Laurent division after (4) and
+the full tensor products of Section 5. The smallest resulting
+multiplicity is one. This proves genuineness in this range too.
+
+For $a\le13$ compute the ordinary multiplicities directly. A
+multiset recurrence on positive $z$ slots records the slot count
+and $z$-degree through seven, with $q$ evaluated at $2^{256}$.
+For $k$ positive slots multiply by the zero-slot Gaussian
+$\gn{a+b-k}{a}$ on the target side and by $\gn{a+b-k}{b}$ on the
+source side, omitting impossible slot counts. Multiply the transverse
+slice by $q$ to clear its negative shift and take first differences.
+The positive-slot multiset count is bounded by $(7b+1)^7$ by padding
+with blanks. Each Gaussian has coefficient sum at most $2^{a+b}$.
+The signed Weyl combination therefore has coefficient magnitudes
+below $2^{a+b+70+6}<2^{255}$ as $a\le13,b\le132$. Half-radix
+bias in each tested digit recovers the sign exactly, including all
+lower digits. There are 195,543 dominant labels in 747 pairs, with
+194,361 strict inequalities. This completes the proof.\hfill$\square$
+
+\secx{Reproduction}
+\raggedright
+Run \file{check_seventh_part_adjacent.py} with SymPy for the
+adjacent input.
+
+Compile \file{check_seventh_prefix.cpp} with
+C++17, GMP and GMPXX, compare its output with
+\file{seventh-prefix-checks.txt}, then run
+\file{check_seventh_general.py} with Python 3 and assertions enabled.
+It builds \file{check_seventh_cones.cpp}, checks 100 identities,
+and cross-checks 2,057 ordinary multiplicities by an independent
+multiset recurrence and 3,433 residual values by Laurent division.
+The C++ tables use indices below 8,000. A partition count there
+is at most $8000^4$, and each sum has at most 32 terms of magnitude
+at most 27 times this bound, within the signed 64-bit range.
+Scaled sums and differences use signed 128-bit integers.
+\end{document}

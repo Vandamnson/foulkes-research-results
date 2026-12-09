@@ -1,0 +1,83 @@
+FixedRank.TiltBridge.prefactor_log (a : ℕ) {z : ℝ} {x : Fin 3 → ℝ} (hz : 0 < z) (hz1 : z < 1)
+  (hx : ∀ (i : Fin 3), 0 < x i ∧ x i ≤ 1) (hx0 : x 0 = 1) :
+  -Real.log (FixedRank.Conditioned.prefactor a z x) =
+    FixedRank.BinaryTilt.cost (x 1) z (a + 1) +
+      ∑ j ∈ Finset.range a, FixedRank.BinaryTilt.cost (x 1) (FixedRank.TiltBridge.shells z (x 2) j) (a - j)
+'FixedRank.TiltBridge.prefactor_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TiltBridge.enlarged (q z t : ℝ) {a N : ℕ} (ha : a ≤ N) :
+  FixedRank.BinaryTilt.tailCost q (FixedRank.TiltBridge.shells z t) a N =
+    ∑ j ∈ Finset.range a, FixedRank.BinaryTilt.cost q (FixedRank.TiltBridge.shells z t j) (a - j)
+'FixedRank.TiltBridge.enlarged' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TiltBridge.identity {a N : ℕ} (ha : a ≤ N) {z : ℝ} {x : Fin 3 → ℝ} (hz : 0 < z) (hz1 : z < 1)
+  (hx : ∀ (i : Fin 3), 0 < x i ∧ x i ≤ 1) (hx0 : x 0 = 1) :
+  FixedRank.BinaryTilt.product (x 1) z (FixedRank.TiltBridge.shells z (x 2)) a N =
+    (FixedRank.Conditioned.prefactor a z x)⁻¹
+'FixedRank.TiltBridge.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TiltBridge.envelope {ρ z t : ℝ} (hz : 0 < z) (hz1 : z < 1) (ht : 0 < t) (ht1 : t ≤ 1) (htr : t ≤ ρ) (j : ℕ) :
+  0 ≤ FixedRank.TiltBridge.shells z t j ∧
+    FixedRank.TiltBridge.shells z t j ≤ ρ ∧ FixedRank.TiltBridge.shells z t j ≤ ρ ^ j
+'FixedRank.TiltBridge.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TiltBridge.prefactor_bound {ρ ε κ : ℝ} (hr : 0 ≤ ρ) (hr1 : ρ < 1) (he : 0 < ε) (hk : 0 < κ) (hk1 : κ ≤ 1) :
+  ∃ c,
+    0 < c ∧
+      ∃ A,
+        ∀ (a b : ℕ),
+          A ≤ a →
+            (1 + κ) * ↑a ≤ ↑b →
+              ∀ (z : ℝ) (x : Fin 3 → ℝ),
+                0 < z →
+                  z < 1 →
+                    (∀ (i : Fin 3), 0 < x i ∧ x i ≤ 1) →
+                      x 0 = 1 →
+                        x 2 ≤ ρ →
+                          ε ≤ x 1 ^ (a + 1) →
+                            ε ≤ z * x 2 →
+                              ∃ w,
+                                0 < w ∧
+                                  w < 1 ∧
+                                    FixedRank.Conditioned.prefactor a z x * z ^ b ≤
+                                      FixedRank.Conditioned.prefactor b w x * w ^ a * Real.exp (-c * ↑a)
+'FixedRank.TiltBridge.prefactor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TiltBridge.count_mass_le {d : ℕ} (a b : ℕ) {z : ℝ} {x : Fin (d + 2) → ℝ} (hz : 0 < z) (hz1 : z < 1)
+  (hx : ∀ (i : Fin (d + 2)), 0 < x i ∧ x i ≤ 1) : FixedRank.Conditioned.countMass a b z x ≤ 1
+'FixedRank.TiltBridge.count_mass_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TiltBridge.source_le {d a b : ℕ} {l : FixedRank.Shape (d + 1)} (hl : FixedRank.IsShape a b l) {z : ℝ}
+  {x : Fin (d + 2) → ℝ} (hz : 0 < z) (hz1 : z < 1) (hx : ∀ (i : Fin (d + 2)), 0 < x i ∧ x i ≤ 1) :
+  (FixedRank.Conditioned.integral a b l z x).re ≤ 1
+'FixedRank.TiltBridge.source_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TiltBridge.criterion {a b : ℕ} {l : FixedRank.Shape 2} (hl : FixedRank.IsShape a b l) {x : Fin 3 → ℝ}
+  {z w R : ℝ} (hz : 0 < z) (hz1 : z < 1) (hw : 0 < w) (hw1 : w < 1) (hx : ∀ (i : Fin 3), 0 < x i ∧ x i ≤ 1) (hR : 0 ≤ R)
+  (hr : FixedRank.Conditioned.prefactor a z x * z ^ b ≤ FixedRank.Conditioned.prefactor b w x * w ^ a * R)
+  (ht : R ≤ (FixedRank.Conditioned.integral b a l z x).re) : FixedRank.Compare a b l
+'FixedRank.TiltBridge.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TiltBridge.target_test {ρ ε κ : ℝ} (hr : 0 ≤ ρ) (hr1 : ρ < 1) (he : 0 < ε) (hk : 0 < κ) (hk1 : κ ≤ 1) :
+  ∃ c,
+    0 < c ∧
+      ∃ A,
+        ∀ (a b : ℕ),
+          A ≤ a →
+            (1 + κ) * ↑a ≤ ↑b →
+              ∀ (l : FixedRank.Shape 2),
+                FixedRank.IsShape a b l →
+                  ∀ (z : ℝ) (x : Fin 3 → ℝ),
+                    0 < z →
+                      z < 1 →
+                        (∀ (i : Fin 3), 0 < x i ∧ x i ≤ 1) →
+                          x 0 = 1 →
+                            x 2 ≤ ρ →
+                              ε ≤ x 1 ^ (a + 1) →
+                                ε ≤ z * x 2 →
+                                  ∀ (S : Finset (Equiv.Perm (Fin 3))),
+                                    S.Nonempty →
+                                      (∀ π ∈ S, ∀ (i : Fin 3), x (π i) = x i) →
+                                        Real.exp (-c * ↑a) ≤
+                                            (FixedRank.Extraction.average 3
+                                                (FixedRank.Shells.corrected a b l z x S)).re →
+                                          FixedRank.Compare a b l
+'FixedRank.TiltBridge.target_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited TiltBridge.Prefactor, 2 theorem declarations
+Audited TiltBridge.Source, 3 theorem declarations
+Audited TiltBridge.Identity, 4 theorem declarations
+Audited TiltBridge.Ratio, 4 theorem declarations
+Audited TiltBridge.Test, 2 theorem declarations
+TiltBridge audit passed for 15 theorem declarations in 5 modules

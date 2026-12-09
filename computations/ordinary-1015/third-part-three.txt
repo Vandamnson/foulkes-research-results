@@ -1,0 +1,141 @@
+Foulkes multiplicities for all three-row partitions with third part three
+5 December 2026
+
+Theorem
+
+Let 1 <= a <= b, and let (R,r,3) be a partition of ab. Its multiplicity
+in Sym^b(Sym^a V) is at least its multiplicity in Sym^a(Sym^b V) over
+the complex numbers. The proof concerns ordinary multiplicities. The
+character calculation takes place in dimension three, which gives the
+stable coefficients for these partitions.
+
+1. Extracting the binary character
+
+Write [k]=(1-q^k)/(1-q), including [0]=0, and G(u,v) for the Gaussian
+binomial with upper index u+v and lower index u. Write B(M,k) for the
+Gaussian binomial with upper index M and lower index k. Below d=b-a,
+N=a+b-2, and n=a-1. The case a=b follows by identity of the two
+characters. For a<=2 the source has at most two rows by Pieri. In what
+follows a>=3 and d>=1.
+
+Specialize the three variables of the characters to (1,q,z). Let H_j(a,b)
+denote the coefficient of z^j in the source character and set
+D_j=H_j(b,a)-H_j(a,b). Let U be the standard two-dimensional SL2 module.
+The binary characters of Sym^u(Sym^v U) and Sym^v U at (1,q) are
+G(u,v) and [v+1]. Grouping the inner monomials according to their
+z-degree gives
+
+ H_0(a,b) = G(a,b),
+ H_1(a,b) = G(a-1,b)[b],
+ H_2(a,b) = G(a-1,b)[b-1] + G(a-2,b)G(2,b-1),
+ H_3(a,b) = G(a-1,b)[b-2] + G(a-2,b)[b][b-1]
+             + G(a-3,b)G(3,b-1).
+
+For example, the three terms of H_3 assign transverse degrees 3, 2+1,
+or 1+1+1 to the outer factors. The factorial product for G shows that
+H_0 and H_1 are symmetric in a,b. The three Weyl factors are
+(1-q)(1-z)(1-z/q). Consequently the desired multiplicity difference is
+
+             [q^r](1-q) C_3(q),
+             C_3 = D_3 - (1+q^(-1))D_2.
+
+Specializing the first variable to one loses no information because the
+characters before multiplication by the degree-zero Weyl factors are
+homogeneous of known degree ab.
+
+2. Simplifying C_3
+
+Substitution of the expressions above gives
+
+ C_3 = q^a [d][a-3] B(N-1,n)
+        + q^(2a-2)[d-1] J,
+
+ J = (1-q^d)/(1-q^N) B(N,n)
+   = B(N-2,n) - q^d B(N-2,n-2).
+
+Here is an intermediate identity for checking the algebra. With A=q^a
+and B=q^b, divide H_j(a,b) by G(a,b) and use
+
+ G(a-i,b)/G(a,b) = product_(t=0)^(i-1) (1-A q^(-t))/(1-AB q^(-t)).
+
+After subtracting the swapped terms in target-minus-source order this
+gives
+
+ C_3/G(a-1,b-1)
+   = q^a(1-q^d) P / ((1-q)^2(1-q^N)),
+ P = 1 - (q^(a-3)+q^(b-3))(1-q+q^2) + q^(a+b-4)
+   = (1-q^(a-3))(1-q^(b-1)) + (1-q)q^(a-2)(1-q^(d-1)).
+
+Using B(N,n)(1-q^(b-1))/(1-q^N)=B(N-1,n) yields the first displayed
+formula. For the last formula for J one can multiply both sides by
+(1-q^(N-n-1))(1-q^(N-n)) and cancel using N-2n=d.
+
+3. A positive SL2 character
+
+Put V0=Sym^(N-3)U, W=Sym^(N-2)U, and X=exterior^n W. The centered
+character represented by C_3 is, in the SL2 representation ring,
+
+ Sym^(d-1)U tensor Sym^(a-4)U tensor X
+   + Sym^(d-2)U tensor (exterior^n V0 - exterior^(n-2) V0).
+
+Omit the first term when a=3 and the second when d=1. To see the
+identification, exterior^k(Sym^(M-1)U) has binary character
+q^(k(k-1)/2) B(M,k). After centering, the Gaussian alone therefore
+represents this exterior power. All nonzero terms in C_3 have the same
+center (ab-3)/2. To verify this, their minimum and maximum exponents sum,
+respectively, to
+
+  2a + (d-1)+(a-4)+n(N-1-n),
+  4a-4+(d-2)+n(N-2-n),
+  4a-4+2d+(d-2)+(n-2)(N-n).
+
+All three expressions equal ab-3. A genuine centered SL2 character has
+weakly increasing coefficients up to its center, by complete reducibility
+and the weight strings of the irreducibles. It remains to show the above
+virtual expression is genuine.
+
+If d=1, only the first term remains. If d is even, d>=2 and dim V0=N-2
+is even. An odd symmetric power of U has an invariant nondegenerate
+alternating form (contract all factors using the area form on U).
+Wedging with the corresponding bivector injects exterior^(n-2) V0 into
+exterior^n V0 by symplectic linear algebra, since n <= (N-2)/2. Indeed,
+in a symplectic basis the operation of wedging with the bivector and its
+adjoint contraction satisfy the Lefschetz sl2 relations; the raising
+operation is injective in degrees strictly below half the dimension.
+Thus the difference of exterior powers is an actual quotient.
+
+Suppose d>=3 is odd and a>=4. Now W has even dimension N-1 and has the
+invariant bivector instead. For a nonzero linear form ell in U, binary
+multiplication by ell injects V0 into W. Its exterior power followed
+by wedging with the invariant bivector defines an injection
+
+        F(ell): exterior^(n-2)V0 --> exterior^n W = X.
+
+The input degree n-2 is below dim W/2. This family depends polynomially
+on ell with degree n-2 and is SL2-equivariant. For an exterior^(n-2)V0-
+valued homogeneous polynomial f of degree d-2 on U, send f to
+ell |-> F(ell) f(ell). The assignment is injective since evaluation at
+every nonzero ell is followed by an injective map. Identifying U* with
+U for SL2 gives an equivariant injection
+
+ Sym^(d-2)U tensor exterior^(n-2)V0 --> Sym^(d+a-5)U tensor X.
+
+By Clebsch-Gordan, Sym^(d+a-5)U occurs in
+Sym^(d-1)U tensor Sym^(a-4)U. Thus the negative summand embeds in the
+first positive one.
+
+Finally, for a=3 and odd d>=3, n=2, V0=Sym^(d+1)U and exterior^(n-2)V0
+is trivial. By Clebsch-Gordan exterior^2(Sym^m U) contains Sym^2 U for
+even m>=2: its summands have highest weights 2m-2, 2m-6, ..., 2.
+Sym^(d-2)U tensor Sym^2 U contains Sym^(d-2)U since d-2>=1. This
+absorbs the negative term and completes every case.
+
+Check
+
+Run python3 check_third_part_three.py in this directory. The program
+compares the formula, coefficient by coefficient for every admissible r
+in its test pairs, with an independent ternary monomial weight count and
+the six-term Weyl alternation. These checks test the symbolic proof.
+
+Degree-two and binary context: Dörfler, Ikenmeyer and Panova, section 4,
+https://arxiv.org/abs/1901.04576 . No priority claim is made here.

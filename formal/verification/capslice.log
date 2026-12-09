@@ -1,0 +1,253 @@
+FixedRank.CapSlice.row_pad {a b d : ℕ} (u : FixedRank.Radial.Words.Grid a b d) (i : Fin a) (j : FixedRank.Radial.Ix d) :
+  FixedRank.Radial.Words.row (FixedRank.CapSlice.padGrid u) i j =
+    FixedRank.Radial.Words.row u i j + if j = 0 then 1 else 0
+'FixedRank.CapSlice.row_pad' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.pad_inv {a b d : ℕ} (u v : FixedRank.Radial.Words.Grid a b d)
+  (h : FixedRank.Radial.Words.pack u = FixedRank.Radial.Words.pack v) :
+  FixedRank.Radial.Words.pack (FixedRank.CapSlice.padGrid u) =
+    FixedRank.Radial.Words.pack (FixedRank.CapSlice.padGrid v)
+'FixedRank.CapSlice.pad_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.pad_onto {a b d : ℕ} (w : FixedRank.Radial.Words.Grid a (b + 1) d)
+  (h : ∀ (i : Fin a), 0 < FixedRank.Radial.Words.row w i 0) :
+  ∃ u, FixedRank.Radial.Words.pack (FixedRank.CapSlice.padGrid u) = FixedRank.Radial.Words.pack w
+'FixedRank.CapSlice.pad_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.pad_reflect {a b d : ℕ} (u v : FixedRank.Radial.Words.Grid a b d)
+  (h :
+    FixedRank.Radial.Words.pack (FixedRank.CapSlice.padGrid u) =
+      FixedRank.Radial.Words.pack (FixedRank.CapSlice.padGrid v)) :
+  FixedRank.Radial.Words.pack u = FixedRank.Radial.Words.pack v
+'FixedRank.CapSlice.pad_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.pad_positive {a b d : ℕ} (w : FixedRank.Radial.Words.Grid a b d) (i : Fin a) :
+  0 < FixedRank.Radial.Words.row (FixedRank.CapSlice.padGrid w) i 0
+'FixedRank.CapSlice.pad_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.missing_update {a b d : ℕ} (w : FixedRank.Radial.Words.Grid a b d) (i : Fin a)
+  (hi : FixedRank.Radial.Words.row w i 0 = 0) (z : Fin a × Fin b) (j : FixedRank.Radial.Ix d) (hj : j ≠ 0) :
+  FixedRank.Radial.Words.row (Function.update w z j) i 0 = 0
+'FixedRank.CapSlice.missing_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.factor_ne {a b d : ℕ} (w : FixedRank.Radial.Words.Grid a b d) : FixedRank.CapSlice.factor w ≠ 0
+'FixedRank.CapSlice.factor_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.factor_inv {a b d : ℕ} (u v : FixedRank.Radial.Words.Grid a b d)
+  (h : FixedRank.Radial.Words.pack u = FixedRank.Radial.Words.pack v) :
+  FixedRank.CapSlice.factor u = FixedRank.CapSlice.factor v
+'FixedRank.CapSlice.factor_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.row_eq_sum {a b d : ℕ} (w : FixedRank.Radial.Words.Grid a b d) (i : Fin a)
+  (j : FixedRank.Radial.Ix d) : FixedRank.Radial.Words.row w i j = ∑ t, if j = w (i, t) then 1 else 0
+'FixedRank.CapSlice.row_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.update_count {a b d : ℕ} (w : FixedRank.Radial.Words.Grid a b d) (i : Fin a) (t : Fin b)
+  (j : FixedRank.Radial.Ix d) (hj : j ≠ 0) :
+  (FixedRank.Radial.Words.row (Function.update w (i, t) j) i 0 + if w (i, t) = 0 then 1 else 0) =
+    FixedRank.Radial.Words.row w i 0
+'FixedRank.CapSlice.update_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.update_elsewhere {a b d : ℕ} (w : FixedRank.Radial.Words.Grid a b d) (i : Fin a) (t : Fin b)
+  (j : FixedRank.Radial.Ix d) (k : Fin a) (hk : k ≠ i) :
+  FixedRank.Radial.Words.row (Function.update w (i, t) j) k = FixedRank.Radial.Words.row w k
+'FixedRank.CapSlice.update_elsewhere' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.factor_update {a b d : ℕ} (w : FixedRank.Radial.Words.Grid a b d) (i : Fin a) (t : Fin b)
+  (j : FixedRank.Radial.Ix d) (hj : j ≠ 0) :
+  FixedRank.CapSlice.factor (Function.update w (i, t) j) * (↑(FixedRank.Radial.Words.row w i 0) + 1) =
+    FixedRank.CapSlice.factor w * (↑(FixedRank.Radial.Words.row w i 0) + if w (i, t) = 0 then 0 else 1)
+'FixedRank.CapSlice.factor_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.cut_apply {a b d : ℕ} (f : FixedRank.Radial.Words.GridFun a (b + 1) d)
+  (w : FixedRank.Radial.Words.Grid a b d) :
+  FixedRank.CapSlice.cut f w = f (FixedRank.CapSlice.padGrid w) / FixedRank.CapSlice.factor w
+'FixedRank.CapSlice.cut_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.cut_invariant {a b d : ℕ} (f : FixedRank.Radial.Words.GridFun a (b + 1) d)
+  (hf : f ∈ FixedRank.Radial.Words.invariant a (b + 1) d) :
+  FixedRank.CapSlice.cut f ∈ FixedRank.Radial.Words.invariant a b d
+'FixedRank.CapSlice.cut_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.pad_update {a b d : ℕ} (w : FixedRank.Radial.Words.Grid a b d) (r : Fin a) (t : Fin b)
+  (j : FixedRank.Radial.Ix d) :
+  FixedRank.CapSlice.padGrid (Function.update w (r, t) j) = Function.update (FixedRank.CapSlice.padGrid w) (r, t.succ) j
+'FixedRank.CapSlice.pad_update' depends on axioms: [propext, Quot.sound]
+FixedRank.CapSlice.pad_switch {a b d : ℕ} (f : FixedRank.Radial.Words.GridFun a (b + 1) d)
+  (hf : f ∈ FixedRank.Radial.Words.invariant a (b + 1) d) (w : FixedRank.Radial.Words.Grid a b d) (r : Fin a)
+  (t : Fin b) (j : FixedRank.Radial.Ix d) (ht : w (r, t) = 0) :
+  f (FixedRank.CapSlice.padGrid (Function.update w (r, t) j)) =
+    f (Function.update (FixedRank.CapSlice.padGrid w) (r, 0) j)
+'FixedRank.CapSlice.pad_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.cut_zero_row {a b d : ℕ} (f : FixedRank.Radial.Words.GridFun a (b + 1) d)
+  (hf : f ∈ FixedRank.Radial.Words.invariant a (b + 1) d)
+  (hz : ∀ (u : FixedRank.Radial.Words.Grid a (b + 1) d) (i : Fin a), FixedRank.Radial.Words.row u i 0 = 0 → f u = 0)
+  (w : FixedRank.Radial.Words.Grid a b d) (r : Fin a) (j : FixedRank.Radial.Ix d) (hj : j ≠ 0) :
+  (∑ t, if w (r, t) = 0 then FixedRank.CapSlice.cut f (Function.update w (r, t) j) else 0) *
+      FixedRank.CapSlice.factor w =
+    ∑ t,
+      if FixedRank.CapSlice.padGrid w (r, t) = 0 then f (Function.update (FixedRank.CapSlice.padGrid w) (r, t) j) else 0
+'FixedRank.CapSlice.cut_zero_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.cut_row {a b d : ℕ} (f : FixedRank.Radial.Words.GridFun a (b + 1) d)
+  (hf : f ∈ FixedRank.Radial.Words.invariant a (b + 1) d)
+  (hz : ∀ (u : FixedRank.Radial.Words.Grid a (b + 1) d) (i : Fin a), FixedRank.Radial.Words.row u i 0 = 0 → f u = 0)
+  (w : FixedRank.Radial.Words.Grid a b d) (r : Fin a) (i j : FixedRank.Radial.Ix d) (hij : i < j) :
+  (∑ t, if w (r, t) = i then FixedRank.CapSlice.cut f (Function.update w (r, t) j) else 0) *
+      FixedRank.CapSlice.factor w =
+    ∑ t,
+      if FixedRank.CapSlice.padGrid w (r, t) = i then f (Function.update (FixedRank.CapSlice.padGrid w) (r, t) j) else 0
+'FixedRank.CapSlice.cut_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.cut_highest {a b d : ℕ} (f : FixedRank.Radial.Words.GridFun a (b + 1) d)
+  (hf : f ∈ FixedRank.Radial.Words.invariant a (b + 1) d)
+  (hz : ∀ (u : FixedRank.Radial.Words.Grid a (b + 1) d) (i : Fin a), FixedRank.Radial.Words.row u i 0 = 0 → f u = 0)
+  (i j : FixedRank.Radial.Ix d) (hij : i < j) (hh : (FixedRank.Radial.Words.E i j) f = 0) :
+  (FixedRank.Radial.Words.E i j) (FixedRank.CapSlice.cut f) = 0
+'FixedRank.CapSlice.cut_highest' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.cut_weight {a b d : ℕ} (p : FixedRank.Exponent d)
+  (f : ↥(FixedRank.Radial.Words.invariant a (b + 1) d))
+  (hf : f ∈ (FixedRank.Radial.Words.gridAction a (b + 1) d).weight (FixedRank.CapSlice.shift a p)) :
+  ⟨FixedRank.CapSlice.cut ↑f, ⋯⟩ ∈ (FixedRank.Radial.Words.gridAction a b d).weight p
+'FixedRank.CapSlice.cut_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.cut_faithful {a b d : ℕ} (f : FixedRank.Radial.Words.GridFun a (b + 1) d)
+  (hf : f ∈ FixedRank.Radial.Words.invariant a (b + 1) d)
+  (hz : ∀ (u : FixedRank.Radial.Words.Grid a (b + 1) d) (i : Fin a), FixedRank.Radial.Words.row u i 0 = 0 → f u = 0)
+  (h : FixedRank.CapSlice.cut f = 0) : f = 0
+'FixedRank.CapSlice.cut_faithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.detect {a b d : ℕ} (f : FixedRank.Radial.Words.GridFun a b (d + 1))
+  (hf : f ∈ FixedRank.Radial.Words.invariant a b (d + 1))
+  (hh : ∀ (i j : FixedRank.Radial.Ix (d + 1)), i < j → (FixedRank.Radial.Words.E i j) f = 0)
+  (hp : ∀ (w : FixedRank.Radial.Words.Grid a b (d + 1)) (i : Fin a), FixedRank.Radial.Words.row w i 1 = b → f w = 0)
+  (w : FixedRank.Radial.Words.Grid a b (d + 1)) (i : Fin a) (hi : FixedRank.Radial.Words.row w i 0 = 0) : f w = 0
+'FixedRank.CapSlice.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.oneRow_apply {b d : ℕ} (j : FixedRank.Radial.Ix (d + 1)) :
+  FixedRank.CapSlice.oneRow b d j = if j = 1 then b else 0
+'FixedRank.CapSlice.oneRow_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.pack_insertOne {a b d : ℕ} (u : FixedRank.Radial.Words.Grid a b (d + 1)) :
+  FixedRank.Radial.Words.pack (FixedRank.CapSlice.insertOne u) =
+    FixedRank.CapSlice.oneRow b d ::ₘ FixedRank.Radial.Words.pack u
+'FixedRank.CapSlice.pack_insertOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.evalOne_weight {a b d : ℕ} (p : FixedRank.Exponent (d + 1))
+  (f : ↥(FixedRank.Radial.Words.invariant (a + 1) b (d + 1)))
+  (hf : f ∈ (FixedRank.Radial.Words.gridAction (a + 1) b (d + 1)).weight p) :
+  (FixedRank.CapSlice.evalOne a b d) f ∈
+    (FixedRank.Radial.Words.gridAction a b (d + 1)).weight (FixedRank.CapSlice.residual b p)
+'FixedRank.CapSlice.evalOne_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.probe_apply {a b d : ℕ} {p : FixedRank.Exponent (d + 1)}
+  (f : ↥((FixedRank.Radial.Words.gridAction (a + 1) b (d + 1)).highest p))
+  (w : FixedRank.Radial.Words.Grid a b (d + 1)) :
+  ↑↑((FixedRank.CapSlice.probe a b p) f) w = ↑↑↑f (FixedRank.CapSlice.insertOne w)
+'FixedRank.CapSlice.probe_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.row_one {a b d : ℕ} (w : FixedRank.Radial.Words.Grid (a + 1) b (d + 1)) (i : Fin (a + 1))
+  (hi : FixedRank.Radial.Words.row w i 1 = b) : FixedRank.Radial.Words.row w i = FixedRank.CapSlice.oneRow b d
+'FixedRank.CapSlice.row_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.probe_zero {a b d : ℕ} {p : FixedRank.Exponent (d + 1)}
+  (f : ↥((FixedRank.Radial.Words.gridAction (a + 1) b (d + 1)).highest p)) (hf : (FixedRank.CapSlice.probe a b p) f = 0)
+  (w : FixedRank.Radial.Words.Grid (a + 1) b (d + 1)) (i : Fin (a + 1)) (hi : FixedRank.Radial.Words.row w i 1 = b) :
+  ↑↑↑f w = 0
+'FixedRank.CapSlice.probe_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.kernel_vanish {a b d : ℕ} {p : FixedRank.Exponent (d + 1)}
+  (f : ↥(FixedRank.CapSlice.probe a (b + 1) p).ker) (w : FixedRank.Radial.Words.Grid (a + 1) (b + 1) (d + 1))
+  (i : Fin (a + 1)) : FixedRank.Radial.Words.row w i 0 = 0 → ↑↑↑↑f w = 0
+'FixedRank.CapSlice.kernel_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.divide_injective {d : ℕ} (a b : ℕ) (p : FixedRank.Exponent (d + 1)) :
+  Function.Injective ⇑(FixedRank.CapSlice.divide a b p)
+'FixedRank.CapSlice.divide_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.probe_rank {d : ℕ} (a b : ℕ) (p : FixedRank.Exponent (d + 1)) :
+  Module.finrank ℂ ↥((FixedRank.Radial.Words.gridAction (a + 1) b (d + 1)).highest p) =
+    Module.finrank ℂ ↥(FixedRank.CapSlice.probe a b p).range + Module.finrank ℂ ↥(FixedRank.CapSlice.probe a b p).ker
+'FixedRank.CapSlice.probe_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.restore_invariant {a b d : ℕ} (g : FixedRank.Radial.Words.GridFun a b d) :
+  FixedRank.CapSlice.restore g ∈ FixedRank.Radial.Words.invariant a (b + 1) d
+'FixedRank.CapSlice.restore_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.restore_missing {a b d : ℕ} (g : FixedRank.Radial.Words.GridFun a b d)
+  (w : FixedRank.Radial.Words.Grid a (b + 1) d) (i : Fin a) (hi : FixedRank.Radial.Words.row w i 0 = 0) :
+  FixedRank.CapSlice.restore g w = 0
+'FixedRank.CapSlice.restore_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.restore_apply {a b d : ℕ} (g : FixedRank.Radial.Words.GridFun a b d)
+  (hg : g ∈ FixedRank.Radial.Words.invariant a b d) (w : FixedRank.Radial.Words.Grid a b d) :
+  FixedRank.CapSlice.restore g (FixedRank.CapSlice.padGrid w) = FixedRank.CapSlice.factor w * g w
+'FixedRank.CapSlice.restore_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.cut_restore {a b d : ℕ} (g : FixedRank.Radial.Words.GridFun a b d)
+  (hg : g ∈ FixedRank.Radial.Words.invariant a b d) : FixedRank.CapSlice.cut (FixedRank.CapSlice.restore g) = g
+'FixedRank.CapSlice.cut_restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.restore_highest {a b d : ℕ} (g : FixedRank.Radial.Words.GridFun a b d)
+  (hg : g ∈ FixedRank.Radial.Words.invariant a b d) (i j : FixedRank.Radial.Ix d) (hij : i < j)
+  (hh : (FixedRank.Radial.Words.E i j) g = 0) : (FixedRank.Radial.Words.E i j) (FixedRank.CapSlice.restore g) = 0
+'FixedRank.CapSlice.restore_highest' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.restore_weight {a b d : ℕ} (p : FixedRank.Exponent d) (g : ↥(FixedRank.Radial.Words.invariant a b d))
+  (hg : g ∈ (FixedRank.Radial.Words.gridAction a b d).weight p) :
+  ⟨FixedRank.CapSlice.restore ↑g, ⋯⟩ ∈
+    (FixedRank.Radial.Words.gridAction a (b + 1) d).weight (FixedRank.CapSlice.shift a p)
+'FixedRank.CapSlice.restore_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.divide_surjective {d : ℕ} (a b : ℕ) (p : FixedRank.Exponent (d + 1)) :
+  Function.Surjective ⇑(FixedRank.CapSlice.divide a b p)
+'FixedRank.CapSlice.divide_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.cap_exact {d : ℕ} (a b : ℕ) (p : FixedRank.Exponent (d + 1)) :
+  Module.finrank ℂ
+      ↥((FixedRank.Radial.Words.gridAction (a + 1) (b + 1) (d + 1)).highest (FixedRank.CapSlice.shift (a + 1) p)) =
+    Module.finrank ℂ ↥((FixedRank.Radial.Words.gridAction (a + 1) b (d + 1)).highest p) +
+      Module.finrank ℂ ↥(FixedRank.CapSlice.probe a (b + 1) (FixedRank.CapSlice.shift (a + 1) p)).range
+'FixedRank.CapSlice.cap_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.shift_shape {b d : ℕ} (a : ℕ) {l : FixedRank.Shape d} (hl : FixedRank.IsShape a b l) :
+  FixedRank.IsShape a (b + 1) (FixedRank.Radial.Words.pureRow a d + l)
+'FixedRank.CapSlice.shift_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.cap_step {a b d : ℕ} {l : FixedRank.Shape (d + 1)} (hl : FixedRank.IsShape (a + 1) b l) :
+  FixedRank.coeff (a + 1) (b + 1) l =
+    FixedRank.coeff (a + 1) b l +
+      ↑(Module.finrank ℂ ↥(FixedRank.CapSlice.probe a (b + 1) (FixedRank.CapSlice.shift (a + 1) fun i => ↑(l i))).range)
+'FixedRank.CapSlice.cap_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.cap_bound {a b d : ℕ} {l : FixedRank.Shape (d + 1)} (hl : FixedRank.IsShape (a + 1) b l) :
+  0 ≤ FixedRank.coeff (a + 1) (b + 1) l - FixedRank.coeff (a + 1) b l ∧
+    FixedRank.coeff (a + 1) (b + 1) l - FixedRank.coeff (a + 1) b l ≤
+      ↑(FixedRank.weightCount a (b + 1)
+          (FixedRank.CapSlice.residual (b + 1) (FixedRank.CapSlice.shift (a + 1) fun i => ↑(l i))))
+'FixedRank.CapSlice.cap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.loss_le {d : ℕ} (a k : ℕ) (l : FixedRank.Shape (d + 1)) :
+  FixedRank.CapSlice.loss a k l ≤ FixedRank.CapSlice.cost a k l
+'FixedRank.CapSlice.loss_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.lift_shape {d n k : ℕ} {l : FixedRank.Shape (d + 1)} (hl : Antitone (FixedRank.tail l))
+  (ht : FixedRank.mass (FixedRank.tail l) + FixedRank.tail l 0 ≤ n * k) :
+  FixedRank.IsShape n k (FixedRank.completeSlot (n * k) (FixedRank.tail l))
+'FixedRank.CapSlice.lift_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.step_loss {d a b : ℕ} {l : FixedRank.Shape (d + 1)} (hl : Antitone (FixedRank.tail l))
+  (ht : FixedRank.mass (FixedRank.tail l) + FixedRank.tail l 0 ≤ (a + 1) * b) :
+  FixedRank.coeff (a + 1) (b + 1) l = FixedRank.coeff (a + 1) b l + ↑(FixedRank.CapSlice.loss a (b + 1) l)
+'FixedRank.CapSlice.step_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.total_loss {d a b c : ℕ} {l : FixedRank.Shape (d + 1)} (hl : Antitone (FixedRank.tail l))
+  (ht : FixedRank.mass (FixedRank.tail l) + FixedRank.tail l 0 ≤ (a + 1) * b) (hbc : b ≤ c) :
+  FixedRank.coeff (a + 1) c l = FixedRank.coeff (a + 1) b l + ∑ k ∈ Finset.Ioc b c, ↑(FixedRank.CapSlice.loss a k l)
+'FixedRank.CapSlice.total_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.capped {d a b c : ℕ} {l : FixedRank.Shape (d + 1)} (hl : Antitone (FixedRank.tail l))
+  (ht : FixedRank.mass (FixedRank.tail l) + FixedRank.tail l 0 ≤ (a + 1) * b) (hbc : b ≤ c) :
+  FixedRank.coeff (a + 1) b l ≤ FixedRank.coeff (a + 1) c l ∧
+    FixedRank.coeff (a + 1) c l ≤ FixedRank.coeff (a + 1) b l + ∑ k ∈ Finset.Ioc b c, ↑(FixedRank.CapSlice.cost a k l)
+'FixedRank.CapSlice.capped' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.outer_tail {d n k m : ℕ} {l : FixedRank.Shape (d + 1)} (hl : Antitone (FixedRank.tail l))
+  (ht : FixedRank.mass (FixedRank.tail l) + FixedRank.tail l 0 ≤ n * k) (hnm : n ≤ m) :
+  FixedRank.coeff n k l ≤ FixedRank.coeff m k l
+'FixedRank.CapSlice.outer_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.source_free {d a b c : ℕ} {l : FixedRank.Shape (d + 1)} (hl : Antitone (FixedRank.tail l))
+  (ht : FixedRank.mass (FixedRank.tail l) + FixedRank.tail l 0 ≤ (a + 1) * (a + 2)) (hab : a + 1 < b)
+  (hc : FixedRank.tail l 0 ≤ c) : FixedRank.coeff (a + 1) b l ≤ FixedRank.coeff (a + 1) c l
+'FixedRank.CapSlice.source_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.single_rank {d a b c : ℕ} {l : FixedRank.Shape (d + 1)} (hl : Antitone (FixedRank.tail l))
+  (ht : FixedRank.mass (FixedRank.tail l) + FixedRank.tail l 0 ≤ (a + 1) * (a + 2)) (hab : a + 1 < b)
+  (hc : FixedRank.tail l 0 ≤ c) (hac : a + 1 ≤ c) :
+  FixedRank.coeff (a + 2) c l - FixedRank.coeff (a + 1) c l -
+      ∑ k ∈ Finset.Ioc (a + 1) c, ↑(FixedRank.CapSlice.loss (a + 1) k l) ≤
+    FixedRank.coeff b (a + 1) l - FixedRank.coeff (a + 1) b l
+'FixedRank.CapSlice.single_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.one_layer {d a b c : ℕ} {l : FixedRank.Shape (d + 1)} (hl : Antitone (FixedRank.tail l))
+  (ht : FixedRank.mass (FixedRank.tail l) + FixedRank.tail l 0 ≤ (a + 1) * (a + 2)) (hab : a + 1 < b)
+  (hc : FixedRank.tail l 0 ≤ c) (hac : a + 1 ≤ c) :
+  FixedRank.coeff (a + 2) c l - FixedRank.coeff (a + 1) c l -
+      ∑ k ∈ Finset.Ioc (a + 1) c, ↑(FixedRank.CapSlice.cost (a + 1) k l) ≤
+    FixedRank.coeff b (a + 1) l - FixedRank.coeff (a + 1) b l
+'FixedRank.CapSlice.one_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CapSlice.sufficient {d a b : ℕ} {l : FixedRank.Shape (d + 1)} (hl : Antitone (FixedRank.tail l))
+  (ht : FixedRank.mass (FixedRank.tail l) + FixedRank.tail l 0 ≤ (a + 1) * (a + 2)) (hab : a + 1 < b)
+  (hr : a + 1 ≤ FixedRank.tail l 0)
+  (h :
+    ∑ k ∈ Finset.Ioc (a + 1) (FixedRank.tail l 0), ↑(FixedRank.CapSlice.cost (a + 1) k l) ≤
+      FixedRank.coeff (a + 2) (FixedRank.tail l 0) l - FixedRank.coeff (a + 1) (FixedRank.tail l 0) l) :
+  FixedRank.Compare (a + 1) b l
+'FixedRank.CapSlice.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited CapSlice.Slice, 6 theorem declarations
+Audited CapSlice.Factor, 9 theorem declarations
+Audited CapSlice.Detect, 6 theorem declarations
+Audited CapSlice.Probe, 16 theorem declarations
+Audited CapSlice.Recover, 3 theorem declarations
+Audited CapSlice.Cut, 10 theorem declarations
+Audited CapSlice.Divide, 6 theorem declarations
+Audited CapSlice.Rank, 14 theorem declarations
+Audited CapSlice.Restore, 9 theorem declarations
+Audited CapSlice.Exact, 6 theorem declarations
+Audited CapSlice.Sum, 10 theorem declarations
+Audited CapSlice.Compare, 5 theorem declarations
+CapSlice audit passed for 100 theorem declarations in 12 modules

@@ -1,0 +1,9 @@
+h1[h16] 1 coefficients, q=37 mod 2147483647, character agrees at 1632374765
+h2[h16] 17 coefficients, q=37 mod 2147483647, character agrees at 710190390
+h3[h16] 217 coefficients, q=37 mod 2147483647, character agrees at 900835248
+h4[h16] 2280 coefficients, q=37 mod 2147483647, character agrees at 954579102
+h5[h16] 20282 coefficients, q=37 mod 2147483647, character agrees at 1881002624
+h6[h16] 157532 coefficients, q=37 mod 2147483647, character agrees at 1691527248
+h7[h16] 1090592 coefficients, q=37 mod 2147483647, character agrees at 850661609
+h8[h16] 6842599 coefficients, q=37 mod 2147483647, character agrees at 1444505806
+h9[h16] 39405777 coefficients, q=37 mod 2147483647, character agrees at 1416177032

@@ -1,0 +1,129 @@
+FixedRank.EdgeTarget.threshold {c B : ℝ} (hc : 0 < c) (hB : 0 < B) (k : ℕ) :
+  ∃ N, ∀ (a : ℕ), N ≤ a → Real.exp (-c * ↑a) * ↑a ^ k ≤ B
+'FixedRank.EdgeTarget.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeTarget.grouped_scalar {B X L V R : ℝ} {G Z : ℂ} (hb : 0 < B) (hx : 0 < X) (hl : 1 ≤ L) (hv : 1 ≤ V)
+  (hr : R * X ≤ B / 2) (hg : B * L * V / X ≤ G.re) (hz : ‖Z - G‖ ≤ B / 2 * L * V / X) : R ≤ Z.re
+'FixedRank.EdgeTarget.grouped_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeTarget.ordinary_scalar {B A r β W T V R : ℝ} {G Z : ℂ} (hb : 0 < B) (ha : 0 < A) (hr : 0 ≤ r) (hβ : 0 < β)
+  (hw : r * β ≤ W) (hg : B ≤ G.re * A) (hv : 0 < V) (ht : T ≤ V * r) (he : R * (A * V) ≤ β * B / 2 * T)
+  (hz : ‖Z - ↑W * G‖ ≤ β * B / 2 * r / A) : R ≤ Z.re
+'FixedRank.EdgeTarget.ordinary_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeTarget.data {c C : ℝ} (hc : 0 < c) (hC : 0 < C) :
+  ∃ ε ρ,
+    0 < ε ∧
+      0 < ρ ∧
+        ρ < 1 ∧
+          ∃ N,
+            ∀ (a b : ℕ),
+              N ≤ a →
+                a ≤ b →
+                  b ≤ 2 * a →
+                    ∀ (l : Fin 3 → ℝ),
+                      Antitone l →
+                        (∀ (i : Fin 3), 0 < l i) →
+                          ∑ i, l i = ↑b * ↑a →
+                            c * ↑a ^ 2 ≤ l 1 →
+                              c * ↑a ≤ l 2 →
+                                l 2 ≤ C * ↑a →
+                                  ∃ z x,
+                                    0 < z ∧
+                                      z ≤ ρ ∧
+                                        x 0 = 1 ∧
+                                          Antitone x ∧
+                                            (∀ (i : Fin 3), 0 < x i ∧ x i ≤ 1) ∧
+                                              (∀ (i j : Fin 3), l i = l j → x i = x j) ∧
+                                                x 2 ≤ ρ ∧
+                                                  ε ≤ x 1 ^ (a + 1) ∧
+                                                    ε ≤ z * x 2 ∧
+                                                      FixedRank.CompactEdge.tri a
+                                                            (FixedRank.CompactEdge.weight z (x 1) (x 2)) =
+                                                          ↑b ∧
+                                                        (FixedRank.CompactEdge.tri a fun i j =>
+                                                              ↑i * FixedRank.CompactEdge.weight z (x 1) (x 2) i j) =
+                                                            l 1 ∧
+                                                          (FixedRank.CompactEdge.tri a fun i j =>
+                                                              ↑j * FixedRank.CompactEdge.weight z (x 1) (x 2) i j) =
+                                                            l 2
+'FixedRank.EdgeTarget.data' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeTarget.grouped {ε ρ κ : ℝ} (hε : 0 < ε) (hr : 0 ≤ ρ) (hr1 : ρ < 1) (hk : 0 < κ) (hk1 : κ ≤ 1) (D : ℝ) :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        (1 + κ) * ↑a ≤ ↑b →
+          ∀ (l : FixedRank.Shape 2),
+            FixedRank.IsShape a b l →
+              ∀ (z : ℝ) (x : Fin 3 → ℝ),
+                0 < z →
+                  z ≤ ρ →
+                    x 0 = 1 →
+                      x 1 = 1 →
+                        (∀ (i : Fin 3), 0 < x i ∧ x i ≤ 1) →
+                          x 2 ≤ ρ →
+                            ε ≤ x 1 ^ (a + 1) →
+                              ε ≤ z * x 2 →
+                                FixedRank.CompactEdge.tri a (FixedRank.CompactEdge.weight z (x 1) (x 2)) = ↑b →
+                                  (FixedRank.CompactEdge.tri a fun i j =>
+                                        ↑i * FixedRank.CompactEdge.weight z (x 1) (x 2) i j) =
+                                      (↑(l 0) + ↑(l 1)) / 2 →
+                                    (FixedRank.CompactEdge.tri a fun i j =>
+                                          ↑j * FixedRank.CompactEdge.weight z (x 1) (x 2) i j) =
+                                        ↑(l 2) →
+                                      FixedRank.EdgeWall.width l ^ 2 ≤ D * ↑a ^ 3 → FixedRank.Compare a b l
+'FixedRank.EdgeTarget.grouped' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeTarget.ordinary {ε ρ κ : ℝ} (hε : 0 < ε) (hr : 0 ≤ ρ) (hr1 : ρ < 1) (hk : 0 < κ) (hk1 : κ ≤ 1) :
+  ∃ T,
+    0 < T ∧
+      ∃ N,
+        ∀ (a b : ℕ),
+          N ≤ a →
+            (1 + κ) * ↑a ≤ ↑b →
+              b ≤ 2 * a →
+                ∀ (l : FixedRank.Shape 2),
+                  FixedRank.IsShape a b l →
+                    ∀ (z : ℝ) (x : Fin 3 → ℝ),
+                      0 < z →
+                        z ≤ ρ →
+                          x 0 = 1 →
+                            (∀ (i : Fin 3), 0 < x i ∧ x i ≤ 1) →
+                              x 2 ≤ ρ →
+                                x 2 ≤ x 1 →
+                                  ε ≤ x 1 ^ (a + 1) →
+                                    ε ≤ z * x 2 →
+                                      T ≤ ↑a * √↑a * (1 - x 1) →
+                                        FixedRank.CompactEdge.tri a (FixedRank.CompactEdge.weight z (x 1) (x 2)) = ↑b →
+                                          (FixedRank.CompactEdge.tri a fun i j =>
+                                                ↑i * FixedRank.CompactEdge.weight z (x 1) (x 2) i j) =
+                                              ↑(l 1) →
+                                            (FixedRank.CompactEdge.tri a fun i j =>
+                                                  ↑j * FixedRank.CompactEdge.weight z (x 1) (x 2) i j) =
+                                                ↑(l 2) →
+                                              FixedRank.Compare a b l
+'FixedRank.EdgeTarget.ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeTarget.dense {c C : ℝ} (hc : 0 < c) (hC : 0 < C) :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        a ≤ b →
+          b ≤ 2 * a →
+            ∀ (l : FixedRank.Shape 2),
+              FixedRank.IsShape a b l →
+                c * ↑a ^ 2 ≤ ↑(l 1) → c * ↑a ≤ ↑(l 2) → ↑(l 2) ≤ C * ↑a → FixedRank.Compare a b l
+'FixedRank.EdgeTarget.dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeTarget.schur_dense {c C : ℝ} (hc : 0 < c) (hC : 0 < C) :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        a ≤ b →
+          b ≤ 2 * a →
+            ∀ (S T : Finset (FixedRank.Shape 2)) (m n : FixedRank.Shape 2 → ℤ),
+              FixedRank.SchurExpansion a b S m →
+                FixedRank.SchurExpansion b a T n →
+                  ∀ (l : FixedRank.Shape 2),
+                    FixedRank.IsShape a b l → c * ↑a ^ 2 ≤ ↑(l 1) → c * ↑a ≤ ↑(l 2) → ↑(l 2) ≤ C * ↑a → m l ≤ n l
+'FixedRank.EdgeTarget.schur_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited EdgeTarget.Data, 3 theorem declarations
+Audited EdgeTarget.Threshold, 3 theorem declarations
+Audited EdgeTarget.Grouped, 6 theorem declarations
+Audited EdgeTarget.Ordinary, 7 theorem declarations
+Audited EdgeTarget.Dense, 8 theorem declarations
+EdgeTarget audit passed for 27 theorem declarations in 5 modules

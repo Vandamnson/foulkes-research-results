@@ -1,0 +1,76 @@
+FixedRank.LongScale.slope {a : ℕ} {ε K κ z : ℝ} {x : Fin 3 → ℝ} (H : FixedRank.ScaleWeyl.Control a ε K κ z x)
+  (ha : 1 ≤ a) (hK : 0 < K) {m r s : ℝ}
+  (hm : FixedRank.CompactEdge.tri a (FixedRank.CompactEdge.weight z (x 1) (x 2)) = m)
+  (hi : (FixedRank.CompactEdge.tri a fun i j => ↑i * FixedRank.CompactEdge.weight z (x 1) (x 2) i j) = r)
+  (hj : (FixedRank.CompactEdge.tri a fun i j => ↑j * FixedRank.CompactEdge.weight z (x 1) (x 2) i j) = s)
+  (hgap : ↑a ^ 2 ≤ ↑a * m - s - 2 * r) : 1 / (8 * K) ≤ (1 - x 1) * ↑a
+'FixedRank.LongScale.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongScale.narrow {z J K D : ℝ} (hj : 0 < J) (hk : z * J ≤ K) (hl : K / Real.exp (-(D + 1)) ≤ J) :
+  z ≤ Real.exp (-(D + 1))
+'FixedRank.LongScale.narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongScale.finite_sum {x u v : ℝ} (hx : 0 < x) (hu : 0 < u) (hv : 0 < v) (h : u ≤ (1 - x) * v) (n : ℕ) :
+  FixedRank.Tilt.br x n ≤ v / u
+'FixedRank.LongScale.finite_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongScale.total_cost {a : ℕ} {ε K κ z δ : ℝ} {x : Fin 3 → ℝ} (H : FixedRank.ScaleWeyl.Control a ε K κ z x)
+  (ha : 0 < a) (hk : 0 < κ) (hd : 0 < δ) (hg : δ ≤ (1 - x 1) * ↑a) (b : ℕ) :
+  Real.exp (-(2 * K / (δ * κ)) * ↑a) ≤ FixedRank.Conditioned.prefactor b z x
+'FixedRank.LongScale.total_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongScale.powers {a m : ℕ} (hm : 2 * a ≤ m) {D z p P : ℝ} (hz : 0 < z) (hz1 : z ≤ 1)
+  (hsmall : z ≤ Real.exp (-(D + 1))) (hp : p ≤ 1) (hP : Real.exp (-D * ↑a) ≤ P) :
+  p * z ^ m ≤ P * z ^ a * Real.exp (-1 * ↑a)
+'FixedRank.LongScale.powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongScale.factors {q t J κ : ℝ} (hq : 0 < q) (hq1 : q ≤ 1) (hJ : 0 < J) (hk : 0 < κ)
+  (hsep : κ ≤ (q - t) * J) : κ ^ 2 ≤ FixedRank.ScaleWeyl.base q t * J ^ 2
+'FixedRank.LongScale.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongScale.loss {B δ κ : ℝ} (hb : 0 < B) (hd : 0 < δ) (hk : 0 < κ) :
+  ∃ N,
+    ∀ (a : ℕ),
+      N ≤ a →
+        ∀ (r F J : ℝ),
+          δ ≤ r * ↑a →
+            κ ^ 2 ≤ F * J ^ 2 → 0 < J → J ≤ 2 * ↑a → Real.exp (-1 * ↑a) * (↑a ^ 2 * √↑a * J) ≤ B / 2 * (r * F)
+'FixedRank.LongScale.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongScale.target {ε K κ δ : ℝ} (hd : 0 < δ) (he : 0 < ε) (hK : 0 < K) (hκ : 0 < κ) :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        ∀ (l : FixedRank.Shape 2) (z : ℝ) (x : Fin 3 → ℝ),
+          FixedRank.ScaleWeyl.Control a ε K κ z x →
+            δ ≤ (1 - x 1) * ↑a →
+              FixedRank.CompactEdge.tri a (FixedRank.CompactEdge.weight z (x 1) (x 2)) = ↑b →
+                (FixedRank.CompactEdge.tri a fun i j => ↑i * FixedRank.CompactEdge.weight z (x 1) (x 2) i j) = ↑(l 1) →
+                  (FixedRank.CompactEdge.tri a fun i j => ↑j * FixedRank.CompactEdge.weight z (x 1) (x 2) i j) =
+                      ↑(l 2) →
+                    Real.exp (-1 * ↑a) ≤ (FixedRank.Extraction.average 3 (FixedRank.Shells.corrected a b l z x {1})).re
+'FixedRank.LongScale.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongScale.dense {c C : ℝ} (hc : 0 < c) (hC : 0 < C) :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        a ≤ b →
+          ∀ (l : FixedRank.Shape 2),
+            FixedRank.IsShape a b l →
+              c * ↑a ^ 2 ≤ ↑(l 1) → ↑(l 1) ≤ C * ↑a ^ 2 → c * ↑a ≤ ↑(l 2) → FixedRank.Compare a b l
+'FixedRank.LongScale.dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongScale.schur_dense {c C : ℝ} (hc : 0 < c) (hC : 0 < C) :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        a ≤ b →
+          ∀ (S T : Finset (FixedRank.Shape 2)) (m n : FixedRank.Shape 2 → ℤ),
+            FixedRank.SchurExpansion a b S m →
+              FixedRank.SchurExpansion b a T n →
+                ∀ (l : FixedRank.Shape 2),
+                  FixedRank.IsShape a b l → c * ↑a ^ 2 ≤ ↑(l 1) → ↑(l 1) ≤ C * ↑a ^ 2 → c * ↑a ≤ ↑(l 2) → m l ≤ n l
+'FixedRank.LongScale.schur_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LongScale.bulk_escape {k l : ℕ} (hk : 0 < k) (hl : 0 < l) (x : ℕ → FixedRank.Sample 0)
+  (hx : ∀ (n : ℕ), (x n).Bad ∧ n ≤ (x n).a ∧ (x n).a ≤ k * (x n).s ∧ (x n).a ^ 2 ≤ l * (x n).r) (B : ℝ) :
+  ∃ N, ∀ (n : ℕ), N ≤ n → B * ↑(x n).a ^ 2 < ↑(x n).r
+'FixedRank.LongScale.bulk_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited LongScale.Source, 5 theorem declarations
+Audited LongScale.Gap, 2 theorem declarations
+Audited LongScale.Lower, 4 theorem declarations
+Audited LongScale.Target, 5 theorem declarations
+Audited LongScale.Dense, 8 theorem declarations
+Audited LongScale.Escape, 1 theorem declarations
+LongScale audit passed for 25 theorem declarations in 6 modules

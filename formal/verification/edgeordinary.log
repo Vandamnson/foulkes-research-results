@@ -1,0 +1,174 @@
+FixedRank.EdgeOrdinary.deficit {a : ℕ} {ε q : ℝ} (hq : 0 < q) (hq1 : q ≤ 1) (hA : ε ≤ q ^ (a + 1)) :
+  ↑a * ε * (1 - q) ≤ 1
+'FixedRank.EdgeOrdinary.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeOrdinary.transverse {ρ ε : ℝ} (hρ : ρ < 1) (hε : 0 < ε) :
+  ∃ N, ∀ (a : ℕ), N ≤ a → ∀ (q t : ℝ), 0 < q → q ≤ 1 → ε ≤ q ^ (a + 1) → 0 ≤ t → t ≤ ρ → t / q ≤ (1 + ρ) / 2
+'FixedRank.EdgeOrdinary.transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeOrdinary.gap_scale {a L q ρ T : ℝ} (ha : 1 ≤ a) (hρ : ρ < 1)
+  (hgap : L - 1 ≤ 2 * a ^ 3 * (1 - q) / (1 - ρ) ^ 3) (hwide : (1 + 2 * T / (1 - ρ) ^ 3) * (a * √a) ≤ L) :
+  T ≤ a * √a * (1 - q)
+'FixedRank.EdgeOrdinary.gap_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeOrdinary.weyl (x φ : Fin 3 → ℝ) (hx0 : x 0 = 1) (hφ : φ 0 = 0) :
+  FixedRank.Coupling.weylFactor x φ = FixedRank.EdgeOrdinary.roots (x 1) (x 2) (φ 1) (φ 2)
+'FixedRank.EdgeOrdinary.weyl' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeOrdinary.roots_estimate {q t : ℝ} (hq : 0 < q) (hq1 : q ≤ 1) (ht : 0 ≤ t) (htq : t ≤ q) (y w : ℝ) :
+  ‖FixedRank.EdgeOrdinary.roots q t y w - ↑(FixedRank.EdgeOrdinary.base q t)‖ ≤ 4 * |y| + 4 * (1 - q) * (|y| + |w|) ∧
+    ‖FixedRank.EdgeOrdinary.roots q t y w‖ ≤ 4 * (1 - q + |y|)
+'FixedRank.EdgeOrdinary.roots_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeOrdinary.ordinary {a b : ℕ} (l : FixedRank.Shape 2) (z : ℝ) (x ψ : Fin 3 → ℝ) (hx0 : x 0 = 1)
+  (hb : FixedRank.CompactEdge.tri a (FixedRank.CompactEdge.weight z (x 1) (x 2)) = ↑b)
+  (hi : (FixedRank.CompactEdge.tri a fun i j => ↑i * FixedRank.CompactEdge.weight z (x 1) (x 2) i j) = ↑(l 1))
+  (hj : (FixedRank.CompactEdge.tri a fun i j => ↑j * FixedRank.CompactEdge.weight z (x 1) (x 2) i j) = ↑(l 2)) :
+  FixedRank.Shells.corrected a b l z x {1} ψ =
+    FixedRank.EdgeOrdinary.centeredProduct a z x ψ * FixedRank.EdgeOrdinary.roots (x 1) (x 2) (ψ 1) (ψ 2)
+'FixedRank.EdgeOrdinary.ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeOrdinary.base_bounds {q t r : ℝ} (hq : 0 < q) (hq1 : q ≤ 1) (ht : 0 ≤ t) (htr : t / q ≤ r) (hr : r < 1) :
+  (1 - q) * (1 - r) ^ 2 ≤ FixedRank.EdgeOrdinary.base q t ∧ FixedRank.EdgeOrdinary.base q t ≤ 1 - q
+'FixedRank.EdgeOrdinary.base_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeOrdinary.product {J W M : ℂ} {G B m R E P η K : ℝ} (hr : 0 ≤ R) (he : 0 ≤ E) (he1 : E ≤ 1) (hp : 1 ≤ P)
+  (hη : 0 < η) (hk : 0 ≤ K) (hb : |B| ≤ R) (hj : ‖J‖ ≤ E ^ 2) (hg : |G| ≤ E ^ 2) (hm : ‖M‖ ≤ 1)
+  (hjg : ‖J - ↑G‖ ≤ η * P ^ 3 * E) (hw : ‖W - ↑B‖ ≤ 24 * η * R * P) (hmm : ‖M - ↑m‖ ≤ 6 * K * η * P) :
+  ‖J * W * M - ↑(G * B * m)‖ ≤ (25 + 6 * K) * η * R * P ^ 3 * E
+'FixedRank.EdgeOrdinary.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeOrdinary.approx {a C d P E η U : ℝ} (ha : 1 ≤ a) (hC : 0 < C) (hd : 0 ≤ d) (hp : 1 ≤ P) (he : 0 ≤ E)
+  (hη : 0 < η) (hu : 0 ≤ U) (hs : √a * d ≤ 3 * P) (hc : U ≤ C * (a + 1) * d ^ 3) (hg : U ≤ 2 * E ^ 2)
+  (hsave : 4 * (54 * C) ≤ η ^ 2 * √a) : U ≤ η * P ^ 3 * E
+'FixedRank.EdgeOrdinary.approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeOrdinary.local_bound {a b : ℕ} (ha : 1 ≤ a) (hab : b ≤ 2 * a) {C K η q t E G m : ℝ} (hC : 0 < C)
+  (hK : 0 ≤ K) (hη : 0 < η) (hq : 0 < q) (hq1 : q ≤ 1) (ht : 0 ≤ t) (htq : t ≤ q) (he : 0 ≤ E) (he1 : E ≤ 1)
+  (hg : |G| ≤ E ^ 2) (hs : 4 * (54 * C) ≤ η ^ 2 * √↑a) (hs' : 1 ≤ η * √↑a) (hw : 1 ≤ η * (↑a * √↑a) * (1 - q))
+  (ψ : Fin 3 → ℝ) {J M : ℂ} (hj : ‖J‖ ≤ E ^ 2) (hm : ‖M‖ ≤ 1)
+  (hjg : ‖J - ↑G‖ ≤ C * (↑a + 1) * FixedRank.EdgeNormal.distance a (ψ 0) (ψ 1) (ψ 2) ^ 3)
+  (hmm : ‖M - ↑m‖ ≤ K * FixedRank.Variation.size b ψ) :
+  ‖J * FixedRank.EdgeOrdinary.roots q t (ψ 1) (ψ 2) * M - ↑(G * FixedRank.EdgeOrdinary.base q t * m)‖ ≤
+    (25 + 6 * K) * η * (1 - q) * FixedRank.EdgeError.poly (√↑a * ψ 0) (↑a * √↑a * ψ 1) (√↑a * ψ 2) ^ 3 * E
+'FixedRank.EdgeOrdinary.local_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeOrdinary.lower_product {r : ℕ} {s : Fin r → ℝ} (hs : ∀ (i : Fin r), 1 ≤ s i) (E : (Fin r → ℝ) → ℝ)
+  (he : Continuous E) (hb : ∀ (θ : Fin r → ℝ), E θ ≤ ∑ i, (s i * θ i) ^ 2) :
+  (Real.exp (-1) / Real.pi) ^ r ≤ (FixedRank.Extraction.average r fun θ => ↑(Real.exp (-E θ))).re * ∏ i, s i
+'FixedRank.EdgeOrdinary.lower_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeOrdinary.mass_lower {ρ : ℝ} (hr : 0 ≤ ρ) (hr1 : ρ < 1) :
+  ∃ B,
+    0 < B ∧
+      ∀ (a : ℕ),
+        1 ≤ a →
+          ∀ (z q t : ℝ),
+            0 < z →
+              z ≤ ρ →
+                0 < q →
+                  q ≤ 1 →
+                    0 ≤ t →
+                      t ≤ ρ →
+                        B ≤
+                          (FixedRank.Extraction.average 3 fun ψ => ↑(FixedRank.EdgeOrdinary.realPart a z q t ψ)).re *
+                            (↑a ^ 2 * √↑a)
+'FixedRank.EdgeOrdinary.mass_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeOrdinary.discrepancy {ε ρ K τ : ℝ} (hε : 0 < ε) (hr : 0 ≤ ρ) (hr1 : ρ < 1) (hK : 0 ≤ K) (hτ : 0 < τ) :
+  ∃ T,
+    0 < T ∧
+      ∃ N,
+        ∀ (a b : ℕ),
+          N ≤ a →
+            b ≤ 2 * a →
+              ∀ (l : FixedRank.Shape 2) (z : ℝ) (x : Fin 3 → ℝ),
+                0 < z →
+                  z ≤ ρ →
+                    x 0 = 1 →
+                      (∀ (i : Fin 3), 0 < x i ∧ x i ≤ 1) →
+                        x 2 ≤ ρ →
+                          x 2 ≤ x 1 →
+                            ε ≤ x 1 ^ (a + 1) →
+                              ε ≤ z * x 2 →
+                                T ≤ ↑a * √↑a * (1 - x 1) →
+                                  FixedRank.CompactEdge.tri a (FixedRank.CompactEdge.weight z (x 1) (x 2)) = ↑b →
+                                    (FixedRank.CompactEdge.tri a fun i j =>
+                                          ↑i * FixedRank.CompactEdge.weight z (x 1) (x 2) i j) =
+                                        ↑(l 1) →
+                                      (FixedRank.CompactEdge.tri a fun i j =>
+                                            ↑j * FixedRank.CompactEdge.weight z (x 1) (x 2) i j) =
+                                          ↑(l 2) →
+                                        ∀ (M : (Fin 3 → ℝ) → ℂ) (m : ℝ),
+                                          (Continuous fun ψ => FixedRank.Shells.corrected a b l z x {1} ψ * M ψ) →
+                                            (∀ (ψ : Fin 3 → ℝ), ‖M ψ‖ ≤ 1) →
+                                              (∀ (ψ : Fin 3 → ℝ), ‖M ψ - ↑m‖ ≤ K * FixedRank.Variation.size b ψ) →
+                                                ‖(FixedRank.Extraction.average 3 fun ψ =>
+                                                        FixedRank.Shells.corrected a b l z x {1} ψ * M ψ) -
+                                                      ↑(FixedRank.EdgeOrdinary.base (x 1) (x 2) * m) *
+                                                        FixedRank.Extraction.average 3
+                                                          (FixedRank.EdgeOrdinary.gaussian a z (x 1) (x 2))‖ ≤
+                                                  τ * (1 - x 1) / (↑a ^ 2 * √↑a)
+'FixedRank.EdgeOrdinary.discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeOrdinary.transfer {B A R W β η m τ : ℝ} {G X Y : ℂ} (hB : 0 < B) (hA : 0 < A) (hR : 0 ≤ R) (hβ : 0 ≤ β)
+  (hW : R * β ≤ W) (hη : 0 < η) (hm : m ≤ 1 - η) (hτ : 2 * τ ≤ η * β * B) (hg : B ≤ G.re * A)
+  (hx : ‖X - ↑(W * 1) * G‖ ≤ τ * R / A) (hy : ‖Y - ↑(W * m) * G‖ ≤ τ * R / A) : Y.re ≤ X.re
+'FixedRank.EdgeOrdinary.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeOrdinary.comparison {ε ρ κ : ℝ} (hε : 0 < ε) (hr : 0 ≤ ρ) (hr1 : ρ < 1) (hk : 0 < κ) :
+  ∃ T,
+    0 < T ∧
+      ∃ N,
+        ∀ (a b : ℕ),
+          N ≤ a →
+            a < b →
+              b ≤ 2 * a →
+                ∀ (l : FixedRank.Shape 2) (z : ℝ) (x : Fin 3 → ℝ),
+                  0 < z →
+                    z ≤ ρ →
+                      x 0 = 1 →
+                        (∀ (i : Fin 3), 0 < x i ∧ x i ≤ 1) →
+                          x 2 ≤ ρ →
+                            x 2 ≤ x 1 →
+                              ε ≤ x 1 ^ (a + 1) →
+                                ε ≤ z * x 2 →
+                                  T ≤ ↑a * √↑a * (1 - x 1) →
+                                    FixedRank.CompactEdge.tri a (FixedRank.CompactEdge.weight z (x 1) (x 2)) = ↑b →
+                                      (FixedRank.CompactEdge.tri a fun i j =>
+                                            ↑i * FixedRank.CompactEdge.weight z (x 1) (x 2) i j) =
+                                          ↑(l 1) →
+                                        (FixedRank.CompactEdge.tri a fun i j =>
+                                              ↑j * FixedRank.CompactEdge.weight z (x 1) (x 2) i j) =
+                                            ↑(l 2) →
+                                          (∀ r ∈ Finset.Ioc a b,
+                                              FixedRank.Shells.scalar z (x 1) (x 2) r ≤ Real.exp (-κ)) →
+                                            (∀ (ψ : Fin 3 → ℝ), ‖FixedRank.Shells.multiplier a b z x ψ‖ ≤ 1) →
+                                              (FixedRank.Extraction.average 3 fun ψ =>
+                                                    FixedRank.Shells.corrected a b l z x {1} ψ *
+                                                      FixedRank.Shells.multiplier a b z x ψ).re ≤
+                                                (FixedRank.Extraction.average 3
+                                                    (FixedRank.Shells.corrected a b l z x {1})).re
+'FixedRank.EdgeOrdinary.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeOrdinary.dense {c C : ℝ} (hc : 0 < c) (hC : 0 < C) :
+  ∃ κ,
+    0 < κ ∧
+      ∃ N,
+        ∀ (a b : ℕ),
+          N ≤ a →
+            a ≤ b →
+              ↑b ≤ (1 + κ) * ↑a →
+                ∀ (l : FixedRank.Shape 2),
+                  FixedRank.IsShape a b l →
+                    c * ↑a ^ 2 ≤ ↑(l 1) → c * ↑a ≤ ↑(l 2) → ↑(l 2) ≤ C * ↑a → FixedRank.Compare a b l
+'FixedRank.EdgeOrdinary.dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeOrdinary.schur_dense {c C : ℝ} (hc : 0 < c) (hC : 0 < C) :
+  ∃ κ,
+    0 < κ ∧
+      ∃ N,
+        ∀ (a b : ℕ),
+          N ≤ a →
+            a ≤ b →
+              ↑b ≤ (1 + κ) * ↑a →
+                ∀ (S T : Finset (FixedRank.Shape 2)) (m n : FixedRank.Shape 2 → ℤ),
+                  FixedRank.SchurExpansion a b S m →
+                    FixedRank.SchurExpansion b a T n →
+                      ∀ (l : FixedRank.Shape 2),
+                        FixedRank.IsShape a b l → c * ↑a ^ 2 ≤ ↑(l 1) → c * ↑a ≤ ↑(l 2) → ↑(l 2) ≤ C * ↑a → m l ≤ n l
+'FixedRank.EdgeOrdinary.schur_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited EdgeOrdinary.Scalar, 2 theorem declarations
+Audited EdgeOrdinary.Radii, 3 theorem declarations
+Audited EdgeOrdinary.Roots, 4 theorem declarations
+Audited EdgeOrdinary.Phase, 3 theorem declarations
+Audited EdgeOrdinary.Bound, 3 theorem declarations
+Audited EdgeOrdinary.Average, 17 theorem declarations
+Audited EdgeOrdinary.Mass, 4 theorem declarations
+Audited EdgeOrdinary.Comparison, 5 theorem declarations
+Audited EdgeOrdinary.Dense, 6 theorem declarations
+EdgeOrdinary audit passed for 47 theorem declarations in 9 modules

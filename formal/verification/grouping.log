@@ -1,0 +1,99 @@
+FixedRank.Grouping.shell (n : ℕ) (H : ℝ → ℝ) :
+  ∃ S,
+    (∀ D ∈ S, 0 < D) ∧
+      ∀ (v : Fin n → ℝ) (s : ℝ),
+        0 < s → ∃ D ∈ S, ∀ (i j : Fin n), |v i - v j| ≤ D * s ∨ (max (4 * D) (H D) + 1) * s ≤ |v i - v j|
+'FixedRank.Grouping.shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Grouping.means {n : ℕ} {v : Fin n → ℝ} {s D H R : ℝ} (hv : Antitone v) (hr : ∀ (i : Fin n), R ≤ v i)
+  (hs : 0 < s) (hD : 0 < D) (h : ∀ (i j : Fin n), |v i - v j| ≤ D * s ∨ (max (4 * D) H + 1) * s ≤ |v i - v j|) :
+  ∃ m,
+    Antitone m ∧
+      (∀ (i : Fin n), R ≤ m i) ∧
+        ∑ i, m i = ∑ i, v i ∧
+          (FixedRank.Contrast.Balanced m fun i => m i - v i) ∧
+            (∀ (i : Fin n), |m i - v i| ≤ D * s) ∧ ∀ (i j : Fin n), i < j → m i ≠ m j → (H - 2 * D) * s ≤ m i - m j
+'FixedRank.Grouping.means' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Grouping.rows_gap {d a b : ℕ} {ε : ℝ} {x w m : Fin (d + 2) → ℝ} (ha : d + 2 ≤ a) (hb : 1 ≤ b) (he : 0 < ε)
+  (hx : ∀ (i : Fin (d + 2)), 0 < x i ∧ x i ≤ 1) (hx0 : x 0 = 1) (ho : Antitone x)
+  (hw : FixedRank.TiltIntegral.Calibrated a x w) (hwm : ∀ (i : Fin (d + 2)), ↑b * w i = m i)
+  (hgap :
+    ∀ (i j : Fin (d + 2)),
+      i < j → m i ≠ m j → 2 * ↑(FixedRank.Decay.factor d) ^ 2 / ε * FixedRank.Weighted.scale d b a ≤ m i - m j) :
+  (∀ (i j : Fin (d + 2)), x i = x j ↔ m i = m j) ∧ FixedRank.Cluster.Gap x (FixedRank.Weighted.scale d b a) ε
+'FixedRank.Grouping.rows_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Grouping.prepare {d a b : ℕ} {m : Fin (d + 2) → ℝ} (hm : Antitone m) (htot : ∑ i, m i = ↑a * ↑b)
+  (ha : d + 2 ≤ a) (hab : a < b) {δ ε : ℝ} (hδ : 0 < δ) (he : 0 < ε) (hint : ∀ (i : Fin (d + 2)), δ * ↑a * ↑b ≤ m i)
+  (hgap :
+    ∀ (i j : Fin (d + 2)),
+      i < j → m i ≠ m j → 2 * ↑(FixedRank.Decay.factor d) ^ 2 / ε * FixedRank.Weighted.scale d b a ≤ m i - m j) :
+  ∃ x w,
+    (∀ (i : Fin (d + 2)), 0 < x i ∧ x i ≤ 1) ∧
+      Antitone x ∧
+        (∀ (i : Fin (d + 2)), Real.exp (-(1 / δ)) ≤ x i ^ a) ∧
+          FixedRank.TiltIntegral.Calibrated a x w ∧
+            (∀ (i : Fin (d + 2)), ↑b * w i = m i) ∧
+              (∀ (i j : Fin (d + 2)), x i = x j ↔ m i = m j) ∧
+                FixedRank.Cluster.Gap x (FixedRank.Weighted.scale d b a) ε
+'FixedRank.Grouping.prepare' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Grouping.transfer {n : ℕ} {s t X Y H J C M k F : ℝ} {r : ℕ} {x : Fin n → ℝ} {l : Fin n → ℕ} (hl : Antitone l)
+  (hs : 0 < s) (ht : 0 < t) (hf : 1 ≤ F) (hc : 0 < C) (hm : 0 < M) (hh : 0 < H) (hscale : t ≤ F * s)
+  (hsrc : X * s ^ r ≤ C * FixedRank.Cluster.weight x l s * H)
+  (htgt : M * FixedRank.Cluster.weight x l t * J ≤ Y * t ^ r) (hgain : k * H ≤ J)
+  (hk : C * F ^ (r + 2 * FixedRank.Weighted.pairs n) < M * k) : X < Y
+'FixedRank.Grouping.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Grouping.gap_transfer {n d a b A : ℕ} (ha : 1 ≤ a) (hab : a ≤ b) (hd : d + 2 ≤ a) (hba : b ≤ A * a)
+  {x : Fin n → ℝ} {ε : ℝ} (he : 0 < ε) (hg : FixedRank.Cluster.Gap x (FixedRank.Weighted.scale d b a) ε) :
+  FixedRank.Cluster.Gap x (FixedRank.Weighted.scale d a b) ((↑A + 1) * ε)
+'FixedRank.Grouping.gap_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Grouping.calibrated_comparison (d A : ℕ) (hd : 1 ≤ d) {c D : ℝ} (hc : 0 < c) (hD : 0 ≤ D) :
+  ∃ ε,
+    0 < ε ∧
+      ∃ N,
+        ∀ (a b : ℕ),
+          N ≤ a →
+            a < b →
+              b ≤ A * a →
+                ∀ (l : FixedRank.Shape (d + 1)) (x w : Fin (d + 2) → ℝ),
+                  FixedRank.IsShape a b l →
+                    (∀ (i : Fin (d + 2)), 0 < x i ∧ x i ≤ 1) →
+                      Antitone x →
+                        (∀ (i : Fin (d + 2)), c ≤ x i ^ a) →
+                          FixedRank.TiltIntegral.Calibrated a x w →
+                            (FixedRank.Contrast.Balanced x fun i => ↑b * w i - ↑(l i)) →
+                              (∀ (i : Fin (d + 2)), |↑b * w i - ↑(l i)| ≤ D * FixedRank.Weighted.scale d b a) →
+                                FixedRank.Cluster.Gap x (FixedRank.Weighted.scale d b a) ε →
+                                  FixedRank.coeff a b l < FixedRank.coeff b a l
+'FixedRank.Grouping.calibrated_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Grouping.interior (d A : ℕ) (hd : 1 ≤ d) {δ : ℝ} (hδ : 0 < δ) :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        a < b →
+          b ≤ A * a →
+            ∀ (l : FixedRank.Shape (d + 1)),
+              FixedRank.IsShape a b l →
+                (∀ (i : Fin (d + 1 + 1)), δ * ↑a * ↑b ≤ ↑(l i)) → FixedRank.coeff a b l < FixedRank.coeff b a l
+'FixedRank.Grouping.interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Grouping.schur_interior (d A : ℕ) (hd : 1 ≤ d) {δ : ℝ} (hδ : 0 < δ) :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        a < b →
+          b ≤ A * a →
+            ∀ (S T : Finset (FixedRank.Shape (d + 1))) (c e : FixedRank.Shape (d + 1) → ℤ),
+              FixedRank.SchurExpansion a b S c →
+                FixedRank.SchurExpansion b a T e →
+                  ∀ (l : FixedRank.Shape (d + 1)),
+                    FixedRank.IsShape a b l → (∀ (i : Fin (d + 1 + 1)), δ * ↑a * ↑b ≤ ↑(l i)) → c l < e l
+'FixedRank.Grouping.schur_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Grouping.cases_of_failure {d : ℕ} (h : FixedRank.CofinalFamily (FixedRank.Grouping.candidate d)) :
+  FixedRank.Grouping.largeRatio d ∨ ∃ A, 0 < A ∧ FixedRank.Grouping.smallRow d A
+'FixedRank.Grouping.cases_of_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Grouping.schur_iff_no_boundary_failure :
+  (∀ (rank : ℕ), 0 < rank → FixedRank.SchurAsymptotic rank) ↔
+    ∀ (d : ℕ), ¬FixedRank.Grouping.largeRatio d ∧ ∀ (A : ℕ), 0 < A → ¬FixedRank.Grouping.smallRow d A
+'FixedRank.Grouping.schur_iff_no_boundary_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Grouping.Partition, 18 theorem declarations
+Audited Grouping.Uniform, 20 theorem declarations
+Audited Grouping.Schur, 4 theorem declarations
+Grouping audit passed for 42 theorem declarations in 3 modules

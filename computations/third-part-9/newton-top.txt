@@ -1,0 +1,140 @@
+Coprime top Newton coefficients by a binary action
+6 December 2026 | Research draft for independent review
+
+Let w>=2, N>=2w, m=N-2w+1. Use centered binary brackets and
+Gaussians. Suppose gcd(w,N+1)=gcd(w,m)=1. Then for every even
+integer L>=0 the character
+                [L] G(N-w,w-1)/[w]                               (1)
+is genuine. In particular this proves the row case L=w(w-1).
+Section 4 explains the extension to every partition of w. The
+proof does not require an asymptotic bound. The proposed bound
+N>=3w alone fails, even for arbitrarily large N when w=4.
+
+The input is the rational q-Catalan character with its grading
+action from rational Cherednik algebra. For clarity we give the
+full operator calculation used here. No general representation
+theorem for Cherednik algebras is required. This note proves the
+sign of (1), independently of the formula giving rise to it.
+
+1. A finite quotient
+
+Use ordinary uncentered degree q until Section 3. Let x_1,...,x_w
+be coordinates, y_i=x_i-(sum x_j)/w, and R=C[y_1,...,y_w] inside
+the full polynomial ring, with sum y_i=0. Write c=m/w. Put
+ F(z)=product_i (1-z x_i)^c,  F_i(z)=F(z)/(1-z x_i),
+ f_i=coefficient of z^m in F_i(z).
+These expressions use the formal binomial series at zero. The
+sum of the f_i is zero by sum F_i=w F-z F'/c. Introduce operators
+ D_i=partial_(x_i) - c sum_(j distinct from i) (1-s_ij)/(x_i-x_j),
+where the transposition acts on the polynomial before division.
+The difference is divisible by the denominator. These operators
+preserve R, the translation-invariant polynomials.
+
+For j distinct from i we have D_j F_i=0 by cancellation of the
+derivative with the transposition term. At i direct differentiation
+gives
+ D_i F_i = z F_i/(1-z x_i) - c z F_i sum_j 1/(1-z x_j)
+         = (1-m)z F_i + z^2 F_i'.
+The coefficient at m vanishes. Thus every D_j kills every f_i.
+Since sum D_j=sum partial_(x_j), the f_i lie in R. Their ideal J
+in R is stable under the D_j. Indeed on a product g f_i the terms
+apart from g D_j f_i are the ordinary derivative of g times f_i
+and difference quotients of g times permuted f_i.
+
+We now show the only common zero on sum x_i=0 is the origin.
+Specialize the coordinates to any common zero and write
+ P(t)=product_i(t-x_i),  A(t)=polynomial part of P(t)^c at infinity,
+using the expansion with leading term t^m. Then f_i=A(x_i).
+It follows that A P'/P is polynomial, as P'/P has at most simple
+poles at the distinct roots and A vanishes there. Now
+                 A'-c A P'/P
+is a polynomial which is O(t^(-2)) at infinity by subtracting the
+exact differential identity for P^c. It vanishes identically.
+Each root multiplicity in P therefore becomes c times that
+multiplicity in A. Coprimality forces each nonzero multiplicity
+in P to be a multiple of w. All roots coincide, and their sum is
+zero, proving the assertion.
+
+Thus f_1,...,f_(w-1) form a homogeneous system of parameters in
+a polynomial ring of dimension w-1, hence a regular sequence.
+Their span is the standard representation V of S_w, since the
+only linear relation among all w is their sum. Put B=R/J.
+
+2. Invariant character and the grading action
+
+The Koszul resolution gives the graded trace of a permutation g
+on B as det(1-q^m g|V)/det(1-q g|V). Average over g. In the full
+permutation representation a cycle of length d contributes
+(1-q^(md))/(1-q^d). The cycle index formula for the average is
+ [z^w] exp(sum_(d>=1) z^d (1-q^(md))/(d(1-q^d)))
+       = [z^w] product_(i=0)^(m-1) 1/(1-z q^i)
+       = Gaussian(w+m-1,w).
+Removing the trivial representation multiplies this by
+(1-q)/(1-q^m). The ordinary Hilbert series of B^(S_w) is therefore
+       C(q)=Gaussian(w+m-1,w-1) (1-q)/(1-q^w).                  (2)
+
+Set M=sum y_i^2 as a multiplication operator, Delta=sum D_i^2,
+and let E be the degree operator. All three preserve the ideal
+and the invariant subspace. On R we have
+ [D_i,M]=2y_i,        [D_i,y_i]=1-1/w-c sum_(j!=i) s_ij,
+ sum_i y_i D_i=E-c sum_(i<j)(1-s_ij).
+Here square brackets of operators denote commutators. It follows
+by expanding Delta that
+           [Delta,M]=4(E-(w-1)(m-1)/2).
+Consequently M/2, -Delta/2, E-(w-1)(m-1)/2 are the raising,
+lowering and weight operators of sl2 on B^(S_w). The remaining
+commutators follow from the degree changes +2 and -2.
+
+3. Return to centered characters
+
+Write d=(w-1)(m-1), which is even by coprimality. Put q=t^2
+and center C(q) by t^(-d). This equals G(N-w,w-1)/[w].
+The action in Section 2 changes ordinary degrees by two, so each
+irreducible string of dimension k contributes
+              [k]_(t^2) = [2k]_t/[2]_t
+to the centered series. In particular one has the stronger sign
+                 [2] G(N-w,w-1)/[w] >= 0.
+For L=2b>0 the product [L]_t [k]_(t^2) equals
+   [2]_t [b]_(t^2) [k]_(t^2)
+       = sum_(i=0)^(min(b,k)-1) [2(b+k-1-2i)]_t
+by Clebsch-Gordan with variable t^2. This proves (1), including
+all midpoint coefficients. The zero case is immediate.
+
+4. General fake degrees
+
+For a partition tau of w put n(tau)=sum_i(i-1)tau_i and denote
+its conjugate by tau'. The centered fake degree f^tau is symmetric
+with nonnegative coefficients and largest exponent
+             D=binom(w,2)-n(tau)-n(tau').
+Indeed the ordinary major-index formula starts at n(tau) and ends
+at binom(w,2)-n(tau'), by the q-hook formula. Set
+ L=binom(w,2)+n(tau')-n(tau)=D+2n(tau').
+For a weight pair t^k+t^(-k) with k>0 in f^tau,
+          [L](t^k+t^(-k))=[L+k]+[L-k].
+Both bracket lengths are nonnegative and even, since all k have
+the parity of D. A possible weight zero also has even L. Applying
+(1) termwise proves
+           [L] f^tau G(N-w,w-1)/[w] >= 0
+for every tau under the same coprimality hypothesis. The column
+has L=0. No claim about other Newton coefficients follows.
+
+5. Why size alone can fail
+
+For w=4 take m=4s+2 with s>=1. Then N=m+7. In ordinary q the
+row polynomial before centering is
+  Gaussian(m+3,3)(1+q^4+q^8).
+It has degree 3m+8=12s+14. The coefficient of the trivial
+character is its middle first difference, at i=6s+7. The
+coefficient of q^i in (1-q) times this polynomial is obtained
+by multiplying (1+q^4+q^8) by
+   product_(j=1)^3 (1-q^(m+j))/((1-q^2)(1-q^3)).
+At i all products of two numerator powers are too large.
+If B(n) denotes the number of solutions 2a+3b=n in nonnegative
+integers, with B(n)=0 for n<0, the desired integer is
+  sum_(e=0,4,8) ( B(i-e)-sum_(j=1)^3 B(i-e-m-j) ).
+The six residues B(6k+r)=k+1-[r=1] for k>=0 show this is -1
+for every s>=1. For example it suffices to check s=1,...,5.
+Indeed when s>=3 all arguments are nonnegative, and increasing
+s by three adds 3 to each first term and 1 to each subtracted
+term. This supplies arbitrarily large counterexamples to a
+universal linear bound on N that retains w=4.

@@ -1,0 +1,199 @@
+A balanced projection for every number of added slots
+6 December 2026 | Research proof draft over C
+
+Theorem. Write b=a+k and suppose k+1<=t<=min(a,lambda_a) for
+a partition lambda of ab with a rows. Define
+    d=b-t,    m=d+1,    N=a-m=t-k-1,    mu=lambda-(t^a).
+The ordinary comparison at lambda follows if the following operator
+is injective on type mu in the sign^t part of a slots of degree d.
+
+    G_I F = product_(i in I, 1<=v<=k) (u_v . partial_(x_i)) F,     (1)
+
+where I is any m of the a original labels and u_v are new slots.
+In fact there is a GL-equivariant map on the original type whose
+kernel is exactly det(X)^t times this kernel. No further numerical
+capacity condition on m,k,N or parity requirement on t is needed.
+
+The following simple sufficient test holds, with p=ad-mu_1.
+    p < (t-k)(a-t+1).                                             (2)
+There are additional sufficient tests below. No claim of universal
+injectivity of (1) is made. In particular this test alone does not
+handle t<=k. The case k=1,t=2 also has an independent two-pattern
+argument in foulkes-adjacent-lift.tex.
+
+1. A small auxiliary polynomial for every k,N
+
+We need a nonzero polynomial P on k by N matrices symmetric under
+row permutations and under column permutations, of degree N per
+row and k per column, expressible as a sum of products of at most
+t=N+k+1 minors of arbitrary sizes. For N=0 take 1.
+
+Transpose if necessary, writing h=min(k,N), n=max(k,N), and use
+a matrix of size h by n. For n even use v(h,n)>0 from Section 1
+of foulkes-extra-slots.tex. Matrix Cauchy gives a symmetric polynomial
+in n columns of degree h each with left action det^n. It is symmetric
+in the rows and is a sum of products of n maximal minors.
+
+For n odd and h<n, use this polynomial on n-1 columns, multiply
+by the product of the h entries of the last column, then average
+all column permutations. There are n-1+h minors. The average is
+nonzero. In the symmetric algebra on the space of homogeneous
+degree-h polynomials in one column this is multiplication of two
+nonzero elements. All rows have degree n and all columns degree h.
+
+It remains to handle n=h odd. Polarize one factor off the line
+of type ((n+1)^n) in Sym^(n+1)(Sym^n C^n) given by v(n,n+1)>0.
+Horizontal Pieri forces the remaining factor of Sym^n(Sym^n C^n)
+to contain the type rho=((n+1)^(n-1),1). Equivalently the
+(n,...,n) weight of S_rho C^n contains a nonzero permutation
+invariant, by the slot version of matrix Cauchy. Use such a vector
+on both sides of the matrix Cauchy summand of type (rho,rho).
+This gives a nonzero polynomial with the two required symmetries.
+The highest bideterminant has rho_1<=n+1 minors and its left and
+right translates span this summand, so Cauchy-Binet gives the bound.
+This also works at n=1. Throughout, discard products of incorrect
+multidegree before lifting. A transpose preserves the required bound.
+
+2. Constructing the map
+
+In dimension a use matrix columns X=(x_1,...,x_a) and U=(u_1,...,u_k)
+in V*. Factor a polynomial of type lambda as det(X)^t F by matrix
+Cauchy. This shifts both the slot and coordinate types, leaving F of
+type mu with each old degree d and permutation character sign^t.
+Let J be the N original labels outside I. Under U=XA^T define B_I by
+    B_I(X, XA^T) = det(X)^t P(A_J).                                (3)
+This is polynomial in X,U. In a product of r minors of A_J replace
+each minor with row labels S and column labels T by the determinant
+of X with positions T replaced by U_S, both in increasing order.
+Supply det(X)^(t-r) as well. Expansion on the unchanged identity
+columns proves (3), and density gives independence from the chosen
+expansion. Each determinant carries the same coordinate twist.
+
+The degrees of B_I in I,J,U are t,t-k,N. Those of G_I F are d-k,d,m,
+respectively. Thus B_I G_I F has degree a in every slot and the
+twist is correct. It is invariant under permutations within each
+of the three sets. In particular the two factors each contribute
+sign^t for the old permutations, so odd t causes no sign loss.
+A permutation of the old labels takes the product to that for the
+permuted I, by (3) and the column symmetry of P. Let T be the
+normalized full average of this product over all a+k slots.
+
+3. Recovery by dual multiplication
+
+Substitute U=XA^T in T, divide by det(X)^t and retain degree d
+in each old slot. Each determinant in any permuted term is det X
+times a minor of [Id | A^T], leaving only a polynomial in A after
+division of the determinant factors. A new role placed on an old
+slot would already have degree m=d+1 and cannot survive. The
+remaining average is therefore
+    c sum_(|I|=m) P(A_J) H_I(A_I,X),                               (4)
+where c=1/(binom(a+k,k) binom(a,m)) and
+    H_I=[degree d in each old slot] (G_I F)(X,XA^T).
+Indeed all extra roles stay on the extra slots, whereas we allow
+every choice of original donors. Each spectator already has degree d.
+Thus the new variables can draw only from donors, using k letters
+from each. In H_I the column degree of A at each donor is k, and
+no spectator column of A occurs.
+
+Put E=Sym^k(C^k)^*, the space of degree k polynomials in one column.
+Degree k in each of a labeled columns gives E^{tensor a}. Symmetric
+column tensors identify with Sym^a E by averaging. P is a nonzero
+element of Sym^N E. The map
+    Sym^m E -> Sym^a E,      Q |-> P Q
+is injective because the symmetric algebra is a domain. On Sym^m E
+let ell take the coefficient of the product of all entries of a
+k by m matrix. Extend ell along multiplication to a functional L
+on Sym^a E, then precompose with normalized column averaging. Thus,
+even for a column tensor H with no symmetry, on any donor set I
+    L(P(A_J) H(A_I)) = ell(H),                                    (5)
+since ell itself is column-invariant. All these operations leave X
+untouched. The choice of extension does not have to be canonical.
+
+Take the Fischer inner product with squared monomial norms given
+by multi-index factorials. In the Taylor coefficient selected by
+ell, each extra slot sends one letter back to each donor. There
+are no Taylor factorials, as each exponent is one. Consequently
+    ell(H_I) = product_(v,i in [k] times I) (x_i . partial_(u_v))
+                       G_I F = G_I^* G_I F.                       (6)
+The substitution uses the same X as the original polynomial, but
+the Taylor differentiations act only on the distinct U variables.
+The resulting old degrees are exactly d. Equations (4)-(6) give
+    L([balanced] T(X,XA^T)/det(X)^t) = c sum_I G_I^* G_I F.
+Pair with F. The right side gives a sum of squared norms. Thus
+vanishing forces G_I F=0 for every I. Conversely one zero transfer
+gives zero for all I by the original permutation character, so T=0.
+This proves the kernel identification on the entire residual type.
+
+4. Consequences and tests
+
+For (2) set every u_v to the first coordinate covector on a highest
+F. Each monomial has at most N slots with first power <k, since
+each such slot costs at least d-k+1 letters outside the first row.
+Choose m other slots of one nonzero monomial. Differentiation k
+times in the first letter of each of these slots is nonzero and
+cannot cancel with the derivative of any distinct monomial.
+
+For any s, put M_s=mu_1+...+mu_s=a h+v with 0<=v<a. Another
+sufficient condition is
+    a binom(h,k)+v binom(h,k-1) > d binom(d+s-1,k).              (7)
+Choose d+s-1 linear forms in s variables, any s independent. Their
+squarefree products of degree d form a basis. At a point annihilating
+precisely the complementary s-1 factors, just one product survives.
+The same collection spans in degree h'<=d by using the first h'+s-1
+forms. At s=1 one may use repeated nonzero forms with distinct labels.
+
+Regard F as multilinear on a copies of degree-d forms. If (1) vanishes
+it evaluates to zero when any m arguments share k linear factors, by
+polarization in each old variable. This does not require F to be
+symmetric, as the vanishing holds on every set I. In a nonzero
+monomial coefficient evaluation with h_i first-s letters in slot i,
+expand just these h_i letters in the squarefree basis. Some evaluation
+must stay nonzero. Every k-subset of the d+s-1 labels occurs in at most
+m-1=d slots, so sum_i binom(h_i,k)<=d binom(d+s-1,k). By discrete
+convexity the left side is at least a binom(h,k)+v binom(h,k-1).
+This proves (7). In particular if the residual has length r then
+    a binom(d,k) > d binom(d+r-1,k)                              (8)
+suffices. This gives an unconditional rank range with no first-row
+constraint. None of (2),(7),(8) is necessary for the comparison.
+
+5. Direction removal and examples
+
+The signed width theorem of extra-slots-full-rank.txt combined
+with Sections 1-3 gives, in particular, for b=a+k,
+   lambda_a>=2k+1,    lambda_3<=a-k+1+(b mod 2).
+The proof, including an arbitrary row h, is assembled in
+foulkes-balanced-lift.tex. A fixed-width-height test there and
+the greedy test in extra-slots-full-rank.txt are distinct.
+When the signs are ignored, the pure length test by successive
+maximal derivatives is exactly the repeated floor test by counting
+in extra-slots-incidence.txt. Indeed, after subtracting one from
+the derivative threshold at stage j, the recurrence multiplies by
+(d-k+1+j+r-1)/(d-k+1+j) and takes the floor. This is exactly
+the Johnson recursion there in reverse index order with s=r.
+
+The new code check_balanced_lift.py takes a=6,k=2,t=5,m=4
+and P the square of the two-column determinant. It checks the
+sign cancellation for all 1,440 role-preserving old and extra
+label orders combined, with the donor set allowed to vary. It
+then compares Taylor coefficient extraction on an alternating
+determinant of cubic powers to independent routing of the high
+letters back to all donors in every order. In the symmetric
+column algebra the multiplier is 2uv-2w^2 for column monomials
+u=z_1^2,v=z_2^2,w=z_1 z_2. On each balanced class with j copies
+of u and v give the functional value 0 for j=0 and 1/2 for j>0.
+The finite differences of this list give exactly the all-ones
+coefficient after multiplication. See balanced-lift-checks.txt.
+
+Run check_balanced_boundary.py to reproduce balanced-boundary-checks.txt.
+It uses exterior weight counts and Weyl differences to confirm
+multiplicity one at the odd endpoint (13,15), lambda=(99,33,13,5^10).
+The directional transfer of the specific highest wedge in the
+paper evaluates to a nonzero integer. As a negative control, at
+(5,7), lambda=(9,9,7,5,5), the source also has multiplicity one.
+Here t=5 gives d=k=2 and F alternating. In any m=d+1 donor slots
+the same k derivatives exhaust every argument. At least two
+arguments now coincide, so this particular transfer vanishes
+identically. More generally this happens for t=a odd and d=k.
+It is a failure of this choice of transfer, outside the theorem's
+hypotheses, and has no implication for the sign of the ordinary gap.
+Neither script is needed for the mathematical proof.

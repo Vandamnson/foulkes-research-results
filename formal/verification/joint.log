@@ -1,0 +1,9 @@
+FixedRank.schur_iff_no_unresolved_escape :
+  (∀ (rank : ℕ), 0 < rank → FixedRank.SchurAsymptotic rank) ↔
+    ∀ (d : ℕ),
+      ¬FixedRank.Escape (FixedRank.Failing FixedRank.Sample.Unresolved) FixedRank.Sample.a FixedRank.Sample.r
+          FixedRank.Sample.s
+FixedRank.schur_of_unresolved_estimates (H : ∀ (d : ℕ), FixedRank.RestrictedEstimates FixedRank.Sample.Unresolved)
+  (rank : ℕ) : 0 < rank → FixedRank.SchurAsymptotic rank
+'FixedRank.schur_iff_no_unresolved_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.schur_of_unresolved_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]

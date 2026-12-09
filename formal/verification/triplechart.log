@@ -1,0 +1,203 @@
+FixedRank.TripleChart.atA {ι : Type} (x y : ι → ℂ) (t : ℂ) :
+  FixedRank.TripleChart.chart x y t FixedRank.TripleChart.A = ![0, 1, 0]
+'FixedRank.TripleChart.atA' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.atB {ι : Type} (x y : ι → ℂ) (t : ℂ) :
+  FixedRank.TripleChart.chart x y t FixedRank.TripleChart.B = ![0, 0, 1]
+'FixedRank.TripleChart.atB' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.atW {ι : Type} (x y : ι → ℂ) (t : ℂ) (z : ι) :
+  FixedRank.TripleChart.chart x y t (FixedRank.TripleChart.W z) = ![1, x z, y z]
+'FixedRank.TripleChart.atW' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.chart_other {ι : Type} (x y : ι → ℂ) (t t' : ℂ) (i : FixedRank.TripleChart.Pos ι)
+  (hi : i ≠ FixedRank.TripleChart.C) : FixedRank.TripleChart.chart x y t i = FixedRank.TripleChart.chart x y t' i
+'FixedRank.TripleChart.chart_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.chart_top {ι : Type} (x y : ι → ℂ) (t t' : ℂ) :
+  FixedRank.TripleChart.chart x y t FixedRank.TripleChart.C 0 =
+    FixedRank.TripleChart.chart x y t' FixedRank.TripleChart.C 0
+'FixedRank.TripleChart.chart_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.split_outer {ι : Type} {i : FixedRank.TripleChart.Pos ι} (h : FixedRank.TripleChart.Outer i) :
+  i = FixedRank.TripleChart.C ∨ ∃ z, i = FixedRank.TripleChart.W z
+'FixedRank.TripleChart.split_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.Pair.outer {ι : Type} {σ : Equiv.Perm (FixedRank.TripleChart.Pos ι)}
+  (h : FixedRank.TripleChart.Pair σ) {i : FixedRank.TripleChart.Pos ι} (hi : FixedRank.TripleChart.Outer i) :
+  FixedRank.TripleChart.Outer (σ i)
+'FixedRank.TripleChart.Pair.outer' depends on axioms: [propext, Quot.sound]
+FixedRank.TripleChart.no_pair {ι : Type} {σ : Equiv.Perm (FixedRank.TripleChart.Pos ι)}
+  (h : ¬FixedRank.TripleChart.Pair σ) :
+  ∃ i, FixedRank.TripleChart.Outer i ∧ (σ i = FixedRank.TripleChart.A ∨ σ i = FixedRank.TripleChart.B)
+'FixedRank.TripleChart.no_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.lost {L : ℕ} (h : 10 ≤ L) (e : FixedRank.TripleCode.Code L)
+  {σ : Equiv.Perm (FixedRank.TripleChart.Pos (FixedRank.TripleCode.Cells L))} (hs : ¬FixedRank.TripleChart.Pair σ)
+  (x y : FixedRank.TripleCode.Cells L → ℂ) (t : ℂ) :
+  FixedRank.TripleChart.form e (FixedRank.TripleChart.chart x y t ∘ ⇑σ) = 0
+'FixedRank.TripleChart.lost' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.Good.free {ι : Type} [Fintype ι] {σ : Equiv.Perm (FixedRank.TripleChart.Pos ι)}
+  (hs : FixedRank.TripleChart.Good σ) : ∃ π, ∀ (z : ι), σ (FixedRank.TripleChart.W z) = FixedRank.TripleChart.W (π z)
+'FixedRank.TripleChart.Good.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.outer_chart {ι : Type} {i : FixedRank.TripleChart.Pos ι} (ho : FixedRank.TripleChart.Outer i)
+  (x y : ι → ℂ) (t : ℂ) :
+  FixedRank.TripleChart.chart x y t i = ![1, FixedRank.TripleChart.coord x 0 i, FixedRank.TripleChart.coord y t i]
+'FixedRank.TripleChart.outer_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.pair_form {L : ℕ} (e : FixedRank.TripleCode.Code L)
+  {σ : Equiv.Perm (FixedRank.TripleChart.Pos (FixedRank.TripleCode.Cells L))} (hp : FixedRank.TripleChart.Pair σ) :
+  ∃ p q,
+    (p = FixedRank.TripleCode.left ∧ q = FixedRank.TripleCode.right e ∨
+        p = FixedRank.TripleCode.right e ∧ q = FixedRank.TripleCode.left) ∧
+      (σ = 1 → p = FixedRank.TripleCode.left ∧ q = FixedRank.TripleCode.right e) ∧
+        ∀ (x y : FixedRank.TripleCode.Cells L → ℂ) (t : ℂ),
+          FixedRank.TripleChart.form e (FixedRank.TripleChart.chart x y t ∘ ⇑σ) =
+            FixedRank.TripleChart.differences σ p q x y t
+'FixedRank.TripleChart.pair_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.dimension {L a b : ℕ} {p : FixedRank.Exponent 2} (h : 10 ≤ L)
+  (u : FixedRank.TripleChart.Pos (FixedRank.TripleCode.Cells L) ≃ Fin a) (hb : 0 < b)
+  (H : FixedRank.TripleCode.Code L → ↥(FixedRank.Radial.Words.HighGrid a b p)) (d : ℂ) (hd : d ≠ 0)
+  (hH :
+    ∀ (e : FixedRank.TripleCode.Code L) (x y : FixedRank.TripleCode.Cells L → ℂ) (t : ℂ),
+      FixedRank.Radial.Words.rowEval (↑↑↑(H e)) (FixedRank.TripleChart.chart x y t ∘ ⇑u.symm) =
+        d * FixedRank.TripleChart.orbit e x y t) :
+  2 ^ L ^ 2 ≤ FixedRank.FreeLayer.dim a b p
+'FixedRank.TripleChart.dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.exponential {L : ℕ} (h : 10 ≤ L) :
+  2 ^ L ^ 2 ≤
+    FixedRank.FreeLayer.block (3 + 2 * L ^ 2) (3 * FixedRank.TripleChart.mass L) (4 * FixedRank.TripleChart.mass L)
+      (4 * FixedRank.TripleChart.mass L)
+'FixedRank.TripleChart.exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.cancel_missing {ι : Type} [Fintype ι] (z : ι) (G : (ι → ℂ) → ℂ)
+  (hG : ∀ (Y Y' : ι → ℂ), (∀ (j : ι), j ≠ z → Y j = Y' j) → G Y = G Y') (y : ι → ℂ) :
+  (∑ s, (∏ i, FixedRank.TripleCode.sgn (s i)) * G fun i => FixedRank.TripleCode.sgn (s i) * y i) = 0
+'FixedRank.TripleChart.cancel_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.labels_small {L : ℕ} (h : 10 ≤ L) : 8 * L < Fintype.card (FixedRank.TripleCode.Cells L)
+'FixedRank.TripleChart.labels_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.pad_pos {L : ℕ} (h : 10 ≤ L) (e : FixedRank.TripleCode.Code L)
+  (z : FixedRank.TripleCode.Cells L) : 0 < FixedRank.TripleChart.pad e z
+'FixedRank.TripleChart.pad_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.invisible {ι : Type} [Fintype ι] {a b : ℕ} {p : FixedRank.Exponent 2}
+  (u : FixedRank.TripleChart.Pos ι ≃ Fin a) (hb : 0 < b) (f : ↥(FixedRank.Radial.Words.HighGrid a b p))
+  (hf : (FixedRank.FreeLayer.view a b p) f = 0) (x y : ι → ℂ) (t : ℂ) :
+  FixedRank.TripleCode.oddSum
+      (fun Y T => FixedRank.Radial.Words.rowEval (↑↑↑f) (FixedRank.TripleChart.chart x Y T ∘ ⇑u.symm)) y t =
+    FixedRank.TripleCode.oddSum
+      (fun Y T => FixedRank.Radial.Words.rowEval (↑↑↑f) (FixedRank.TripleChart.chart x Y T ∘ ⇑u.symm)) y 0
+'FixedRank.TripleChart.invisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.detects_pow {j m : ℕ} (h : j < m) (a b : ℂ) :
+  FixedRank.TripleCode.Detects m (fun t => a * (t - b) ^ j) 0
+'FixedRank.TripleChart.detects_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.coord_const {ι : Type} {i : FixedRank.TripleChart.Pos ι} (ho : FixedRank.TripleChart.Outer i)
+  (hne : i ≠ FixedRank.TripleChart.C) (y : ι → ℂ) (t : ℂ) :
+  FixedRank.TripleChart.coord y t i = FixedRank.TripleChart.coord y 0 i
+'FixedRank.TripleChart.coord_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.moved {ι : Type} [Fintype ι] {σ : Equiv.Perm (FixedRank.TripleChart.Pos ι)}
+  (hp : FixedRank.TripleChart.Pair σ) (hc : σ FixedRank.TripleChart.C ≠ FixedRank.TripleChart.C) (p q : ι → ℕ)
+  (hq : ∀ (z : ι), q z < Fintype.card ι) (x y : ι → ℂ) :
+  FixedRank.TripleCode.Detects (Fintype.card ι) (FixedRank.TripleChart.differences σ p q x y) 0
+'FixedRank.TripleChart.moved' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.discarded {L : ℕ} (h : 10 ≤ L) (e : FixedRank.TripleCode.Code L)
+  {σ : Equiv.Perm (FixedRank.TripleChart.Pos (FixedRank.TripleCode.Cells L))} (hs : ¬FixedRank.TripleChart.Good σ)
+  (x y : FixedRank.TripleCode.Cells L → ℂ) :
+  FixedRank.TripleCode.Detects (Fintype.card (FixedRank.TripleCode.Cells L))
+    (fun t => FixedRank.TripleChart.form e (FixedRank.TripleChart.chart x y t ∘ ⇑σ)) 0
+'FixedRank.TripleChart.discarded' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.orbit_lift {a b : ℕ} {ι : Type} [Fintype ι] [DecidableEq ι]
+  {u : FixedRank.TripleChart.Pos ι ≃ Fin a} {l : FixedRank.Shape 2}
+  {F : (FixedRank.TripleChart.Pos ι → FixedRank.TripleChart.Vector3) → ℂ}
+  (hf : FixedRank.TripleChart.Lift u l (fun x => b) F) :
+  ∃ H,
+    ∀ (v : FixedRank.TripleChart.Pos ι → FixedRank.TripleChart.Vector3),
+      FixedRank.Radial.Words.rowEval (↑↑↑H) (v ∘ ⇑u.symm) =
+        ↑(Fintype.card (Fin a → Equiv.Perm (Fin b))) * ∑ σ, F (v ∘ ⇑σ)
+'FixedRank.TripleChart.orbit_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.row_linear.{u_1} {a b : ℕ} {p : FixedRank.Exponent 2} {κ : Type u_1} [Fintype κ]
+  (H : κ → ↥(FixedRank.Radial.Words.HighGrid a b p)) (c : κ → ℂ) (v : Fin a → FixedRank.TripleChart.Vector3) :
+  FixedRank.Radial.Words.rowEval (↑↑↑(∑ i, c i • H i)) v = ∑ i, c i * FixedRank.Radial.Words.rowEval (↑↑↑(H i)) v
+'FixedRank.TripleChart.row_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.orbit_test {L : ℕ} (h : 10 ≤ L) (c : FixedRank.TripleCode.Code L → ℂ)
+  (hz :
+    ∀ (x y : FixedRank.TripleCode.Cells L → ℂ) (t : ℂ),
+      FixedRank.TripleCode.oddSum (fun Y T => ∑ e, c e * FixedRank.TripleChart.orbit e x Y T) y t =
+        FixedRank.TripleCode.oddSum (fun Y T => ∑ e, c e * FixedRank.TripleChart.orbit e x Y T) y 0)
+  (e : FixedRank.TripleCode.Code L) : c e = 0
+'FixedRank.TripleChart.orbit_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.pure_term {ι : Type} [Fintype ι] {a b : ℕ} (u : FixedRank.TripleChart.Pos ι ≃ Fin a) (hb : 0 < b)
+  (w : FixedRank.Radial.Words.Grid a b 2) (r : FixedRank.TripleChart.Pos ι) (hr : ∀ (j : Fin b), w (u r, j) = 0) (c : ℂ)
+  (x y : ι → ℂ) (t : ℂ) :
+  FixedRank.TripleCode.oddSum (fun Y T => c * FixedRank.TripleChart.gridTerm u w x Y T) y t =
+    FixedRank.TripleCode.oddSum (fun Y T => c * FixedRank.TripleChart.gridTerm u w x Y T) y 0
+'FixedRank.TripleChart.pure_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.unit {ι : Type} {a : ℕ} (u : FixedRank.TripleChart.Pos ι ≃ Fin a) :
+  FixedRank.TripleChart.Lift u 0 0 fun x => 1
+'FixedRank.TripleChart.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.Lift.mul {ι : Type} {a : ℕ} {u : FixedRank.TripleChart.Pos ι ≃ Fin a} {l p : FixedRank.Shape 2}
+  {m q : FixedRank.TripleChart.Pos ι → ℕ} {F G : (FixedRank.TripleChart.Pos ι → FixedRank.TripleChart.Vector3) → ℂ}
+  (h : FixedRank.TripleChart.Lift u l m F) (k : FixedRank.TripleChart.Lift u p q G) :
+  FixedRank.TripleChart.Lift u (l + p) (m + q) fun x => F x * G x
+'FixedRank.TripleChart.Lift.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.Lift.pow {ι : Type} {a : ℕ} {u : FixedRank.TripleChart.Pos ι ≃ Fin a} {l : FixedRank.Shape 2}
+  {m : FixedRank.TripleChart.Pos ι → ℕ} {F : (FixedRank.TripleChart.Pos ι → FixedRank.TripleChart.Vector3) → ℂ}
+  (h : FixedRank.TripleChart.Lift u l m F) (b : ℕ) : FixedRank.TripleChart.Lift u (b • l) (b • m) fun x => F x ^ b
+'FixedRank.TripleChart.Lift.pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.product.{u_1} {ι : Type} {a : ℕ} {u : FixedRank.TripleChart.Pos ι ≃ Fin a} {κ : Type u_1}
+  (s : Finset κ) (L : κ → FixedRank.Shape 2) (M : κ → FixedRank.TripleChart.Pos ι → ℕ)
+  (P : κ → (FixedRank.TripleChart.Pos ι → FixedRank.TripleChart.Vector3) → ℂ)
+  (h : ∀ i ∈ s, FixedRank.TripleChart.Lift u (L i) (M i) (P i)) :
+  FixedRank.TripleChart.Lift u (∑ i ∈ s, L i) (∑ i ∈ s, M i) fun x => ∏ i ∈ s, P i x
+'FixedRank.TripleChart.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.single {ι : Type} {a : ℕ} [DecidableEq ι] (u : FixedRank.TripleChart.Pos ι ≃ Fin a)
+  (i : FixedRank.TripleChart.Pos ι) :
+  FixedRank.TripleChart.Lift u (FixedRank.Radial.Words.colShape 2 1) (FixedRank.TripleChart.hit i) fun x => x i 0
+'FixedRank.TripleChart.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.triple {ι : Type} {a : ℕ} [DecidableEq ι] (u : FixedRank.TripleChart.Pos ι ≃ Fin a)
+  (i j k : FixedRank.TripleChart.Pos ι) :
+  FixedRank.TripleChart.Lift u (FixedRank.Radial.Words.colShape 2 3)
+    (FixedRank.TripleChart.hit i + FixedRank.TripleChart.hit j + FixedRank.TripleChart.hit k) fun x =>
+    FixedRank.TripleChart.tri (x i) (x j) (x k)
+'FixedRank.TripleChart.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.odd_mul {ι : Type} [Fintype ι] (c : ℂ) (F : (ι → ℂ) → ℂ → ℂ) (y : ι → ℂ) (t : ℂ) :
+  FixedRank.TripleCode.oddSum (fun Y T => c * F Y T) y t = c * FixedRank.TripleCode.oddSum F y t
+'FixedRank.TripleChart.odd_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.odd_sum {ι α : Type} [Fintype ι] (s : Finset α) (F : α → (ι → ℂ) → ℂ → ℂ) (y : ι → ℂ) (t : ℂ) :
+  FixedRank.TripleCode.oddSum (fun Y T => ∑ i ∈ s, F i Y T) y t = ∑ i ∈ s, FixedRank.TripleCode.oddSum (F i) y t
+'FixedRank.TripleChart.odd_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.below {ι : Type} [Fintype ι] {m : ℕ} (F : (ι → ℂ) → ℂ → ℂ)
+  (h : ∀ (y : ι → ℂ), FixedRank.TripleCode.Detects m (F y) 0) (y : ι → ℂ) :
+  FixedRank.TripleCode.Detects m (FixedRank.TripleCode.oddSum F y) 0
+'FixedRank.TripleChart.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.odd_detects {ι α : Type} [Fintype ι] {m : ℕ} (s : Finset α) (F : α → (ι → ℂ) → ℂ → ℂ) (y : ι → ℂ)
+  (c : α → ℂ) (h : ∀ i ∈ s, FixedRank.TripleCode.Detects m (FixedRank.TripleCode.oddSum (F i) y) (c i)) :
+  FixedRank.TripleCode.Detects m (FixedRank.TripleCode.oddSum (fun Y T => ∑ i ∈ s, F i Y T) y) (∑ i ∈ s, c i)
+'FixedRank.TripleChart.odd_detects' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.reindex {ι : Type} [Fintype ι] {σ : Equiv.Perm (FixedRank.TripleChart.Pos ι)}
+  (hc : σ FixedRank.TripleChart.C = FixedRank.TripleChart.C) {π : Equiv.Perm ι}
+  (hw : ∀ (z : ι), σ (FixedRank.TripleChart.W z) = FixedRank.TripleChart.W (π z)) (p q : ι → ℕ) (x y : ι → ℂ) (t : ℂ) :
+  FixedRank.TripleChart.differences σ p q x y t =
+    ∏ z, x z ^ (p ∘ ⇑(Equiv.symm π)) z * (y z - t) ^ (q ∘ ⇑(Equiv.symm π)) z
+'FixedRank.TripleChart.reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.survivor {L : ℕ} (e : FixedRank.TripleCode.Code L)
+  {σ : Equiv.Perm (FixedRank.TripleChart.Pos (FixedRank.TripleCode.Cells L))} (hs : FixedRank.TripleChart.Good σ) :
+  ∃ p q,
+    FixedRank.TripleCode.Matches e p q ∧
+      (σ = 1 → p = FixedRank.TripleCode.left ∧ q = FixedRank.TripleCode.right e) ∧
+        ∀ (x y : FixedRank.TripleCode.Cells L → ℂ) (t : ℂ),
+          FixedRank.TripleChart.form e (FixedRank.TripleChart.chart x y t ∘ ⇑σ) = ∏ z, x z ^ p z * (y z - t) ^ q z
+'FixedRank.TripleChart.survivor' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleChart.lift_form {a L : ℕ} (u : FixedRank.TripleChart.Pos (FixedRank.TripleCode.Cells L) ≃ Fin a)
+  (h : 10 ≤ L) (e : FixedRank.TripleCode.Code L) :
+  FixedRank.TripleChart.Lift u
+    ![a * (3 * FixedRank.TripleChart.mass L) - 4 * FixedRank.TripleChart.mass L - 4 * FixedRank.TripleChart.mass L,
+      4 * FixedRank.TripleChart.mass L, 4 * FixedRank.TripleChart.mass L]
+    (fun x => 3 * FixedRank.TripleChart.mass L) (FixedRank.TripleChart.form e)
+'FixedRank.TripleChart.lift_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited TripleChart.Flip, 1 theorem declarations
+Audited TripleChart.Realize, 12 theorem declarations
+Audited TripleChart.Signed, 4 theorem declarations
+Audited TripleChart.Frame, 3 theorem declarations
+Audited TripleChart.Anchors, 7 theorem declarations
+Audited TripleChart.OrbitEval, 2 theorem declarations
+Audited TripleChart.Stable, 6 theorem declarations
+Audited TripleChart.UniformForm, 14 theorem declarations
+Audited TripleChart.Coordinates, 5 theorem declarations
+Audited TripleChart.PureTerm, 7 theorem declarations
+Audited TripleChart.Motion, 4 theorem declarations
+Audited TripleChart.Survivors, 3 theorem declarations
+Audited TripleChart.Invisible, 1 theorem declarations
+Audited TripleChart.OrbitTest, 1 theorem declarations
+Audited TripleChart.Exponential, 6 theorem declarations
+TripleChart audit passed for 76 theorem declarations in 15 modules

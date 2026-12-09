@@ -1,0 +1,100 @@
+An ordinary Foulkes inequality near the rectangle in every adjacent degree
+
+Let m>=4 and let lambda have size m(m-1) and length at most m-1.
+Pad lambda to m-1 entries. Let delta record its row lengths in excess
+of m, taking the positive differences in decreasing order, and let rho
+record its row deficits below m, in decreasing order. Set
+ c=|rho|=|delta|. This is the number of cells moved from (m^(m-1)).
+The following also applies when more than one row exceeds m.
+
+For even m>=2c, the ordinary source and target multiplicities equal
+the coefficients of s_rho(X) s_delta(Y) in the bidegree-(c,c) parts
+of the following genuine GL(X) x GL(Y) representations. Write
+ H_(r,s)=Sym^r X tensor Sym^s Y in bidegree (r,s).
+
+ S = Sym( sum_(s>=2) H_(s,s) ),
+ T = Sym( sum_(s>=0,0<=r<=s+1) H_(r,s) with
+          (0,0),(1,0),(0,1),(1,1) omitted ).
+
+The inclusion of the diagonal generators makes S a subalgebra of T,
+so the ordinary Foulkes difference is nonnegative in this range.
+For odd m>=c+3 the ordinary source is zero. For c<=2 the two stable
+multiplicities coincide. For c=3 the gap is
+ h_1(X)h_2(X) h_1(Y)h_2(Y).
+
+Proof. Write V=C^n and let S_n act by permutation matrices. Cauchy
+decomposition on an auxiliary space tensored with V identifies the
+ordinary h_n[h_d] multiplicity of lambda with trivial S_n
+multiplicity in the (d^n) weight space of S_lambda V. Dualize the
+rational representation and twist by det^m, directly. Its highest
+weight in rank n=m-1 has positive part rho and negative part delta,
+and its required torus weight is zero. In rank n=m the additional
+zero row of lambda produces positive part (m,rho), with the same
+negative part delta, and the required weight is (1^m). The required
+permutation character in both cases is sign^m.
+
+Denote a rational GL(V)-character with positive and negative parts
+alpha,beta by L_(alpha;beta). Their lengths sum to at most n in both
+applications. The Littlewood--Koike formula is
+
+ L_(alpha;beta)=sum_gamma (-1)^|gamma| s_(alpha/gamma)(V)
+                                  s_(beta/gamma')(V*).
+
+Use independent external alphabets X,Y. Summing the right-hand side
+against s_alpha(X)s_beta(Y) and applying skew Cauchy gives
+ P(X,Y) Sym(V tensor X) Sym(V* tensor Y),   P=product_(x,y)(1-xy).
+The formula for the selected coefficient only uses valid bipartitions;
+the remaining universal-character coefficients serve as formal labels
+before extraction. Reference:
+https://www.sciencedirect.com/science/article/pii/0001870889900042 .
+
+For even m take invariants under permutation of the coordinate slots.
+Weight zero in each source slot gives the alphabet
+ A_0=sum_(s>=0) h_s(X) h_s(Y).
+The source coefficient is [s_rho(X)s_delta(Y)] P h_(m-1)[A_0].
+A_0 has constant term 1 and positive terms have bidegrees (s,s).
+Consequently if m-1>=c the symmetric degree bound on nonconstant
+slots can be removed. The factor P cancels Sym(X tensor Y), leaving S.
+For odd m, the same slot decomposition uses the exterior power
+e_(m-1)[A_0]. In Y-degree at most c at least m-1-c slots have to
+use the same scalar letter. When m>=c+3 exterior alternation kills
+the entire coefficient. This argument proves source vanishing more
+generally for odd b and a>=c+2 at (a,b), where c is computed by
+moving cells from the rectangle (b^a).
+
+For even m, target weight one gives
+ A_1=sum_(s>=0) h_(s+1)(X) h_s(Y).
+Extract s_(m,rho)(X)s_delta(Y) from P h_m[A_1]. In Y-degree c all
+X-degrees are m+c, even after multiplying by P. Since m>=rho_1,
+the first-row Weyl extraction replaces X by 1+X and multiplies by
+E(X)=product_x(1-x), then takes the s_rho coefficient. In detail,
+in a Schur alternant the leading removed exponent is uniquely the
+largest for this partition. The coefficient to extract becomes that
+of s_rho(X)s_delta(Y) in
+
+ E(X) E(Y) P(X,Y) h_m[sum_(s>=0,0<=r<=s+1) h_r(X)h_s(Y)].
+
+The alphabet has one scalar. Every nonconstant letter has total
+X,Y degree at least 1. A summand in bidegree up to (c,c) therefore
+uses at most 2c nonconstant slots. Since m>=2c, replace h_m by the
+full symmetric algebra on nonconstant letters. The factors E(X), E(Y)
+and P cancel the summands H_(1,0), H_(0,1) and H_(1,1), respectively.
+The remaining algebra is T. The formal degree completion is harmless
+because each bidegree contains finitely many generators and products.
+
+Improved width of the stable range. It already suffices that
+m>=c+rho_1 for even m. For c>0 this implies m-1>=c. Expand h_m[A_1]
+according to the number ell of slots of positive Y-degree. These
+slots give some character B, and the other m-ell slots contribute
+the factor h_(m-ell)(X). Each contribution to Y-degree c in P h_m[A_1]
+has ell<=c, hence all possible positive-slot configurations are present.
+For the coefficient of s_(m,rho), Pieri removes a horizontal strip of
+size m-ell. The residual partitions eta are precisely the horizontal
+ell-strip additions to rho with the extra restriction eta_1<=m.
+The restriction is automatic when rho_1+ell<=m. Thus the answer equals
+the stable formula already proved, degree by degree in the positive
+slot contributions. The same argument covers c=0 directly.
+
+Run python3 check_adjacent_rectangle.py 12 3 for independent
+wreath-product comparisons of all 15 valid pairs of excess and
+deficit partitions of size at most three.

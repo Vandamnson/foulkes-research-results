@@ -1,0 +1,103 @@
+An ordinary Foulkes inequality controlled by the tail size and third row
+5 December 2026
+
+Write lambda=(ab-w-v,w,tau), v=|tau|, u=tau_1, and let D be the
+coefficient of s_lambda in h_b[h_a]-h_a[h_b]. For all a<=b and
+partitions lambda, over C,
+
+                        w+v+u <= 2a+3  implies  D>=0.             (1)
+
+Equivalently the number of boxes off the first row, plus the third
+row length, is at most 2a+3. Both the number of rows and the third
+part can grow in this theorem. For u<=1 equality always holds,
+by the supercharacter calculation in three-row-gap.txt.
+
+Let X be an alphabet, H=sum_{k>=0} h_k(X), H_+=H-1, H_2=H-1-h_1,
+and S[Y]=sum_{k>=0}h_k[Y]. Put A(X)=S[H_2(X)]. For a formal letter
+z define the Schur-positive series
+
+                P(X,z)= A(X+z) ( S[z^(-1) H_2(X)]-1 ).
+
+More precisely, each coefficient of z, in each X-degree, is a finite
+sum of characters of actual polynomial GL(X) representations. A
+negative power z^(-k) consumes at least 2k units of X-degree.
+The following gives the exact value on the interior of (1), for u>=1:
+
+      D = [s_tau(X)] sum_{n=a+1}^b [z^(w-n)] P(X,z)
+                         if w+v+u<=2a+2.                        (2)
+
+Proof. In an auxiliary alphabet Y let E(Y)=prod_{y in Y}(1-y).
+First-row Weyl extraction gives the multiplicity in h_n[h_g] as
+[s_(w,tau)] E h_n[sum_{i=0}^g h_i]. This follows by splitting off
+one letter whose degree is fixed by homogeneity. Write A_n=E h_n[H].
+It agrees with A(Y) through degree n since
+h_n[1+H_+]=sum_{j=0}^n h_j[H_+], and E S[H_+]=A(Y).
+
+Temporarily assume a<b and w+v<=2a+1. For either orientation,
+inverting the symmetric-algebra series of the excluded letters
+sum_{i>g} h_i gives in degree w+v exactly
+
+     A_n - sum_{i>g} h_i A_(n-1).
+
+Two excluded letters cost at least 2a+2. The factors A_(n-1) can
+all be replaced by A: for g=a, n=b the remaining degree is at most
+a<=b-1, and for g=b, n=a it is at most a-1. Thus the desired gap
+is [s_(w,tau)] of the sum for n=a+1,...,b of
+
+                        E h_n[H_+] - h_n A.                     (3)
+
+Fix such an n and write t=w-n. In the first term of (3), extracting
+the homogeneous degree w+v and expanding H_+=h_1+H_2 gives
+terms (-1)^i h_(n-k) B, with
+
+              B=e_i (h_k[H_2])_(v+t+k-i),     k<=v+t-i.
+
+The subscript on h_k denotes its homogeneous component. A constituent
+s_eta of B contributes exactly when eta/tau is a horizontal strip of
+k+t boxes and eta_1<=w, by Pieri. Without this upper bound the same
+coefficient is [s_tau(X) z^(k+t)] B(X+z) by branching. The bound is
+automatic whenever u+v+2t<=w, since eta_1<=u+k+t. This follows
+from w+v+u<=2a+2<=2n. Also k<=n throughout, since w+v<=2n.
+These observations allow unrestricted generating series in i,k.
+Applying branching and summing gives [s_tau z^t] of
+
+                 (1-z) E(X) S[z^(-1) H_2(X+z)].
+
+There is a direct simplification. One has
+z^(-1) H_2(X+z) = z^(-1)H_2(X)+h_1(X)+z+H_2(X+z),
+by H(X+z)=H(X)/(1-z). The factors (1-z) and E(X) cancel S[z]
+and S[h_1]. The result is A(X+z) S[z^(-1)H_2(X)].
+
+Likewise [s_(w,tau)] h_n A=[s_tau z^t]A(X+z): for t<0 both
+sides are zero, and otherwise u+t<=w since u<=n. Here u<=n
+follows from 2u<=w+v+u<=2a+2. More generally u<=a+1 even on the
+one-step boundary below. Subtracting gives (2). The diagonal is
+immediate. This proves the interior of (1).
+
+For w+v+u=2a+3 we may take u>=2, so w+v<=2a+1 still holds.
+All n>=a+2 still satisfy (2) termwise. At n=a+1, the only excluded
+strip has i=0, k=v+t, eta=(w+1,tau_2,...). Indeed eta_1 can exceed
+w only by achieving both upper bounds k=v+t and eta_1=u+k+t.
+This forces the strip entirely into the first row. Its coefficient
+in B=h_k[h_2] is one if w+1 and all tau_i for i>=2 are even,
+and zero otherwise, by the symmetric-matrix decomposition. Thus the
+right side of (2) overcounts by at most one on this boundary.
+
+If w<=a the gap is nonnegative by width propagation from the
+diagonal (width-propagation.txt). For a<=5 the full conjecture is
+known; see Cheung-Ikenmeyer-Mkrtchyan, https://arxiv.org/abs/1509.03944 .
+We may therefore take a>=6, w>=a+1 and a nonzero correction. Then
+w is odd and u<=floor((a+2)/2) because v>=u. In particular w-u>=3.
+If u is even, tau is an even partition. Take its copy from
+z^(-v/2) h_(v/2)[h_2(X)] in S[z^(-1)H_2(X)]-1, and the scalar
+of degree t+v/2=(w-u+1)/2>=2 from A(X+z).
+If u is odd, all rows below it are even, so (u-1,tau_2,...) is
+an even partition. Pick it from z^(-(v-1)/2) h_((v-1)/2)[h_2(X)]
+and multiply by z^((w-u)/2) h_1(X) in the degree-one-in-X part
+of H_2(X+z) inside A(X+z). This is available since (w-u)/2>=1.
+Pieri gives tau. Thus the n=a+1 summand covers the unit correction,
+and the other summands are nonnegative. This proves (1).
+
+This proof computes ordinary multiplicities. It uses no assertion on
+the rank of the Foulkes-Howe map. See check_tail_size.py for direct
+weight and Weyl-character comparisons in dimensions three and four.

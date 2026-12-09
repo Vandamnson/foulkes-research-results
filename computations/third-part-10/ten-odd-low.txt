@@ -1,0 +1,115 @@
+Width ten, odd exterior dimension, rows zero through four
+6 December 2026 | Exact certificate
+
+Take c=13 and M odd, M>=27, with total degree parameter M+26.
+Use i=c-z and Y_i indexed by i. In the notation of
+strip-low-repair.txt write
+       R_i=D_(13-i)+[13-i]Y_i-[M-13+i]Y_(i-1),  Y_(-1)=0.
+The following five transfers work for the low rows.
+       Y_0=[11],
+       Y_1=[M+7]+[M-15],
+       Y_2=6 G(M+17,2),
+       Y_3=7 G(M+23,3),
+       Y_4=sum_e p_e [4M+e],
+   e     49  53  55  57  59  61  63  65  67  69  71  73
+   p_e   20  27   9  36  10  35  12  23  11  13   1   5.
+All coefficients are nonnegative and the brackets have positive
+length. The first two rows have the form of strip-odd-low.txt
+with a change of the last offset in Y_1 to pair its two lowest
+lengths. The shifts in the Gaussians keep the second-row
+oscillation zero and avoid a separate upper repair at i=3.
+
+Let N be the odd member of {(M+1)/2,(M+3)/2}. For each R_i,
+0<=i<=4, set a_k=mu_(2k+1)(R_i) for k>=0. Then
+  a_k>=0 for every k,
+  L_k=a_k-a_(k-1)+...+(-1)^k a_0>=0 for 2k+1<=N,
+  U_k=a_k-a_(k+1)+a_(k+2)-...>=0 for 2k+1>=2M-3.                (1)
+The latter sum is finite. Each R_i has only even exponents.
+Indeed D_(13-i) has parity 10+i(M-1), and Y_i has parity iM.
+Remove L_k pairs [2k+1]+[2k+3] upwards for 2k+1<N, and U_k
+pairs [2k-1]+[2k+1] downwards for 2k+1>2M-3. At the two
+endpoints the remaining multiplicities are the corresponding
+prefixes in (1). All singles now lie between N and 2M-3.
+The pairing is valid already at M=27. To apply the multiplier
+theorem simultaneously to all z<=13 use M>=31 as in ten_high.py.
+This avoids both the exceptional multiplier and the exceptional
+odd transfer. The present certificate concerns just the low rows.
+
+1. Exact projection
+
+Run python3 -B ten_odd_low.py with assertions enabled and compare
+ten-odd-low-checks.txt. The routine rows computes the two virtual
+orientations at splits 0,...,4 in newton-tail.txt and inverts
+Z(l)=sum_(i=0)^l G(M,l-i)D_(13-i). In the swapped orientation
+only slot counts I<=l can contribute. Row zero is constant and
+the checker verifies it is entirely paired, with no lengths in
+the upper range.
+
+For i>=1 let n=M-27 and use rows(27+n)[i] at n=0,...,i+1.
+The family has slopes u=i,i-2,...,-i in x^n by the proof of
+strip-interior.txt and the displayed transfers. The coefficients
+of u in this sentence are integer slopes. Explicitly the two
+orientations have slopes in that list by the Gaussian product
+and virtual cycle index, and the triangular inversion and transfer
+products preserve the bound and parity. The numerator of the
+generating series in n is obtained by multiplying by all
+1-t x^u. The helper project in check_third_hook.py does this and
+evaluates that numerator at t=x^(-u), including the elementary
+monomial factors from the other denominator terms. The resulting
+expansion is
+       R_i=sum_u x^(u n) p_u(x) /
+               (product_(d=1)^a (1-x^(-2d))
+                product_(d=1)^(i-a) (1-x^(-2d))),  a=(i-u)/2.
+In fact the larger slopes contribute signs (-1)^a and a shift
+-a(a+1) to p_u. Every p_u has only even exponents.
+
+Set m=n/2, q=x^(-2), and B=1+max_(u,e)|e|/2 over the exponents
+in the p_u. For each u form V_u(q) with numerator q^B p_u(x)
+and denominator as displayed, removing one factor 1-q for the
+first difference. Let W_u(q)=V_u(q)/(1+q). Write V_u[j],W_u[j]
+for their coefficients, zero for j<0. Expansion at x=infinity
+now gives, with j=B+u m-k,
+       a_k=sum_u V_u[j],      U_k=sum_u W_u[j],
+       L_k=U_(k+1)+(-1)^k U_0.
+The last identity follows by telescoping a_k=U_k+U_(k+1).
+The tables routine implements these series by integer additions
+and subtractions. The checker also compares all three formulas
+to direct multiplicities at M=27,29,31 throughout the support.
+
+2. Exact grids
+
+Beyond j>=2B the series coefficients are polynomial on each
+residue modulo P=lcm(2,1,...,i), of degree at most D=max(1,i-2).
+Indeed the numerator degree is at most 2B-1. The largest pole
+order at 1 is i-1 and at -1 it is at most floor(i/2)+1 after
+adding the alternating denominator. All other pole orders are
+at most floor(i/3). This proves the stated bounds for 1<=i<=4,
+including the polynomial numerator case i=1.
+
+For a_k test all m,k>=0. For U_k test k>=25+2m. In either case
+let (b,t0)=(0,0) or (25,2) respectively. Use the sectors
+       m=x+y,   k=b+t x+(t+1)y,   t=t0,...,i-1,
+       m=x,     k=b+max(i,t0)x+y,
+on nonnegative integers x,y. These cover the required points,
+because on a sector between consecutive integer slopes one
+may solve for y=k-b-tm and x=m-y. For L_k the exact condition
+is 2k<=14+m. Take k=0,...,6 with m=x arbitrary, and then use
+       k=7+x,   m=2x+y,   x,y>=0.
+
+Each series index on a sector has the form B-b'+d x+e y
+where 0<=b'<=25 and d e>=0. For the low sector the two pairs
+of coefficients are (2u-1,u) and (2u,u). In the other sectors
+the sign property follows from the consecutive slopes and the
+last ray. For fixed k the single-variable version is immediate.
+In each coordinate check all values below C=B+28 exactly.
+For each remaining coordinate use its P initial values from C
+through C+P-1, then increment by P. If its coefficient in an
+index is nonzero, that index stays either negative or at least
+2B throughout the corresponding progression. Indices independent
+of all remaining coordinates are constant. The sign (-1)^k is
+constant as well. Hence on every resulting grid each requested
+quantity is polynomial of degree at most D in each increment
+separately. The script verifies every initial mixed forward
+difference through degree D in each varying coordinate is
+nonnegative. The product binomial basis proves (1) on the
+entire grid. All calculations use integers.

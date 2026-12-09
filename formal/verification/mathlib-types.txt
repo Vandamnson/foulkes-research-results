@@ -1,0 +1,50 @@
+Nat.Partition.restricted (n : ℕ) (p : ℕ → Prop) [DecidablePred p] : Finset n.Partition
+Nat.Partition.hasProd_genFun.{u_1} {R : Type u_1} [CommSemiring R] [TopologicalSpace R] [T2Space R] (f : ℕ → ℕ → R) :
+  HasProd (fun i => 1 + ∑' (j : ℕ), f (i + 1) (j + 1) • PowerSeries.X ^ ((i + 1) * (j + 1))) (Nat.Partition.genFun f)
+Nat.Partition.hasProd_powerSeriesMk_card_restricted.{u_1} (R : Type u_1) [TopologicalSpace R] [T2Space R]
+  [CommSemiring R] [IsTopologicalSemiring R] (p : ℕ → Prop) [DecidablePred p] :
+  HasProd (fun i => if p (i + 1) then ∑' (j : ℕ), PowerSeries.X ^ ((i + 1) * j) else 1)
+    (PowerSeries.mk fun n => ↑(Nat.Partition.restricted n p).card)
+Nat.Partition.powerSeriesMk_card_restricted_eq_tprod.{u_1} (R : Type u_1) [TopologicalSpace R] [T2Space R]
+  [CommSemiring R] [IsTopologicalSemiring R] (p : ℕ → Prop) [DecidablePred p] :
+  (PowerSeries.mk fun n => ↑(Nat.Partition.restricted n p).card) =
+    ∏' (i : ℕ), if p (i + 1) then ∑' (j : ℕ), PowerSeries.X ^ ((i + 1) * j) else 1
+Module.Basis.ext_multilinear.{u_1, u_2, u_3, u_4, u_5} {ι : Type u_1} {R : Type u_2} [CommSemiring R] {M : ι → Type u_3}
+  [(i : ι) → AddCommMonoid (M i)] [(i : ι) → Module R (M i)] {N : Type u_4} [AddCommMonoid N] [Module R N] [Finite ι]
+  {f g : MultilinearMap R M N} {ιM : ι → Type u_5} (e : (i : ι) → Module.Basis (ιM i) R (M i))
+  (h : ∀ (v : (i : ι) → ιM i), (f fun i => (e i) (v i)) = g fun i => (e i) (v i)) : f = g
+Module.Basis.constr_basis.{u_5, u_7, u_8, u_9, u_10} {M' : Type u_5} [AddCommMonoid M'] {ι : Type u_7} {R : Type u_8}
+  {M : Type u_9} [Semiring R] [AddCommMonoid M] [Module R M] (b : Module.Basis ι R M) [Module R M'] (S : Type u_10)
+  [Semiring S] [Module S M'] [SMulCommClass R S M'] (f : ι → M') (i : ι) : ((b.constr S) f) (b i) = f i
+Submodule.ker_mkQ.{u_1, u_2} {R : Type u_1} {M : Type u_2} [Ring R] [AddCommGroup M] [Module R M] (p : Submodule R M) :
+  p.mkQ.ker = p
+LinearMap.finrank_le_finrank_of_injective.{u, v, u_2} {R : Type u} {M : Type v} [Semiring R] [AddCommMonoid M]
+  [Module R M] [StrongRankCondition R] {M' : Type u_2} [AddCommMonoid M'] [Module R M'] [Module.Finite R M']
+  {f : M →ₗ[R] M'} (hf : Function.Injective ⇑f) : Module.finrank R M ≤ Module.finrank R M'
+orthonormal_fourier {T : ℝ} [hT : Fact (0 < T)] : Orthonormal ℂ (fourierLp 2)
+fourierCoeff_fourier {T : ℝ} [hT : Fact (0 < T)] (n : ℤ) : fourierCoeff ⇑(fourier n) = Pi.single n 1
+MeasureTheory.Integrable.fourierInv_fourier_eq.{u_1, u_2} {V : Type u_1} {E : Type u_2} [NormedAddCommGroup V]
+  [InnerProductSpace ℝ V] [MeasurableSpace V] [BorelSpace V] [FiniteDimensional ℝ V] [NormedAddCommGroup E]
+  [NormedSpace ℂ E] {f : V → E} [CompleteSpace E] (hf : MeasureTheory.Integrable f MeasureTheory.volume)
+  (h'f : MeasureTheory.Integrable (FourierTransform.fourier f) MeasureTheory.volume) {v : V} (hv : ContinuousAt f v) :
+  FourierTransformInv.fourierInv (FourierTransform.fourier f) v = f v
+ProbabilityTheory.geometricMeasure_real_singleton {p : ↑unitInterval} (hp : p ≠ 0) (n : ℕ) :
+  (ProbabilityTheory.geometricMeasure p).real {n} = (1 - ↑p) ^ n * ↑p
+ProbabilityTheory.geometricPMFRealSum {p : ℝ} (hp_pos : 0 < p) (hp_le_one : p ≤ 1) :
+  HasSum (fun n => ProbabilityTheory.geometricPMFReal p n) 1
+ProbabilityTheory.integral_geometricMeasure.{u_1} {p : ↑unitInterval} {E : Type u_1} [NormedAddCommGroup E]
+  [NormedSpace ℝ E] [FiniteDimensional ℝ E] (hp : p ≠ 0) (f : ℕ → E) :
+  ∫ (n : ℕ), f n ∂ProbabilityTheory.geometricMeasure p = ∑' (n : ℕ), ((1 - ↑p) ^ n * ↑p) • f n
+ProbabilityTheory.charFun_inv_sqrt_mul_sum.{u_1} {Ω : Type u_1} {mΩ : MeasurableSpace Ω} {P : MeasureTheory.Measure Ω}
+  {X : ℕ → Ω → ℝ} (hindep : ProbabilityTheory.iIndepFun X P)
+  (hident : ∀ (i : ℕ), ProbabilityTheory.IdentDistrib (X i) (X 0) P P) {n : ℕ} {t : ℝ} :
+  MeasureTheory.charFun (MeasureTheory.Measure.map (fun ω => (√↑n)⁻¹ * ∑ k ∈ Finset.range n, X k ω) P) t =
+    MeasureTheory.charFun (MeasureTheory.Measure.map (X 0) P) ((√↑n)⁻¹ * t) ^ n
+ProbabilityTheory.tendstoInDistribution_inv_sqrt_mul_sum_sub.{u_1, u_2} {Ω : Type u_1} {Ω' : Type u_2}
+  {mΩ : MeasurableSpace Ω} {mΩ' : MeasurableSpace Ω'} {P : MeasureTheory.Measure Ω} {P' : MeasureTheory.Measure Ω'}
+  {X : ℕ → Ω → ℝ} {Y : Ω' → ℝ} [MeasureTheory.IsProbabilityMeasure P] [MeasureTheory.IsProbabilityMeasure P']
+  (hY : ProbabilityTheory.HasLaw Y (ProbabilityTheory.gaussianReal 0 (ProbabilityTheory.variance (X 0) P).toNNReal) P')
+  (hX : MeasureTheory.MemLp (X 0) 2 P) (hindep : ProbabilityTheory.iIndepFun X P)
+  (hident : ∀ (i : ℕ), ProbabilityTheory.IdentDistrib (X i) (X 0) P P) :
+  MeasureTheory.TendstoInDistribution (fun n ω => (√↑n)⁻¹ * (∑ k ∈ Finset.range n, X k ω - ↑n * ∫ (x : Ω), X 0 x ∂P))
+    Filter.atTop Y (fun x => P) P'

@@ -1,0 +1,226 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype,xcolor}
+\usepackage[letterpaper,margin=0.86in]{geometry}
+\usepackage[colorlinks=true,urlcolor=blue!45!black]{hyperref}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\CC}{\mathbb C}
+\newtheorem*{theorem}{Theorem}
+\newtheorem*{lemma}{Lemma}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4.5pt}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries A tail-dependent Foulkes bound}\\[5pt]
+{\large Symmetric tensors on the universal binary divisor}\\[5pt]
+{\small Supplement to \emph{Foulkes maps with bounded third part}}
+\end{center}
+
+\begin{theorem}
+Let \(a\le b\), \(\lambda\vdash ab\), \(s=\lambda_3\ge2\) and
+\(T=\sum_{i\ge3}\lambda_i\). Over \(\CC\), the canonical pullback
+\(\Sym^a(\Sym^b V)\to\Sym^b(\Sym^a V)\) is injective on the
+\(\lambda\)-multiplicity space if
+\[
+ b\ \ge\ T+\max\{s(a-2),\ (2s-3)(a-1)+1-s\}.                 \tag{1}
+\]
+For \(s=T=2\) it suffices that \(b\ge a\).
+In these cases the ordinary Foulkes inequality follows.
+\end{theorem}
+For three rows and \(s\ge3\) this gives \(b\ge(2s-3)(a-1)+1\).
+For arbitrary length it suffices to take \(b\ge 4a-8\) if \(s=2\),
+or \(b\ge (3s-3)a-5s+4\) if \(s\ge3\). Indeed the source vanishes
+past \(a\) rows by Pieri, and otherwise \(T\le(a-2)s\).
+
+\subsection*{1. First sections of symmetric powers}
+Let \(n\ge2,\ d\ge2\). On \(B=\PP^n\), the space of degree-\(n\)
+binary forms up to scale, let \(\pi:D\to B\) mark one linear factor.
+Then \(D=\PP^{n-1}\times\PP^1\), with \(\pi(P,v)=Pv\). Define
+\[
+             M=\pi_*\OO(d,0),\qquad E^*=M(1-d).
+\]
+Here \(\OO(d,0)\) uses the factorization coordinates \((P,v)\).
+In the ambient coordinates \((H,v)\), where \(H=Pv\), the line
+bundle defining \(E^*\) is \(\OO(1,-d)|_D\).
+
+\begin{lemma}
+For any integer \(m\ge1\) the least twist \(u\) with
+\(H^0(B,\Sym^m E^*(u))\ne0\) is
+\[
+              m+(d-2)\left\lceil m/n\right\rceil .           \tag{2}
+\]
+For \(1\le m\le n\) and \(d>2\) the dimension at this twist is
+\(\binom{n+u}{n-m}\).
+\end{lemma}
+
+The finite flat map \(\pi\) identifies such a section with a symmetric
+section on the \(m\)-fold fiber product \(D^m_B\), of base degree \(u+m\)
+and degree \(-d\) at each marked point. This follows by tensoring the
+finite locally free modules and taking permutation invariants.
+Over a form with distinct roots a section is determined by its values
+at ordered tuples of roots, with repetitions allowed. These values
+determine the global section by flatness.
+
+\newpage
+\subsection*{2. Multiplicities at two coalescing roots}
+Pull back to ordered roots \(z_1,\ldots,z_n\). For a nonzero section
+choose a tuple with nonzero restriction whose largest occupancy \(k\)
+is maximal among all such tuples. Take root \(z_1\) to have occupancy
+\(k\), and denote the others by \(k_j\), including zeros. The
+restriction is a multihomogeneous polynomial of degree \(u+m-dk\)
+in \(z_1\).
+
+Fix \(j>1\) with \(l=k_j>0\), and let \(z_1=z_j+\epsilon\) in an
+affine chart. Keep the underlying polynomial \(H\) the same for every
+distribution of the \(k+l\) designated slots. Let \(P_x\) be the
+restriction with \(x\) of them at \(z_1\) and the rest at \(z_j\).
+Symmetry makes the choice of those \(x\) slots immaterial.
+The coefficient of \(\epsilon^h\) in \(P_x\) is a polynomial in
+\(x\) of degree at most \(h\). To see this, trivialize the line bundles
+on a monic chart. Lift the section to a polynomial in the base
+coefficients and the marked coordinates, averaging the lift over
+permutations of the designated slots. In the expansion about \(z_j\),
+a term using positive increments at \(e\) slots has order at least
+\(e\), and its multiplicity is proportional to \(\binom{x}{e}\).
+The base coefficients depend on \(\epsilon\) independently of \(x\).
+
+By the maximality of \(k\), \(P_x\) vanishes for \(x<l\) and \(x>k\)
+in \(0\le x\le k+l\). These are \(2l\) distinct zeros, so all
+coefficients through order \(2l-1\) vanish identically in \(x\).
+In particular the chosen restriction is divisible by
+\((z_1-z_j)^{2l}\). Varying \(j\) gives
+\[
+      u+m-dk\ \ge\ 2\sum_{j>1} k_j=2(m-k),
+      \qquad u\ge m+(d-2)k .
+\]
+Since \(k\ge\lceil m/n\rceil\), this proves the lower bound in (2).
+
+For \(m\le n\) use the closed incidence where the product of the
+marked factors divides \(H\). It is parametrized by the \(m\) points
+and a residual form of degree \(n-m\). At \(u=m+d-2\) take the
+squared Vandermonde of the marked points times any degree-\((u+m)\)
+section in the residual form. The degrees at the marked points are
+\(2(m-1)=u+m-d\), as required. This extends by zero on the repeated
+assignments. Indeed on a monic chart lift the residual coefficients
+by division of \(H\) by the monic product of the marks, keeping the
+quotient. Multiplication by the squared Vandermonde kills every
+repeated assignment. The local lifts agree over distinct base roots
+and hence everywhere. When \(d>2\), equality in the lower bound
+forces \(k=1\), and divisibility uses the full marked degrees. Thus
+these sections exhaust the space, giving the stated dimension.
+For larger \(m\), multiply sections in blocks of size \(n\) and one
+possible shorter block. Their product is nonzero in the symmetric
+algebra of the generic fiber and attains (2). \hfill\(\square\)
+
+\newpage
+\subsection*{3. A sharper single-root restriction}
+Write \(U_j=\Sym^j\CC^2\). For \(q\ge1,\ d\ge2\) the map
+\[
+ \Sym^q U_N^*\otimes U_{N-d}^*
+ \longrightarrow U_{dq}^*\otimes\Sym^{q+1} U_{N-d}^*,
+ \qquad A\longmapsto A(\ell^d F;F)
+\]
+is injective for
+\[
+                         N\ge(2d-3)q+1.                        \tag{3}
+\]
+At \(q=0\) use \(N\ge d\). For the proof put \(n=q+1\),
+\(h=(d-1)q\), \(t=N-d\). Sections 1 and 2 of the companion paper
+identify the dual map with the map on sections induced by
+\(W\otimes\OO\to M\) after twisting by \(t\), where \(W\) consists
+of the coefficients of \(P^d\). This is a surjection of bundles
+by partial fractions at all the roots, including repeated ones.
+Its kernel \(K\) has determinant \(\OO(-h)\).
+
+Use the exterior power resolution of
+\(K=\bigwedge^{h-1}K^*\otimes\OO(-h)\) from the companion paper.
+For \(H^1(K(t))=0\) it suffices to kill
+\[
+ H^{m+1}\big(B,\Sym^m M^*(t-h)\big),
+ \qquad 0\le m\le\min(q,h-1).
+\]
+For \(m\le q-1\) the symmetric power resolution coming from
+\(0\to\OO(-d)^{d-1}\to\OO(1-d)^{q+d}\to M^*\to0\)
+reduces the assertion to line bundle cohomology. The only possible
+contribution has homological position \(i=q-m\) and degree
+\(t-h-m(d-1)-i\). This degree is at least \(-q-1\) because
+\[
+              t\ \ge\ h+(q-1)(d-2)-1\ \ge\ h+m(d-2)-1 .
+\]
+When \(m=q\) occurs, use Serre duality directly. The dual space is
+\[
+ H^0\big(B,\Sym^q E^*(u)\big),\qquad
+ u=h+q(d-1)-t-q-2 .
+\]
+At the lower endpoint in (3) this gives \(u=d-3\). All larger
+\(N\) decrease it. The vanishing now follows from (2).
+This proves (3), including the \(d=2\) case where \(m=q\) is absent.
+
+\subsection*{4. Choosing the odd degree}
+Evaluate on two even and \(s\) odd letters. A nonzero kernel on the
+ordinary \(\lambda\)-multiplicity space gives a relation of odd total
+degree exactly \(T\). Indeed fill the first two rows of the hook
+tableau with their even row indices and every remaining box with
+its odd column index. The resulting weight occurs in the evaluated
+Schur factor, and evaluation preserves the symmetric-group multiplicity
+matrix. This permits the collision argument to count the actual
+boxes below row two.
+
+\newpage
+\subsection*{5. Bounds at every stage}
+As in Sections 4 and 5 of the companion paper, select a term of
+maximal total size of nonsingleton marks and then minimal number of
+these marks. Denote their sizes by \(d_1,\ldots,d_p\), with
+\(2\le d_i\le s\), and let \(v\) be the number of singleton slots.
+If \(p=0\) the free singleton variables already exclude a relation.
+Otherwise
+\[
+                   \sum_{i=1}^p d_i+v=T,\qquad q=a-p-v.
+\]
+There are enough roots for these collisions since (1) implies \(b\ge T\).
+The resulting tensor vanishes on mixed incidence as in equation (3)
+of the companion paper. We verify that its induction frees every
+argument.
+
+At a stage where the marks already removed have total size \(R\),
+the base degree in the binary variables is \(N=b-R\). Let \(d\)
+be the current mark size and \(q'\le a-1\) the degree in the base
+coefficients. Since \(T\ge R+d\), the single-root step requires at most
+\[
+ R+(2d-3)q'+1\ \le\ T+(2s-3)(a-1)+1-s ,
+\]
+using monotonicity of \((2d-3)(a-1)-d\) in \(d\). The extra condition
+\(N\ge d\) holds since \(b\ge T\). If auxiliary slots remain, let
+\(e\) be their largest mark size, counting singletons as one.
+The filtration of tensor restrictions from Section 3 of the companion
+paper has maximal line degree bounded by \(d(a-1)+e-1-N\).
+For its vanishing it suffices that
+\[
+              b\ge R+d(a-1)+e,\qquad
+              R+d(a-1)+e\le T+s(a-2),
+\]
+since \(T\ge R+d+e\). This proves (1). If \(T=s=2\) the only
+nontrivial possibility has a single double mark and no auxiliaries,
+so (3) gives \(b\ge a\). \hfill\(\square\)
+
+\subsection*{Computational checks and scope}
+Run \texttt{python3 -B check\_incidence\_threshold.py} in the proofs
+directory with NumPy installed. For \((q,d,m)=(1,3,1),(2,3,2),
+(2,4,2),(2,3,3)\), the script forms the contraction equations
+\(\sum_{j=0}^{q+1}x_j\partial_{y_{i+j}}\) for \(0\le i\le d-2\).
+Their joint nullities modulo \(1009\) are zero one twist below
+(2) and \(4,6,7,1\) at the threshold. Four single-root maps at (3)
+have full ranks \(180,624,1496,2288\). The script checks all induction
+inequalities on 39,532 mark configurations. The uniform proof uses
+the geometric arguments above.
+
+The bound depends on the third part. The ordinary comparison near
+the diagonal remains open here for general shapes.
+
+\smallskip
+For background on these bundles see C.~Raicu and S.~Sam,
+\href{https://arxiv.org/abs/2106.04495}{\emph{Hermite reciprocity
+and Schwarzenberger bundles}}. The companion paper is
+\emph{Foulkes maps with bounded third part} in this research archive.
+\end{document}

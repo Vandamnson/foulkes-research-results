@@ -1,0 +1,2291 @@
+{
+  "objective": "Schur positivity of h_b[h_a] minus h_a[h_b] for every a <= b",
+  "status": "Open",
+  "date": "2026-12-06",
+  "nodes": [
+    {
+      "id": "01",
+      "title": "Full computation",
+      "status": "Checked",
+      "short": "(10,15) and (10,16)",
+      "claim": "Exhaustive comparison through ten rows. The two runs found 3,220 ties among 128,005,367 shapes and 3,264 among 210,440,370, respectively. Longer shapes have zero subtracted multiplicity.",
+      "next": "Keep the reproduction archives and independent dimension checks. These runs certify two pairs only.",
+      "sources": [
+        "foulkes-ordinary-10-15-reproduction.zip",
+        "foulkes-ordinary-10-16-reproduction.zip",
+        "three-table-checks.txt",
+        "literature-status.txt"
+      ],
+      "inputs": []
+    },
+    {
+      "id": "02",
+      "title": "Three rows",
+      "status": "Checked",
+      "short": "Finite ranges and exact edges",
+      "claim": "Three-row calculations cover a through 12 with the large-degree input. The two latest finite runs cover 4,441,672 and 9,141,120 shapes. See nodes 53, 54 and 57 for third parts through sixteen.",
+      "next": "Use the fixed-tail comparison in node 28. Control the negative reflections in the recursion and the lower occupied counts.",
+      "sources": [
+        "ternary-orders-eleven-twelve.txt",
+        "three-row-gap.txt",
+        "foulkes-third-part-seven.pdf"
+      ],
+      "inputs": []
+    },
+    {
+      "id": "03",
+      "title": "Adjacent transfer",
+      "status": "Draft",
+      "short": "A bounded first-row tail",
+      "claim": "With tail ν after the first row, a ≥ 6 and |ν| + ν₂ ≤ 3a + 2, the ordinary difference telescopes over adjacent degrees.",
+      "next": "Prove the required adjacent signs or control the mixed increment outside the stated range.",
+      "sources": [
+        "ordinary-adjacent-transfer.txt",
+        "width-propagation.txt"
+      ],
+      "inputs": []
+    },
+    {
+      "id": "04",
+      "title": "Growing rank",
+      "status": "Asymptotic",
+      "short": "No effective cutoff",
+      "claim": "Drafts treat each fixed rank for large a, then growing rank when the total below row three is at most a small constant times a to the power 2/3. The thresholds are ineffective.",
+      "next": "Audit the uniform remainder estimates and quantify the dependence on rank. Finite checks leave a possible gap.",
+      "sources": [
+        "foulkes-fixed-rank-asymptotic.pdf",
+        "foulkes-growing-rank.pdf",
+        "foulkes-third-part-two-asymptotic.pdf"
+      ],
+      "inputs": []
+    },
+    {
+      "id": "05",
+      "title": "Canonical map",
+      "status": "Failure",
+      "short": "A kernel at the square",
+      "claim": "The diagonal (5,5) comparison is equality. A 363-dimensional canonical block has recorded rank 362. The failure concerns the chosen map.",
+      "next": "Node 31 repairs this block with a different projection. A rank result on one block leaves the other blocks to check.",
+      "sources": [
+        "marked-canonical-checks.txt",
+        "check_marked_canonical.py"
+      ],
+      "inputs": []
+    },
+    {
+      "id": "06",
+      "title": "Marked interpolation",
+      "status": "Draft",
+      "short": "McKay operators and a pencil",
+      "claim": "Ordered marking, a double-root restriction and a Wronskian incidence yield a candidate surjection on two even and one odd letters. A rank log covers 27 critical matrices.",
+      "next": "Recheck the flag and Koszul vanishing independently. Preserve the distinction between a marked map and unrestricted canonical rank.",
+      "sources": [
+        "rank-bridge-new.txt",
+        "residual-general.txt",
+        "rank-bridge-checks.txt"
+      ],
+      "inputs": []
+    },
+    {
+      "id": "07",
+      "title": "Hook tails",
+      "status": "Draft",
+      "short": "All gaps for k = 1",
+      "claim": "For tails (2 to the power k, 1 to the power j−k), the proposed proof applies when b−a ≥ k−1. It includes every hook tail and all such shapes for b ≥ 2a−3.",
+      "next": "Use the resulting positive multiple of the boundary without cancelling a character in the positive cone.",
+      "sources": [
+        "foulkes-marked-hooks.pdf",
+        "marked-hooks.tex"
+      ],
+      "inputs": [
+        "06"
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Odd gaps",
+      "status": "Open",
+      "short": "Group the boundary with a slice",
+      "claim": "For third part two the remaining exact problem lies at odd gaps below k−1. The boundary at (8,9,3,3,33) contributes −1, although the grouped gap is positive.",
+      "next": "Extend the small-s comparison beyond s = 4. Group exceptional boundary terms with a positive interior contribution.",
+      "sources": [
+        "scalar-even.txt",
+        "check_boundary_sign.py",
+        "grouped-slices-checks.txt"
+      ],
+      "inputs": [
+        "07",
+        "10",
+        "11",
+        "12",
+        "25"
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Two odd letters",
+      "status": "Draft",
+      "short": "Exterior counts and divisors",
+      "claim": "The mixed expansion isolates a boundary and a bundle for every interior count. Common roots of two subdivisors give a positive decomposition independent of orientation.",
+      "next": "Keep the correction from changing expansion order. The convention for column lengths changes to row lengths in the final Schur factor.",
+      "sources": [
+        "foulkes-slice-bundle.pdf",
+        "bundle-map.txt",
+        "boundary-tail.txt"
+      ],
+      "inputs": []
+    },
+    {
+      "id": "10",
+      "title": "Even gaps",
+      "status": "Draft",
+      "short": "Every tail of width at most two",
+      "claim": "The symplectic exterior map and its kernel complex handle the interior and boundary. An independent recurrence agrees on 2,821 full polynomials and 247,597 ordinary labels.",
+      "next": "Seek external review. The proof of positivity uses an alternating form and requires even b−a.",
+      "sources": [
+        "foulkes-even-columns.pdf",
+        "check_even_columns.py",
+        "even-columns-checks.txt"
+      ],
+      "inputs": [
+        "09"
+      ]
+    },
+    {
+      "id": "11",
+      "title": "Odd partial results",
+      "status": "Draft",
+      "short": "Tall columns and coprimality",
+      "claim": "The original draft covers j ≥ a−5, extended to a−6 in node 25. Another treats b = a+1 with j−k odd and all indices from j+2 to min(a,j+k) coprime to a+1.",
+      "next": "Verify the orthogonal argument and Newton certificates. A step-two character alone does not imply ordinary positivity.",
+      "sources": [
+        "orthogonal.txt",
+        "check_orthogonal.py",
+        "parity-adjacent.txt"
+      ],
+      "inputs": [
+        "09"
+      ]
+    },
+    {
+      "id": "12",
+      "title": "Polarization",
+      "status": "Failure",
+      "short": "A separate kernel at (8,9)",
+      "claim": "The adjacent polarization at I = 5 and c = 3 kills a nonzero integral vector. This obstruction is independent of the diagonal canonical failure.",
+      "next": "Retain the certificate when testing replacement maps. The ordinary inequality survives this example.",
+      "sources": [
+        "check_bundle_kernel.py",
+        "bundle-polarization-kernel.txt",
+        "bundle-map.txt"
+      ],
+      "inputs": [
+        "09"
+      ]
+    },
+    {
+      "id": "13",
+      "title": "Many odd letters",
+      "status": "Draft",
+      "short": "An exact extraction formula",
+      "claim": "Choose a rectangle inside the diagram and extract by both Weyl products. The full coefficient is independent of cross-pole choices. Individual occupied-slot terms may change.",
+      "next": "Work at a fixed occupancy and track every residue. Preserve the lower bound on the second row for binary extraction.",
+      "sources": [
+        "odd-many.txt",
+        "check_odd_many.py"
+      ],
+      "inputs": []
+    },
+    {
+      "id": "14",
+      "title": "Three columns",
+      "status": "Draft",
+      "short": "Heights (j,k,1), j ≥ k ≥ 1",
+      "claim": "A one-letter expansion uses two-column coefficients, marked evaluation and binary reciprocity. The even-gap draft handles unequal heights directly and uses neighboring counts at equal heights.",
+      "next": "For k ≥ 2 check the penultimate term at equal heights. Node 24 supplies the separate argument at k = 1.",
+      "sources": [
+        "three-height-one.txt",
+        "equal-veronese.txt",
+        "check_equal_combined.py",
+        "height-two.txt"
+      ],
+      "inputs": [
+        "09",
+        "10",
+        "13",
+        "24"
+      ]
+    },
+    {
+      "id": "15",
+      "title": "Support filtration",
+      "status": "Draft",
+      "short": "Schur functors on divisors",
+      "claim": "Grouping marked roots by their first appearances separates the residual symmetric power from a Schur coefficient under a sufficient twist bound.",
+      "next": "Derive actual plethysm slices satisfying this bound. A bundle theorem by itself does not identify those slices.",
+      "sources": [
+        "many-conductor.txt",
+        "check_many_conductor.py"
+      ],
+      "inputs": [
+        "09",
+        "13"
+      ]
+    },
+    {
+      "id": "16",
+      "title": "Unrestricted shapes",
+      "status": "Open",
+      "short": "A signed five-column test",
+      "claim": "At heights (5,4,3,2,1), the all-small expansion has a negative occupied-slot contribution for I = 6 at large inner degree. Positivity term by term fails.",
+      "next": "Compare grouped counts or move a contour with exact residues. Also treat unbounded width and many short columns.",
+      "sources": [
+        "full-basis-agent.txt",
+        "probe_full_basis.py",
+        "odd-many.txt"
+      ],
+      "inputs": [
+        "03",
+        "04",
+        "08",
+        "14",
+        "15"
+      ]
+    },
+    {
+      "id": "17",
+      "title": "Equal heights",
+      "status": "Draft",
+      "short": "The neighboring slot count",
+      "claim": "Two presentations reduce the negative coefficient to a difference on pure binary powers. The extra occupied count covers the deficit. This proves a grouped comparison in the draft.",
+      "next": "Keep the penultimate correction in Section 4. A previous attempt incorrectly treated [L] minus [L−2] as a genuine character.",
+      "sources": [
+        "equal-veronese.txt",
+        "equal-syzygy.txt",
+        "equal-tangent.txt",
+        "equal-cubic.txt"
+      ],
+      "inputs": [
+        "10",
+        "14"
+      ]
+    },
+    {
+      "id": "18",
+      "title": "Endpoint checks",
+      "status": "Checked",
+      "short": "Five exceptional parameters",
+      "claim": "The combined checker covers 432 full comparisons and 2,730 intermediate identities. It verifies all five exceptional cases at I = 6 and L = 12.",
+      "next": "The smallest equal height needs a negative twist and a separate argument. Inspect its primitive exterior maps and the nine small parameter pairs.",
+      "sources": [
+        "equal-negative.txt",
+        "equal-two.txt",
+        "check_equal_two.py",
+        "equal-combined-checks.txt"
+      ],
+      "inputs": [
+        "17"
+      ]
+    },
+    {
+      "id": "19",
+      "title": "Third height two",
+      "status": "Draft",
+      "short": "Strict heights (j,k,2) with k ≥ 3",
+      "claim": "At even gaps, a structural argument now covers j > k ≥ 3. It groups the last three shifts separately. An earlier computer-assisted proof covered second heights through six.",
+      "next": "Audit the local cancellations in Sections 6 to 11. The identities for third heights one and two agree at 4,308 ordinary labels in the (10,15) tables.",
+      "sources": [
+        "height-two.txt",
+        "higher-mark.txt",
+        "check_higher_last.py",
+        "probe_last.py",
+        "check_three_tables.py",
+        "three-table-checks.txt"
+      ],
+      "inputs": [
+        "01",
+        "10",
+        "14"
+      ]
+    },
+    {
+      "id": "20",
+      "title": "Next comparisons",
+      "status": "Open",
+      "short": "Beyond the current families",
+      "claim": "The open tasks include arbitrary third height, odd degree gaps and the three-row intermediate range. Signed summands require a comparison of the full multiplicity.",
+      "next": "Preserve the tested sign failures. Revisit the mixed-radius correction and prove a uniform grouping that survives all column counts.",
+      "sources": [
+        "full-basis-agent.txt",
+        "three-row-gap.txt",
+        "orthogonal.txt"
+      ],
+      "inputs": [
+        "08",
+        "16",
+        "19",
+        "26",
+        "27",
+        "28"
+      ]
+    },
+    {
+      "id": "21",
+      "title": "All integer shifts",
+      "status": "Draft",
+      "short": "One matrix at shift zero",
+      "claim": "Restriction to divisible forms gives an interpolation isomorphism. At even gaps the polynomial matrix is onto at positive shifts and injective at negative shifts. All 26 matrix and 10,250 character tests passed.",
+      "next": "Use the same matrix for graded modules. Check generators and shifts before applying it to a quotient.",
+      "sources": [
+        "scalar-interpolation.txt",
+        "check_scalar_interpolation.py",
+        "scalar-interpolation-checks.txt"
+      ],
+      "inputs": [
+        "10"
+      ]
+    },
+    {
+      "id": "22",
+      "title": "Odd multipliers",
+      "status": "Draft",
+      "short": "Two auxiliary representations",
+      "claim": "Interpolation with an auxiliary binary space works at both parities. A spin representation also handles odd gaps. Two adjacent families admit an ordinary comparison without these multipliers.",
+      "next": "Find a decomposition that removes the auxiliary space. Direct cancellation of its character would lose the sign information.",
+      "sources": [
+        "scalar-marked.txt",
+        "all-gaps.txt",
+        "check_all_gaps.py",
+        "all-gaps-checks.txt"
+      ],
+      "inputs": [
+        "11",
+        "21"
+      ]
+    },
+    {
+      "id": "23",
+      "title": "Primitive powers",
+      "status": "Draft",
+      "short": "Insertion modulo a two-form",
+      "claim": "The new exterior inequality compares a primitive power with both of its neighbors. Linear division and symplectic contraction prove injectivity. Tests cover 325 inequalities and 450 hook identities.",
+      "next": "Check the quotient by the square of the alternating form and the step where all trace terms cancel.",
+      "sources": [
+        "primitive-mark.txt",
+        "check_primitive_mark.py",
+        "primitive-mark-checks.txt"
+      ],
+      "inputs": [
+        "10"
+      ]
+    },
+    {
+      "id": "24",
+      "title": "Hook with a 3",
+      "status": "Draft",
+      "short": "Heights (j,1,1) at every even gap",
+      "claim": "The primitive comparison handles small gaps. For larger gaps a bracket identity cancels the negative term against the adjacent boundary. A different alphabet agrees at 15,148 ordinary labels across 81 pairs.",
+      "next": "Extend the cancellation to two rows of length three. At odd gaps check the boundary and the twisted kernel separately.",
+      "sources": [
+        "third-hook.txt",
+        "half-hook.txt",
+        "check_third_hook.py",
+        "check_hook_ternary.py",
+        "hook-ternary-checks.txt"
+      ],
+      "inputs": [
+        "13",
+        "21",
+        "23"
+      ]
+    },
+    {
+      "id": "25",
+      "title": "Fourth scalar layer",
+      "status": "Draft",
+      "short": "Two columns with j ≥ a−6",
+      "claim": "For s = 4, c ≥ 2 and I ≥ c+2 the scalar comparison holds at both parities. The two-column draft uses it with grouped boundary tests. At (10,11) one defect of −1 meets a contribution of 78.",
+      "next": "Extend the odd exterior estimates to s ≥ 5. Check the interpolation thresholds and the special case in dimension nine.",
+      "sources": [
+        "scalar-four.txt",
+        "check_scalar_four.py",
+        "scalar-four-checks.txt"
+      ],
+      "inputs": [
+        "07",
+        "09",
+        "11",
+        "21"
+      ]
+    },
+    {
+      "id": "26",
+      "title": "Equal heights (j,j,2)",
+      "status": "Draft",
+      "short": "All even gaps and full length",
+      "claim": "For j ≥ 3 the interpolation argument treats every even gap. At full length a = j+2 it covers both parities. Adjacent differences give a general comparison for truncated alternating sums.",
+      "next": "Explore smaller twists at even ambient dimension. At odd dimension a single exterior contraction already suffices.",
+      "sources": [
+        "diagonal-structural.txt",
+        "diagonal-structural-residual.txt",
+        "diagonal-structural-telescope.txt",
+        "diagonal-structural-general.txt",
+        "check_diagonal_general.py"
+      ],
+      "inputs": [
+        "17",
+        "19",
+        "21"
+      ]
+    },
+    {
+      "id": "27",
+      "title": "Two short columns",
+      "status": "Draft",
+      "short": "All (j,2,2) at even gaps",
+      "claim": "The endpoint substitution N = a+b−3 reduces the last signed sum to at most three genuine terms. Together with 14, 19 and 26 this covers third part at most three and fifth part at most two at even gaps.",
+      "next": "The j = 2 case still uses a separate certificate. Check how far the cancellation extends to taller short columns.",
+      "sources": [
+        "double-hook.txt",
+        "double-hook-two.txt",
+        "gap22.txt",
+        "gap22_check.py",
+        "truncation-audit.txt",
+        "check_truncation_audit.py"
+      ],
+      "inputs": [
+        "14",
+        "19",
+        "26"
+      ]
+    },
+    {
+      "id": "28",
+      "title": "Fixed-tail generation",
+      "status": "Draft",
+      "short": "Genuine terms of a signed recursion",
+      "claim": "For a tail of size u, width h and length l, generation through degree I−1 holds if u+h+l ≤ 2I−4. This compares genuine terms at even gaps. A single row of length I−1 defeats generation at even I ≥ 4.",
+      "next": "The three-row recursion also contains negative terms from exchanging rows in the Weyl formula. Find a compatible grouping across occupied counts.",
+      "sources": [
+        "occupied-ternary.txt",
+        "occupied-audit.txt",
+        "check_occupied_ternary.py",
+        "occupied-ternary-checks.txt",
+        "probe_reflected.py"
+      ],
+      "inputs": [
+        "02",
+        "21"
+      ]
+    },
+    {
+      "id": "29",
+      "title": "First reflection",
+      "status": "Draft",
+      "short": "Three highest occupied counts",
+      "claim": "For every third part n ≤ a at even gap, the highest count absorbs the first negative reflection. For n ≥ 5 the top three counts together are genuine. The check includes 7,472 regions in the large range.",
+      "next": "Keep the degree bounds at the endpoint. Combining this with a later reflection requires tracking which positive terms have been spent.",
+      "sources": [
+        "first-reflection.txt",
+        "first-reflection-small.txt",
+        "first-reflection-audit.txt",
+        "check_first_reflection.py",
+        "check_reflection_cones.py"
+      ],
+      "inputs": [
+        "21",
+        "23",
+        "28"
+      ]
+    },
+    {
+      "id": "30",
+      "title": "Next reflection",
+      "status": "Draft",
+      "short": "Fourth count at even gaps",
+      "claim": "At n ≥ 14 and a ≥ n the top four counts compare on ordinary dominant labels. At a > n the full binary character compares. A negative reflected label at (14,18) rules out extending the latter sign directly.",
+      "next": "Treat the lower counts and third parts n > a. The proof needs joint estimates for the first two nonzero reflections.",
+      "sources": [
+        "occupied-reflections.txt",
+        "check_occupied_reflections.py",
+        "occupied-reflections-checks.txt"
+      ],
+      "inputs": [
+        "23",
+        "28",
+        "29"
+      ]
+    },
+    {
+      "id": "31",
+      "title": "Lifting the map",
+      "status": "Checked",
+      "short": "A repair at level three",
+      "claim": "A 3 × 3 change of the tensor routing raises the known 363-dimensional block from rank 362 to 363. Exactly one of five local patterns repairs this block. At level two every map kills the canonical kernel.",
+      "next": "Seek a uniform rank increase after projecting to the original target. Injectivity into a tuple of larger spaces alone is insufficient.",
+      "sources": [
+        "lifted-maps.txt",
+        "check_lifted_exact.py",
+        "check_lifted_minimal.py",
+        "lifted-minimal-checks.txt",
+        "lifted-nullvectors.txt"
+      ],
+      "inputs": [
+        "05",
+        "06"
+      ]
+    },
+    {
+      "id": "32",
+      "title": "Ordinary lift tests",
+      "status": "Checked",
+      "short": "All blocks at three unequal pairs",
+      "claim": "The canonical and mixed maps combined are injective at (3,4), (3,5) and (4,5). The canonical map already works there. At (4,5) the mixed map alone has rank 105 on 106 source orbits.",
+      "next": "Find a uniform argument for the whole space of allowed projections. The orbit method checks complete finite pairs and detects failure of a chosen map.",
+      "sources": [
+        "lifted-orbit-audit.txt",
+        "audit_lifted_orbits.py",
+        "check_lifted_ordinary.py",
+        "lifted-ordinary-checks.txt",
+        "lifted-orbit-audit-checks.txt"
+      ],
+      "inputs": [
+        "01",
+        "31"
+      ]
+    },
+    {
+      "id": "33",
+      "title": "The whole (5,5) map",
+      "status": "Checked",
+      "short": "Two invertible replacements",
+      "claim": "The mixed map M and C+M with normalized coefficients are invertible on all 1,856 orbits and hence on the full module. C alone remains singular. C+30M has kernel exactly the type (9,8,8).",
+      "next": "Keep the normalizations separate. The square already has equality of multiplicities. Test the same local pattern away from the diagonal.",
+      "sources": [
+        "full-lift.txt",
+        "full-lift-audit.txt",
+        "full-lift-exception.txt",
+        "full_lift.cpp",
+        "full_lift_rank.cpp",
+        "OrbitCompression.lean",
+        "review-lift.txt"
+      ],
+      "inputs": [
+        "31",
+        "32"
+      ]
+    },
+    {
+      "id": "34",
+      "title": "Six defects at (6,6)",
+      "status": "Checked",
+      "short": "Six nonzero mixed eigenvalues",
+      "claim": "Highest vectors and exact polarization show that M detects all six listed multiplicity-one kernel types. The calculation gives no rank bound on untested types or on higher multiplicity blocks.",
+      "next": "Use the Schur trace formula for a second calculation. A trace alone cannot certify injectivity when multiplicities exceed one.",
+      "sources": [
+        "mixed-det6.txt",
+        "mixed-det6-checks.txt",
+        "mixed_det6.py",
+        "mixed_det_hard.cpp",
+        "lifted-schur-trace.txt",
+        "lifted-local.txt"
+      ],
+      "inputs": [
+        "31",
+        "33"
+      ]
+    },
+    {
+      "id": "35",
+      "title": "Two marked rows",
+      "status": "Draft",
+      "short": "From (5,5) to (5,6)",
+      "claim": "The known eight kernel shapes give 228 possible successors. One marked row excludes 221 and a second excludes the remaining seven, recovering canonical injectivity at (5,6).",
+      "next": "Compare predecessor ranks using the Hall inequalities in marked-hall.txt. These give a finite criterion for one family of replacement maps.",
+      "sources": [
+        "marked-casimir.txt",
+        "marked-hall.txt",
+        "check_marked_casimir.py",
+        "marked-casimir-checks.txt",
+        "antisymmetrizer-shapes.txt"
+      ],
+      "inputs": [
+        "05",
+        "06",
+        "33"
+      ]
+    },
+    {
+      "id": "36",
+      "title": "Centered invariants",
+      "status": "Draft",
+      "short": "Grouping the first odd residue",
+      "claim": "Restriction kernels give the coefficients of the first residue. A positive extension absorbs the negative five-column example. Additional calculations treat (j,k,3) for 3 ≤ k ≤ 6 and j ≥ k at even gaps.",
+      "next": "Compare the terms left after subtracting the extension. Check the smallest twist for the first contributing even index.",
+      "sources": [
+        "centered-polar.txt",
+        "check_centered_polar.py",
+        "gap22-polar.txt",
+        "gap22-h3.txt",
+        "gap22-strict.txt",
+        "low-twist.txt"
+      ],
+      "inputs": [
+        "13",
+        "16",
+        "26",
+        "27",
+        "28"
+      ]
+    },
+    {
+      "id": "37",
+      "title": "Slot filtration",
+      "status": "Draft",
+      "short": "Three steps are sometimes needed",
+      "claim": "At j = w = 5 and both degrees at least ten, a third differential has rank four. Pairing only neighboring occupied counts cannot account for the cancellations.",
+      "next": "Compare the surviving representations after reversing the inner and outer degrees.",
+      "sources": [
+        "slot-homology.txt",
+        "check_slot_homology.py",
+        "slot-homology-checks.txt"
+      ],
+      "inputs": [
+        "28",
+        "30"
+      ]
+    },
+    {
+      "id": "38",
+      "title": "Newton expansion",
+      "status": "Draft",
+      "short": "A formula for arbitrary tails",
+      "claim": "For a fixed sum N and a tail of size w, a triangular recursion gives w coefficients when N ≥ 2w and the largest tail part is at most a + 1. Coprimality of w and N + 1 suffices for the top sign.",
+      "next": "Group terms before testing the sign. An isolated top term can fail at infinitely many N.",
+      "sources": [
+        "newton-tail.txt",
+        "check_newton_tail.py",
+        "newton-top.txt",
+        "newton-top-check.py",
+        "newton-top-checks.txt"
+      ],
+      "inputs": [
+        "28",
+        "36"
+      ]
+    },
+    {
+      "id": "39",
+      "title": "Third row eight",
+      "status": "Checked",
+      "short": "All positive even gaps",
+      "claim": "For every a < b with even difference, the ordinary multiplicity comparison holds on three-row partitions with third part eight. The corrected proof uses an exact finite certificate for unbounded degrees.",
+      "next": "Node 41 covers odd gaps. Independent multiset checks cover 21,160 eligible labels. The certificate has received an internal audit.",
+      "sources": [
+        "newton-alt-eight.txt",
+        "newton_alt_eight.py",
+        "audit-eight.txt",
+        "audit_eight.py",
+        "audit-eight-checks.txt"
+      ],
+      "inputs": [
+        "02",
+        "36",
+        "38"
+      ]
+    },
+    {
+      "id": "40",
+      "title": "Odd exterior powers",
+      "status": "Open",
+      "short": "A proposed contraction map",
+      "claim": "A contraction with the two-dimensional representation reduces one sufficient sign test to a square matrix. The test passes in dimensions 3 through 17, odd only. A proposed commutator identity fails.",
+      "next": "The map remains open. Nodes 45 and 46 prove the needed character inequality independently of its rank.",
+      "sources": [
+        "moment-doublet.txt",
+        "check_moment.py",
+        "moment-checks.txt",
+        "literature-status.txt"
+      ],
+      "inputs": [
+        "38",
+        "39"
+      ]
+    },
+    {
+      "id": "41",
+      "title": "Third row eight, all gaps",
+      "status": "Checked",
+      "short": "Every pair of positive degrees a ≤ b",
+      "claim": "The fixed-gap proof handles odd gaps through 21. The remaining proof combines the incidence bound, 8,008 finite pairs and 410 tetrahedra for unbounded degrees. Node 39 covers even gaps.",
+      "next": "Replay the nine transcripts in the archive. Review the polynomial interpolation and the incidence proof separately. The argument requires exactly three rows.",
+      "sources": [
+        "eight-uniform.txt",
+        "eight-fixed.txt",
+        "eight-middle.txt",
+        "eight-uniform-audit.txt",
+        "foulkes-third-part-eight-reproduction.zip"
+      ],
+      "inputs": [
+        "02",
+        "39"
+      ]
+    },
+    {
+      "id": "42",
+      "title": "Odd strip transfers",
+      "status": "Checked",
+      "short": "One sharp auxiliary exception",
+      "claim": "For odd M the transfer T_z is genuine except at r = 0 and s = 1. A two-shift inequality for Gaussian characters covers ranks from 30. Exact comparisons handle the smaller ranks.",
+      "next": "For M = 2s + 1 the Wronskian proof gives [s + 1]Q_z for all shifts. This multiplier is sharp. The auxiliary sign of [2]Q_z fails at the final adjacent shift.",
+      "sources": [
+        "odd-strip-transfer.txt",
+        "odd-gaussian.txt",
+        "small-odd-transfer.txt",
+        "odd-reflection.txt",
+        "odd-adjacent-wronskian.txt"
+      ],
+      "inputs": [
+        "38",
+        "40"
+      ]
+    },
+    {
+      "id": "43",
+      "title": "Odd exterior ranges",
+      "status": "Draft",
+      "short": "Regrading and Koszul estimates",
+      "claim": "The two-step comparison reaches k ≤ t + h − 2 for both parities of t. For the adjacent comparison the central lengths are positive from rank 32, giving the doublet inequality in the coprime case.",
+      "next": "Node 45 handles the remaining lengths. The transfer in node 42 and these signs enter different factors.",
+      "sources": [
+        "moment-range.txt",
+        "moment-growth.txt",
+        "moment-cone.txt",
+        "odd-midpoint.txt",
+        "adjacent-midpoint.txt"
+      ],
+      "inputs": [
+        "40",
+        "42"
+      ]
+    },
+    {
+      "id": "44",
+      "title": "Heights (j,k,3)",
+      "status": "Draft",
+      "short": "Offset k − 1 for j > k ≥ 4",
+      "claim": "A one-sided test for Weyl differences and a comparison of neighboring groups reach every occupied index at this offset for all j > k ≥ 4. The final gap uses a quadratic test at weight zero.",
+      "next": "Node 52 covers k + 2. The two offsets k and k + 1 remain in this family.",
+      "sources": [
+        "gap33-guide.txt",
+        "gap33-next.txt",
+        "gap33-three.txt",
+        "gap33-two.txt",
+        "gap33-one.txt",
+        "gap33-one-checks.txt"
+      ],
+      "inputs": [
+        "19",
+        "27"
+      ]
+    },
+    {
+      "id": "45",
+      "title": "Adjacent exterior powers",
+      "status": "Checked",
+      "short": "A parity inequality for every odd M",
+      "claim": "The regraded exterior powers of the M-dimensional binary irreducible increase from degree one to the middle. The Wronskian supplies a second multiplier. The exterior square covers the unpaired term.",
+      "next": "Review the finite checks and the interval covering. At degree zero the comparison fails whenever M ≥ 5. This exception is needed in the strip argument.",
+      "sources": [
+        "adjacent-cone.txt",
+        "odd-adjacent-wronskian.txt",
+        "adjacent-low.txt",
+        "primitive-shifts.txt",
+        "adjacent-midpoint.txt",
+        "adjacent-audit.txt"
+      ],
+      "inputs": [
+        "40",
+        "42",
+        "43"
+      ]
+    },
+    {
+      "id": "46",
+      "title": "Two-row tableaux",
+      "status": "Checked",
+      "short": "Parity unimodality in every size",
+      "claim": "A q-hook identity turns the adjacent comparison into the two-row and two-column cases of Billey, Konvalinka and Swanson’s Conjecture 4.3. A direct check enumerated 1,434,575 tableaux.",
+      "next": "Replay the eight transcripts and review the proof independently. The conjecture for arbitrary Young diagrams is a separate question.",
+      "sources": [
+        "two-row-parity.txt",
+        "two-row-parity-reproduction.zip",
+        "two-row-major-checks.txt",
+        "literature-status.txt"
+      ],
+      "inputs": [
+        "45"
+      ]
+    },
+    {
+      "id": "47",
+      "title": "Third row nine",
+      "status": "Checked",
+      "short": "All positive degrees a ≤ b",
+      "claim": "A common transfer rule now covers both parities of the gap for three rows with third part nine. Direct multiset counts confirm 86,826 labels through a + b = 55.",
+      "next": "Inspect the charge from each successive row. The odd case uses the adjacent sign in node 46 and avoids both exceptional endpoints.",
+      "sources": [
+        "newton-nine.txt",
+        "newton-nine.py",
+        "audit-nine.txt",
+        "audit-nine-checks.txt",
+        "foulkes-third-part-nine-reproduction.zip"
+      ],
+      "inputs": [
+        "38",
+        "39",
+        "42",
+        "46"
+      ]
+    },
+    {
+      "id": "48",
+      "title": "General row transfers",
+      "status": "Draft",
+      "short": "Leading signs at every width w ≥ 5",
+      "claim": "At cutoff w, integral transfers make every leading dimension strictly positive. For fixed w, rows of slope at least five have positive interior multiplicities once the dimension is large enough.",
+      "next": "Nodes 49 to 51 treat low rows, higher cutoffs and stable extreme lengths. Thresholds uniform in w remain out of reach.",
+      "sources": [
+        "strip-leading.txt",
+        "check_strip_leading.py",
+        "strip-leading-checks.txt",
+        "strip-interior.txt",
+        "newton-nine-dimensions.txt"
+      ],
+      "inputs": [
+        "38",
+        "47"
+      ]
+    },
+    {
+      "id": "49",
+      "title": "Wider Newton strips",
+      "status": "Draft",
+      "short": "Interior signs for every fixed width",
+      "claim": "For fixed w ≥ 6 and w ≤ c ≤ 2w − 4, the longer rows retain a positive interior even when their dimension has lower degree than the slope. The low rows admit explicit corrections.",
+      "next": "The last row still has a bounded range of possible defects. Test the stable multiplicities by node 51 and quantify when the interior estimates apply.",
+      "sources": [
+        "strip-wide-interior.txt",
+        "strip-leading-audit.txt",
+        "strip-four.txt",
+        "strip-low-repair.txt",
+        "strip-low-repair-checks.txt",
+        "strip-wide-audit.txt"
+      ],
+      "inputs": [
+        "48"
+      ]
+    },
+    {
+      "id": "50",
+      "title": "Odd bracket lengths",
+      "status": "Draft",
+      "short": "Short pairs and longer brackets",
+      "claim": "For odd M ≥ 19, long brackets through 2M − 3 work with one explicit exception. Every fixed linear range works eventually. The first four rows admit a construction that pairs their short brackets.",
+      "next": "Replace the eventual bound by an effective estimate over the full length range. The exception is a failure of the multiplier criterion.",
+      "sources": [
+        "strip-odd-multipliers.txt",
+        "strip-odd-effective.txt",
+        "strip-odd-effective-checks.txt",
+        "strip-odd-low.txt"
+      ],
+      "inputs": [
+        "42",
+        "45",
+        "49"
+      ]
+    },
+    {
+      "id": "51",
+      "title": "Stable endpoints",
+      "status": "Asymptotic",
+      "short": "A common construction at w = 6–27",
+      "claim": "For each third part from 6 to 27 the stable endpoint inequality passes at every depth. The strip argument gives a simultaneous construction for all sufficiently large degree sums at each fixed width.",
+      "next": "Find an effective threshold and fill the remaining finite gaps, starting at width seventeen. Node 64 treats arbitrary fixed width at larger cutoffs.",
+      "sources": [
+        "strip-comparison.txt",
+        "strip-terminal.txt",
+        "strip-terminal.py",
+        "strip-terminal-checks.txt",
+        "strip-odd-low-checks.txt"
+      ],
+      "inputs": [
+        "49",
+        "50"
+      ]
+    },
+    {
+      "id": "52",
+      "title": "Three-column offsets",
+      "status": "Draft",
+      "short": "Large k and j − k now covered",
+      "claim": "The final two offsets at k and k + 1 are genuine when k ≥ 206 and j − k ≥ 101. A curved bound also works for fixed j − k ≥ 38 once k is sufficiently large.",
+      "next": "Resolve the narrow strips outside the bound in the depth proof. The reduction concerns even gaps and leaves equal heights separate.",
+      "sources": [
+        "gap33-guide.txt",
+        "gap33-common.txt",
+        "gap33-staircase.txt",
+        "gap33-depth.txt",
+        "gap33-depth-audit.txt"
+      ],
+      "inputs": [
+        "44"
+      ]
+    },
+    {
+      "id": "53",
+      "title": "Third row ten",
+      "status": "Checked",
+      "short": "All positive degrees a ≤ b",
+      "claim": "The even and odd transfers cover exactly three rows with third part ten. A clean extraction matched all sixteen transcripts. Two counting methods agreed on 123,856 finite labels.",
+      "next": "Read the three proof branches and the high-row audit. These computations test the supporting claims. The written argument still needs independent review.",
+      "sources": [
+        "ten-comparison.txt",
+        "ten-even.txt",
+        "ten-odd-low.txt",
+        "ten-high.txt",
+        "ten-high-audit.txt",
+        "foulkes-third-part-ten-reproduction.zip"
+      ],
+      "inputs": [
+        "46",
+        "47",
+        "49",
+        "50"
+      ]
+    },
+    {
+      "id": "54",
+      "title": "Odd third parts",
+      "status": "Draft",
+      "short": "Widths 11, 13 and 15 at every gap",
+      "claim": "Finite differences in two variables certify the infinite sign tests. The explicit triangles cover 582,922 labels across the three widths, subject to the general strip and parity arguments.",
+      "next": "Audit the annihilating differences and signed arithmetic. The paired version for even widths is in node 57.",
+      "sources": [
+        "odd_width.txt",
+        "odd_width.py",
+        "odd_width_checks.txt",
+        "newton-tail.txt",
+        "odd-strip-transfer.txt",
+        "two-row-parity.txt"
+      ],
+      "inputs": [
+        "46",
+        "49",
+        "51"
+      ]
+    },
+    {
+      "id": "55",
+      "title": "Pairing from above",
+      "status": "Asymptotic",
+      "short": "Even widths 6 to 26 at odd M",
+      "claim": "Pairing the largest brackets downward reduces the required multiplier range to an explicit interval. The endpoint test passes for eleven even widths at the stated cutoffs.",
+      "next": "The interior estimates still depend on the width. Node 57 combines pairing with finite differences for three widths.",
+      "sources": [
+        "wide-pair.txt",
+        "wide-pair.py",
+        "wide-pair-checks.txt",
+        "strip-odd-effective.txt"
+      ],
+      "inputs": [
+        "49",
+        "50",
+        "51"
+      ]
+    },
+    {
+      "id": "56",
+      "title": "Adjacent lift",
+      "status": "Draft",
+      "short": "Every a with last part at least three",
+      "claim": "For b = a + 1 and λ with a rows and last part at least three, strip the full columns, transfer into a new slot and restore the columns with signed minors. Centering detects every copy.",
+      "next": "Nodes 58 and 59 treat the two missing parity cases for last part two. With last part one, centering has extra terms. See node 60.",
+      "sources": [
+        "bottom-transfer.txt",
+        "literature-status.txt"
+      ],
+      "inputs": []
+    },
+    {
+      "id": "57",
+      "title": "Third parts 11 to 16",
+      "status": "Draft",
+      "short": "All positive degrees a ≤ b",
+      "claim": "For exactly three rows the paired finite differences cover all remaining odd gaps at widths 12, 14 and 16. Together with the other parities and odd widths this gives a continuous range through sixteen.",
+      "next": "Review the alternating sums, including the first and last unpaired lengths. Find a transfer construction for arbitrary third part.",
+      "sources": [
+        "widths-eleven-sixteen.txt",
+        "even_width.txt",
+        "even-width-odd.txt",
+        "verify_widths.py",
+        "foulkes-widths-11-16-reproduction.zip"
+      ],
+      "inputs": [
+        "50",
+        "54",
+        "55"
+      ]
+    },
+    {
+      "id": "58",
+      "title": "Four-slot symmetry",
+      "status": "Draft",
+      "short": "Last part two when a is even",
+      "claim": "At odd residual degree, two common derivatives force incompatible swap signs. A four-slot branching proof and an independent harmonic calculation both exclude the possible kernel.",
+      "next": "Check the odd third-row rule, the two pair invariances and the final divided difference. The theorem concerns the common derivative.",
+      "sources": [
+        "bottom-three.txt",
+        "bottom-odd-peel.txt",
+        "bottom-odd-branching.txt",
+        "bottom-odd-four.txt",
+        "bottom-boundary.txt"
+      ],
+      "inputs": [
+        "56"
+      ]
+    },
+    {
+      "id": "59",
+      "title": "Two high slots",
+      "status": "Draft",
+      "short": "Last part two when a is odd",
+      "claim": "A second degree pattern of the centered adjoint is positive on the first kernel after projection. Combined with nodes 56 and 58, this covers every adjacent pair with last part at least two.",
+      "next": "Review the projected scalar and the coefficient factors. The proof leaves the canonical square map unchanged and allows only the specified propagations.",
+      "sources": [
+        "foulkes-adjacent-lift.pdf",
+        "bottom-comparison.txt",
+        "bottom-even.txt",
+        "bottom-review.txt",
+        "width-propagation.txt"
+      ],
+      "inputs": [
+        "56",
+        "58"
+      ]
+    },
+    {
+      "id": "60",
+      "title": "One full column",
+      "status": "Open",
+      "short": "Two ranges and a failed projection",
+      "claim": "The centered adjoint works if removing one column leaves at most two rows or the original tail has at most 3a − 3 boxes. A simpler balanced projection loses a highest vector at a = 4.",
+      "next": "Control the extra terms from eliminating a low slot. The full cofactor lift detects the displayed witness, so it remains a candidate.",
+      "sources": [
+        "bottom-transfer-audit.txt",
+        "bottom-adjoint.py",
+        "bottom-adjoint-checks.txt"
+      ],
+      "inputs": [
+        "56",
+        "59"
+      ]
+    },
+    {
+      "id": "61",
+      "title": "One explicit map",
+      "status": "Draft",
+      "short": "Injective when the last part is ≥ 2",
+      "claim": "Collect one letter from each block and symmetrize. On the adjacent full-height components this factors through a positive diagonal operator between the centered adjoint and the lift.",
+      "next": "Test the remaining last-part-one components using the projected branching identities. The obstruction at node 62 concerns shorter shapes.",
+      "sources": [
+        "foulkes-adjacent-lift.pdf",
+        "simple-adjacent-map.txt",
+        "bottom-marked-branching.txt",
+        "bottom-marked-check.py",
+        "bottom-marked-checks.txt"
+      ],
+      "inputs": [
+        "56",
+        "58",
+        "59",
+        "60"
+      ]
+    },
+    {
+      "id": "62",
+      "title": "Two-row obstruction",
+      "status": "Failure",
+      "short": "One lost type for every a ≥ 3",
+      "claim": "The map of node 61 misses a highest vector of type (a² − 1, a + 1) for every a ≥ 3. The two multiplicities agree. For a = 3 and 4 this accounts for the entire kernel in stable dimension.",
+      "next": "The exact binary ranks also show further losses at a = 5 and 6. Any proposed global map must overcome all these losses.",
+      "sources": [
+        "simple-adjacent-map.txt",
+        "simple_adjacent_check.py",
+        "simple-adjacent-checks.txt",
+        "lifted-orbit-audit.txt",
+        "lifted-orbit-audit-checks.txt"
+      ],
+      "inputs": [
+        "61"
+      ]
+    },
+    {
+      "id": "63",
+      "title": "Last part one",
+      "status": "Draft",
+      "short": "A growing first-row tail",
+      "claim": "At b = a + 1 and last part one, a Koszul differential proves the comparison through 5a − 10 boxes below row one for a ≥ 5. Translation of all affine slots extends the range to order a log a.",
+      "next": "Use Section 5 for the simpler proof. The Koszul test vanishes if the residual first row is shorter than 2a − 1. The comparison beyond the stated ranges needs additional ideas.",
+      "sources": [
+        "one-column-count.txt",
+        "bottom-transfer-audit.txt",
+        "bottom-marked-branching.txt"
+      ],
+      "inputs": [
+        "60",
+        "61"
+      ]
+    },
+    {
+      "id": "64",
+      "title": "Lifting the cutoff",
+      "status": "Asymptotic",
+      "short": "Stable endpoints at any fixed width",
+      "claim": "For every fixed third part at least eight, a change of cutoff gives the stable endpoint inequality at all sufficiently large cutoffs. The independent ordinary asymptotic draft covers more shapes.",
+      "next": "Bound the exterior dimension needed for the interior estimates. The explicit cutoff in the supplementary note controls the endpoint alone.",
+      "sources": [
+        "strip-cutoff-lift.txt",
+        "strip-cutoff-bound.txt",
+        "check_strip_cutoff_lift.py",
+        "strip-cutoff-lift-checks.txt",
+        "ternary-guide.tex"
+      ],
+      "inputs": [
+        "49",
+        "50",
+        "51"
+      ]
+    },
+    {
+      "id": "65",
+      "title": "Several extra slots",
+      "status": "Draft",
+      "short": "A lift for unbounded gaps",
+      "claim": "A rectangular invariant restores the full columns while transfers fill k new slots at b = a + k. The capped coefficient projection gives explicit ranges, including an example with a = 12k, b = 13k.",
+      "next": "The proof requires enough columns and capacity to distribute all mk transferred letters. Node 69 removes the capacity restriction.",
+      "sources": [
+        "foulkes-extra-slots.pdf",
+        "extra-slots.txt",
+        "rectangles-and-first-row.txt",
+        "literature-status.txt"
+      ],
+      "inputs": [
+        "56",
+        "61"
+      ]
+    },
+    {
+      "id": "66",
+      "title": "Degree recovery",
+      "status": "Checked",
+      "short": "One exact projection diagnostic",
+      "claim": "Keeping the original spectator degrees would lose mk letters. The repaired test allocates them below the degree of every new slot. One exact test at (10,12) gives one survivor among 13,860 assignments.",
+      "next": "The calculation is for a single input. Review the roles and determinant signs in the general proof and the independent spanning argument.",
+      "sources": [
+        "extra-slots-audit.txt",
+        "check_extra_slots.py",
+        "extra-slots-checks.txt"
+      ],
+      "inputs": [
+        "65"
+      ]
+    },
+    {
+      "id": "67",
+      "title": "One more spectator",
+      "status": "Draft",
+      "short": "An improved first-row bound",
+      "claim": "Leave one receiving slot unfrozen and assign its incoming letters to one row. The highest-weight equations exclude the final degree profile, improving the first tail bound from R L to (R + 1)L.",
+      "next": "Investigate simultaneous use of several receiving slots. The positivity proof for individual letters has a separate numerical hypothesis.",
+      "sources": [
+        "extra-slots-support.txt",
+        "extra-slots.txt"
+      ],
+      "inputs": [
+        "63",
+        "65",
+        "66"
+      ]
+    },
+    {
+      "id": "68",
+      "title": "Sums of products",
+      "status": "Draft",
+      "short": "Another test at small residual rank",
+      "claim": "After recovering all k directions, a dense decomposition into M products suffices when M(m − 1) < a. Binary splitting, a Lefschetz bound and a grid calculation give explicit choices of M.",
+      "next": "Review the grid differential and find denser families for higher residual ranks. Node 69 now permits the same tests without the capacity bound.",
+      "sources": [
+        "extra-slots-secant.txt",
+        "extra-slots-audit.txt",
+        "extra-slots.txt"
+      ],
+      "inputs": [
+        "65",
+        "66"
+      ]
+    },
+    {
+      "id": "69",
+      "title": "Balanced projection",
+      "status": "Draft",
+      "short": "All slot parities, no capacity test",
+      "claim": "Dualizing multiplication by a symmetric polynomial recovers a sum of squared transfer norms. For k + 1 ≤ t ≤ min(a, part a), it suffices to test derivatives on d + 1 donors, where d = a + k − t.",
+      "next": "The remaining condition is the rank of the derivative. At (5,7) one choice of t kills a nonzero source. Nodes 70 and 71 describe positive ranges.",
+      "sources": [
+        "foulkes-balanced-lift.pdf",
+        "balanced-lift.txt",
+        "extra-slots-balanced-audit.txt",
+        "check_balanced_lift.py",
+        "balanced-lift-checks.txt"
+      ],
+      "inputs": [
+        "61",
+        "65",
+        "66"
+      ]
+    },
+    {
+      "id": "70",
+      "title": "Signed row bounds",
+      "status": "Draft",
+      "short": "Full height with a short third row",
+      "claim": "At b = a + k with a rows, a last part of at least 2k + 1 and a third part at most a − k + 1 suffice. Allow one more in row three for odd b. The example (99,33,13,5^10) at (13,15) has source multiplicity one.",
+      "next": "Node 74 reduces the last-part bound to k + 2 for the third-row test. Partitions shorter than a rows still need a different argument.",
+      "sources": [
+        "extra-slots-full-rank.txt",
+        "check_balanced_boundary.py",
+        "balanced-boundary-checks.txt",
+        "foulkes-balanced-lift.pdf"
+      ],
+      "inputs": [
+        "69"
+      ]
+    },
+    {
+      "id": "71",
+      "title": "Split factors",
+      "status": "Draft",
+      "short": "Counting in a squarefree basis",
+      "claim": "Any k shared linear factors in d + 1 arguments force a kernel vector to vanish on them. Counting these incidences bounds the first several rows for both symmetric and alternating residuals.",
+      "next": "Compare the nested integer bounds with the rank recurrence in node 70. Investigate mixtures of degrees where the pure length bound is weak.",
+      "sources": [
+        "extra-slots-incidence.txt",
+        "balanced-lift.txt",
+        "extra-slots-secant.txt",
+        "extra-slots-reuse.txt"
+      ],
+      "inputs": [
+        "68",
+        "69",
+        "70"
+      ]
+    },
+    {
+      "id": "72",
+      "title": "Shifted transfers",
+      "status": "Draft",
+      "short": "A finite identity at both parities",
+      "claim": "A shifted exterior comparison has the original single exception. The exact branching formula moves some transfers to the next cutoff. The remaining 136 Gaussian rectangles passed all 312,381,336 reflection comparisons.",
+      "next": "Use these extra choices to cover signed rows for variable third part. The separate transfer inequalities do not prove the full three-row comparison.",
+      "sources": [
+        "shifted-transfer.txt",
+        "check_shifted_transfer.py",
+        "shifted-transfer-checks.txt",
+        "odd-gaussian.txt",
+        "newton-alt-eight.txt"
+      ],
+      "inputs": [
+        "45",
+        "49",
+        "50",
+        "64"
+      ]
+    },
+    {
+      "id": "73",
+      "title": "Moving omissions",
+      "status": "Draft",
+      "short": "A separate choice at each step",
+      "claim": "Different directions may omit different old slots. At balanced degree, extracting one fixed coefficient gives the sum of squared norms of every ordered choice. Each omitted entry uses a determinant factor.",
+      "next": "Only the common kernel matters. The number of omitted entries across all directions must fit in the number of available determinant factors for this construction.",
+      "sources": [
+        "foulkes-moving-omissions.pdf",
+        "foulkes-moving-omissions.tex",
+        "moving-omissions.txt"
+      ],
+      "inputs": [
+        "69",
+        "70"
+      ]
+    },
+    {
+      "id": "74",
+      "title": "Last part k + 2",
+      "status": "Draft",
+      "short": "Third row at most a − k + 1 or + 2",
+      "claim": "For b = a + k with a rows, the last part need only reach k + 2 for the third-row test in node 70. The larger third-row bound applies at odd b. The untouched slots may now have unequal remaining degrees.",
+      "next": "Test the lower boundary k + 1. The present proof uses two untouched slots and has only one at this boundary. At k = 1 use node 61.",
+      "sources": [
+        "foulkes-moving-omissions.pdf",
+        "moving-omissions.txt"
+      ],
+      "inputs": [
+        "61",
+        "70",
+        "73"
+      ]
+    },
+    {
+      "id": "75",
+      "title": "Alternating inputs",
+      "status": "Checked",
+      "short": "Two endpoint examples",
+      "claim": "At (8,11) and (9,12) the same omitted slot in all directions gives zero. Moving it gives nonzero evaluations on the same input. Section 5 proves this phenomenon for an infinite family with odd gaps.",
+      "next": "Keep the distinction between a failed specific operator and a negative multiplicity. The script also compares Taylor coefficients and adjoints in a smaller example.",
+      "sources": [
+        "check_moving_omissions.py",
+        "check_balanced_boundary.py",
+        "moving-omissions-checks.txt",
+        "foulkes-moving-omissions.pdf"
+      ],
+      "inputs": [
+        "73",
+        "74"
+      ]
+    },
+    {
+      "id": "76",
+      "title": "Different row tests",
+      "status": "Draft",
+      "short": "Mixing the third and fourth rows",
+      "claim": "A direction can also change how many labels are omitted. With k ≥ 4 one can use one omission for the first k − 3 directions and two for the last three. At (16,20) this handles the shape (153,62,14,7^13).",
+      "next": "Seek a way to encode several omissions in one determinant without mixing up the adjoints. This would reduce the cost of treating later rows.",
+      "sources": [
+        "moving-omissions.txt",
+        "check_moving_omissions.py",
+        "moving-omissions-checks.txt"
+      ],
+      "inputs": [
+        "70",
+        "73",
+        "74"
+      ]
+    },
+    {
+      "id": "77",
+      "title": "First singular level",
+      "status": "Draft",
+      "short": "Exactly one two-row copy is lost",
+      "claim": "For adjacent degrees the simple transfer is injective through a boxes below the first row. At a + 1 it loses exactly one copy of (a² − 1, a + 1). The weighted proof uses finite certificates at that level only for a below 25.",
+      "next": "Control columns having a saturated slot. The rank bound at later levels is one-sided and does not establish the full kernel there.",
+      "sources": [
+        "adjacent-dominance.txt",
+        "check_adjacent_dominance.py",
+        "adjacent-dominance-checks.txt",
+        "simple-adjacent-map.txt"
+      ],
+      "inputs": [
+        "62",
+        "63"
+      ]
+    },
+    {
+      "id": "78",
+      "title": "Several directions",
+      "status": "Draft",
+      "short": "Weighted column dominance",
+      "claim": "For k ≥ 2 the simultaneous transfer is injective when k times the total number of boxes below the first row is at most a. The weights cancel the factorials contributed by the old slots.",
+      "next": "Node 81 applies a simpler bound conditionally to a small group of slots after holding the other outputs fixed.",
+      "sources": [
+        "several-tail-norm.txt",
+        "adjacent-dominance.txt"
+      ],
+      "inputs": [
+        "77"
+      ]
+    },
+    {
+      "id": "79",
+      "title": "One missing row",
+      "status": "Draft",
+      "short": "Separating determinant variables",
+      "claim": "The slot Cartan embedding separates full columns and residual variables. Only two concentrated omission patterns can produce single exchanges. Alternation gives examples with second part b + 1 at unbounded gaps.",
+      "next": "The additional boundary case t = k + 1 has a distinct proof. Check its norm estimate independently before relying on the even boundary.",
+      "sources": [
+        "height-prelast-gaps.txt",
+        "height-prelast.txt",
+        "height-prelast-boundary.txt"
+      ],
+      "inputs": [
+        "61",
+        "73"
+      ]
+    },
+    {
+      "id": "80",
+      "title": "Residual degrees",
+      "status": "Draft",
+      "short": "Translation after an exchange",
+      "claim": "After a single exchange some donor is still within two tail letters of the threshold. A translation argument for unequal slot degrees gives a bound of order d log(d/k) when d/k grows.",
+      "next": "This sharper version for exactly one missing row can be compared with the general clipped-column result at node 81.",
+      "sources": [
+        "height-prelast-growth.txt",
+        "height-prelast-gaps.txt",
+        "one-column-count.txt"
+      ],
+      "inputs": [
+        "63",
+        "79"
+      ]
+    },
+    {
+      "id": "81",
+      "title": "Shorter partitions",
+      "status": "Draft",
+      "short": "An unbounded number of missing rows",
+      "claim": "Clip the first t columns and group slots by their combined degrees. Induction on the size and total degree of a group controls the average. Translation then gives the explicit sufficient condition in the six-page draft.",
+      "next": "The lower bound on the sum of the bottom clipped parts limits how many rows can be absent. Reaching three rows for large a would need substantially stronger control.",
+      "sources": [
+        "foulkes-shorter-partitions.pdf",
+        "foulkes-shorter-partitions.tex"
+      ],
+      "inputs": [
+        "77",
+        "78",
+        "79",
+        "80"
+      ]
+    },
+    {
+      "id": "82",
+      "title": "Examples and checks",
+      "status": "Checked",
+      "short": "A final part of one is possible",
+      "claim": "The example at (78,80) has 75 rows and second part 146. For even a ≥ 28 an adjacent example has final part one and second part 2a − 4. Independent tests included 16,726,652 counts for the two directions of letter exchange.",
+      "next": "The numerical tests cover local terms and example parameters. The family assertions rely on the proof at node 81.",
+      "sources": [
+        "foulkes-shorter-partitions.pdf",
+        "check_shorter_partitions.py",
+        "shorter-partitions-checks.txt"
+      ],
+      "inputs": [
+        "81"
+      ]
+    },
+    {
+      "id": "83",
+      "title": "Short corrections",
+      "status": "Draft",
+      "short": "All lower indices and a path test",
+      "claim": "Every transfer index j from 0 to k − 1 has a positive comparison. Individual corrections reduce to suffix sums along paths. A separating functional rules out lifting some isolated short transfers to the next cutoff.",
+      "next": "Test the combined rows. Failure of this restricted move does not establish any negative ordinary coefficient.",
+      "sources": [
+        "short-transfer.txt",
+        "check_short_transfer.py",
+        "short-transfer-checks.txt",
+        "shifted-transfer.txt"
+      ],
+      "inputs": [
+        "72"
+      ]
+    },
+    {
+      "id": "84",
+      "title": "Finite reduction",
+      "status": "Draft",
+      "short": "One long family per formal row",
+      "claim": "A normal form bounds the support and multiplicities of formal corrections. The separate product signs at odd gaps need a second family. The checker replayed 200,192 reductions and 1,368 exceptional comparisons.",
+      "next": "Prove feasibility on actual Newton rows or identify a new positive relation. Existence of finite bounds does not establish feasibility.",
+      "sources": [
+        "transfer-normal-form.txt",
+        "check_transfer_normal_form.py",
+        "transfer-normal-form-checks.txt"
+      ],
+      "inputs": [
+        "72",
+        "83"
+      ]
+    },
+    {
+      "id": "85",
+      "title": "Grouped transfers",
+      "status": "Draft",
+      "short": "Exterior powers track the shifts",
+      "claim": "A pair of neighboring transfers with complementary lengths moves together. A full Gaussian sequence has explicit child multipliers after any number of steps. Truncation leaves a small set of signed lower rows.",
+      "next": "Use the exact lower coefficients in nodes 86 and 87. Signs of individual multipliers can change when a row is omitted.",
+      "sources": [
+        "transfer-profiles.txt",
+        "check_transfer_profiles.py",
+        "transfer-profiles-checks.txt"
+      ],
+      "inputs": [
+        "72",
+        "83"
+      ]
+    },
+    {
+      "id": "86",
+      "title": "A persistent deficit",
+      "status": "Failure",
+      "short": "Multiplicity −12 for every n ≥ 32",
+      "claim": "For the degree-three profile at depth ten, the coefficient in row one has multiplicity −12 at length three for both parities. Its weights are still nonnegative. An exact layer calculation gives the entire family.",
+      "next": "The negative coefficient belongs to the proposed certificate. Its product with the child row and the original Schur coefficient require separate arguments.",
+      "sources": [
+        "profile-layers.txt",
+        "check_profile_layers.py",
+        "profile-layers-checks.txt",
+        "gaussian_flow_probe.py"
+      ],
+      "inputs": [
+        "85"
+      ]
+    },
+    {
+      "id": "87",
+      "title": "Gaussian smoothing",
+      "status": "Draft",
+      "short": "Linear bounds in the lift depth",
+      "claim": "By keeping the paired shifts factored, each new sign test involves only short lengths. For n = m − 2r + 1 the full grouped move works for 2r + 1024 ≤ d ≤ n + 2 − max(1024,r + 1), of either parity.",
+      "next": "The analytic estimate uses the earlier adjacent exterior comparison. The numerical checks test identities, bounds and limits of applicability.",
+      "sources": [
+        "gaussian-smoothing.txt",
+        "check_gaussian_smoothing.py",
+        "gaussian-smoothing-checks.txt",
+        "adjacent-cone.txt"
+      ],
+      "inputs": [
+        "42",
+        "45",
+        "85",
+        "86"
+      ]
+    },
+    {
+      "id": "88",
+      "title": "Individual transfers",
+      "status": "Draft",
+      "short": "Two sufficient multiplier tests",
+      "claim": "One Gaussian multiplier works for all raw rows and short or shifted transfers at a given depth. A sufficiently long existing bracket also works, with a parity restriction at odd exterior dimension.",
+      "next": "A positive product can hide a negative coefficient in its factors. Determine which required multipliers already occur in actual Newton expressions.",
+      "sources": [
+        "smoothed-transfers.txt",
+        "check_smoothed_transfers.py",
+        "smoothed-transfers-checks.txt"
+      ],
+      "inputs": [
+        "83",
+        "87"
+      ]
+    },
+    {
+      "id": "89",
+      "title": "Truncated lengths",
+      "status": "Failure",
+      "short": "No bounded initial set of rows",
+      "claim": "Signed changes compress the eligible lengths to u + 1 rows. If all coefficients must be genuine, a fixed initial set of rows can fail even after discarding every ineligible length. Cyclotomic traces detect the obstruction.",
+      "next": "Consider nonconsecutive rows or a set of indices that grows with the third part.",
+      "sources": [
+        "truncated-strip.txt",
+        "truncated-strip.py",
+        "truncated-strip-checks.txt"
+      ],
+      "inputs": [
+        "83",
+        "84"
+      ]
+    },
+    {
+      "id": "90",
+      "title": "Actual Newton rows",
+      "status": "Asymptotic",
+      "short": "A sharp budget at fixed width",
+      "claim": "For fixed third part w and degree 4 ≤ d ≤ w, the maximum order of the number of profiles at large fixed cutoff is m to the power w − d. At the smallest cutoff even one degree-w profile can be impossible.",
+      "next": "The proof increases the cutoff first and the exterior dimension second. Uniform control for growing w and the remaining finite ranges are open.",
+      "sources": [
+        "newton-profile-packing.txt",
+        "check_newton_profile_packing.py",
+        "newton-profile-packing-checks.txt"
+      ],
+      "inputs": [
+        "64",
+        "85",
+        "87"
+      ]
+    },
+    {
+      "id": "91",
+      "title": "Slot weights",
+      "status": "Draft",
+      "short": "A condition on total size drops out",
+      "claim": "Factorials and a weight for occupied slots remove a separate size hypothesis from node 81. The estimate uses an integer certificate on 8,001 pairs and an analytic bound beyond them.",
+      "next": "The quadratic cost from repeated exchanges persists in the support argument. Study translation before combining slots.",
+      "sources": [
+        "small-slot-scaling.txt",
+        "check_small_slot_scaling.py",
+        "small-slot-scaling-checks.txt"
+      ],
+      "inputs": [
+        "77",
+        "81"
+      ]
+    },
+    {
+      "id": "92",
+      "title": "Outside slots",
+      "status": "Draft",
+      "short": "Translation and a local obstruction",
+      "claim": "Translation gives a local injectivity test with one active outside slot. With several, even the projection onto fully occupied determinant slots can lose dimension on actual source vectors.",
+      "next": "A kernel in a selected output component need not survive projection onto all outputs. Other distributions of the letters can still recover the input.",
+      "sources": [
+        "small-slot-witness.txt"
+      ],
+      "inputs": [
+        "81",
+        "91"
+      ]
+    },
+    {
+      "id": "93",
+      "title": "Long transfers",
+      "status": "Draft",
+      "short": "Both multiplier parities",
+      "claim": "Every transfer carries through r cuts at length at least r(m − r + 1) plus a linear correction at odd dimension. The uniform bound for an arbitrary raw row at odd m = 2P + 1 is exactly P(P + 1).",
+      "next": "Keep the transfer intact. Splitting it into raw rows before moving it can require much larger factors.",
+      "sources": [
+        "long-transfer-parity.txt",
+        "check_long_transfer_parity.py",
+        "long-transfer-parity-checks.txt"
+      ],
+      "inputs": [
+        "83",
+        "88"
+      ]
+    },
+    {
+      "id": "94",
+      "title": "One starting certificate",
+      "status": "Asymptotic",
+      "short": "The first cutoff change",
+      "claim": "At fixed third part w ≥ 8 and sufficiently large cutoff c of opposite parity, one corrected Newton expansion and its first lift both have positive signs when the exterior dimension is sufficiently large.",
+      "next": "Use the exact simultaneous conditions on the translated terms and the two alternating plateau values.",
+      "sources": [
+        "one-step-newton.txt",
+        "check_one_step_newton.py",
+        "one-step-newton-checks.txt"
+      ],
+      "inputs": [
+        "64",
+        "85",
+        "90"
+      ]
+    },
+    {
+      "id": "95",
+      "title": "Repeated lifts",
+      "status": "Asymptotic",
+      "short": "Any prescribed finite depth",
+      "claim": "Fix w and the number of lifts, then increase c and finally the exterior dimension. One initial certificate survives every intermediate step. A degree-five term already present covers the possible losses in late paths.",
+      "next": "The cutoff depends on the planned depth. An individual shift product already fails at m = 48. Uniform estimates and arbitrary finite parameter ranges remain open.",
+      "sources": [
+        "repeated-newton.txt",
+        "check_repeated_newton.py",
+        "repeated-newton-checks.txt"
+      ],
+      "inputs": [
+        "93",
+        "94"
+      ]
+    },
+    {
+      "id": "96",
+      "title": "Depth obstruction",
+      "status": "Failure",
+      "short": "Fixed starting cutoff has a limit",
+      "claim": "Every negative reflected contribution in the first shifted row forces a corresponding term in the initial multiplier. The budget grows polynomially in c. At w = 8 and c = 9 it excludes 464 simultaneous lifts for large m.",
+      "next": "Seek a change of transfer list between steps. This obstruction uses the prescribed rule for all intermediate multipliers and has no implication for the sign of a Foulkes coefficient.",
+      "sources": [
+        "lift-capacity.txt",
+        "check_lift_capacity.py",
+        "lift-capacity-checks.txt",
+        "strip-leading.txt"
+      ],
+      "inputs": [
+        "84",
+        "95"
+      ]
+    },
+    {
+      "id": "97",
+      "title": "Rectangle shifts",
+      "status": "Draft",
+      "short": "An exact binary character identity",
+      "claim": "The factor (1 + q^m) times a Gaussian rectangle of sides m and i is unimodal if either side is odd. A further factor 1 + q suffices always. An even-by-two rectangle shows the need for care.",
+      "next": "The shift occurs on actual strip baselines. Extending the claim to arbitrary products of different shifts requires further analysis.",
+      "sources": [
+        "cosine-rectangle.txt",
+        "check_cosine_rectangle.py",
+        "cosine-rectangle-checks.txt"
+      ],
+      "inputs": [
+        "85",
+        "94"
+      ]
+    },
+    {
+      "id": "98",
+      "title": "Odd dimensions",
+      "status": "Draft",
+      "short": "Two exceptional column shapes",
+      "claim": "In odd dimension n ≥ 5, only the defining representation and its dual, up to determinant twists, lack both the trivial and the three-dimensional binary constituent. The cubic note analyzes when no multiplier is needed.",
+      "next": "The comparison is for the principal binary restriction of a Schur functor. It does not compare arbitrary plethysm multiplicities.",
+      "sources": [
+        "odd-flag-classification.txt",
+        "odd-cubic-flags.txt",
+        "check_odd_cubic_flags.py",
+        "odd-cubic-checks.txt"
+      ],
+      "inputs": [
+        "97"
+      ]
+    },
+    {
+      "id": "99",
+      "title": "Even dimensions",
+      "status": "Draft",
+      "short": "Pairing columns by their heights",
+      "claim": "All increments of even size work for the standard multiplier. The longer note studies every multiplier of length at least two and isolates exceptional rows, using five modular nonvanishing evaluations.",
+      "next": "Review the stronger claim separately. The standard-multiplier result at node 100 has a shorter proof without numerical inputs.",
+      "sources": [
+        "schur-paired-columns.txt",
+        "check_schur_paired_columns.py",
+        "schur-paired-columns-checks.txt"
+      ],
+      "inputs": [
+        "97"
+      ]
+    },
+    {
+      "id": "100",
+      "title": "Flag comparison",
+      "status": "Draft",
+      "short": "Classification for all base shapes",
+      "claim": "The four-page proof gives the exact criterion for all base partitions after tensoring by the two-dimensional representation. The supplementary computations checked 5,828 increments and 5,115 comparisons.",
+      "next": "A comparison after multiplication alone cannot settle the ordinary Schur coefficient. Identify applications where the factor already occurs.",
+      "sources": [
+        "foulkes-flag-comparison.pdf",
+        "foulkes-flag-comparison.tex",
+        "check_flag_comparison.py",
+        "flag-comparison-checks.txt"
+      ],
+      "inputs": [
+        "97",
+        "98",
+        "99"
+      ]
+    },
+    {
+      "id": "101",
+      "title": "Local renewal",
+      "status": "Draft",
+      "short": "Two exact boundary identities",
+      "claim": "A transfer of second index one can be renewed for a fixed leading cost. Two such identities explain the positive terms entering the boundary at each lift.",
+      "next": "Emitted terms need a separate argument at subsequent steps. The growing-depth proof uses the boundary identities and the different first-row renewal at node 102.",
+      "sources": [
+        "local-renewal.txt",
+        "check_local_renewal.py",
+        "local-renewal-checks.txt"
+      ],
+      "inputs": [
+        "83",
+        "96"
+      ]
+    },
+    {
+      "id": "102",
+      "title": "Changing one term",
+      "status": "Draft",
+      "short": "No increasing reserve at the top",
+      "claim": "Replace one multiplier after each lift. The translated terms split into a fixed group and a moving group. Only two initial alternating-prefix tests remain at the second index.",
+      "next": "The checker covers 1,364 exact updates. The rest of the strip needs simultaneous control as depth grows.",
+      "sources": [
+        "early-renewal.txt",
+        "check_early_renewal.py",
+        "early-renewal-checks.txt"
+      ],
+      "inputs": [
+        "94",
+        "96"
+      ]
+    },
+    {
+      "id": "103",
+      "title": "Walk estimates",
+      "status": "Asymptotic",
+      "short": "Signs through growing depth",
+      "claim": "Reflection and positive walks give lower bounds on the central coefficients. Averaging the shift errors over their signs gives the range s = o(m^(1/3)) at fixed third part and cutoff.",
+      "next": "Section 8 improves the exponent in Section 1. The checker covers walk counts and folded identities. It supplies no threshold in the third part.",
+      "sources": [
+        "growing-lift-central.txt",
+        "check_growing_lift_central.py",
+        "growing-lift-central-checks.txt"
+      ],
+      "inputs": [
+        "95",
+        "101",
+        "102"
+      ]
+    },
+    {
+      "id": "104",
+      "title": "Odd multipliers",
+      "status": "Asymptotic",
+      "short": "Bounding losses in neighboring pairs",
+      "claim": "A global bound on neighboring differences and a central lower bound suffice on growing supports. The negative parts are charged to the zero weight of the subtracted exterior power.",
+      "next": "Exclude the endpoint u = z = (M − 1)/2. There the alternating-prefix test alone can fail. The growing-interval argument also gives a weaker result on individual multipliers.",
+      "sources": [
+        "variation-odd-multipliers.txt",
+        "growing-odd-multipliers.txt",
+        "check_renewed_newton.py"
+      ],
+      "inputs": [
+        "87",
+        "103"
+      ]
+    },
+    {
+      "id": "105",
+      "title": "Combined lift",
+      "status": "Asymptotic",
+      "short": "One fixed starting cutoff",
+      "claim": "For a fixed third part w ≥ 8 choose a sufficiently large cutoff c depending only on w, with c + w odd. A renewed decomposition survives any depth o(m^(1/3)) up to a − c, for m = a + b − 2c sufficiently large.",
+      "next": "This controls changes within one comparison. It does not extend the range of pairs by propagation. Obtain bounds uniform in w or a new positivity argument.",
+      "sources": [
+        "renewed-newton.txt",
+        "check_renewed_newton.py",
+        "renewed-newton-checks.txt"
+      ],
+      "inputs": [
+        "101",
+        "102",
+        "103",
+        "104"
+      ]
+    },
+    {
+      "id": "106",
+      "title": "One extra degree",
+      "status": "Failure",
+      "short": "A projected kernel still survives",
+      "claim": "In an infinite family every kernel vector of the saturated quotient can be lifted to a vector whose image vanishes through degree one outside the chosen labels.",
+      "next": "The failure concerns part of the output. A kernel of the full transfer does not follow.",
+      "sources": [
+        "one-defect-saturation.txt",
+        "small-slot-witness.txt"
+      ],
+      "inputs": [
+        "91",
+        "92"
+      ]
+    },
+    {
+      "id": "107",
+      "title": "Many extra degrees",
+      "status": "Failure",
+      "short": "Growing projection still misses data",
+      "claim": "For a = m² + m, b = a + 1, t = a − 2 and L = floor(m/2), the same loss persists through m − L degrees outside the chosen labels for m ≥ 8.",
+      "next": "Audit the incidence relations and the separation of the chosen sets of labels. These projected tests alone cannot prove injectivity.",
+      "sources": [
+        "many-defect-saturation.txt",
+        "one-defect-saturation.txt"
+      ],
+      "inputs": [
+        "106"
+      ]
+    },
+    {
+      "id": "108",
+      "title": "Natural section",
+      "status": "Draft",
+      "short": "Detecting a selected subspace",
+      "claim": "For the indicated determinant powers, the full adjacent transfer is injective on a natural choice of lifts. It detects a factor in which each old high label supplied a lower letter.",
+      "next": "Other lifts may cancel this output. Separate contributions from old labels and the new label before drawing any conclusion for the full multiplicity space.",
+      "sources": [
+        "saturation-section.txt",
+        "many-defect-saturation.txt"
+      ],
+      "inputs": [
+        "92",
+        "106",
+        "107"
+      ]
+    }
+  ],
+  "sha256": {
+    "foulkes-ordinary-10-15-reproduction.zip": "c7369b622a50858b33e504ad9d57e5c4f0e4b7440f5c21bc0ae710b8e611c2ed",
+    "foulkes-ordinary-10-16-reproduction.zip": "c389a49b182bd9fa2fc6af756e2f2b58e4ec73a9f9d08f09cbcefd9e30313368",
+    "three-table-checks.txt": "dc891087f98b7b56a0c41e8c4da83b49865e54054f6a1ccbd585c3463d3e941f",
+    "literature-status.txt": "9861e20452e3d6fa5825a3ca31e3b1359397ac92974c4e3232a63214136b5ff6",
+    "ternary-orders-eleven-twelve.txt": "cd956f6c5a5f42cdf3ba5ad83f3587653e0697a57a927f55f631c64e7524a187",
+    "three-row-gap.txt": "56a8838131176c0792d1a5a2fb79ef9af332a5cd44c4dac015439be307bfb9ea",
+    "foulkes-third-part-seven.pdf": "bc89388e9ee79620cfade7e8a4d7d09bcb5ea438b18f286334ceb9fbfebb51cb",
+    "ordinary-adjacent-transfer.txt": "7d12413ac6cd83177ff14756cd45210fc6eb1c64b2552e4100a83f1e9955835b",
+    "width-propagation.txt": "1bb4730b5f81fdb68e8449b1092522df3ddaedd44ea75cef9f19439d05e7afaf",
+    "foulkes-fixed-rank-asymptotic.pdf": "d13c26eb609a691d5bf2fb1d31896917ff935e0a0f451f155532203eaa3002e6",
+    "foulkes-growing-rank.pdf": "6648ed1536f0e43837105987ce06355c84bbd55644548d1cd79f4db20c2c2b4f",
+    "foulkes-third-part-two-asymptotic.pdf": "f795c933892b1072c229019ea7a5d5d6306d914256584c9a2ee15e5099ee44a6",
+    "marked-canonical-checks.txt": "f2c0395aa27dc29e2dfa57d9857ece2f0ada0998a904e308ce1d9fb4d8ce5469",
+    "check_marked_canonical.py": "3c0bb1c31b271a112c675898142bf67ff4f226e8812937ee53f1236cd26b2a8f",
+    "rank-bridge-new.txt": "c22b846f26573b7c19a67c63d2c29e4ea2df3678e18602cf00df4fc6901cc354",
+    "residual-general.txt": "1a46ce8334fb3514b8fb8dcfba16d3f2f3994f3aca7fc531ebf7235454b09f69",
+    "rank-bridge-checks.txt": "f6cb0dbb1e861c4ca63e99f4979d468ef98a67a90bd1b76ef146b5143e0e4539",
+    "foulkes-marked-hooks.pdf": "37b0f5d33e644ebf484e213bbdd8bf9f13a4172c448ac36811eba016d679ef7d",
+    "marked-hooks.tex": "a5def5e226505e7331ef160e767401d4cfb028a30e53ebf806870cf08195240d",
+    "scalar-even.txt": "916811a20f974402b3e69a1a594e2f59f2a8e3c3f61fe5bc57bf93bf298271b5",
+    "check_boundary_sign.py": "06572a98e9c15093445db888a685bc989f74228ddfc00e60356a313bd230f93e",
+    "grouped-slices-checks.txt": "95209c37236141ea4164f6b640199befa05075101c21af51055b32b7f8fabb09",
+    "foulkes-slice-bundle.pdf": "41c08d206aa57811eda62281e0cb6b2cc61cfe75a474352bd1dd2c340d0f5c95",
+    "bundle-map.txt": "cdea34df82489de2909f7688544f30bedde3dbc005406243b4a3e62b63de48bf",
+    "boundary-tail.txt": "5f841806dcfbfa297c903b277f56eff2cefa3432ad6b5ef27f8ec95748270126",
+    "foulkes-even-columns.pdf": "1463a934083704a6d8de89442855d67b2f7b2b5a65a8521ff475d4baf5fc2405",
+    "check_even_columns.py": "0076c257ffeeeb0b1e3c6f23277db03175826e17f0848a471d559fc6db8dd778",
+    "even-columns-checks.txt": "bd7dac5c8f1aaf8e492084b873095000d604767522625547db3c2398eab05291",
+    "orthogonal.txt": "214deeae9f2084b1b309bf1d658e52daf67f5663793038defe0494456bbfe93d",
+    "check_orthogonal.py": "a1f2e1f27b407ba3628cf054638664e8a78e2f9ff7ea508bf83ec2e46f0e63bd",
+    "parity-adjacent.txt": "b32d9d06766c8ac81584c3239f9d54fe4743dc8607235376c8e454f249d7ebe1",
+    "check_bundle_kernel.py": "7be18d3aff55160fd1e216cacdd7e5488ac87c90b902e20c381041308e5a3618",
+    "bundle-polarization-kernel.txt": "8580b5adfdd9e189760e742644fc82dedd1add1a80a6e79d9c134f7c92eb072c",
+    "odd-many.txt": "4757cfcea8f0f8b78b9df8b003e415fb243ad127f7d5e0e2c9ea66f2d83eff96",
+    "check_odd_many.py": "aca2b1ef2171b131eb29c8e173f83a90ada40a07a9c82ea104c0daeb7aaf6c19",
+    "three-height-one.txt": "caf84ec2d4842b3ec29b37416e1955b9524bf16a00e05be9f32c902c2c288c77",
+    "equal-veronese.txt": "d32bf28f382495dc388af6f6a4ca9b3b06525a9bcc845a2082db24a2fe50afd9",
+    "check_equal_combined.py": "4ec7b7d2839ee795a2d6d0ae0013d1c85f1c44e16353715aecdafb721f86d857",
+    "height-two.txt": "ca2b46b07b111b196a75f41841744096ee02ce8164ca9e0f42892f09614e631b",
+    "many-conductor.txt": "2f230382a7da8820efef6fd1d314a14071647462712b7221b102c2737a2a82bf",
+    "check_many_conductor.py": "3e8d096248b3fe073813ee8178f3392b0598c1070caa6232efc02eb29dc90134",
+    "full-basis-agent.txt": "42d2dbadcc475ad0f45f4d2e611a6f8c5caf7c4962ff1f73ba1949740ec677cd",
+    "probe_full_basis.py": "55aea7a86781582d17a2cd4b085b267ce1c89b7bc7318dbbfc31b4bec94a9a68",
+    "equal-syzygy.txt": "5ac4a7b525a2b55bb72cb04aa168bae653974612a84202bcfdcb5f6a678ab48b",
+    "equal-tangent.txt": "764b64fb24d2db7e98495bb125c6d8d6e62bac8f689f7e4a8278dc562b224d05",
+    "equal-cubic.txt": "7cd4f9117c5466c4b210f32b554ef649c8fc6c5588cc54534d60829d965c7b82",
+    "equal-negative.txt": "5aa5aa77a4d7bc713848743e105e6258f38b5253780637d622d2f1efffddfd43",
+    "equal-two.txt": "7b82c41b588ee0611c56754e14d0e56f9b1c3d468cd4382d7a1cd3850f10c529",
+    "check_equal_two.py": "68a922f6cbe38e68fcfa2e1d8195e60f7d2729d2b57272aa5410a9d6cd9d89c0",
+    "equal-combined-checks.txt": "7b51a4bd68f6bf8aaa2cf014bf0883fec186e3fdebfbed56b846fdbb65458c6b",
+    "higher-mark.txt": "71dde9079765c08740b81cd6fbbe6ab8ef50d31f6f24c059e0ba870cb5dae3e1",
+    "check_higher_last.py": "4642b3b273001657c37c50990b6da1d2bd8c6b06ed70039cdf5d81e4d0650b83",
+    "probe_last.py": "4a246fcadf4a7a8aa45e517ff244dc9ab3f8e54ca1fcc4bd9e857d60e1e2c45e",
+    "check_three_tables.py": "3095f43980f986b776b8d6b750a34bc16f4607403662ed8da00426e7f97fec70",
+    "scalar-interpolation.txt": "2d3601d4881e1bf3b38b08e44d4b21d5d94eb273a9c11d43a40f8963d46fbfce",
+    "check_scalar_interpolation.py": "82b93dc560a873004469fa041815840315525b9a0cafd2506a9b36b2e8db6a01",
+    "scalar-interpolation-checks.txt": "3956dcf02adacc3d09b5a37a9471b70c3485f9d1f591bad9a4077e8b62459cba",
+    "scalar-marked.txt": "81615680575af646ba00fec7a8d01dd8e329693cde9bff3e08f41e280d9dc80e",
+    "all-gaps.txt": "d9210d5af0681d30aa8a34209dfb9a0c6b32dee54b6f680fb7b4752314bc48ce",
+    "check_all_gaps.py": "54fdaaebd7c7ba2051b0f9ef8da725ab79fed1071d30cd5043568b80a596eb3d",
+    "all-gaps-checks.txt": "b969b4c6fe8eac68bc5067f0997de599bc8fe945560d139f2ffb12d33360bc7c",
+    "primitive-mark.txt": "23c39e0b145dea36736c6c279a029e1f7831c8251a2a8422666983a3b0a112d6",
+    "check_primitive_mark.py": "6539ee8ac4925617a8a417de21996982609ea170efa9c4ae3ff6c5a304025cdf",
+    "primitive-mark-checks.txt": "bc995e32614a780fb8b002e18926a0be4a9ccb3c4f1f66659117a40908ad8285",
+    "third-hook.txt": "2061d571a223ee2f8b8af32fb8401f3e50bad9c6f22970f515e0206c8b122853",
+    "half-hook.txt": "57a2c4eeccabef9a39179f002b4adb437016123f6a504d8bf0cc37cdf19dbf20",
+    "check_third_hook.py": "336ca07ac94eb948ea2acdb30edd2dbc451a8c871ea53d066788be61a7bf7c52",
+    "check_hook_ternary.py": "33c5c96cc8485430b1c9007f9c0dbf6635059ee1835ec003e75d577d42de1281",
+    "hook-ternary-checks.txt": "e77edd103b1bdc1296b80eae5da1c6c945d9de4b522ef9ee6b38f4633b52efac",
+    "scalar-four.txt": "21a6d603241f3fff5074f32a38ad7c0e709ddf5f4e8873a9612f64fb7bfb6345",
+    "check_scalar_four.py": "d07d193063d8ee214fc806198d2101d708cea1776b427fefc5e56f87b74beb2d",
+    "scalar-four-checks.txt": "522582c7b3e46aec8ea9eacd5a7fc40dc25570b54bd842ff8fcb47a00a272721",
+    "diagonal-structural.txt": "586ca838ec2bdd3fdeb46aea7368ba9abe6101fd288fd004b9076bb8ba7f031b",
+    "diagonal-structural-residual.txt": "09996410439da24fb445e2c2f2722efc08af3073e52fa18db59262737fdf68c4",
+    "diagonal-structural-telescope.txt": "f6d52ac0363e84f5992602a4f8a623742ad351a347dc6731bd7c1e5588e1a73d",
+    "diagonal-structural-general.txt": "be3fb806114fa623c5ee7a2d0313516aa6fdfda4a23f02a8a186da420fbaf506",
+    "check_diagonal_general.py": "698dbdd7daaaf2fd8b9e52d1c34993d84a6191fdd53ee751782a3cec67de6f30",
+    "double-hook.txt": "540d86479b100bae95c8bb90c537e88cfcbdff23d0b6d515ae3441165f399a97",
+    "double-hook-two.txt": "c7b5d138bfa71e57b6360d53868f0f4872b6aef69ceb69ae3f37e796891bd492",
+    "gap22.txt": "72c5301aca0484bf5f45503d71f9383c8ba039c289769de2c5f8227f61b89dab",
+    "gap22_check.py": "818069834089707f842eda7ed2fad9405aed598c87d761786830bf885de04906",
+    "truncation-audit.txt": "a2912815b382201c9d0691c567fcfb1121d63a84c5b99372a53f898f06bb4826",
+    "check_truncation_audit.py": "516c5b42e220953db5be5a45dca1c8a5d5f4cd7acd505dc43683b52fa58e2506",
+    "occupied-ternary.txt": "c2a06d2649e217652cabde29344d396f972fc42a6ec99aff091cfad1ede3452b",
+    "occupied-audit.txt": "c32c7dcbb19e2aa32be79f9d7c368adeb99610a1522ae863dce6c3538a49c515",
+    "check_occupied_ternary.py": "c94621da9d9abe1a62c03184d34b26e2e6d22e0c2580ba0af518d54c35ab5fe9",
+    "occupied-ternary-checks.txt": "548dfbecf40a6554e8c20cd9381793b18ced3946c35f9282e2d716fa237c75d0",
+    "probe_reflected.py": "3f4689e59ceed6b33e3d59cd54f7eb6857d5f511d2f8f9a1505e79a6d5eff2d9",
+    "first-reflection.txt": "f79617ac7192d33c87f09035a5b3401819533221c61e571fcc575d0a7c5f608d",
+    "first-reflection-small.txt": "3862d275ea3c77abd4351c95e3198763139fb99fcfcb88708791e3add125f538",
+    "first-reflection-audit.txt": "a5aa8695cd3568b1537f3a5e89bd0aa3690faefab4adb8b6ca974a11513a0be4",
+    "check_first_reflection.py": "63a59bf56f95dcc5a8593b0a7e08e9e07d036e73842553f21a1796cc6e3ced72",
+    "check_reflection_cones.py": "940cba27cf1db0f95d811f9fe97c6b582d1174862ed6b52c25a35376dfc53293",
+    "occupied-reflections.txt": "260d97c78e301961df6d329625c9ec1459f71802cac2e83dbf5fc8aa41dac2ee",
+    "check_occupied_reflections.py": "e9524297b53f39dea8016647656cdabf835db22bfc41bc6f446761f68d8d4c6e",
+    "occupied-reflections-checks.txt": "3acf838cdd065e1d02fb32cb22db0a2ae473d21cbd2340e8911b0610b88fe099",
+    "lifted-maps.txt": "830b16992e35f91760c3290fa9c3f69aab1188c1459a8a8fff6acca87ffec33f",
+    "check_lifted_exact.py": "64e06ba95a27093177628bc477c94c0ed29aa34932073d8a9fd52c8de2af5612",
+    "check_lifted_minimal.py": "f80c07f74db76e8a54610946d0a9b8a4a4aab303a5e7ca95422880f50e74ee12",
+    "lifted-minimal-checks.txt": "362c896c1832aa854b6934b21cc7133efdb630f8b5934f0164b3dc8037f7a642",
+    "lifted-nullvectors.txt": "8fba4480f71a49d505519f41fa44b31330316851d3dae979f2400ee0d1155176",
+    "lifted-orbit-audit.txt": "40a5e9734aa6d8ddb873be3571e1bdb3941848509f6428b93a3d0ddc1c07797d",
+    "audit_lifted_orbits.py": "2cd1b766fc685743b689349a82c685f63d46adedec76458a09cd783e8c0ad64e",
+    "check_lifted_ordinary.py": "e7672171e06e3babe129e01b736eefeca52b6225d269a2192ccc1c7e728632c3",
+    "lifted-ordinary-checks.txt": "8d0dfc39c24eec7d5a1e57537a3e38c656afabcb1e6c546c287a392e3b93a582",
+    "lifted-orbit-audit-checks.txt": "2ef988941c39f715a2c694083076840e5505821d757a4f69d579f078fb3201ee",
+    "full-lift.txt": "b20c5c781d553d28e8bbb23962afcabe48d64b158b7adbcf2e63716d5937cc3a",
+    "full-lift-audit.txt": "8c6be231377d82bbbdc575398b4b44c0a9eed4fe44d39e8c1ea24f549b3831d4",
+    "full-lift-exception.txt": "8ee74f866d013d2bc1f6361831bfb01ab877d941b5858ddc7c4fd834c4e30f21",
+    "full_lift.cpp": "d84ba009fb0f491c7104aa6a8028d89a7a9ebc46b3a52c826882746df57cc0e3",
+    "full_lift_rank.cpp": "3a2acef3fbbefd4a315564012dbdb15f3f8a1c588873ec33de87b4d18f9cb881",
+    "OrbitCompression.lean": "d584a899a2bdbbacccbd3864b344e47a7b2005c5ea8cce3719c2ce34b71a2094",
+    "review-lift.txt": "c934f70821a0d8ba4a1099dc8048e9ac3627d4d15364e72a10fa7cfea525e3a7",
+    "mixed-det6.txt": "c387b05a4ececfc96c95b60e9c95c74c8f4b1f1e6fc8ba8677943e73a51aaf9e",
+    "mixed-det6-checks.txt": "eecec9792ba689ca8b70349195bae9476d755fc4239ddf9982d2ab575855819c",
+    "mixed_det6.py": "761c993b72cbcca71d44089c22caef5854f535d88b1950f045e9d8416dcc3894",
+    "mixed_det_hard.cpp": "121621efd6b19fa63e7601714db2420f2728f0d4c3f39377b747058b3b2733b0",
+    "lifted-schur-trace.txt": "3b40f038f5ba80db93c722cef4647bb7e19cc707ea53c5578bfd00c317a148cd",
+    "lifted-local.txt": "c37b19d45115983f453d18b601b92013faece52ea84dc0d89098df4fcf529567",
+    "marked-casimir.txt": "9dc25718a0f56e5dbcc79e43aa82394ff4d57513a132d57e4c4a542ea9e7a47e",
+    "marked-hall.txt": "8a492033633a6580402c463df1c33e2647e11fa8378b9aa53f8ab879feb03f13",
+    "check_marked_casimir.py": "49197831f8667f9ec226f54dc58af51cb5fa7433fce21c2f0e7fb3e71f056112",
+    "marked-casimir-checks.txt": "c9c611de0f0d5542e8ce174c854290db33848fa821430c23d73cec2094ea6f94",
+    "antisymmetrizer-shapes.txt": "3dc883d2ad008a964655aa02481a3727435e64f24b00ef8ebd2dc821ec69f8c6",
+    "centered-polar.txt": "296ba123662c0ff4b81a851e377389487d1e250f1a45d9d46d25dcd76c0648e0",
+    "check_centered_polar.py": "8f91ee36879bc2932cec5a82926e8ec52a0dfede0c7e4608fa4896ab1c6a99b1",
+    "gap22-polar.txt": "43ccdfff1d90f351fe3d0f2a60949a42953ad96bfa2123f4ff07afcbf13bae56",
+    "gap22-h3.txt": "117d96ee552d297bafbd91843d425fe57657a12ce75fdc8dec22daf550f14b83",
+    "gap22-strict.txt": "5f9333c76322a8ac0299e4421e6434a39dcceb2fab6e3bab664a24bce113219b",
+    "low-twist.txt": "5f09e8e8783e2a696e08afbd561e26e8ad6f122dda032489f25a532dd53ea613",
+    "slot-homology.txt": "d4dac4ce2719a9d219db63580c471f6eee8fa24ff855ef9ab7e7389680a80799",
+    "check_slot_homology.py": "b8ab0ca6f86625b1ce1b5ab88bfd17332cfce95e53198eb2e087526831183fea",
+    "slot-homology-checks.txt": "31afe88b4a2f9e7992d59ad9bd9238b08fc74dbcaa50e4a7be27390bbdb612bd",
+    "newton-tail.txt": "f34537ceaa95b84da2b0b1ce0025f24b5eaf51bff1e61c0811c5b76c274fc084",
+    "check_newton_tail.py": "e4604ce7b611ce27affe4c9ebc4075f7f8900549eec363b297d2e2646a229667",
+    "newton-top.txt": "dee79fae6aaf3bc94e14b068b8a8db7ffa1b0864d49f6438d8d638a2cc9abfb2",
+    "newton-top-check.py": "0bd2d7c7a83ef62cf9a3edbd19c3d1c150bd67bbeddaa9bd2174a1ae9767767a",
+    "newton-top-checks.txt": "7b5bea57b063472cd47e5645fd8820e875221e1c65d6f110848c8e09b60af77a",
+    "newton-alt-eight.txt": "5dba2500a1a4337ea566bac000f769c3aacb26ccd1e5a147d17aaadd3b656ae1",
+    "newton_alt_eight.py": "9f24577a22c7c8e8e7685849526da0748dd91c167b7897eff9bb2b2b22677493",
+    "audit-eight.txt": "88f96cf92506ff3f88168334750f6a3b59492ab8d3504581c3682c75cb094f52",
+    "audit_eight.py": "7ed5641b1bbacd5db6e18a08faa6e6eac84c2fb146e892cfecbc7553e8187698",
+    "audit-eight-checks.txt": "15b8a12e53bccfc098573b15e5d28e9bbcbaf80c1cdd3b74664c3a1046042886",
+    "moment-doublet.txt": "c393a3b839dc78d85eea167f4c0eb0a6f6f9f1fcea0464280921989e6bb52475",
+    "check_moment.py": "51c1b2441dce18940e2766c8b096f37413e2181f7f2a4ca101f27fd8401ec6c5",
+    "moment-checks.txt": "4c5eabdf5fb853d0734bf0d742e8f30c42f003a7756fb7a45a58311528560271",
+    "eight-uniform.txt": "4adf643d17fba15deb3d89496e426cc2295ea4b65972643c7ffbb267421f3863",
+    "eight-fixed.txt": "c7572f513dbbb7f51547065699f372f9fff03dc7abfa8fe544b95170583fe100",
+    "eight-middle.txt": "30d3e984d1eda1436ed24d838335fe82391781669963b6fabe029a4d2fe9a27b",
+    "eight-uniform-audit.txt": "1d4d01d748691dcbd00409831787fbd911ef8337e10ac958f10800d3a9f9f660",
+    "foulkes-third-part-eight-reproduction.zip": "7b02d6a485978ec36a976c19822c74dc2a54e7304ea1cd8d7740e47f6fecd8df",
+    "odd-strip-transfer.txt": "0c26dc0e6688849656f2aa319609f0f6daff496a7b51c39fb3c427f07c090d9d",
+    "odd-gaussian.txt": "ae71dffb04dfebae52411ce5838f414b46c3a2bbbab0f9bc7037aaa12badaeaa",
+    "small-odd-transfer.txt": "9b1cf17741dc999fd2974cc0b9526b87be1a0f7c2bec99661b2fbdea8fad8c0d",
+    "odd-reflection.txt": "8c7fd6c52a5d2ac8eea802b93b4f26637c6e8d0cf88257464b2cfdc1f6f48035",
+    "odd-adjacent-wronskian.txt": "8288db87d2d05e5fad01a5957ce4a2ff4c5ee6e9c7e70e13c33d0dc02aebb776",
+    "moment-range.txt": "b5180096e052da315be2d3e83388ea140eee32c4c158ee1c59034e86a6bb3172",
+    "moment-growth.txt": "3e6b17dd3b9d780b065ffc4ea7938339d3b7d58a86fefe2b751e902caac97b6b",
+    "moment-cone.txt": "bc185615ee265e0a6b60715e2d2e35921fd33454e1ca8701cc5d727051401ec8",
+    "odd-midpoint.txt": "c3abfa044a4acc12ecfed57db1e4ba8083de8c6feb9b511e304d0710a52d4b6a",
+    "adjacent-midpoint.txt": "06d4847599497e6cef2fe02ca1016d030e063db8ae08731d182e253453c3a6dc",
+    "gap33-guide.txt": "779cbc33bf8fa55518bcbf8addc89d437fa678ee55603d1dea64a8d004c185b2",
+    "gap33-next.txt": "00022dd90a03cd7c3c9232967d129b74c8bd83e9e895b0433e6aef98445e2234",
+    "gap33-three.txt": "9033a62fc99b4ff0aa90c1d7c3ee787be9c53b5c826f013d2e3113b9853e010f",
+    "gap33-two.txt": "88bf2bafc222aea827d4ad447c1b38352dccd967e09e471c7e91287a34b90ab8",
+    "gap33-one.txt": "eee38e490f7c063fc45231bcc7df205bce27cd25b37b47f77644d999eccd45fa",
+    "gap33-one-checks.txt": "21c7f4547df0af93c0c21dbcb51d67a4aac93f7b99dc6854aa5379a73484eac3",
+    "adjacent-cone.txt": "b6494434f13d46192e8f5aaf3a94e6af8be2f85c5878fd40d190fcd9587f5266",
+    "adjacent-low.txt": "1ec1638ff7b6d2aa1ac6bb727625e847e5e30bbe6310a8f292c31437b5b005d9",
+    "primitive-shifts.txt": "2e8cd94a8c765ccec51f9c2bc95af19401072f06d082eb6afd59b60af157379e",
+    "adjacent-audit.txt": "2b632118a31be29b423cc309b2d8ba73973f26052d09b5be035b9544e9f53a9a",
+    "two-row-parity.txt": "2278d27f169b93b39460513cd85b2ac534f3fc84f0ae61a1216a8b21ffc1c148",
+    "two-row-parity-reproduction.zip": "c7280d507193c1aaef2835261c9188a351556d70bdbcfc2be9e6982f55bc31ff",
+    "two-row-major-checks.txt": "2626cb4e318279c7059562834ce0ba929c23ac2d912a81b76e0d1cf24c34f770",
+    "newton-nine.txt": "84a6a43a7f0c0c0d4dba2882a5ad2b316919fc983d8ba80c087b0ed3e8058767",
+    "newton-nine.py": "a20e999b251653a5d91f2da3bdf52091b774d7126e419b1ee5b66ff881b65873",
+    "audit-nine.txt": "71fe76f09edb0b0b6d6d2a53abe7a61ed8dca3f6bd0f2b7fa71eccd7a083af0d",
+    "audit-nine-checks.txt": "d0c66e58d23f9bae06dd18fe942e8237ca356beab19103cc3de397c9138517bf",
+    "foulkes-third-part-nine-reproduction.zip": "283c6a983b3bf62fdcf2eb9975f9601fcc95805efa0df0d8a240c2db88cd9929",
+    "strip-leading.txt": "6e099af274129985395c3c6b4a53d62cb4ca46b0e9c39fd94ffca8a614995375",
+    "check_strip_leading.py": "68b8010c4fd1691d4b53e43fc1b73af8ab66806f596a8d4294ad1c3a8501d17f",
+    "strip-leading-checks.txt": "658f508771a37b7286392ad7503a23f8ffb8e951372cc6d9c9a374da70f5835d",
+    "strip-interior.txt": "572bbaa9ba7cc8a5776495d943b5f97ef87639ced3243183963ec1c2aaf4d417",
+    "newton-nine-dimensions.txt": "94d40327c27151f2c4ee0f2388f2264925097aa47ac2113a471f623c1497ed7b",
+    "strip-wide-interior.txt": "3c1b4b427c464bbf0d7078451a431664161451fc704d6dfcfcf306293fd851de",
+    "strip-leading-audit.txt": "0e97eaf57d824aef203f5d13eb4b52633ddc7a7965cfddad45f31223019424d3",
+    "strip-four.txt": "6ad48e2dcab26e9ef154406863ec57d9734ec8d1eb428d7cc9743900e9dff386",
+    "strip-low-repair.txt": "365dd1fc4c716252bdba0effa514fd77a6da57c97ff1e44d1cbfd5b5638456ba",
+    "strip-low-repair-checks.txt": "4e9455d607aeae3efeade9e9b1d52ecf288991385ea66572be556655920df515",
+    "strip-wide-audit.txt": "5e4d74bae6dee7656c3ff3aceea67b0bfc8376450252f0a6d485c252b81b0309",
+    "strip-odd-multipliers.txt": "ddb55979929b695e495e35f8fd2ddf30b971edddc1a1934a3293e15eedbe678b",
+    "strip-odd-effective.txt": "a4656b271c4bba85e26992bac4b7a05812313ae7f7e905825892ed78a4845664",
+    "strip-odd-effective-checks.txt": "e6d501a5dc048940086595f857316845ea802bf5fa2316c9a365384d6ff54ecf",
+    "strip-odd-low.txt": "c47299bf73999ce242b4108a61c5d0cad410684000c732030ca653301d6d5d13",
+    "strip-comparison.txt": "3dab54227a702b53ae1ee354965916ae569012564f8ce9930f2f67c999e5253b",
+    "strip-terminal.txt": "4d5f0e1ad5d743590791fa09448eea4c886ddef06c6050a03522e07e976ed752",
+    "strip-terminal.py": "c87b5893234d73fd376619830f49dedcc341a1856d4ada336b26140cc073158b",
+    "strip-terminal-checks.txt": "65f697624380da7e2eb9087e9176e87e679d2ae6b908cf746a2376b1d9e467a4",
+    "strip-odd-low-checks.txt": "917849f22be83cafe5441ee1590c6d1e75ffed7178096536a9149f05251f5ba6",
+    "gap33-common.txt": "51d5b2f4c75a60d5734f3942ed736312ba257a2bc84a81e9f42c2411ff9420ca",
+    "gap33-staircase.txt": "38bf6d4f02f1ace2819a85a4de773d39a6528fb843d96140533df3930340e41c",
+    "gap33-depth.txt": "9591ec0353f9d936e26c06edfd75c43b89c3227867b50051ef1ca05379158ec4",
+    "gap33-depth-audit.txt": "abe089dad5a8a5ef570b0dafa1430bf8ec8921f0dc179dd932cccec737d90205",
+    "ten-comparison.txt": "e6a6a12e826ff153e59f0ed4d38cadffaf23d0f3aee5ad7a39aabfcebbe6da20",
+    "ten-even.txt": "002807a761fedca01b6bd4991b61f1328aa7c553df8e07f6012a7e55d3f73b8b",
+    "ten-odd-low.txt": "cfb910e2f2cbd8e76b7f176b6a15e810ed2d9adbcd6c293289936cb5f353c9af",
+    "ten-high.txt": "98cf8d9673c51df8ed073ba111bb3cc40a41eac874b4dd1d756840308c619e16",
+    "ten-high-audit.txt": "bb0a37e2880ce03da8f7c43a58614fc779589f560d4604741784d8b4f6d86b1b",
+    "foulkes-third-part-ten-reproduction.zip": "8abd72e790f8f2c7319c00228c6ec504debce9694593b1aea50681ecf3d68e1a",
+    "odd_width.txt": "ffba654b8f3c858407bb0ca8f6ff807fc29e533edcb3de32839261bd7a8882ca",
+    "odd_width.py": "03b90ae13c1ebbdebd8a15d8901ded11584067f27cd17dabc7258736e111bc18",
+    "odd_width_checks.txt": "3137bae9c9386cf6d4f129f00572224f9ea9c8acda1669537428d5a8ae09e490",
+    "wide-pair.txt": "573ef9b50d23486739e6dcaefe3ba81e6a3884abf1c9162ed0ebd72aa9d1219b",
+    "wide-pair.py": "160d4025d72befd710c499d8637e6c1d885a02753c82248854acdf4de5e593c5",
+    "wide-pair-checks.txt": "3c0b6d30ee030b82d363eb6b81c73f34c0d9335900b5b94aa084226796343c7e",
+    "bottom-transfer.txt": "6d6086bc856a85fd05fe8aca272537bc77d9cda49601b74dbdda3fecc8f44690",
+    "widths-eleven-sixteen.txt": "bab39d743e341c503109f4ac5b11006088df7cd97f7f46938a1f621a92da0929",
+    "even_width.txt": "e5d277c1aeaf343df70d6a5f34aa4fa8050b8b4cf0b9568e19dd7d4a460eabca",
+    "even-width-odd.txt": "8e399164052564e4fad382fb5f1df51fcf07401d71575c9036ff58b9bd4fdd3a",
+    "verify_widths.py": "05e73876285b5133d6307ef79e7dd0163e42688cf9998e738c28a1b06684d8ef",
+    "foulkes-widths-11-16-reproduction.zip": "4d0743c414edca49feb4e0de7e59c2299dc22d4ff7cfdc2b1b7a50119a1f1f62",
+    "bottom-three.txt": "d3cdc76542a3e6b8256be8685acd207fd0bcfd2ebfb73e14cfa65bd67e939992",
+    "bottom-odd-peel.txt": "f285cc3f5616e267768f6cdbba48e14d7a5dc90e715852e291e1f5958b198d50",
+    "bottom-odd-branching.txt": "6fe47ee848f09a4f42345d5b24a4ce44cb407c8cebe1daed381550332351d4c3",
+    "bottom-odd-four.txt": "6860367a3dd1f7095682ddf9cd6e08cc68e3164c7c599dc36e2d2d573573a981",
+    "bottom-boundary.txt": "653762d321507e998077382dc9a20fc48ecab5ee51f667e239f7bfdf67021520",
+    "foulkes-adjacent-lift.pdf": "7f4a5033ae5ccae7c5b6c88aa900fe91f5c9d84fecdc826bdd3410d7a698e638",
+    "bottom-comparison.txt": "631743435c6cb39cbdcfdb6c538b75db5895f112a70422d556e38aa8c04575a4",
+    "bottom-even.txt": "f91739dc0167ab3179fd048539eb4dcfe1d397c34fc9815a49623d5c075c6999",
+    "bottom-review.txt": "8664dbfa4bd30077d4e22f8c3ba273f26bb9168164fedfb2e235f9c3c0ae6819",
+    "bottom-transfer-audit.txt": "0f6c66f901cbcee097052130cf114f543fc7d8675fecddbeda085c57e126b092",
+    "bottom-adjoint.py": "789b2ea5479f75ca0415785ff717d33caabc49728a274cf797e7dae2e39e17a6",
+    "bottom-adjoint-checks.txt": "8fb3790683d63b52c143945d932517a640f0d57461c9a8a5b91c9fdd69d0b18f",
+    "simple-adjacent-map.txt": "3c661b92b5eb6f41a3739ea9750e621c22d92a5f625750d8b84c824b620986a2",
+    "bottom-marked-branching.txt": "c3b9b9943bd0334aa7c44639a9de7a8449d0231d3eca65f243765bbc64742051",
+    "bottom-marked-check.py": "729f2be181597020fa00021ff634669f48c41fc62fc8dce23bc37ffa1d9d2b11",
+    "bottom-marked-checks.txt": "3dc6e1e26b02e2490f7e74d5b1fb2d8bf267705294317ce705adea885546c596",
+    "simple_adjacent_check.py": "a686b487cbf7a048cd0bcb8394a0a614919deca5e4ffea0db6c6354b5fa2c9e9",
+    "simple-adjacent-checks.txt": "2d8fb24e6d5922bad66be467b938f8b25262ea90d39ab343f0ba2c622260582f",
+    "one-column-count.txt": "06f68e4e88559dd57485ada6045684d4451911ebff9b0b7c3a06ea554bed708b",
+    "strip-cutoff-lift.txt": "f70b0b3459d9593f69ee977781efdcc19c954b4e3a725575a94427ad9ad796cf",
+    "strip-cutoff-bound.txt": "9a05168ec2f14636c81049298ceddf742b66df5bb0740bbf3fe327c4c16a6c76",
+    "check_strip_cutoff_lift.py": "0c71b35f08b169b2477353548a0067e68fc86505cdb74e0ee0ca6e1358a0ca86",
+    "strip-cutoff-lift-checks.txt": "d3d0cb85ae114ca03ffe4e587d998953254c728b1996dd8f1009d69390a64115",
+    "ternary-guide.tex": "0495c5a8d9a3d4400c3410275ff40474959c9035d0a9c4519e8514fa054e8d44",
+    "foulkes-extra-slots.pdf": "250a0bbf3b40da33f5859a754b9abe5ff7d41b6f9c5fb3936bf292f45db56f10",
+    "extra-slots.txt": "04924f796fa36ed60d8df186593a26c229fc91b346e61b26047ead4eaab463e6",
+    "rectangles-and-first-row.txt": "0838771cb7d5decbf5c318dfdd52d40e21c440507f07b306697baabc2553190d",
+    "extra-slots-audit.txt": "fff305ca3769c707b196e2489385a215edcebbc9c61f62fcd49006d6c78cccff",
+    "check_extra_slots.py": "0bd24f84b6e294c4f52a183fdb5a3e9e51bf437c316df9bcc51a4178a0764354",
+    "extra-slots-checks.txt": "0b2c0ca6a933d9e56637695ccd9a4f9a9c418f393f59a117b6d22ddcd783e62f",
+    "extra-slots-support.txt": "c91363fd80a80bda26b110cb062240cff19220be9cbd7e37fa39b462bf5a46c5",
+    "extra-slots-secant.txt": "3fe8e0a2557c52df7308a84a089ef2825b0faa55806605ca35d888babb0abe3f",
+    "foulkes-balanced-lift.pdf": "23aaaa7eaf5081b160662b91cca64bd6693c7fa8c8875f8ba9f6a67e64c11e17",
+    "balanced-lift.txt": "fe37ec865d44399c81fee6e7920c1f07ddc24696a0bc9d7d92e132f70d0351c6",
+    "extra-slots-balanced-audit.txt": "d8ee79827a455dad475f59f47911032578c037888873b2638ea59fb380bb3456",
+    "check_balanced_lift.py": "f640dff849897ea3c88c33cfa01c40b3ffb4a59e818de6a6dafe2aff4883a5a7",
+    "balanced-lift-checks.txt": "3669c67ed0029faa1e39e6541e9b46273145a89e4cc85b3bb178c98d6e703588",
+    "extra-slots-full-rank.txt": "22a0e2fcdf76980a9f458dd283d4eeeb5131ebd40df969c55580b8065540d594",
+    "check_balanced_boundary.py": "09506d15e63740e7722a4f79cf67f162c4cf54d83d029f1bd205313624f24010",
+    "balanced-boundary-checks.txt": "0e003ecf9cbfeef43bd16bbfeff2825300dfd26f6fc51b021a15faa27df873fa",
+    "extra-slots-incidence.txt": "dbe8a4f016656da0bf4ea41246148e985067a5416b6447dc6cea86b635acc6c2",
+    "extra-slots-reuse.txt": "368679ed4e8d3f35ecc21e3fc2a9cb6c4dadd146dbdda9d64f2ecaf39ba75e19",
+    "shifted-transfer.txt": "95ea2a4fbb9d4c632ceaf95b1388ac2164c18ab150d5688c7ba6fb0572c5c425",
+    "check_shifted_transfer.py": "13bb72468efdb1d46560b15adb3be14f668439a178a15c83b2cda15e1ceb8c41",
+    "shifted-transfer-checks.txt": "dc9536497bcc401ca0de5a55e89ced6dd0930a4b9da83ea11fad3cad293eb874",
+    "foulkes-moving-omissions.pdf": "1698dc9a2d9280accf00d18ae3b6b5f8d9aa6c2e3f77ca4893efde59cae35b8b",
+    "foulkes-moving-omissions.tex": "c7358efe44b4824aacd36bac07dc49b4665b0d4a24b07fcbed6da12d3f5ffb53",
+    "moving-omissions.txt": "fde109af1f814a0aa05689c774cf9aedacd7f3595835e06d49d74d2c11df2d0c",
+    "check_moving_omissions.py": "d94309dd58c073f3387b166e62cc5a4a4d51366a08b376994da2198f92a25317",
+    "moving-omissions-checks.txt": "6ca2e77d8b5d554f5651f388e717457b57d6ed0e656eaf4fdb9a55e32ca0cc08",
+    "adjacent-dominance.txt": "d85169ba54f422cf15d5f22604e72f8f9548acb25245b7956f5d162e900de7b3",
+    "check_adjacent_dominance.py": "c9542924ae6fa618866f770c0cc20268975bf83d3ae6e11ecd38ff040bf9306a",
+    "adjacent-dominance-checks.txt": "32a1f417d5d775effa09e833a90323b447bf9a0ee61e6a9412ce2022cb39dba3",
+    "several-tail-norm.txt": "35b2542ac3a303e979cf95dbcb7946182ee88d1f2211a0f07d63de3163e90ca0",
+    "height-prelast-gaps.txt": "9bdf65b752de24af5f2639da0901f97ee8d1aa740e6c52f8eacc2328c9a48e0c",
+    "height-prelast.txt": "1b551044a63bef85a86e22ced483fcdc0bf3a2dbf686c4ad6789cfb8ad390948",
+    "height-prelast-boundary.txt": "3e997d974890fc87bb7a59ff372045474c13e1e215d14cf4c9f0018cd85d8445",
+    "height-prelast-growth.txt": "660e32585edd4dc51840669d1f451d64922dce210d53bc2e186356b2f50fcba7",
+    "foulkes-shorter-partitions.pdf": "4a162d598f602a82c3e9b6ee49cdbe0a10b27767b0f18b800f193eed12cef3b1",
+    "foulkes-shorter-partitions.tex": "36d268a60c31209d6230e6fc682c2d086ce2e20b2c048e915313903777762163",
+    "check_shorter_partitions.py": "dc5a852d6fbfcd584b59e35ab7e7e3662cd2b7138adefe823c8a080b15d4ce42",
+    "shorter-partitions-checks.txt": "7285be8e417868e3f437ae0441eba1a351042c09ceefc5e147fab831009fbd3a",
+    "short-transfer.txt": "a66d785a12b7158fca5707cc2776cffcd51e69dec7d24b9c50912b359bedf4f6",
+    "check_short_transfer.py": "2a258306c9f5905b8b0a8e716c8caddda04caea798217cd78f6b3683a67aaa5b",
+    "short-transfer-checks.txt": "9d3a5cd1b7a7dae5d9c845adee66a4c7d7b89bfbd41018c8bf61b074b19f6254",
+    "transfer-normal-form.txt": "14a14cf82d3e3ff768bdf9278ca3b5df4bc248d490a00c0a3b90aa607ab403f6",
+    "check_transfer_normal_form.py": "9fd31be3b87ae8640ad455b8652b31a141e85d8cd809508c2efb98761109e964",
+    "transfer-normal-form-checks.txt": "465bbcde9eb9dacafea3f5a2d2efa88c202b1b6f10f52bae4f8442b4ab99fb37",
+    "transfer-profiles.txt": "af8faf3534c5491f0725eded4c1c5f35426e2b8ff73bf59dbb7369b951dd7614",
+    "check_transfer_profiles.py": "bfec382184f47ec42d884c332f55246fd7abbcbdf92b7d5f063d7e5bc541290a",
+    "transfer-profiles-checks.txt": "e7d3193fd39c41541a77c43cf1f46acb012ef62ab58a21962d1978e40ada18af",
+    "profile-layers.txt": "41084c375dbfc77746cdd57014e7b6dd3a4b1fd464df8d81a96b8fcc9db17cd4",
+    "check_profile_layers.py": "5dcf0f560aa3fde0de8b76e9b8a2c859557f47530eb7d5ce349e49466ee6306e",
+    "profile-layers-checks.txt": "f619510e82f6142883843bec08dfaec4f578259ee3819851b1b2e745733efcb1",
+    "gaussian_flow_probe.py": "a326ee8caa91030cbe29d715b1803ca2a6b7ebfc04c0a69ee369e6f9c78bf458",
+    "gaussian-smoothing.txt": "2ea7a93ff8d705dbc82b8ddc088721be4ae7991e66c3a167288aebb1f208023e",
+    "check_gaussian_smoothing.py": "cca4639be1431a5c13279ec5ea716cfd91a0f964fd0aff7ef16a3d153e691834",
+    "gaussian-smoothing-checks.txt": "a1a358eacaf673851d62de9f071f111ae4f314e4631cf05b908eb6645c236a4b",
+    "smoothed-transfers.txt": "6e7886d631a2252daa3147c0b42386374ffc296cb2f9dbb26f19bad817e14353",
+    "check_smoothed_transfers.py": "2e31c283f68001f8a21e6211b23e4dc10cf30d337bab128ac8fa3e4bfd528bb7",
+    "smoothed-transfers-checks.txt": "c0dc81dea8b187f0ee61824e8f3ec28bd08058d9c7a3b572ddf6c509db9ea2f9",
+    "truncated-strip.txt": "2eb5ea90dfe16320b1f7d9df0484b2af58932185aca1764e64aacb593f27bf90",
+    "truncated-strip.py": "a30af5bd8353d2741577850ba674f39e4e12274c93fa19edec1a534c6a9247e2",
+    "truncated-strip-checks.txt": "ea6e8aa770875bd85da2e634d1cde16674d5970013d87bd8c882b80a0a5459d5",
+    "newton-profile-packing.txt": "d774f0ea783e9115cef521d9705d146e1b1d411ad5f058b71a0bf28f189e7aaa",
+    "check_newton_profile_packing.py": "285d46b67a8c0092465c8f6d013ebb03749af0869325bf0d9279d5d3b6e20c5c",
+    "newton-profile-packing-checks.txt": "af70e1f5756b79c8b28b95670e605f0dff6eec6f9a7e22a19f5a9cbe2bc3cada",
+    "small-slot-scaling.txt": "c8253da6bb0ba87be2c94cbfca8916c4fe38fcd118a1757fc31051f197c0f840",
+    "check_small_slot_scaling.py": "4b8c9cd2bbc864dd371679ae81e3c6d829ee74678352e122a6a2469327c75b4f",
+    "small-slot-scaling-checks.txt": "fc93580120de694d7a9f83d096cb67322650114af5ef94dfe4bfdab6230636ee",
+    "small-slot-witness.txt": "a023deaa753dbf6aaa5fd48e1bdb8cf06b7c879f006891f39fa88c81b82f53b0",
+    "long-transfer-parity.txt": "a6fc3cc0d3e455c4a608f34c4670d9e99e1f20e7afb18e6c7536c7e34b4de1a7",
+    "check_long_transfer_parity.py": "d02a56959d369cdf63c8e6938be54b01e63805f9d34186e931262b0fddc9275f",
+    "long-transfer-parity-checks.txt": "5f1c49d3e941decbe60e8cf14ec2f47b529772f1bb399929e86908dc142bd1d6",
+    "one-step-newton.txt": "4d812382fb64439d40a00b42bd6d8b3b1b3c6b209de03e2ac9c60fb0dea59cf1",
+    "check_one_step_newton.py": "47ddff624de51f35e4b2d759c0c4be96e504b0f75c771b5b9b31a595d558ec37",
+    "one-step-newton-checks.txt": "92dbed3375e6d4757f0aac9911cbc27873ab5ddb05867013f89706c2e9079068",
+    "repeated-newton.txt": "d15ce09d2c851b9bf825339bd9fc7e66eed85e6c26bde440a87f6444661a2ca7",
+    "check_repeated_newton.py": "64ccdb8615c6cbf223882e60837dd58ca48043e6a5df92924434a6d670a0165b",
+    "repeated-newton-checks.txt": "62b2979ca1aac177a3ead3e7d4552181527cfa4d1c431727cb4b35f51e7b8b12",
+    "lift-capacity.txt": "e8c5c54d087f7c7c869d69f26a1fa6036971197987cee218e70c88f3f1cd4102",
+    "check_lift_capacity.py": "d47eceb76f0b0b3f45da05c88128ad3a1deea2dead606c93a7a42e432c0e1368",
+    "lift-capacity-checks.txt": "2d7a1f49be67a619bf17dd8cc33b01e29140c5eb7ffdf92ade55b03998c48993",
+    "cosine-rectangle.txt": "f098d7b39d51ac3f8618c68526cc3b32e90e4683056c902889b8ae50e9228f3a",
+    "check_cosine_rectangle.py": "7bfc56ca331bc32c124bedaf30e925908ffb0b8a1e2c20d9006b76a6e74e0d84",
+    "cosine-rectangle-checks.txt": "53c3238b71d4e44c00105184d37090a379b1029b7477617a937962e46e9c8460",
+    "odd-flag-classification.txt": "ff3a58e5d08dd82fec4e3d1a91bec26777ce77117214af185dde46b7ff290316",
+    "odd-cubic-flags.txt": "fb5bd9baa3af76cd8e92f97a0227d64f80598cc77ea198347e68cc7ef245eb40",
+    "check_odd_cubic_flags.py": "43157bff109c828f6dc843a05037b8bc3d81f92116e3a17f08584bd8d290879d",
+    "odd-cubic-checks.txt": "84ca68f56903365c7ef93d6f5a71e85d2bec0f4fd7d51a1f1623c6dec8a16700",
+    "schur-paired-columns.txt": "4cb1bccb47b275b306a720ec61b13917d1caa233d32419ffe083f230a3bd0309",
+    "check_schur_paired_columns.py": "0fef46de6623d193f93c0e6b4202ea4d72f42b4580ff973c120bb8d3e2d470c1",
+    "schur-paired-columns-checks.txt": "c67c0e11968922c8df8cfe22ecd36a677df78a6ce33549aea6553ed5864eff61",
+    "foulkes-flag-comparison.pdf": "ebc5b86febbdaeb60ec8c9bee5d3cd2cbb0611e45dd74a3479a04cf76ea20ce4",
+    "foulkes-flag-comparison.tex": "2abf3239e9c034b2e4f23164fdc769fa5cab78ce759a3170a7381a2e06906b1a",
+    "check_flag_comparison.py": "5725fb1295f0b1c04e87cf3b5c96e1f7a7538898cfbe366a9171765e93299777",
+    "flag-comparison-checks.txt": "d3efc36ce648626d031ab598da28cf21903dcb3eb2ff96d6b3abf0a2f0d28f4d",
+    "local-renewal.txt": "aa19424f780263f47a7c76ae04469278b16f2bc56b872ddb267fb11969529e73",
+    "check_local_renewal.py": "b52cf5488a428835079923b5b6e3ddc8fd13c7abc2f8aa1c63b12e418d7b02bf",
+    "local-renewal-checks.txt": "b19f952106204cb488a502c94622005b39f6d83570b710ef08a8c4ffc16a3708",
+    "early-renewal.txt": "021293896abdeebcc2958cca46a15446865fbcf384968d7ecc39a26cf957e964",
+    "check_early_renewal.py": "fb8dc34411b1975fac4a20ee16e94791d1e605b917901b048097078b3244bf5a",
+    "early-renewal-checks.txt": "f567048354b31c5870bdb10086271412de1bdf094076c6b54bfcd64bc9ce741a",
+    "growing-lift-central.txt": "e37a806e19d1b5de446934a1f62601df483a2a0b4ec7a517269e5737d958ac1b",
+    "check_growing_lift_central.py": "eb19d3d02d73a09e80009881236287d01626e1ef0100fb6d24327a200d661fe0",
+    "growing-lift-central-checks.txt": "2e351864da46b1bb3af2e33566538ede72573b02395d0e843c8c6c7984d3e31d",
+    "variation-odd-multipliers.txt": "e2ca67937b03dbd06decca3a6ada9fa8eabfe426dd74ded03de3457b2ea49342",
+    "growing-odd-multipliers.txt": "22ce93544c2ff6c2fd7ca4d27f51f6a69a2c3edefca9d9016bc13a9f64c497e8",
+    "check_renewed_newton.py": "552fa471d570c4a19489f51466c2bccf34f5f94fe14e0ea74709233b4fa7d632",
+    "renewed-newton.txt": "23ec56cfd830fece02301771457686ae8aa27f882788fb8170b639ab90f5b28b",
+    "renewed-newton-checks.txt": "d57d49c78cc53871857e150aeee762f7c757b4d4e97d5030f1ec18b24d4adc2d",
+    "one-defect-saturation.txt": "28f0d6bc95d5190b9bc42a0e857594057bab995b92f83b1ba907e180e9b44bc0",
+    "many-defect-saturation.txt": "14adcf34a3a3c3089fff59af677e8f6b210ae4eeae0fc047a0c05a28eafd7da3",
+    "saturation-section.txt": "2a1de807cc2ca4c55131f366fb887f4193c14050c97896db00b18a23c20d5a57"
+  }
+}

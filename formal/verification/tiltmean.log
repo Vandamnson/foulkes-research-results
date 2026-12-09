@@ -1,0 +1,43 @@
+FixedRank.TiltMean.radius_lower.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {x : ι → ℝ} {i j : ι}
+  (hx : ∀ (k : ι), 0 ≤ x k) (hj : x j = 1) {g : ℕ} (hg : 0 < g) {δ : ℝ} (hδ : 0 < δ) (hi : x i ≤ 1)
+  (hmean : δ * ↑g * FixedRank.Concentration.charSum x g ≤ FixedRank.TiltGain.marked x g i) :
+  Real.exp (-(1 / δ)) ≤ x i ^ g
+'FixedRank.TiltMean.radius_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TiltMean.equal_iff.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {x : ι → ℝ} {i j : ι}
+  (hx : ∀ (k : ι), 0 ≤ x k) {u : ι} (hu : x u = 1) {g : ℕ} (hg : 0 < g) :
+  FixedRank.TiltGain.marked x g j = FixedRank.TiltGain.marked x g i ↔ x j = x i
+'FixedRank.TiltMean.equal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TiltMean.gap_control.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {x : ι → ℝ} {i j : ι}
+  (hx : ∀ (k : ι), 0 ≤ x k) {q : ℝ} (hq : 0 ≤ q) (hq1 : q ≤ 1) (h : x j = q * x i) (g : ℕ) :
+  FixedRank.TiltGain.marked x g i - FixedRank.TiltGain.marked x g j ≤
+    (1 - q) * ↑g ^ 2 * FixedRank.Concentration.charSum x g
+'FixedRank.TiltMean.gap_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TiltMean.minimum.{u_1} {K : Type u_1} [Fintype K] {n : ℕ} [Nonempty (Fin n)] (c : K → Fin n → ℝ)
+  (w : Fin n → ℝ) (g : ℝ) (hs : ∀ (k : K), ∑ i, c k i = g) (hw : ∀ (i : Fin n), 0 < w i) (htot : ∑ i, w i = g)
+  (hp : ∀ (i : Fin n), ∃ k, ∀ (j : Fin n), c k j = if j = i then g else 0) :
+  ∃ t, IsLocalMin (FixedRank.TiltMean.potential c w) t
+'FixedRank.TiltMean.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TiltMean.balance.{u_1} {K : Type u_1} [Fintype K] {n : ℕ} (c : K → Fin n → ℝ) (w t : Fin n → ℝ)
+  (hmin : IsLocalMin (FixedRank.TiltMean.potential c w) t) (i : Fin n) :
+  ∑ k, c k i * Real.exp (-FixedRank.Saddle.cost c t k) = w i * ∑ k, Real.exp (-FixedRank.Saddle.cost c t k)
+'FixedRank.TiltMean.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TiltMean.calibrated {n g : ℕ} [Nonempty (Fin n)] (w : Fin n → ℝ) (hw : ∀ (i : Fin n), 0 < w i)
+  (htot : ∑ i, w i = ↑g) :
+  ∃ x,
+    (∀ (i : Fin n), 0 < x i ∧ x i ≤ 1) ∧
+      (∃ j, x j = 1) ∧ ∀ (i : Fin n), FixedRank.TiltGain.marked x g i = w i * FixedRank.Concentration.charSum x g
+'FixedRank.TiltMean.calibrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TiltMean.interior {n g : ℕ} {w : Fin (n + 1) → ℝ} (hg : 0 < g) (hw : Antitone w) (htot : ∑ i, w i = ↑g)
+  {δ : ℝ} (hδ : 0 < δ) (h : ∀ (i : Fin (n + 1)), δ * ↑g ≤ w i) :
+  ∃ x,
+    Antitone x ∧
+      x 0 = 1 ∧
+        (∀ (i : Fin (n + 1)), 0 < x i ∧ x i ≤ 1) ∧
+          (∀ (i : Fin (n + 1)), Real.exp (-(1 / δ)) ≤ x i ^ g) ∧
+            ∀ (i : Fin (n + 1)), FixedRank.TiltGain.marked x g i = w i * FixedRank.Concentration.charSum x g
+'FixedRank.TiltMean.interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited TiltMean.Order, 10 theorem declarations
+Audited TiltMean.Minimum, 4 theorem declarations
+Audited TiltMean.Differential, 1 theorem declarations
+Audited TiltMean.Calibration, 9 theorem declarations
+TiltMean audit passed for 24 theorem declarations in 4 modules

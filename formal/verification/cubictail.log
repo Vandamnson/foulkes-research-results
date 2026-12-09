@@ -1,0 +1,85 @@
+FixedRank.CubicTail.fraction (C K : ℕ) : ∃ N, ∀ (n w : ℕ), N ≤ n → w ^ 3 ≤ K * n ^ 2 → 10 * (C * (w + 1)) ≤ n
+'FixedRank.CubicTail.fraction' depends on axioms: [propext, Quot.sound]
+FixedRank.CubicTail.lower (d K P : ℕ) :
+  ∃ N,
+    ∀ (n t s : ℕ) (v : Fin d → ℕ),
+      Antitone v →
+        N ≤ n →
+          n ≤ 3 * s →
+            s ≤ n + t →
+              FixedRank.mass v ^ 3 ≤ K * n ^ 2 →
+                200 * t ≤ s →
+                  ∃ L,
+                    P ≤ L ∧
+                      s ≤ 20000 * L ^ 3 ∧
+                        2 ^ L ^ 2 ≤ FixedRank.RankLayer.block n (n + t) (FixedRank.RankLayer.rows (n + t) s v)
+'FixedRank.CubicTail.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CubicTail.control (d K : ℕ) :
+  ∃ C,
+    0 < C ∧
+      ∀ (n L H : ℕ) (l : FixedRank.Shape (d + 2)),
+        0 < L →
+          n ≤ 60000 * L ^ 3 →
+            l 1 ≤ 2 * n →
+              l 2 ≤ 2 * n →
+                FixedRank.mass (FixedRank.LowerCost.extra l) ^ 3 ≤ K * n ^ 2 →
+                  H ≤ FixedRank.TailScale.size (FixedRank.tail l) H → H / C ≤ L ^ 2
+'FixedRank.CubicTail.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CubicTail.wins (d K : ℕ) :
+  ∃ A N,
+    600 ≤ A ∧
+      ∀ (n t : ℕ) (l : FixedRank.Shape (d + 2)),
+        Antitone l →
+          l 1 = n + t →
+            N ≤ n →
+              l 2 ≤ n + t →
+                n ≤ 3 * l 2 →
+                  A * t ≤ n →
+                    FixedRank.mass (FixedRank.LowerCost.extra l) ^ 3 ≤ K * n ^ 2 →
+                      ∑ k ∈ Finset.Ioc (n - 1) (n + t), ↑(FixedRank.CapSlice.cost (n - 1) k l) <
+                        ↑(FixedRank.RankLayer.block n (n + t) (FixedRank.tail l))
+'FixedRank.CubicTail.wins' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CubicTail.strict (d K : ℕ) :
+  ∃ A N,
+    600 ≤ A ∧
+      ∀ (a b t : ℕ),
+        N ≤ a →
+          a < b →
+            A * t ≤ a + 1 →
+              ∀ (l : FixedRank.Shape (d + 2)),
+                Antitone l →
+                  l 1 = a + 1 + t →
+                    a + 1 ≤ 3 * l 2 →
+                      FixedRank.mass (FixedRank.LowerCost.extra l) ^ 3 ≤ K * (a + 1) ^ 2 →
+                        FixedRank.coeff a b l < FixedRank.coeff b a l
+'FixedRank.CubicTail.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CubicTail.band (d K : ℕ) :
+  ∃ A N,
+    600 ≤ A ∧
+      ∀ (a b : ℕ),
+        N ≤ a →
+          a ≤ b →
+            ∀ (l : FixedRank.Shape (d + 2)),
+              Antitone l →
+                A * (l 1 - (a + 1)) ≤ a + 1 →
+                  FixedRank.mass (FixedRank.LowerCost.extra l) ^ 3 ≤ K * (a + 1) ^ 2 → FixedRank.Compare a b l
+'FixedRank.CubicTail.band' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CubicTail.schur_band (d K : ℕ) :
+  ∃ A N,
+    600 ≤ A ∧
+      ∀ (a b : ℕ),
+        N ≤ a →
+          a ≤ b →
+            ∀ (S T : Finset (FixedRank.Shape (d + 2))) (m n : FixedRank.Shape (d + 2) → ℤ),
+              FixedRank.SchurExpansion a b S m →
+                FixedRank.SchurExpansion b a T n →
+                  ∀ (l : FixedRank.Shape (d + 2)),
+                    FixedRank.IsShape a b l →
+                      A * (l 1 - (a + 1)) ≤ a + 1 →
+                        FixedRank.mass (FixedRank.LowerCost.extra l) ^ 3 ≤ K * (a + 1) ^ 2 → m l ≤ n l
+'FixedRank.CubicTail.schur_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited CubicTail.CubicSeed, 16 theorem declarations
+Audited CubicTail.CubicSize, 7 theorem declarations
+Audited CubicTail.CubicWins, 10 theorem declarations
+Audited CubicTail.CubicBand, 16 theorem declarations
+CubicTail audit passed for 49 theorem declarations in 4 modules

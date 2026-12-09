@@ -1,0 +1,1 @@
+Odd dimensions through 349: 15051 pairs, 78154826 labels, 1209 zeros

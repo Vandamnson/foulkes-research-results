@@ -1,0 +1,57 @@
+FixedRank.Radial.Words.encode_coeff {a b d : ℕ} (f : FixedRank.Radial.Words.GridFun a b d)
+  (s : Multiset (FixedRank.Shape d)) :
+  (FixedRank.Radial.Words.encode f).coeff (Multiset.toFinsupp s) = ∑ w with FixedRank.Radial.Words.pack w = s, f w
+'FixedRank.Radial.Words.encode_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.encode_ne_zero {a b d : ℕ} {f : FixedRank.Radial.Words.GridFun a b d}
+  (hi : f ∈ FixedRank.Radial.Words.invariant a b d) (hf : f ≠ 0) : FixedRank.Radial.Words.encode f ≠ 0
+'FixedRank.Radial.Words.encode_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.pack_cut {a c b d : ℕ} (w : FixedRank.Radial.Words.Grid (a + c) b d) :
+  FixedRank.Radial.Words.pack w =
+    FixedRank.Radial.Words.pack (FixedRank.Radial.Words.cut w).1 +
+      FixedRank.Radial.Words.pack (FixedRank.Radial.Words.cut w).2
+'FixedRank.Radial.Words.pack_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.E_tensorGrid {a c b d : ℕ} (i j : FixedRank.Radial.Ix d)
+  (f : FixedRank.Radial.Words.GridFun a b d) (g : FixedRank.Radial.Words.GridFun c b d) :
+  (FixedRank.Radial.Words.E i j) (FixedRank.Radial.Words.tensorGrid f g) =
+    FixedRank.Radial.Words.tensorGrid ((FixedRank.Radial.Words.E i j) f) g +
+      FixedRank.Radial.Words.tensorGrid f ((FixedRank.Radial.Words.E i j) g)
+'FixedRank.Radial.Words.E_tensorGrid' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.symGrid_mem {a b d : ℕ} (f : FixedRank.Radial.Words.GridFun a b d) :
+  FixedRank.Radial.Words.symGrid f ∈ FixedRank.Radial.Words.invariant a b d
+'FixedRank.Radial.Words.symGrid_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.E_symGrid {a b d : ℕ} (i j : FixedRank.Radial.Ix d) (f : FixedRank.Radial.Words.GridFun a b d) :
+  (FixedRank.Radial.Words.E i j) (FixedRank.Radial.Words.symGrid f) =
+    FixedRank.Radial.Words.symGrid ((FixedRank.Radial.Words.E i j) f)
+'FixedRank.Radial.Words.E_symGrid' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.encode_tensorGrid {a b c d : ℕ} (f : FixedRank.Radial.Words.GridFun a b d)
+  (g : FixedRank.Radial.Words.GridFun c b d) :
+  FixedRank.Radial.Words.encode (FixedRank.Radial.Words.tensorGrid f g) =
+    FixedRank.Radial.Words.encode f * FixedRank.Radial.Words.encode g
+'FixedRank.Radial.Words.encode_tensorGrid' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.encode_symGrid {a b d : ℕ} (f : FixedRank.Radial.Words.GridFun a b d) :
+  FixedRank.Radial.Words.encode (FixedRank.Radial.Words.symGrid f) =
+    Fintype.card (Equiv.Perm (Fin a)) • Fintype.card (Fin a → Equiv.Perm (Fin b)) • FixedRank.Radial.Words.encode f
+'FixedRank.Radial.Words.encode_symGrid' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.sym_tensor_ne_zero {a b c d : ℕ} {f : FixedRank.Radial.Words.GridFun a b d}
+  {g : FixedRank.Radial.Words.GridFun c b d} (hi : f ∈ FixedRank.Radial.Words.invariant a b d)
+  (hj : g ∈ FixedRank.Radial.Words.invariant c b d) (hf : f ≠ 0) (hg : g ≠ 0) :
+  FixedRank.Radial.Words.symGrid (FixedRank.Radial.Words.tensorGrid f g) ≠ 0
+'FixedRank.Radial.Words.sym_tensor_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.sym_tensor_weight {a b c d : ℕ} {p q : FixedRank.Exponent d}
+  {f : ↥(FixedRank.Radial.Words.invariant a b d)} {g : ↥(FixedRank.Radial.Words.invariant c b d)}
+  (hf : f ∈ (FixedRank.Radial.Words.gridAction a b d).weight p)
+  (hg : g ∈ (FixedRank.Radial.Words.gridAction c b d).weight q) :
+  ⟨FixedRank.Radial.Words.symGrid (FixedRank.Radial.Words.tensorGrid ↑f ↑g), ⋯⟩ ∈
+    (FixedRank.Radial.Words.gridAction (a + c) b d).weight (p + q)
+'FixedRank.Radial.Words.sym_tensor_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.multiplyHigh_injective {b c d : ℕ} {q : FixedRank.Exponent d} (a : ℕ) (p : FixedRank.Exponent d)
+  {g : ↥(FixedRank.Radial.Words.HighGrid c b q)} (hg : g ≠ 0) :
+  Function.Injective ⇑(FixedRank.Radial.Words.multiplyHigh a p g)
+'FixedRank.Radial.Words.multiplyHigh_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.add_highest {a b c d : ℕ} {l m : FixedRank.Shape d} (hl : FixedRank.IsShape a b l)
+  (hm : FixedRank.IsShape c b m) (hg : 0 < FixedRank.coeff c b m) :
+  FixedRank.coeff a b l ≤ FixedRank.coeff (a + c) b (l + m)
+'FixedRank.Radial.Words.add_highest' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Semigroup.Product, 30 theorem declarations
+Audited Semigroup.Highest, 9 theorem declarations
+Semigroup audit passed for 39 theorem declarations in 2 modules

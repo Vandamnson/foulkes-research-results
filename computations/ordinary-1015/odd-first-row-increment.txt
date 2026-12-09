@@ -1,0 +1,59 @@
+The first-row increment when the second row equals the odd inner degree
+
+Work over C. Write F(a,b;lambda) for the coefficient of s_lambda in
+h_a[h_b]. Let b>a>=2, with b odd. Suppose lambda=(L,b,tau) has size ab
+and L>=a+b. Put lambda^-=(L-a,b,tau) and rho=(L-a+1,tau). Then
+
+    F(a,b;lambda) - F(a,b-1;lambda^-) = F(a-1,b-1;rho).
+
+Proof
+
+For an alphabet X set E(X)=product_{x in X}(1-x). If H is a homogeneous
+symmetric character of degree n and (n-|nu|,nu) is a partition, then
+
+    [s_nu(X)] E(X) H(1,X) = [s_(n-|nu|,nu)] H.
+
+Indeed, expand H in Schur characters and apply the Weyl alternant. After
+one letter is set to 1, E supplies the factors involving that letter.
+In the expansion of the alternant along that letter, the shifted
+exponent corresponding to n-|nu| is strictly greater than all the
+shifted exponents of nu. Thus the only matching term removes the first
+exponent of the required partition and has positive sign.
+
+Take nu=(b,tau) on both sides of the difference, and write A=sum h_i(X)
+for 0<=i<b. The two inner characters after restriction are A+h_b(X)
+and A. The difference before multiplication by E is
+
+    sum_{j=1}^a h_j[h_b(X)] h_(a-j)[A].
+
+Any constituent of h_j[h_b(X)] that contributes to s_nu in the final
+product must be contained in nu, by the Littlewood-Richardson rule
+applied degree by degree, even with the signed factor E. It has jb
+boxes and at most j rows, the latter by Pieri applied to h_b^j.
+Since nu has width b, only the rectangle (b^j) can contribute.
+
+In the j-fold tensor product of Sym^b the rectangular constituent has
+multiplicity one. Indeed, the rectangle has a unique Pieri chain
+adding b boxes at each of j steps. In dimension j its highest vector
+is the b-th power of the determinant of j columns, on which column
+permutations act by the b-th power of the sign. For odd b it has
+no invariant vectors when j>=2. Only j=1 survives symmetrization.
+
+Finally, extracting s_(b,tau) after multiplication by h_b amounts
+to extracting s_tau in E h_(a-1)[A]. Pieri must remove one box from
+every column, leaving exactly tau. Applying the extraction identity
+above in degree (a-1)(b-1) gives F(a-1,b-1;rho), as claimed.
+
+Consequence for ordinary Foulkes
+
+Write T(a,b;lambda)=[s_lambda]h_b[h_a], and D=T-F. Multiplication by
+the highest vector x_1^a injects the old target highest vectors of
+weight lambda^- into the new ones of weight lambda. Let q be the
+dimension of the quotient of these highest-weight spaces. Then
+
+    D(a,b;lambda) = D(a,b-1;lambda^-) + q - F(a-1,b-1;rho).
+
+Thus the exact target lower bound to prove is
+q >= max(0, F(a-1,b-1;rho) - D(a,b-1;lambda^-)).
+The source identity proves the reduction. The target bound in this
+generality remains open in this investigation.

@@ -1,0 +1,78 @@
+Audit of the extended strip and odd multipliers
+6 December 2026
+
+Scope. I checked the proofs in strip-wide-interior.txt,
+strip-odd-multipliers.txt and strip-odd-effective.txt, the
+implementation check_strip_odd_effective.py, and compatibility
+with strip-low-repair.txt and strip-odd-low.txt. I found no
+blocking error. I checked the counts and domain splitting
+independently, without rerunning the expensive certificates.
+
+1. Extended strip
+
+The Newton index j contributes slope at most j and parity
+w+j(M-1). A monomial x^(sM+b) of its multiplier has parity
+(i-j)(M-1), since each extreme weight is M plus an odd integer
+up to sign, and primitive subtraction drops degree by two.
+Thus H-sM-b has exactly the parity for the signed mu of B_j.
+The sign at negative lengths follows from symmetry, with mu_0=0.
+In the second term of the expansion the shift correction
+-b f_q'(v-s) is odd after pairing (s,b) with (-s,-b), since the
+derivative is even. For q=5, f_5 is C^2 and f_4 is C^1, just
+enough for the two expansions. The j=0,1 terms are bounded and
+stabilize at fixed top offsets directly, so the outer estimate
+does not require defining a restricted partition function P_0.
+
+The largest primitive slope is r with coefficient binom(R,r).
+The bound r+1<=q-2 keeps every derivative argument strictly
+inside the support at zero, including c=2w-4. At H>(i-1)M
+the next slope is smaller by two, so it cannot contribute for
+large M even with fixed offsets. A bracket added at row z+1,
+depth h has length K_(z+1)-2h-z+1. Its product with [M-z]
+starts at length K_z-2h+1 and covers M-z levels. This checks
+both the depth and the one-step convention in the recursion.
+
+2. Odd multipliers
+
+For L=u-z>=0 one has R-L=min(2z,M-2u)>0. The unreflected
+endpoint L=0 uses [2](G(M,2)-1) before telescoping when R>=3.
+The [N] and [2] comparisons imply weight descent in steps 2N
+and 4 by testing lengths a+N and a+2 at each even a>=0. For
+odd j,A>=N, 2 min(j,A)-2N is a multiple of four. For odd j<N
+the middle term A or its neighbor A-2 leaves even lists on
+both sides and tests only [N-2,CM]. The exceptional pair R=2,
+L=1 indeed forces u=p,z=p-1. At A=M the scalar coefficient is
+-1 exactly for M=1 modulo four.
+
+In the large-rank sine argument the positive interval is valid
+for D fixed and r sufficiently large. The bound 1-B>=2/(r+2)
+uses M>=2r+1. In the longer rows l<=k-2 keeps l+0.6<k-1.
+For i=4 the threshold ratio increases to 21/5 at v=1/2, and
+the O(1/M) endpoint extension costs only O(1) in the increment.
+At w=6,c=7 the paired construction gives 13>63/5. The prefix
+repairs and splicing change the later rows only by bounded
+multiplicities and do not affect these strict estimates.
+
+3. Effective interval and code
+
+For H=M the G(M,3) index is M-4, below the first loss M-2.
+At H=2M-3 the split L=(H-1)/2 equals 2p-1, so c=1,q=p-1,v=0
+is included. The finite Pascal shifts are M-r and the difference
+of centered half-degrees is p+1-r. Counting all ranges gives
+14,857 pairs and 2,622,053 tested lengths, as in the transcript.
+The largest odd rank in this loop is 349, then p>=175. The
+adjacent-midpoint result covers r>=32 through 2M+5, exceeding
+the required 2M-3. In the other ranks the code's subset range
+is exactly h-2s>c. Each retained X is at least -h(h-1)/2,
+strictly above minus the denominator degree even at h=2.
+The affine powers use (b-1)q+bv+b, b=h-2s-c, and the error
+uses (q+v+1)^t. The swapped shifted test covers v>=85. At c=0
+one already has q>=(N-3)/2>=87, and at c=1 one of q,v is at
+least 87. This accounts for all 29 times three polynomial tests.
+
+The effective bound M>=19 covers A<=2M-3 only. The wider
+application A<=CM, with C chosen larger than all fixed row
+slopes, still uses an unspecified threshold depending on C.
+For fixed c and sufficiently large M neither the multiplier
+exception nor the odd-transfer exception can occur at z<=c.
+This audit leaves the terminal raw sign test as a separate issue.

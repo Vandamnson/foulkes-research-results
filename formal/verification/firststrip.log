@@ -1,0 +1,101 @@
+FixedRank.FirstStrip.third_val {k : ℕ} {v : FixedRank.Shape 2} (h : FixedRank.mass v = k) :
+  ↑(FixedRank.FirstStrip.third k v) = v 2
+'FixedRank.FirstStrip.third_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FirstStrip.recover {k : ℕ} {u : Multiset (FixedRank.Shape 2)} (hm : ∀ v ∈ u, FixedRank.mass v = k)
+  (h0 : u.sum 1 = 0) : Multiset.map (FixedRank.FirstStrip.restore k) (Multiset.map (FixedRank.FirstStrip.third k) u) = u
+'FixedRank.FirstStrip.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FirstStrip.axis_weight {s : ℕ} {p : FixedRank.Exponent 2} (a k : ℕ) (h1 : p 1 = 0) (h2 : p 2 = ↑s) :
+  FixedRank.weightCount a k p ≤ FixedRank.binaryCount a k s
+'FixedRank.FirstStrip.axis_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FirstStrip.axis {a k : ℕ} {l : FixedRank.Shape 2} (hk : l 1 = k) :
+  FixedRank.CapSlice.cost a k l ≤ FixedRank.binaryCount a k (l 2)
+'FixedRank.FirstStrip.axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FirstStrip.fill {n s : ℕ} (hs : s ≤ n) (hs0 : 10000 ≤ s) :
+  ∃ D m u g i j k,
+    10 ≤ D ∧
+      s ≤ 100 * D ^ 2 ∧
+        6 * D ≤ m ∧
+          m ≤ 8 * D ∧
+            g ≤ 1 ∧
+              m * D ≥ 3 * u + 2 * g ∧
+                m * D < 3 * u + 2 * g + D ∧
+                  m + i * 3 + j * 3 + k * 2 = n ∧
+                    u + g + i * 2 + j * 4 + k * 2 = n ∧ u + i * 2 + j * 4 = s ∧ 6 * u ≥ m * D ∧ D ≤ n
+'FixedRank.FirstStrip.fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FirstStrip.fourth : 0 < FixedRank.coeff 3 4 fun x => 4
+'FixedRank.FirstStrip.fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FirstStrip.three_two : 0 < FixedRank.FreeLayer.block 3 2 2 2
+'FixedRank.FirstStrip.three_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FirstStrip.two_two : 0 < FixedRank.FreeLayer.block 2 2 2 0
+'FixedRank.FirstStrip.two_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FirstStrip.three_four : 0 < FixedRank.FreeLayer.block 3 4 4 4
+'FixedRank.FirstStrip.three_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FirstStrip.augment {n m u g : ℕ} (i j k : ℕ) (hn : 4 ≤ n) :
+  FixedRank.FreeLayer.block m n (u + g) u ≤
+    FixedRank.FreeLayer.block (m + i * 3 + j * 3 + k * 2) n (u + g + i * 2 + j * 4 + k * 2) (u + i * 2 + j * 4)
+'FixedRank.FirstStrip.augment' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FirstStrip.partition_bound (a b s : ℕ) {q : ℝ} (hq : 0 < q) (hu : q < 1) :
+  ↑(FixedRank.binaryCount a b s) * q ^ s ≤ ∏ i ∈ Finset.range b, (1 - q ^ (i + 1))⁻¹
+'FixedRank.FirstStrip.partition_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FirstStrip.ratio {D : ℕ} {q : ℝ} (hD : 0 < ↑D) (he : q = Real.exp (-1 / ↑D)) (i : ℕ) :
+  (↑D + (↑i + 1)) * q ^ (i + 1) ≤ ↑D
+'FixedRank.FirstStrip.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FirstStrip.head_bound {D : ℕ} {q : ℝ} (hD : 0 < ↑D) (he : q = Real.exp (-1 / ↑D)) (hu : q < 1) :
+  ∏ i ∈ Finset.range D, (1 - q ^ (i + 1))⁻¹ ≤ Real.exp (2 * ↑D)
+'FixedRank.FirstStrip.head_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FirstStrip.tail_bound {D : ℕ} {q : ℝ} (hD : 0 < ↑D) (he : q = Real.exp (-1 / ↑D)) (hu : q < 1) (b : ℕ) :
+  ∏ i ∈ Finset.range b, (1 - q ^ (D + i + 1))⁻¹ ≤ Real.exp (2 * ↑D)
+'FixedRank.FirstStrip.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FirstStrip.partition_small {D a b s : ℕ} (hD : 0 < D) (hb : D ≤ b) (hs : s ≤ 100 * D ^ 2)
+  (hr : Real.exp 104 ≤ ↑D) : ↑(FixedRank.binaryCount a b s) ≤ ↑D ^ D
+'FixedRank.FirstStrip.partition_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FirstStrip.seed :
+  ∃ N,
+    ∀ (D m u g : ℕ),
+      N ≤ D →
+        6 * D ≤ m →
+          m ≤ 8 * D →
+            3 * u + 2 * g ≤ m * D →
+              m * D < 3 * u + 2 * g + D → m * D ≤ 6 * u → ↑D ^ D < ↑(FixedRank.FreeLayer.block m D (u + g) u)
+'FixedRank.FirstStrip.seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FirstStrip.large :
+  ∃ S,
+    ∀ (n s : ℕ),
+      S ≤ s →
+        s ≤ n → ∃ D, 0 < D ∧ D ≤ n ∧ s ≤ 100 * D ^ 2 ∧ Real.exp 104 ≤ ↑D ∧ ↑D ^ D < ↑(FixedRank.FreeLayer.block n n n s)
+'FixedRank.FirstStrip.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FirstStrip.beat :
+  ∃ S, ∀ (n s : ℕ), S ≤ s → s ≤ n → ∀ (a : ℕ), FixedRank.binaryCount a n s < FixedRank.FreeLayer.block n n n s
+'FixedRank.FirstStrip.beat' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FirstStrip.tail_mass (l : FixedRank.Shape 2) : FixedRank.mass (FixedRank.tail l) = l 1 + l 2
+'FixedRank.FirstStrip.tail_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FirstStrip.strict :
+  ∃ S,
+    ∀ (a b : ℕ),
+      3 ≤ a →
+        a < b →
+          ∀ (l : FixedRank.Shape 2), Antitone l → l 1 = a + 1 → S ≤ l 2 → FixedRank.coeff a b l < FixedRank.coeff b a l
+'FixedRank.FirstStrip.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FirstStrip.first_strip :
+  ∃ N, ∀ (a b : ℕ), N ≤ a → a ≤ b → ∀ (l : FixedRank.Shape 2), Antitone l → l 1 = a + 1 → FixedRank.Compare a b l
+'FixedRank.FirstStrip.first_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.FirstStrip.schur_first :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        a ≤ b →
+          ∀ (S T : Finset (FixedRank.Shape 2)) (m n : FixedRank.Shape 2 → ℤ),
+            FixedRank.SchurExpansion a b S m →
+              FixedRank.SchurExpansion b a T n →
+                ∀ (l : FixedRank.Shape 2), FixedRank.IsShape a b l → l 1 ≤ a + 1 → m l ≤ n l
+'FixedRank.FirstStrip.schur_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited FirstStrip.Axis, 9 theorem declarations
+Audited FirstStrip.Geometric, 1 theorem declarations
+Audited FirstStrip.Fill, 20 theorem declarations
+Audited FirstStrip.Four, 1 theorem declarations
+Audited FirstStrip.Euler, 3 theorem declarations
+Audited FirstStrip.Small, 5 theorem declarations
+Audited FirstStrip.Partition, 1 theorem declarations
+Audited FirstStrip.Seed, 14 theorem declarations
+Audited FirstStrip.Comparison, 13 theorem declarations
+FirstStrip audit passed for 67 theorem declarations in 9 modules

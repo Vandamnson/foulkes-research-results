@@ -1,0 +1,102 @@
+FixedRank.TailScale.absorb_square {H R : ℕ} (hr : 0 < R) (hh : 6 * R ^ 3 ≤ H) : ↑H ^ 2 ≤ Real.exp (↑H / ↑R)
+'FixedRank.TailScale.absorb_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TailScale.bit_rate {H C : ℕ} (hc : 0 < C) (hh : C ≤ H) :
+  ↑H / ↑(16 * C) + (↑H / ↑(16 * C) + ↑H / ↑(16 * C)) < ↑(H / C) * (1 / 2)
+'FixedRank.TailScale.bit_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TailScale.dominates {H C x y : ℕ} {e : ℝ} (hc : 0 < C) (hh : C ≤ H) (hbig : 6 * (16 * C) ^ 3 ≤ H)
+  (hx : x ≤ H ^ 2) (hy : y ≤ H ^ 2) (he : ↑(16 * C) * e ≤ ↑H) : ↑x * (↑y * Real.exp e) < 2 ^ (H / C)
+'FixedRank.TailScale.dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TailScale.size_pos {d : ℕ} (v : FixedRank.Slot d) (H : ℕ) : 0 < FixedRank.TailScale.size v H
+'FixedRank.TailScale.size_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TailScale.side_step (x : ℕ) {H : ℕ} (hH : 0 < H) : x / H + 1 ≤ 2 * (x / (H + 1) + 1)
+'FixedRank.TailScale.side_step' depends on axioms: [propext, Quot.sound]
+FixedRank.TailScale.size_step {d : ℕ} (v : FixedRank.Slot d) {H : ℕ} (hH : 0 < H) :
+  FixedRank.TailScale.size v H ≤ 2 ^ d * FixedRank.TailScale.size v (H + 1)
+'FixedRank.TailScale.size_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TailScale.balance {d : ℕ} (v : FixedRank.Slot d) :
+  ∃ H,
+    0 < H ∧
+      H ≤ FixedRank.TailScale.size v H ∧
+        FixedRank.TailScale.size v (H + 1) < H + 1 ∧ FixedRank.TailScale.size v H ≤ 2 ^ d * H
+'FixedRank.TailScale.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TailScale.rate {d : ℕ} {D w : FixedRank.Slot d} {q H : ℕ} (hd : ∀ (i : Fin d), 0 < D i)
+  (hp : ∀ (i : Fin d), q * w i ≤ H * D i) : ↑q * FixedRank.ManyEuler.charge D w ≤ ↑d * ↑H
+'FixedRank.TailScale.rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TailScale.volume_cast {d : ℕ} (D : FixedRank.Slot d) : FixedRank.ManyEuler.volume D = ↑(∏ i, (D i + 1))
+'FixedRank.TailScale.volume_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TailScale.budget (d R : ℕ) (hr : 0 < R) :
+  ∃ A,
+    0 < A ∧
+      ∀ (v : FixedRank.Slot (d + 1)) (H t : ℕ),
+        0 < H →
+          FixedRank.TailScale.size v H ≤ 2 ^ (d + 1) * H →
+            A * H ≤ v 0 →
+              A * t ≤ v 0 →
+                ∃ D,
+                  (∀ (i : Fin (d + 1)), 0 < D i) ∧
+                    ↑R *
+                        (FixedRank.ManyEuler.charge D (Fin.cons t fun i => v i.succ) +
+                          4 * (FixedRank.ManyEuler.volume D - 1)) ≤
+                      ↑H
+'FixedRank.TailScale.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TailScale.small_scale {d n H Q : ℕ} {v : FixedRank.Slot d} (hn : Q * (2 * Q + 1) ^ d ≤ n)
+  (hv : ∀ (i : Fin d), v i ≤ 2 * n) (hH : 0 < H) (hs : H ≤ FixedRank.TailScale.size v H) : Q * H ≤ n
+'FixedRank.TailScale.small_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TailScale.two_factor_bound {d n H K : ℕ} {v : FixedRank.Slot d} {i j : Fin d} (hij : i ≠ j) (hi : n ≤ v i)
+  (hj : n ≤ K * v j) (hH : 0 < H) (hs : FixedRank.TailScale.size v (H + 1) < H + 1) : n ^ 2 ≤ 4 * K * H ^ 3
+'FixedRank.TailScale.two_factor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TailScale.growth (d K P : ℕ) :
+  ∃ N,
+    ∀ (n H : ℕ) (v : FixedRank.Slot d) (i j : Fin d),
+      N ≤ n →
+        (∀ (z : Fin d), v z ≤ 2 * n) →
+          i ≠ j →
+            n ≤ v i →
+              n ≤ K * v j →
+                0 < H →
+                  H ≤ FixedRank.TailScale.size v H →
+                    FixedRank.TailScale.size v (H + 1) < H + 1 → P ≤ H ∧ P * H ≤ n ∧ P * n ≤ H ^ 2
+'FixedRank.TailScale.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TailScale.tune_pos {d q : ℕ} (hq : 0 < q) (v : FixedRank.Slot (d + 1)) (H K : ℕ) (i : Fin (d + 1)) :
+  0 < FixedRank.TailScale.tune v H K q i
+'FixedRank.TailScale.tune_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TailScale.round_up (x : ℕ) {H : ℕ} (hh : 0 < H) : x ≤ H * (x / H + 1)
+'FixedRank.TailScale.round_up' depends on axioms: [propext, Quot.sound]
+FixedRank.TailScale.tune_price {d q K H t : ℕ} {v : FixedRank.Slot (d + 1)} (hh : 0 < H) (hk : 0 < K)
+  (ht : K * q * t ≤ v 0) (i : Fin (d + 1)) :
+  q * Fin.cons t (fun j => v j.succ) i ≤ H * FixedRank.TailScale.tune v H K q i
+'FixedRank.TailScale.tune_price' depends on axioms: [propext, Quot.sound]
+FixedRank.TailScale.tune_size {d q K H : ℕ} {v : FixedRank.Slot (d + 1)} (hh : 0 < H) (hk : K * H ≤ v 0) :
+  K * ∏ i, (FixedRank.TailScale.tune v H K q i + 1) ≤ 3 * (q + 1) ^ d * FixedRank.TailScale.size v H
+'FixedRank.TailScale.tune_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TailScale.sum_cost {d n t : ℕ} {l : FixedRank.Shape (d + 1)} (hr : FixedRank.tail l 0 = n + t) (hn : 0 < n)
+  {D : FixedRank.Slot (d + 1)} (hd : ∀ (i : Fin (d + 1)), 0 < D i) :
+  ∑ k ∈ Finset.Ioc (n - 1) (n + t), ↑(FixedRank.CapSlice.cost (n - 1) k l) ≤
+    ↑(t + 1) *
+      (↑n *
+        Real.exp
+          (FixedRank.ManyEuler.charge D (Fin.cons t fun i => FixedRank.tail l i.succ) +
+            4 * (FixedRank.ManyEuler.volume D - 1)))
+'FixedRank.TailScale.sum_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TailScale.total_cost (d K C : ℕ) (hc : 0 < C) :
+  ∃ A N,
+    0 < A ∧
+      ∀ (n t H : ℕ) (l : FixedRank.Shape (d + 1)) (j : Fin (d + 1)),
+        N ≤ n →
+          A * t ≤ n →
+            FixedRank.tail l 0 = n + t →
+              (∀ (i : Fin (d + 1)), FixedRank.tail l i ≤ 2 * n) →
+                0 ≠ j →
+                  n ≤ K * FixedRank.tail l j →
+                    0 < H →
+                      H ≤ FixedRank.TailScale.size (FixedRank.tail l) H →
+                        FixedRank.TailScale.size (FixedRank.tail l) (H + 1) < H + 1 →
+                          ∑ k ∈ Finset.Ioc (n - 1) (n + t), ↑(FixedRank.CapSlice.cost (n - 1) k l) < 2 ^ (H / C)
+'FixedRank.TailScale.total_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited TailScale.Absorb, 4 theorem declarations
+Audited TailScale.Balance, 10 theorem declarations
+Audited TailScale.Growth, 11 theorem declarations
+Audited TailScale.Select, 8 theorem declarations
+Audited TailScale.Budget, 3 theorem declarations
+Audited TailScale.TotalCost, 15 theorem declarations
+TailScale audit passed for 51 theorem declarations in 6 modules

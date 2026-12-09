@@ -1,0 +1,67 @@
+Signs of the binary residual character for third part four
+5 December 2026
+
+Write [d]=(1-q^d)/(1-q), b=a+d, and U_s=Sym^s(C^2). We treat a>=6,
+d>=1. The ordinary Foulkes cases a<=5 are already known. Take the
+character E=[d](L-W), where the uncentered L is
+
+ q^(a-5) (q^4(1+q-q^2) - (q^a+q^b)P(q)
+                 + q^(a+b)(q^2+q-1)) / ((1-q)(1-q^2)),
+ P(q)=1-q+q^3-q^5+q^6.
+
+The uncentered W is q^(a-1)[a+b-4]. The undoubled midpoint of E is
+a+b-4. All SL_2 constituents of E have even highest weight. For
+t>=0, put e_t=[U_(2t)]E, and define
+
+ c(x)=max(0,1+floor(x/2)),
+ f(x)=0 for x<0,
+ (f(0),f(1),f(2),f(3))=(1,0,1,1),
+ f(x)=x/2 for even x>=4, and (x-3)/2 for odd x>=5.
+
+Then the exact multiplicity is
+
+ e_t=c(a+d-4-t)-c(a-4-t)-f(d+1-t)+f(1-d-t).                (1)
+
+Proof. The SL_2 numerator multiplies E by 1-q, and the exponent
+corresponding to U_(2t) is a+b-4-t. The q^(a+b) term in the
+parentheses of L starts above this exponent. In the leading group
+q^4(1+q-q^2), the q^4(1-q^2) part cancels the small-exponent part
+of (1-q)[d]W=q^(a-1)[d](1-q^(a+b-4)); the remaining high term
+again lies above the midpoint. The q^5 part gives q^a[d]/(1-q^2),
+with coefficient c(a+d-4-t)-c(a-4-t). The two P terms telescope
+because (1+q^d)[d]=(1-q^(2d))/(1-q). Since
+f(x)=[q^x]P(q)/((1-q)(1-q^2)), they give the remaining two
+terms of (1). The explicit formulas for f follow by multiplying
+P by sum_{x>=0} c(x) q^x.
+
+Sign theorem. If d is even, E is Schur-positive. If d>=3 is odd,
+E is Schur-positive for odd a; for even a its only negative summand
+is -U_0. For d=1, E is Schur-positive at odd a, and -U_4 is its
+only negative summand at even a.
+
+To prove the assertion for d>=2, set x=d+1-t, y=a-4-t. The last
+f-term in (1) is zero. If t>=a-2, then y<=-2 and c(y)=0, so
+e_t=c(x+a-5)-f(x)>=0: a>=6 and c is nondecreasing, and
+c(x)>=f(x) for every integer x. For t<=a-3 one has y>=-1 and
+
+ c(y+d)-c(y)=d/2                               if d is even,
+             floor(d/2)+1_(a-t odd)            if d is odd.
+
+For d=2h the maximum of f(x) on x<=2h+1 is h, by its displayed
+table, including h=1. For d=2h+1, h>=1, the maximum of f on
+x<=2h+1 is h. The only remaining index is t=0, x=2h+2, where
+e_0=h+1_(a odd)-(h+1). This proves the signs for d>=2.
+When d=1, the residual f terms vanish for t>=3. At t=0,1,2,
+the multiplicities are respectively 1_(a odd), 1_(a even),
+and 1_(a odd)-1.
+
+Low positive constituents. For even a and odd d>=3 the following
+entries follow from (1) (both t=1 and t=3 are <=a-3).
+
+           d           3       5       odd >=7
+      [U_2] E          1       2          2
+      [U_6] E          2       2          3
+
+For either parity of a, when d=2, the coefficients of U_0,U_2,U_4
+are 0,0,1. For even d>=4, E contains U_0 once; its U_4
+multiplicity is one at d=4 and two at even d>=6.

@@ -1,0 +1,118 @@
+FixedRank.AnchorClasses.color_free {n : ℕ} (i : Fin n) :
+  FixedRank.AnchorClasses.color (FixedRank.AnchorClasses.free i) = ↑i + 3
+'FixedRank.AnchorClasses.color_free' does not depend on any axioms
+FixedRank.AnchorClasses.size_eq {n : ℕ} (i : FixedRank.AnchorClasses.Slot n) :
+  FixedRank.AnchorClasses.size i =
+    if FixedRank.AnchorClasses.color i < 3 then FixedRank.AnchorClasses.color i + 3 else 1
+'FixedRank.AnchorClasses.size_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.AnchorClasses.preserves {n : ℕ} {σ : Equiv.Perm (FixedRank.AnchorClasses.Slot n)}
+  (h : FixedRank.AnchorClasses.Survives σ) (i : FixedRank.AnchorClasses.Slot n) :
+  FixedRank.AnchorClasses.size (σ i) = FixedRank.AnchorClasses.size i
+'FixedRank.AnchorClasses.preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.AnchorClasses.induced {n : ℕ} {σ : Equiv.Perm (FixedRank.AnchorClasses.Slot n)}
+  (h : FixedRank.AnchorClasses.Survives σ) :
+  ∃ ρ,
+    ∀ (i : FixedRank.AnchorClasses.Slot n),
+      FixedRank.AnchorClasses.color (σ i) = FixedRank.BinaryBridge.index ρ (FixedRank.AnchorClasses.color i)
+'FixedRank.AnchorClasses.induced' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.AnchorClasses.identity_index {n : ℕ} (k : ℕ) : FixedRank.BinaryBridge.index 1 k = k
+'FixedRank.AnchorClasses.identity_index' depends on axioms: [propext, Quot.sound]
+FixedRank.AnchorClasses.unique {n : ℕ} {σ : Equiv.Perm (FixedRank.AnchorClasses.Slot n)} {ρ τ : Equiv.Perm (Fin n)}
+  (hρ : FixedRank.AnchorClasses.Acts σ ρ) (hτ : FixedRank.AnchorClasses.Acts σ τ) : ρ = τ
+'FixedRank.AnchorClasses.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.AnchorClasses.survives_of_acts {n : ℕ} {σ : Equiv.Perm (FixedRank.AnchorClasses.Slot n)}
+  {ρ : Equiv.Perm (Fin n)} (h : FixedRank.AnchorClasses.Acts σ ρ) : FixedRank.AnchorClasses.Survives σ
+'FixedRank.AnchorClasses.survives_of_acts' depends on axioms: [propext, Quot.sound]
+FixedRank.AnchorClasses.mem_fibre {n : ℕ} {σ : Equiv.Perm (FixedRank.AnchorClasses.Slot n)} {ρ : Equiv.Perm (Fin n)} :
+  σ ∈ FixedRank.AnchorClasses.fibre ρ ↔ FixedRank.AnchorClasses.Acts σ ρ
+'FixedRank.AnchorClasses.mem_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.AnchorClasses.fibre_pos (n : ℕ) : 0 < (FixedRank.AnchorClasses.fibre 1).card
+'FixedRank.AnchorClasses.fibre_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.AnchorClasses.collect.{u_1} {n : ℕ} {K : Type u_1} [Field K]
+  (F : Equiv.Perm (FixedRank.AnchorClasses.Slot n) → K) (G : Equiv.Perm (Fin n) → K)
+  (hdead : ∀ (σ : Equiv.Perm (FixedRank.AnchorClasses.Slot n)), ¬FixedRank.AnchorClasses.Survives σ → F σ = 0)
+  (hlive :
+    ∀ (σ : Equiv.Perm (FixedRank.AnchorClasses.Slot n)) (ρ : Equiv.Perm (Fin n)),
+      FixedRank.AnchorClasses.Acts σ ρ → F σ = G ρ) :
+  ∑ σ, F σ = ∑ ρ, ↑(FixedRank.AnchorClasses.fibre ρ).card * G ρ
+'FixedRank.AnchorClasses.collect' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.AnchorClasses.rep_ok {n k : ℕ} (hk : k < n + 3) :
+  FixedRank.AnchorClasses.color (FixedRank.AnchorClasses.rep n k) = k
+'FixedRank.AnchorClasses.rep_ok' depends on axioms: [propext, Quot.sound]
+FixedRank.AnchorClasses.delta_ne.{u_1} {n : ℕ} {K : Type u_1} [Field K] {z : ℕ → K} (hz : Function.Injective z) :
+  FixedRank.AnchorClasses.delta (FixedRank.AnchorClasses.evalAt z 1) ≠ 0
+'FixedRank.AnchorClasses.delta_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.AnchorClasses.delta_zero.{u_1} {n : ℕ} {K : Type u_1} [Field K] (z : ℕ → K)
+  {σ : Equiv.Perm (FixedRank.AnchorClasses.Slot n)} (h : ¬FixedRank.AnchorClasses.Survives σ) :
+  FixedRank.AnchorClasses.delta (FixedRank.AnchorClasses.evalAt z σ) = 0
+'FixedRank.AnchorClasses.delta_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.AnchorClasses.probe_live.{u_1} {n : ℕ} {K : Type u_1} [Field K] (z : ℕ → K) (e : Fin n → ℕ)
+  {σ : Equiv.Perm (FixedRank.AnchorClasses.Slot n)} {ρ : Equiv.Perm (Fin n)} (h : FixedRank.AnchorClasses.Acts σ ρ) :
+  FixedRank.AnchorClasses.probe (FixedRank.AnchorClasses.evalAt z σ) e =
+    ∏ i, FixedRank.BinaryBridge.upper z ρ i ^ e i * FixedRank.BinaryBridge.lower z ρ i ^ (n - 1 - ↑i - e i)
+'FixedRank.AnchorClasses.probe_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.AnchorClasses.detect.{u_1} {n : ℕ} {K : Type u_1} [Field K] [CharZero K] {z : ℕ → K}
+  (hz : Function.Injective z) (F : (FixedRank.AnchorClasses.Slot n → K) → K)
+  (h :
+    ∀ (e : Fin n → ℕ),
+      (∀ (i : Fin n), e i ≤ n - 1 - ↑i) →
+        ∑ σ,
+            FixedRank.AnchorClasses.delta (FixedRank.AnchorClasses.evalAt z σ) *
+                F (FixedRank.AnchorClasses.evalAt z σ) *
+              FixedRank.AnchorClasses.probe (FixedRank.AnchorClasses.evalAt z σ) e =
+          0) :
+  F (FixedRank.AnchorClasses.evalAt z 1) = 0
+'FixedRank.AnchorClasses.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.AnchorClasses.path_id.{u_1} {n : ℕ} {K : Type u_1} [Field K] (z : ℕ → K) {E : List (ℕ × ℕ)}
+  (h : ∀ e ∈ E, e.1 < e.2 ∧ e.2 < n) :
+  FixedRank.AnchorClasses.pathValue (FixedRank.AnchorClasses.evalAt z 1) E = FixedRank.BinaryBridge.bracketEval z E
+'FixedRank.AnchorClasses.path_id' depends on axioms: [propext, Quot.sound]
+FixedRank.AnchorClasses.joint_paths.{u_1} {n d r : ℕ} {K : Type u_1} [Field K] [CharZero K] (hd : 0 < d)
+  [Fintype (FixedRank.BinaryBridge.Path d n r)] :
+  ∃ E U,
+    (∀ (p : FixedRank.BinaryBridge.Path d n r), FixedRank.BinaryBridge.Edges d 0 ↑↑p [] (E p) (U p)) ∧
+      ∀ (pad : (FixedRank.AnchorClasses.Slot n → K) → K),
+        (∀ (z : ℕ → K), Function.Injective z → pad (FixedRank.AnchorClasses.evalAt z 1) ≠ 0) →
+          ∀ (c : FixedRank.BinaryBridge.Path d n r → K),
+            (∀ (e : Fin n → ℕ),
+                (∀ (i : Fin n), e i ≤ n - 1 - ↑i) →
+                  ∀ (x : FixedRank.AnchorClasses.Slot n → K),
+                    ∑ p, c p * FixedRank.AnchorClasses.joint pad (E p) e x = 0) →
+              ∀ (p : FixedRank.BinaryBridge.Path d n r), c p = 0
+'FixedRank.AnchorClasses.joint_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.AnchorClasses.tests_card (n : ℕ) : Fintype.card (FixedRank.AnchorClasses.Tests n) = n.factorial
+'FixedRank.AnchorClasses.tests_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.AnchorClasses.dim_bound.{u_1, u_2} {n d r : ℕ} {K : Type u_1} {V : Type u_2} [Field K] [CharZero K]
+  [AddCommGroup V] [Module K V] [Module.Finite K V] (hd : 0 < d) (pad : (FixedRank.AnchorClasses.Slot n → K) → K)
+  (hpad : ∀ (z : ℕ → K), Function.Injective z → pad (FixedRank.AnchorClasses.evalAt z 1) ≠ 0)
+  (L : (FixedRank.AnchorClasses.Slot n → K) → V →ₗ[K] K)
+  (hV :
+    ∀ (p : FixedRank.BinaryBridge.Path d n r) (E : List (ℕ × ℕ)) (U : List ℕ),
+      FixedRank.BinaryBridge.Edges d 0 ↑↑p [] E U →
+        ∀ (e : FixedRank.AnchorClasses.Tests n),
+          ∃ v,
+            ∀ (x : FixedRank.AnchorClasses.Slot n → K),
+              (L x) v = FixedRank.AnchorClasses.joint pad E (fun i => ↑(e i)) x) :
+  Nat.card (FixedRank.BinaryBridge.Path d n r) ≤ n.factorial * Module.finrank K V
+'FixedRank.AnchorClasses.dim_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.AnchorClasses.ordered_bound.{u_1, u_2} {h d r : ℕ} {K : Type u_1} {V : Type u_2} [Field K] [CharZero K]
+  [AddCommGroup V] [Module K V] [Module.Finite K V] (hd : 0 < d) (hr : 2 * r ≤ (h + 4) * d)
+  (pad : (FixedRank.AnchorClasses.Slot (h + 4) → K) → K)
+  (hpad : ∀ (z : ℕ → K), Function.Injective z → pad (FixedRank.AnchorClasses.evalAt z 1) ≠ 0)
+  (L : (FixedRank.AnchorClasses.Slot (h + 4) → K) → V →ₗ[K] K)
+  (hV :
+    ∀ (p : FixedRank.BinaryBridge.Path d (h + 4) r) (E : List (ℕ × ℕ)) (U : List ℕ),
+      FixedRank.BinaryBridge.Edges d 0 ↑↑p [] E U →
+        ∀ (e : FixedRank.AnchorClasses.Tests (h + 4)),
+          ∃ v,
+            ∀ (x : FixedRank.AnchorClasses.Slot (h + 4) → K),
+              (L x) v = FixedRank.AnchorClasses.joint pad E (fun i => ↑(e i)) x) :
+  Nat.card (FixedRank.BinaryBridge.Word d h (min r (h * d / 2))) ≤ (h + 1) * ((h + 4).factorial * Module.finrank K V)
+'FixedRank.AnchorClasses.ordered_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited AnchorClasses.Slots, 22 theorem declarations
+Audited AnchorClasses.Fibres, 8 theorem declarations
+Audited AnchorClasses.Detect, 21 theorem declarations
+Audited AnchorClasses.Joint, 4 theorem declarations
+Audited AnchorClasses.Dimension, 2 theorem declarations
+Audited AnchorClasses.Words, 3 theorem declarations
+AnchorClasses audit passed for 60 theorem declarations in 6 modules

@@ -1,0 +1,315 @@
+First appearances in Schur functors on binary divisors
+6 December 2026. Research draft.
+
+1. Result and its scope
+
+Over C let P_n=P(Sym^n C^2) be the space of degree n divisors on
+the projective line, and write U_i=Sym^i C^2. Set M_n=pi_*O_D(-3)
+for the universal degree n divisor, with -3 on the line, as in
+slice-bundle.tex. Put M_0=0. All characters here are for SL2.
+For a diagram alpha with r>0 boxes and d columns define
+
+ F_n(alpha,I) = H^0(P_n, S_alpha M_n (I)),      I >= r+2d.
+
+There are virtual characters A_k(alpha,I), independent of n, with
+
+ F_n(alpha,I) = sum_{k=1}^r Sym^(n-k) U_I  A_k(alpha,I).          (1)
+
+Negative symmetric powers vanish. In particular one needs only
+r evaluations to recover the entire sequence, even outside the
+positivity ranges below. Write u_1 <= ... <= u_d for the column
+lengths in INCREASING order, and set L=I-r-2d.
+
+THEOREM. The A_k in (1) are actual modules whenever
+
+ L >= max_{1<=j<=d} ((d-j) sum_{h<j} u_h - 2(j-1)).              (2)
+
+For three columns this reads L >= max(0,u_1-2). Thus it suffices
+that the shortest column have height at most two, with no bound
+on either other column, at the smallest permissible twist. For
+one or two columns (2) imposes no additional condition.
+
+For m=a,b use n=m-2. In the format of the comparison (1) in
+slice-bundle.tex, (1) above gives the following consequence.
+Whenever (2) holds and b-a>0 is even, the virtual character
+
+ Sym^(b-I) U_a F_(a-2)(alpha,I)
+       - Sym^(a-I) U_b F_(b-2)(alpha,I)                           (3)
+
+is genuine, for a>=2. Indeed for I<=a set s=a-I, t=b-I.
+The k-th residual factor in (1) is the centered Gaussian
+G(m+c_k,I), where c_k=I-k-2>=0. Apply the theorem of
+scalar-even.txt to each A_k with these s,t,c_k. For I>a the
+subtraction vanishes. This statement concerns a family of bundle
+comparisons. Identifying all the needed ordinary Foulkes slices
+with this family for three or more odd letters is a separate
+problem, discussed in Section 6. No general comparison is assumed.
+
+2. A support filtration preserved by every permutation of the marks
+
+Let Z_(n,r) be the r-fold fiber product of the universal degree n
+divisor over P_n. A point is (F;x_1,...,x_r) with F(x_i)=0. The
+tensor product M_n^tensor r is the direct image from Z_(n,r)
+of degree -3 in every marked point. The scheme is finite flat over
+P_n and reduced, by monic polynomial division and the dense
+squarefree locus. For 0<=k<=min(n,r) let Z_<=k be the reduced
+closure of the squarefree locus with at most k distinct marks,
+and set Z_<=0 empty. Restrict successively to smaller supports.
+Write B_(r,k) on P_k for the direct image at n=k of the kernel
+of restriction from Z_<=k to Z_<=k-1, with the -3 twists included.
+It carries an action of the whole symmetric group S_r.
+
+At arbitrary n>=k the corresponding kernel, pushed to P_n and
+twisted by I, will be
+
+  mult_* ( B_(r,k)(I) external tensor O_(P_(n-k))(I) ),           (4)
+
+where mult adds the two divisors. All symbols in (4) are sheaves.
+To prove (4), split F=T C, deg T=k, and take all marks in T.
+Restriction to this incidence gives a map to the right hand side.
+It is injective since the kernel already vanishes on smaller
+supports and each squarefree tuple of support k has a unique T.
+The restriction vanishes over smaller supports in T by density.
+We prove surjectivity, including at multiple roots, next.
+
+On a monic chart at degree k the kernel is generated, as an ideal
+in the marked coordinate ring, by
+
+  Delta_B = product_{i<j in B} (x_i-x_j),      |B|=k.             (5)
+
+Here and below a monic chart excludes one point of the line from
+the entire divisor, so all the line bundles in the marks trivialize.
+For proof order a tuple by its word of first appearances, 0 for an
+old mark and 1 for a new one. Order these binary words with 0
+before 1. At support k a fixed word of k ones has the following
+parameter scheme. Use k ordered pivot roots at its ones, and let
+each zero slot be any root of the product of the pivot factors
+already encountered. The product of all pivot factors is T. This
+parameter ring is finite free over the polynomial ring of the pivot
+roots, by monic division, and reduced by generic distinctness.
+
+Suppose an element vanishes on all prior words and smaller supports.
+In the chosen word replace one later pivot by an earlier pivot,
+keeping F and all other slots unchanged. Over distinct roots this
+yields either a smaller support or a prior word, since the first
+change is from 1 to 0. So the substituted polynomial vanishes
+identically in the parameter ring, by reducedness. Subtracting
+this zero proves divisibility by the corresponding pivot difference.
+The parameter ring is free over the pivot polynomial ring, so the
+product of the pairwise differences divides the restriction, by
+applying unique factorization to each coordinate in a free basis.
+After division the quotient lifts as a polynomial in the marked
+slots, since all parameters are slots. Multiply the lift by (5)
+for this set of pivots. It vanishes on all smaller supports and all
+prior words, since at the first changed position a designated pivot
+repeats a preceding pivot. Subtract and continue. This proves (5).
+
+In (4) the generators on the right are therefore Delta_B times
+polynomials in the slots and coefficients of T,C. On tuples where
+Delta_B is nonzero, T is the product of the factors of the B slots
+and C is the monic quotient of F by T. Replace T,C by these
+polynomials, using the quotient from polynomial division whether
+or not the remainder vanishes. Multiplication by Delta_B makes
+the result agree also where the B slots repeat, by reducedness.
+This constructs a lift on the left vanishing on smaller supports.
+These monic charts cover, and the original restriction is intrinsic
+and equivariant, proving (4).
+
+Taking the Specht-alpha multiplicity in B_(r,k) gives a sheaf
+B_(alpha,k). Its Euler character after twisting by I is A_k.
+Exactness of the isotype projection, finiteness of mult, and
+the product formula for Euler characteristics give (1) with
+Euler characteristics on the left. These equal H^0 by the
+vanishing argument in Section 4.
+
+3. A finer filtration for columns
+
+Take the alternating part in consecutive groups of u_1,...,u_d
+slots. This is equivalent to taking the product of exterior powers.
+At n=k, filter the support kernel B_(r,k) in this alternating part
+by the numbers w_i of new roots in group i, earlier words first
+in increasing lexicographic order of (w_1,...,w_d). Concretely
+take successive kernels of restrictions to these strata. Put
+
+ k_i=sum_{h<=i} w_h,    k_0=0,    k_d=k,    v_i=u_i-w_i.
+
+Require 0<=w_i<=u_i and 0<=v_i<=k_(i-1). Each group consists
+of w_i new roots and v_i distinct old roots selected from the
+prefix of degree k_(i-1). Repetitions inside a group already
+give zero. Let Y=product_i P_(w_i) carry the new divisors D_i,
+and f_i:Y->P_(k_(i-1)) send them to the sum of the earlier ones.
+The graded term at w, including the twist I and pushed by the
+finite map Y->P_k, is
+
+ O_Y(I-k-2,...,I-k-2) tensor
+           product_{i=2}^d f_i^*( exterior^(v_i) M_(k_(i-1)) ).   (6)
+
+Here is a verification of the claimed equality of sheaves.
+On a monic chart use designated ordered new slots first in each
+group and ordered old slots afterwards. For the old slots use the
+full fiber product of the earlier prefix divisor, permitting
+repetitions. This parameter ring is again free over the new-slot
+polynomial ring and reduced. Restriction to these parameters
+detects the graded term, since permutations inside groups give
+every ordering. A restriction vanishing on earlier strata and
+smaller supports is divisible by the Vandermonde of all k new
+slots. Indeed replace one new slot by any earlier new one, holding
+F and all other slots fixed, as in Section 2. Within the same
+group the substituted value vanishes by alternation. Across groups
+the first changed group has fewer new roots, or some group has
+repeated slots, or the support decreases. The free-module argument
+again gives divisibility by the whole product.
+
+The quotient is symmetric in the new slots of each group and
+alternating in its old slots. Conversely lift any such quotient
+to a polynomial in the slots, multiply by the new-slot Vandermonde
+and alternate in the full groups. Earlier strata give zero.
+Indeed at the first group with fewer than the designated number
+of new roots, the preceding groups have used up all their new
+roots in the designated slots if the Vandermonde is nonzero.
+On the chosen stratum the same induction forces precisely the new
+roots into the designated positions. The surviving permutations
+of the two subgroups all give the original value after signing,
+so only a nonzero scalar normalization is needed. Thus every such
+quotient is obtained. Descent along the symmetric new slots gives
+Y, and alternation in the old slots gives the exterior powers by
+finite flat base change. This assertion can also be checked on
+the monic chart by taking invariants of the new-slot coefficients,
+since the monic old-slot equations are symmetric in them. The
+homogeneous Vandermonde is a product of brackets of degree k-1
+at each new point. Removing it leaves degree I-3-(k-1)=I-k-2
+there. These invariant brackets prove the indicated gluing.
+
+4. A sufficient vanishing bound
+
+On a single P_m a product of exterior powers of M_m of orders
+e_1,...,e_f has zero higher cohomology after a twist J satisfying
+
+            J >= sum_{l:e_l>0} (e_l+2).                          (7)
+
+We can assume all e_l<=m, since otherwise the bundle is zero.
+For m>0 let Q be the quotient of U_(m+1) O by U_1 O(-1) under
+multiplication by the universal form. Then det Q=O(2) and
+M_m=Q^*(-1) by the divisor sequence as in slice-bundle.tex.
+Thus each positive-order exterior power equals
+exterior^(m-e_l) Q (-e_l-2). After complementing, the remaining
+twist is nonnegative. Resolve the tensor powers of Q using the
+two-term presentation, taking exterior summands in characteristic
+zero. Homological degree h has twists >=-h. Top cohomology on P_m
+therefore requires h>=m+1 and has total degree m-h<0. Degree zero
+cohomology has total degree -h<=0. This proves (7), including
+Schur summands of the exterior products. The case of a point is
+immediate. This also proves the vanishing used in (1).
+
+To analyze (6), filter each prefix M_(k_(i-1)) by restricting to
+successive earlier divisors D_1,...,D_(i-1), in this order.
+For the j-th piece the kernel of restriction from the first j
+divisors to the first j-1 is
+
+   M_(w_j)(-3-k_(j-1)) tensor product_{h<j} O_h(-1),             (8)
+
+where M_m(t) in this display denotes the direct image of O(t)
+on the universal divisor, so M_m(-3)=M_m in our earlier notation.
+Formula (8) follows from the exact sequence for a sum of Cartier
+divisors. The twist on the line is important. For each i choose
+orders e_(ij) from these pieces, j<i, summing to v_i. Exterior
+filtration and tensor products give a filtration on Y whose
+terms separate over the individual P_(w_j). In place of (7), for
+M_m(-3-p) an order e>0 costs e+p+2 in the sufficient twist.
+Indeed the quotient Q now uses multiplication of U_(p+1) into
+U_(m+p+1), with determinant O(p+2), and the same proof works.
+
+At factor j the total sufficient twist, counting also the explicit
+O_j(-1)'s of (8), is at most
+
+ sum_{i>j} ( sum_{j<h<i} e_(ih)
+                  + e_(ij) + k_(j-1)+2 )
+ <= sum_{i>j} v_i + (d-j)(k_(j-1)+2).
+
+The available twist I-k-2 is sum_i v_i + 2(d-1)+L. Hence it
+suffices that
+
+  L >= (d-j)k_(j-1) - 2(j-1) - sum_{i<=j} v_i                   (9)
+
+for all j and all allowed words. This follows from (2), since
+k_(j-1)<=sum_{h<j}u_h. The product formula and exact sequences
+give higher-cohomology vanishing for the alternating part of the
+support kernel. The Specht-alpha multiplicity is a direct summand
+of that part by the column antisymmetrizer (equivalently, by
+successive vertical Pieri). Thus A_k is genuine, as claimed.
+
+The stronger word-specific test (9) also applies for an individual
+k. For three columns of lengths x<=y<=z it suffices that
+
+                 L >= min(x, k-z) - 2.                           (10)
+
+Indeed use the column order x,z,y in this case. Only j=2 needs
+attention, and x-v_2=k_2-z<=min(x,k-z). Formula (9) does not
+require that the column order originally be increasing.
+
+5. Independent finite calculations
+
+For a product of exterior powers the left side of (1) can be
+computed directly from the universal sequence. In the exterior
+factor of order u take the term
+
+ (-1)^(u-h) U_(u-h) exterior^h U_(n+1) O(-h),    0<=h<=u.
+
+Take global Euler characteristics of these products, then use dual
+Jacobi-Trudi to recover S_alpha. Recover the A_k recursively by
+subtracting the terms of smaller support in (1). Independently
+one may calculate the alternating-part support contribution via
+(6) and (8), splitting the orders by every array e_(ij). This
+last computation uses the identity
+
+ exterior^e M_m(-3-p)
+   = sum_h (-1)^(e-h) Sym^(e-h) U_(p+1)
+                           exterior^h U_(m+p+1) O(-h)
+
+in the Grothendieck group. See check_many_conductor.py for the
+precise finite ranges and results. Finite tests do not establish
+the general positivity bound.
+
+6. The extraction problem
+
+In odd-many.txt set the two even letters to the centered binary
+pair and let W be the d-dimensional space of positive odd letters.
+With z recording outer count, the nonempty classes of cardinality
+h have underlying representation U_(m-h) tensor exterior^h W.
+They contribute a symmetric series for even h and an exterior
+series for odd h, omitting h>m. The empty class contributes the
+symmetric series of U_m. One can extract the entire small-odd-
+radius expression at once in the representation ring below.
+Write S_t for a symmetric series and E_t for an exterior series.
+Then, before the binary Weyl difference, the character for tail
+tau is the coefficient of z^n S_(tau') W in
+
+ S_z(U_m) E_z(U_(m-1) tensor W) S_(-1)(U_1 tensor W)
+       product_{h>=2} T_z(U_(m-h) tensor exterior^h W),          (11)
+
+where T=S or E according to the parity above. The series at -1
+is graded by W-degree, so each requested coefficient is finite.
+The formula follows from the empty, singleton and higher classes
+and the inverse cross factor. As in odd-many.txt only the relevant
+dominant binary highest weights are to be read from the result.
+
+For d=2 the unique nonsingleton class is a determinant times
+U_(m-2), allowing the change of variables and Euler correction
+of slice-bundle.tex. For d=3 there are three paired classes
+and a triple exterior class. For example, putting Y_i=z u_i
+and X=z u_1 u_2 makes the first two inverse cross factors use
+X/Y_2 and X/Y_1; the third uses X Y_3/(Y_1 Y_2).
+It is therefore not justified to replace the singleton quotient
+by three copies of the same universal bundle using that change of
+variables. Nor does (11) directly have empty factor U_(m-2).
+A derivation of a sum of (3) with controlled residue and boundary
+terms would extend the conclusion to the corresponding ordinary
+multiplicities. Neither this further step nor arbitrary odd gaps
+are proved by the support filtration.
+
+Check results. Running python3 -B check_many_conductor.py tested
+90 choices of columns and twist, 644 support identities together
+with Schur positivity, and 180 zero terms beyond the support bound.
+The columns have heights between one and four, length at most
+four, and total size at most nine. The two twists used are the
+bound in (2) and one more.

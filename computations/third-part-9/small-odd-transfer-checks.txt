@@ -1,0 +1,28 @@
+k 3 nonnegative binomial coefficients 111
+k 4 nonnegative binomial coefficients 870
+k 5 orthants 20 320 bounded comparisons 6397
+k 6 orthants 20 640 bounded comparisons 12797
+k 7 orthants 20 100 bounded comparisons 1994
+k 8 orthants 20 160 bounded comparisons 3194
+k 9 orthants 100 100 bounded comparisons 9990
+k 10 orthants 100 100 bounded comparisons 9990
+k 11 orthants 100 100 bounded comparisons 9985
+k 12 orthants 100 100 bounded comparisons 9985
+k 13 orthants 100 100 bounded comparisons 9979
+k 14 orthants 100 100 bounded comparisons 9979
+k 15 orthants 100 100 bounded comparisons 9972
+k 16 orthants 100 100 bounded comparisons 9972
+k 17 orthants 100 100 bounded comparisons 9964
+k 18 orthants 100 100 bounded comparisons 9964
+k 19 orthants 100 100 bounded comparisons 9955
+k 20 orthants 100 100 bounded comparisons 9955
+k 21 orthants 100 100 bounded comparisons 9945
+k 22 orthants 100 100 bounded comparisons 9945
+k 23 orthants 100 100 bounded comparisons 9934
+k 24 orthants 100 100 bounded comparisons 9934
+k 25 orthants 100 100 bounded comparisons 9922
+k 26 orthants 100 100 bounded comparisons 9922
+k 27 orthants 100 100 bounded comparisons 9909
+k 28 orthants 100 100 bounded comparisons 9909
+k 29 orthants 100 100 bounded comparisons 9895
+k 30 orthants 100 100 bounded comparisons 9895

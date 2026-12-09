@@ -1,0 +1,109 @@
+FixedRank.Blocks.index_offset {n : ℕ} {x : Fin n → ℝ} (hx : Antitone x) (b : ℝ) :
+  ∃ c, ∀ (i : Fin (FixedRank.Blocks.size x b)), ↑(FixedRank.Blocks.index x b i) = c + ↑i
+'FixedRank.Blocks.index_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Blocks.prod_classes.{u_1} {n : ℕ} {M : Type u_1} [CommMonoid M] (x : Fin n → ℝ) (f : Fin n → M) :
+  ∏ b ∈ Finset.image x Finset.univ, ∏ i, f (FixedRank.Blocks.index x b i) = ∏ i, f i
+'FixedRank.Blocks.prod_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Blocks.prod_pairs.{u_1} {n : ℕ} {M : Type u_1} [CommMonoid M] (x : Fin n → ℝ) (f : Fin n → Fin n → M) :
+  ∏ b ∈ Finset.image x Finset.univ,
+      ∏ j, ∏ i with i < j, f (FixedRank.Blocks.index x b i) (FixedRank.Blocks.index x b j) =
+    ∏ j, ∏ i with i < j ∧ x i = x j, f i j
+'FixedRank.Blocks.prod_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Blocks.masked_det.{u_1} {n : ℕ} {R : Type u_1} [CommRing R] (x : Fin n → ℝ) (F : Fin n → Fin n → R) :
+  (FixedRank.Blocks.masked x F).det =
+    ∏ b ∈ Finset.image x Finset.univ,
+      (Matrix.of fun i j => F (FixedRank.Blocks.index x b i) (FixedRank.Blocks.index x b j)).det
+'FixedRank.Blocks.masked_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Blocks.masked_sum.{u_1} {n : ℕ} {R : Type u_1} [CommRing R] (x : Fin n → ℝ) (F : Fin n → Fin n → R) :
+  (FixedRank.Blocks.masked x F).det = ∑ π ∈ FixedRank.Blocks.subgroup x, ↑↑(Equiv.Perm.sign π) * ∏ i, F (π i) i
+'FixedRank.Blocks.masked_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Blocks.shift_factor {n : ℕ} (x : Fin n → ℝ) (l : Fin n → ℕ) (φ : Fin n → ℝ) :
+  (∑ π ∈ FixedRank.Blocks.subgroup x,
+        ↑↑(Equiv.Perm.sign π) * FixedRank.Extraction.shiftMode (FixedRank.Conditioned.shift l π) φ) *
+      FixedRank.Extraction.phase φ (FixedRank.Walls.wallIndex l) =
+    ∏ b ∈ Finset.image x Finset.univ,
+      FixedRank.Walls.alternant (FixedRank.Walls.wallIndex l ∘ FixedRank.Blocks.index x b) fun j =>
+        FixedRank.Conditioned.wave (φ (FixedRank.Blocks.index x b j))
+'FixedRank.Blocks.shift_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Blocks.correction_bound {n : ℕ} (x : Fin n → ℝ) (l : Fin n → ℕ) (hl : Antitone l) (φ : Fin n → ℝ) :
+  ‖FixedRank.Conditioned.correction (FixedRank.Blocks.subgroup x) l φ‖ ≤
+    (↑(FixedRank.Blocks.subgroup x).card)⁻¹ * (FixedRank.Blocks.gapProduct x l * FixedRank.Blocks.angular x φ)
+'FixedRank.Blocks.correction_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Blocks.double_bound {n : ℕ} (x : Fin n → ℝ) (hx : ∀ (i : Fin n), 0 < x i) (l : Fin n → ℕ) (hl : Antitone l)
+  (φ : Fin n → ℝ) :
+  ‖FixedRank.Blocks.internal x φ * FixedRank.Conditioned.correction (FixedRank.Blocks.subgroup x) l φ‖ ≤
+    (↑(FixedRank.Blocks.subgroup x).card)⁻¹ * FixedRank.Blocks.gapProduct x l * FixedRank.Blocks.angular x φ ^ 2
+'FixedRank.Blocks.double_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Blocks.weylFactor_split {n : ℕ} (x φ : Fin n → ℝ) :
+  FixedRank.Coupling.weylFactor x φ =
+    FixedRank.Blocks.internal x φ * (↑(FixedRank.Blocks.crossBase x) * FixedRank.Blocks.crossPerturb x φ)
+'FixedRank.Blocks.weylFactor_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Blocks.crossBase_pos {n : ℕ} {x : Fin n → ℝ} (hx : ∀ (i : Fin n), 0 < x i) (ho : Antitone x) :
+  0 < FixedRank.Blocks.crossBase x
+'FixedRank.Blocks.crossBase_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Blocks.internal_sum {n : ℕ} (x φ : Fin n → ℝ) (hx : ∀ (i : Fin n), 0 < x i) (ho : Antitone x) :
+  FixedRank.Blocks.internal x φ =
+    ∑ σ ∈ FixedRank.Blocks.subgroup x,
+      ↑↑(Equiv.Perm.sign σ) *
+        ((FixedRank.Extraction.phase φ fun i => ↑i) / FixedRank.Extraction.phase φ fun i => ↑(σ i))
+'FixedRank.Blocks.internal_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Blocks.wall_expansion {n : ℕ} (x : Fin n → ℝ) (hx : ∀ (i : Fin n), 0 < x i) (ho : Antitone x) (l : Fin n → ℕ)
+  (φ : Fin n → ℝ) :
+  FixedRank.Blocks.wall x l φ =
+    (↑(FixedRank.Blocks.subgroup x).card)⁻¹ *
+      ∑ π ∈ FixedRank.Blocks.subgroup x,
+        ∑ σ ∈ FixedRank.Blocks.subgroup x,
+          ↑↑(Equiv.Perm.sign π) * ↑↑(Equiv.Perm.sign σ) * FixedRank.Extraction.shiftMode (FixedRank.Proxy.atom l π σ) φ
+'FixedRank.Blocks.wall_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Blocks.count_le {n : ℕ} (x : Fin n → ℝ) : FixedRank.Blocks.count x ≤ FixedRank.Weighted.pairs n
+'FixedRank.Blocks.count_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Blocks.gapProduct_ge_one {n : ℕ} (x : Fin n → ℝ) (l : Fin n → ℕ) (hl : Antitone l) :
+  1 ≤ FixedRank.Blocks.gapProduct x l
+'FixedRank.Blocks.gapProduct_ge_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Blocks.angular_radius {d : ℕ} (x : Fin (d + 2) → ℝ) (θ : Fin (d + 1) → ℝ) :
+  FixedRank.Blocks.angular x (Fin.cons 0 θ) ≤ (2 * FixedRank.Decay.radius θ) ^ FixedRank.Blocks.count x
+'FixedRank.Blocks.angular_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Blocks.balanced_centered {n : ℕ} {x m : Fin n → ℝ} {l : Fin n → ℕ} {π σ : Equiv.Perm (Fin n)}
+  (hπ : π ∈ FixedRank.Blocks.subgroup x) (hσ : σ ∈ FixedRank.Blocks.subgroup x)
+  (h : FixedRank.Contrast.Balanced x fun i => m i - ↑(l i)) :
+  FixedRank.Contrast.Balanced x (FixedRank.Blocks.centered l m π σ)
+'FixedRank.Blocks.balanced_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Blocks.gaussian_det {n : ℕ} {x l m t : Fin n → ℝ} (hx : Antitone x)
+  (hm : ∀ (i j : Fin n), x i = x j → m i = m j) (ht : ∀ (i j : Fin n), x i = x j → t i = t j) :
+  ∑ σ ∈ FixedRank.Blocks.subgroup x, ↑↑(Equiv.Perm.sign σ) * ∏ i, FixedRank.Blocks.entry l m t (σ i) i =
+    FixedRank.Blocks.mainTerm x l m t
+'FixedRank.Blocks.gaussian_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Blocks.centered_weight {n : ℕ} {x m t : Fin n → ℝ} (l : Fin n → ℕ)
+  (hm : ∀ (i j : Fin n), x i = x j → m i = m j) (ht : ∀ (i j : Fin n), x i = x j → t i = t j) {π : Equiv.Perm (Fin n)}
+  (hπ : π ∈ FixedRank.Blocks.subgroup x) (σ : Equiv.Perm (Fin n)) :
+  Real.exp (-FixedRank.Contrast.normSq (FixedRank.Blocks.centered l m π σ) t / 2) =
+    ∏ i, FixedRank.Blocks.entry (fun j => ↑(l j)) m t ((σ * π⁻¹) i) i
+'FixedRank.Blocks.centered_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Blocks.signed_gaussian {n : ℕ} {x m t : Fin n → ℝ} (l : Fin n → ℕ) (hx : Antitone x)
+  (hm : ∀ (i j : Fin n), x i = x j → m i = m j) (ht : ∀ (i j : Fin n), x i = x j → t i = t j) :
+  ∑ π ∈ FixedRank.Blocks.subgroup x,
+      ∑ σ ∈ FixedRank.Blocks.subgroup x,
+        ↑↑(Equiv.Perm.sign π) * ↑↑(Equiv.Perm.sign σ) *
+          Real.exp (-FixedRank.Contrast.normSq (FixedRank.Blocks.centered l m π σ) t / 2) =
+    ↑(FixedRank.Blocks.subgroup x).card * FixedRank.Blocks.mainTerm x (fun i => ↑(l i)) m t
+'FixedRank.Blocks.signed_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Blocks.model_phase {d : ℕ} (a : ℕ) (l : Fin (d + 2) → ℕ) (w : Fin (d + 2) → ℝ)
+  (π σ : Equiv.Perm (Fin (d + 2))) (θ : Fin (d + 1) → ℝ) :
+  FixedRank.Conditioned.wave (FixedRank.TiltGaussian.coord w (Fin.cons 0 θ)) ^ a *
+      FixedRank.Extraction.shiftMode (FixedRank.Proxy.atom l π σ) (Fin.cons 0 θ) =
+    FixedRank.Conditioned.wave
+      (FixedRank.Contrast.lin (FixedRank.Contrast.free (FixedRank.Blocks.centered l (fun i => ↑a * w i) π σ)) θ)
+'FixedRank.Blocks.model_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Blocks.model_shift {d : ℕ} (a g : ℕ) (l : Fin (d + 2) → ℕ) (x w : Fin (d + 2) → ℝ)
+  (π σ : Equiv.Perm (Fin (d + 2))) (θ : Fin (d + 1) → ℝ) :
+  FixedRank.TiltIntegral.model a g x w θ * FixedRank.Extraction.shiftMode (FixedRank.Proxy.atom l π σ) (Fin.cons 0 θ) =
+    ↑(FixedRank.Extraction.H a g x) *
+      (FixedRank.Separated.gaussian a g x w θ *
+        FixedRank.Conditioned.wave
+          (FixedRank.Contrast.lin (FixedRank.Contrast.free (FixedRank.Blocks.centered l (fun i => ↑a * w i) π σ)) θ))
+'FixedRank.Blocks.model_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Blocks.Classes, 23 theorem declarations
+Audited Blocks.Alternants, 42 theorem declarations
+Audited Blocks.Model, 14 theorem declarations
+Audited Blocks.Modes, 11 theorem declarations
+Blocks audit passed for 90 theorem declarations in 4 modules

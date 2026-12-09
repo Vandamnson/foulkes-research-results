@@ -1,0 +1,141 @@
+A uniform two-shift inequality for Gaussian characters
+6 December 2026
+
+Theorem. Write [l]=ch Sym^(l-1) C^2 and G(n,r)=ch exterior^r
+Sym^(n-1) C^2. Let C_s=x^s+x^(-s). If min(r,n-r)>=30 then
+
+                        C_s G(n,r) >= 0                          (1)
+
+for every integer 1<=s<=n, in the ordinary SL2 character order.
+The proof uses elementary estimates and a bounded integer check.
+The estimates alone apply when r<=n/2 and either r>=60 or
+r>=30 and n>=10r.
+
+In particular, in the notation of odd-strip-transfer.txt, F_t
+and T_z are genuine for every t when r>=30. This also completes
+the t=1 interior comparison for all r>=1 when combined with the
+three coprimality tests. Indeed gcd(m,r)=1 or gcd(m-1,r)=1 is
+handled there. If gcd(m+1,r)=1, use G(m,r)=ch Sym^r U_d,
+d=m-r. Then [2b] G(m,r)/[d+1] is genuine by the coprime
+rational Catalan result in newton-top.txt with parameters r,d+1.
+Since C_(d-1)[d+1]=[2d]+[2], this handles the third case.
+For all three gcds to exceed one requires three distinct prime
+divisors of r, since m is even. Thus r>=30 in the leftover cases.
+
+1. The sign integral
+
+By symmetry take 30<=r<=n/2. Put p=r/n, q=1-p, v=n/r, and
+            phi(theta)=G(n,r)(exp(i theta))/binom(n,r).
+For any l, [l] C_s=[l+s]+[l-s], with negative lengths interpreted
+by antisymmetry. Only lengths 1<=j<s can have a negative coefficient.
+For j of the correct parity, j-1 congruent to r(n-r)+s mod 2,
+the coefficient of [j] in (1) has the sign of
+
+    I=integral_0^(pi/2) phi(theta) sin(theta) sin(j theta)
+                                      cos(s theta) d theta.       (2)
+
+This is sine orthogonality on [0,pi] and reflection about pi/2.
+The opposite parity has zero coefficient. In what follows it is
+enough that 1<=j,s<=n. For the estimates set y=n theta and
+normalize (2) by the positive factor n^3 r^(3/2)/j.
+
+2. Central interval
+
+For 0<=y<=pi the sine quotient for the Gaussian gives
+       0 <= phi(theta) <= exp(-r q y^2/6).
+In fact phi is the product over i=1,...,r of
+sinc((n-r+i) theta)/sinc(i theta), where sinc(u)=sin(u)/u.
+For 0<=b<=a<pi, Euler's sine product gives
+  log sinc(a)-log sinc(b) <= -(a^2-b^2)/6
+by log(1-u)-log(1-w)<=-(u-w) for 0<=w<=u<1. The sum of the
+differences of squares before multiplying by theta^2 is
+r(n-r)(n+1). At the endpoint use continuity. Also for 0<=y<=1
+                   phi(theta) >= exp(-r y^2/5)
+by sinc(a)>=1-a^2/6>=exp(-a^2/5) on [0,1] and sinc(b)<=1.
+
+On 0<=y<=2/sqrt(r) each sine divided by its argument is >=0.97
+and the cosine is >=0.93. This interval contributes at least
+       (8/3)(0.97)^2(0.93) exp(-4/5) > 1
+after normalization. The integrand is nonnegative up to y=pi/2.
+The absolute contribution from pi/2<=y<=pi is at most
+   integral_Y^infinity u^2 exp(-u^2/12) du
+       <= 6(Y+6/Y)exp(-Y^2/12) < 0.12,    Y=pi sqrt(30)/2,
+using u=sqrt(r)y, q>=1/2, integration by parts and the elementary
+Gaussian tail bound. Here and below we use
+|sin(theta) sin(j theta) cos(s theta)| <= j theta^2.
+
+3. A uniform characteristic-function estimate
+
+For pi<=y<=n pi/2 put A=|sin y|/(n sin theta). Then
+                 A <= min(1/3, pi/(2y)).
+The second bound follows from concavity of sine. It implies the
+first for y>=5. For pi<=y<=5 use sinc(theta)>=0.99 since n>=60,
+and |sin y|<=1, giving the first bound as well.
+
+For every rho>0 we have
+ |phi(theta)| <= 3 sqrt(r)
+     (p q^(v-1) (1+rho^2+2 rho A)^(v/2) / rho)^r.               (3)
+Indeed the unnormalized character is the coefficient of z^r in
+  product_(k=0)^(n-1) (1+z exp(i(n-1-2k)theta)).
+On |z|=rho, apply the arithmetic-geometric mean inequality to the
+squared moduli. The geometric sum of the phases has modulus n A.
+Use the Cauchy coefficient bound and
+  1/binom(n,r) <= 3 sqrt(r) p^r q^(n-r),
+which follows from the factorial bounds
+sqrt(2 pi h)(h/e)^h <= h! <= sqrt(2 pi h)(h/e)^h exp(1/(12h)).
+
+We bound the remaining absolute contribution by
+               r^(3/2) integral_pi^(n pi/2) y^2 |phi| dy.        (4)
+All estimates below bound (4) by less than 0.5 in their stated
+ranges. Decimal bounds are rounded outwards. The powers of r
+times geometric factors attain their maxima at the indicated
+lower endpoints by logarithmic differentiation.
+
+4. Moderate ratios 2<=v<=25
+
+Assume either r>=60 or both r>=30 and v>=10. On pi<=y<=32
+use rho=p/q in (3). The base in parentheses simplifies to
+       (1-2pq(1-A))^(v/2) <= exp(-2q/3).
+Thus this part of (4) is at most r^2 32^3 exp(-2rq/3).
+For r>=60 and q>=1/2 this is at most 60^2 32^3 exp(-20)<0.244.
+For r>=30 and q>=0.9 it is at most 30^2 32^3 exp(-18)<0.450.
+
+For y>=32 we have A<=0.05. Use rho=sqrt(p/q) in (3). The
+logarithm of the base is at most
+      f(v)=(log p+(v-1)log q)/2 + 0.05 sqrt(v-1).
+Its derivative is (log q+0.05/sqrt(v-1))/2<0 on [2,25], by
+log q<=-1/v and 0.05 v < sqrt(v-1). Thus the base is at most
+exp(f(2))<0.526 throughout and at most exp(f(10))<0.26 for v>=10.
+The contribution to (4) is bounded by r^2(25 pi r/2)^3 times
+0.526^r for r>=60, or times 0.26^r when r>=30 and v>=10.
+These bounds are below 0.001 and 0.00001, respectively.
+
+5. Large ratios v>=25
+
+Put B=max(A,sqrt(p)) and choose rho=p/B in (3). The logarithm
+of the base, less log B, is bounded by
+      (v-1)log q + p/(2B^2) + A/B <= -q + 1/2 + 1 <= 0.54.
+Thus |phi|<=3 sqrt(r) (1.72 B)^r. Since B^r<=A^r+p^(r/2),
+the part from A^r in (4) is at most
+  3 r^2 (1.72/3)^r (3 pi/2)^3 (1/3+1/(r-3)) < 0.006,
+by integrating the two bounds on A on either side of 3 pi/2.
+The other part is at most
+      r^2 (v r pi/2)^3 (1.72/sqrt(v))^r < 0.019
+by taking v=25 and r=30. This completes the integral proof.
+
+6. Bounded remainder
+
+Run python3 -B check_odd_gaussian.py with assertions enabled.
+The program uses the ordinary Gaussian Pascal recurrence on
+integer coefficient arrays. If mu_l is the multiplicity of [l]
+in G(n,r), the only inequalities needed are
+              mu_l <= mu_(2s-l)       (1<=l<s<=n).
+Indeed the negative term [l-s] is then matched at [s-l] by the
+positive term [(2s-l)-s] of [2s-l] C_s. For fixed l the minimum
+on the right runs through lengths l+2,l+4,...,2n-l. As l decreases
+by two, this interval gains just its two new endpoints. This is
+the parity-specific running minimum in the script.
+
+The complete remaining range is 30<=r<60 and 2r<=n<10r.
+The recorded run in odd-gaussian-checks.txt covers 10,680
+rectangles, 2,954,100 shifts and 483,731,720 reflected comparisons.

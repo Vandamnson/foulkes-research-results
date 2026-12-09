@@ -1,0 +1,75 @@
+What the fixed-width strip certificates prove
+6 December 2026 | Computer-assisted research draft for independent review
+
+Fix a third part w>=6. Write c_0=floor(3(w-1)/2) and let c_1
+be the smallest odd integer >=c_0. Use c=c_1 if w is even and
+b-a is odd, c=c_0 otherwise. Then w<=c<=2w-4.
+
+The test. At this cutoff compute the stable top multiplicities
+a_z(h) of D_z by (1)-(2) of strip-terminal.txt. Use the paired
+initial cover of strip-odd-low.txt if w is even and b-a is odd,
+and the ordinary ascending cover of strip-low-repair.txt otherwise.
+Include the resulting finite debit at z=c-1. Starting with zero
+far to the left, for z=c-1,...,2 compute the least prefixes
+      b_z(h)=max(b_z(h-1), b_z(h-z)+b_(z+1)(h)-a_z(h)).
+Here the finite debit replaces b_c. The test is
+                   a_1(h)>=b_2(h) for all h.                     (T)
+In this formula a_(c-1) is raw when the debit is entered via b_c.
+
+Consequence. If (T) holds, there is an M_0(w,c) such that for
+every M>=M_0 with the chosen parity, the following one certificate
+works simultaneously for all 0<=u<=floor((M-1)/2).
+Take a=c+u, b=c+M-u and the full virtual slice Z(a) of
+newton-tail.txt. It admits a decomposition
+   Z(a)=sum_(z=1)^c R_(c-z) Q_z + sum_(z=2)^c Y_(c-z) T_z,
+with every summand genuine, Y_i and R_i genuine, and all Y_i
+and R_i independent of u. This proves the ordinary comparison at
+every valid three-row label (ab-j-w,j,w) throughout that range.
+The stronger assertion about the common certificate is the point
+of the result. Eventual ordinary comparison at each fixed rank
+was already the subject of earlier asymptotic work in this project.
+
+Proof. The change of basis and the transfers are those in
+newton-alt-eight.txt, Section 1, with M=N-2c. Here
+ Q_z=G(M,u+z)-G(M,u-z),     T_z=[M-z+1]Q_(z-1)-[z]Q_z.
+The positive signs for T_z use that section for even M and
+odd-strip-transfer.txt for odd M. Taking M>2c+1 avoids the
+exceptional small dimensions for both the transfers and [2]Q_z.
+By strip-wide-interior.txt, strip-four.txt and strip-low-repair.txt
+Sections 1-5 all nonterminal rows can be made genuine with at most
+bounded upper defects in the last row. At odd M and even w use
+strip-odd-low.txt instead for the first rows and the strengthened
+scalar budget. These constructions give the positive lower bounds
+in the interior needed for the replacement of the upper prefixes
+in strip-low-repair.txt Section 6. This replacement and (T) make
+every R_i genuine. It does not change the first two covers and
+any harm in row i+1, i>=2, occurs at (i-1)M+O_w(1), safely above
+the low lengths through M/2+O_w(1).
+
+If M is even, Q_z is genuine directly. If M and w are odd the
+corrected R_i have only even bracket lengths, so two-row-parity.txt
+Section 3 suffices. In the remaining case M odd and w even, use
+strip-odd-multipliers.txt. Rows 0 to 3 have nonnegative alternating
+prefixes through the required length. All longer rows have strictly
+increasing multiplicities there, including row four by the stronger
+fourth-root bound. All rows have length support <=cM when M is
+large enough, since their slopes are <=c-1 and all additive offsets
+are fixed. The multiplier theorem with C=c applies, since z<=c is
+fixed. This proves genuineness of every product, completing the proof.
+
+Scope. The all-depth checks in strip-terminal.py at 6<=w<=27
+include both choices when required. They concern the stationary
+inequality (T), not every finite M. For a<c the incidence bound
+of incidence-threshold.tex suffices once b is large at fixed w.
+Equality a=b needs no comparison. This gives no numerical M_0,
+no proof that all smaller pairs pass at w>=10, and no assertion
+for unbounded w simultaneously. The separate third-part-nine
+argument does give all positive degrees with that third part.
+
+Reading order for independent review
+   newton-tail.txt, newton-alt-eight.txt, odd-strip-transfer.txt
+   two-row-parity.txt, strip-leading.txt, strip-interior.txt
+   strip-wide-interior.txt, strip-four.txt, strip-low-repair.txt
+   strip-odd-multipliers.txt, strip-odd-low.txt, strip-terminal.txt
+The explicit shorter interval of strip-odd-effective.txt is an
+additional result. It is not needed for the asymptotic consequence.

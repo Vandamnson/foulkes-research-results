@@ -1,0 +1,457 @@
+Build directory /Users/vandanpokal/Documents/New project/Foulkes Investigation/FixedRankLean/build/core.Utklbv
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Checking FixedRank/Exhaustion
+Checking FixedRank/Coefficients
+Checking FixedRank/Binary
+Checking FixedRank/Padding
+Checking FixedRank/RankTwo
+Checking FixedRank/TwoRows
+Checking FixedRank/Increment
+Checking FixedRank/Units
+Checking FixedRank/FirstBoundary
+Checking FixedRank/Reduction
+Checking FixedRank/Alternant
+Checking FixedRank/Schur
+Checking FixedRank/Weights
+Checking FixedRank/Symmetry
+Checking FixedRank/Expansion
+Checking FixedRank/Contraction
+Checking FixedRank/Shells
+Checking FixedRank/GapBounds
+Checking FixedRank/Cap
+Checking FixedRank/Bulk
+Checking FixedRank/Thin
+Checking FixedRank/Unequal
+Checking FixedRank/Comparisons
+Checking FixedRank/Pieri
+Checking FixedRank/Horizontal
+Checking FixedRank/DropLast
+Checking FixedRank/EvenRound
+Checking FixedRank/Center
+Checking FixedRank/Constrained
+Checking FixedRank/Marked
+Checking FixedRank/BulkUniformity
+Checking FixedRank/BulkFamily
+Checking FixedRank/MarkedRatio
+Checking FixedRank/Tableau
+Checking FixedRank/FiberFunctions
+Checking FixedRank/FirstHit
+Checking FixedRank/PackEquiv
+Checking FixedRank/Progression
+Checking FixedRank/RadialBase
+Checking FixedRank/SlotBase
+Checking FixedRank/SplitInverse
+Checking FixedRank/TailAlt
+Checking FixedRank/TraceRank
+Checking FixedRank/Adams
+Checking FixedRank/CasGap
+Checking FixedRank/MatrixUnits
+Checking FixedRank/RadialAlgebra
+Checking FixedRank/RadialInterior
+Checking FixedRank/RadialString
+Checking FixedRank/SlotRecurrence
+Checking FixedRank/SlotSplit
+Checking FixedRank/SlotSymmetry
+Checking FixedRank/AdamsSum
+Checking FixedRank/CasForm
+Checking FixedRank/Central
+Checking FixedRank/RadialTrace
+Checking FixedRank/Restrict
+Checking FixedRank/WeightMaps
+Checking FixedRank/Words
+Checking FixedRank/ActionTraces
+Checking FixedRank/CasAction
+Checking FixedRank/Pack
+Checking FixedRank/WidthCap
+Checking FixedRank/WordBracket
+Checking FixedRank/WordForm
+Checking FixedRank/CasKernel
+Checking FixedRank/GridInvariant
+Checking FixedRank/WordLift
+Checking FixedRank/Character
+Checking FixedRank/PackDelete
+Checking FixedRank/GridWeight
+Checking FixedRank/OuterMap
+Checking FixedRank/OuterStep
+Checking FixedRank/Narrow
+Checking FixedRank/WideReduction
+Checking FixedRank
+'FixedRank.schur_extraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.schur_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.coeff_eq_alternant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.full_iff_compressed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.rank_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.first_boundary_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.compare_iff_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.fixedRank_iff_no_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.fixedRank_of_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.full_fixedRank_of_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.integer_fiber_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.contraction_preimage_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.shell_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.central_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.weight_positive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.cleared_alternating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.schur_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.schur_iff_compressed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.schur_fixedRank_of_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.two_rows_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.gap_product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.penalty_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.uniform_shells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.difference_truncation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.compare_of_truncated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.Sample.small_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.Sample.thin_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.schur_iff_no_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+def FixedRank.SchurAsymptotic : ℕ → Prop :=
+fun rank =>
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        a ≤ b →
+          ∀ (S T : Finset (FixedRank.Shape (rank - 1))) (c e : FixedRank.Shape (rank - 1) → ℤ),
+            FixedRank.SchurExpansion a b S c →
+              FixedRank.SchurExpansion b a T e → ∀ (l : FixedRank.Shape (rank - 1)), c l ≤ e l
+def FixedRank.Sample.Admissible : {d : ℕ} → FixedRank.Sample d → Prop :=
+fun {d} x => 3 ≤ x.a ∧ x.a < x.b ∧ FixedRank.IsShape x.a x.b x.l ∧ x.b < FixedRank.mass (FixedRank.tail x.l) ∧ 0 < x.s
+FixedRank.difference_truncation {a b k d : ℕ} {l : FixedRank.Shape d} (ha : 1 ≤ a) (hak : a ≤ k) (hkb : k ≤ b)
+  (ht : FixedRank.mass (FixedRank.tail l) ≤ k + 1) :
+  FixedRank.coeff b a l - FixedRank.coeff a b l = FixedRank.coeff k a l - FixedRank.coeff a k l
+FixedRank.compare_of_truncated {a b d : ℕ} {l : FixedRank.Shape d} (ha : 3 ≤ a) (hab : a ≤ b)
+  (hl : FixedRank.IsShape a b l)
+  (H :
+    ∀ (k : ℕ),
+      a < k →
+        ∀ (m : FixedRank.Shape d),
+          FixedRank.IsShape a k m → k < FixedRank.mass (FixedRank.tail m) → FixedRank.Compare a k m) :
+  FixedRank.Compare a b l
+FixedRank.two_rows_coeff {d : ℕ} {l : FixedRank.Shape (d + 1)} (a b : ℕ) (hl : FixedRank.TwoRows l) :
+  FixedRank.coeff a b l = FixedRank.coeff b a l
+FixedRank.schur_iff_no_escape :
+  (∀ (rank : ℕ), 0 < rank → FixedRank.SchurAsymptotic rank) ↔
+    ∀ (d : ℕ), ¬FixedRank.Escape FixedRank.Sample.Bad FixedRank.Sample.a FixedRank.Sample.r FixedRank.Sample.s
+FixedRank.schur_fixedRank_of_estimates (H : ∀ (d : ℕ), FixedRank.Estimates d) (rank : ℕ) :
+  0 < rank → FixedRank.SchurAsymptotic rank
+FixedRank.Estimates.mk {d : ℕ}
+  (thin :
+    ∀ (x : ℕ → FixedRank.Sample d),
+      (∀ (n : ℕ), (x n).Admissible ∧ n ≤ (x n).a) →
+        (∀ (k n : ℕ), k * (d + 1) ≤ n → k * (x n).belowTwo < (x n).a) → ∃ n, (x n).Gain)
+  (bulk :
+    ∀ (k l : ℕ),
+      0 < k →
+        0 < l →
+          ∀ (x : ℕ → FixedRank.Sample d),
+            (∀ (n : ℕ), (x n).Admissible ∧ n ≤ (x n).a ∧ (x n).a ≤ k * (x n).s ∧ (x n).a ^ 2 ≤ l * (x n).r) →
+              ∃ n, (x n).Gain)
+  (unequal :
+    ∀ (k : ℕ),
+      0 < k →
+        ∀ (x : ℕ → FixedRank.Sample d),
+          (∀ (n : ℕ),
+              (x n).Admissible ∧
+                n ≤ (x n).a ∧ (x n).a ≤ k * (x n).s ∧ n * (x n).r < (x n).a ^ 2 ∧ n * (x n).s < (x n).r) →
+            ∃ n, (x n).Gain)
+  (comparable :
+    ∀ (k l : ℕ),
+      0 < k →
+        0 < l →
+          ∀ (x : ℕ → FixedRank.Sample d),
+            (∀ (n : ℕ),
+                (x n).Admissible ∧
+                  n ≤ (x n).a ∧ (x n).a ≤ k * (x n).s ∧ n * (x n).r < (x n).a ^ 2 ∧ (x n).r ≤ l * (x n).s) →
+              ∃ n, (x n).Gain) :
+  FixedRank.Estimates d
+'FixedRank.radius_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.thin_root_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.thin_count_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.thin_layer_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.thin_layers_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.thin_layers_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.bulk_entropy_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.bulk_entropy_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.bulk_trial_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.Unequal.nonnegative_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.Unequal.mild_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.Unequal.strong_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.Unequal.ratio_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.Unequal.eventually_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.Cap.cap_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.Cap.exp_beats' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.Cap.exponential_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.Cap.two_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.Sample.short_of_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.Sample.comparable_of_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.Sample.unequal_of_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.Sample.bulk_of_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.pieri_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.horizontal_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.width_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.timesH_plethysm_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.weightCount_cons_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.drop_last_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.lengths_suffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Sample.short_of_layers {d : ℕ} {x : ℕ → FixedRank.Sample d} (hx : ∀ (n : ℕ), n ≤ (x n).a)
+  (hr : ∀ᶠ (n : ℕ) in Filter.atTop, 0 < (x n).r) {c : ℝ} (hc : 0 < c) (C : ℕ)
+  (hs : Filter.Tendsto (fun n => √↑(x n).r * Real.log (↑(x n).a + 2) / ↑(x n).a) Filter.atTop (nhds 0))
+  (hl :
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      ∃ S L E,
+        (x n).outerGain - (x n).innerGain = L + ∑ m ∈ S, E m ∧
+          (∀ m ∈ S, 2 ≤ m) ∧ 0 ≤ L ∧ ∀ m ∈ S, |E m| ≤ L * FixedRank.thinLayer (↑(x n).a) (↑(x n).r) c C m) :
+  ∀ᶠ (n : ℕ) in Filter.atTop, (x n).Gain
+FixedRank.Sample.comparable_of_caps {d : ℕ} {x : ℕ → FixedRank.Sample d} (hx : ∀ (n : ℕ), n ≤ (x n).a) {K A : ℝ}
+  (hK : 0 < K) (hA : 0 < A) (k : ℕ)
+  (h :
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      ∃ z F L,
+        0 ≤ z ∧
+          ↑(x n).a ≤ K * z ^ 3 ∧
+            Real.exp F ≤ A * ↑(x n).a ^ k * L ∧
+              L - (x n).outerGain ≤ A * ↑(x n).a ^ k * Real.exp (F - z) ∧
+                (x n).innerGain ≤ A * ↑(x n).a ^ k * Real.exp (F - z)) :
+  ∀ᶠ (n : ℕ) in Filter.atTop, (x n).Gain
+FixedRank.Sample.unequal_of_ratios {d : ℕ} {x : ℕ → FixedRank.Sample d} {U : ℕ → ℝ} {K c : ℝ} (hK : 1 ≤ K) (hc : 0 < c)
+  (hU : Filter.Tendsto U Filter.atTop Filter.atTop)
+  (h :
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      0 < (x n).outerGain ∧ FixedRank.Unequal.RatioInputs K c (U n) (|(x n).innerGain| / (x n).outerGain)) :
+  ∀ᶠ (n : ℕ) in Filter.atTop, (x n).Gain
+FixedRank.Sample.bulk_of_entropy {d : ℕ} {x : ℕ → FixedRank.Sample d} (hx : ∀ (n : ℕ), n ≤ (x n).a) {y L : ℕ → ℝ}
+  {c : ℝ} (hc : 0 < c) (C : ℝ) (hy : Filter.Tendsto y Filter.atTop Filter.atTop)
+  (hL : Filter.Tendsto L Filter.atTop Filter.atTop)
+  (h :
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      have g := FixedRank.bulkTrialScale (↑d + 3) (y n) (L n);
+      have src := ↑(FixedRank.coeff (x n).a (x n).b (x n).l);
+      have tgt := ↑(FixedRank.coeff (x n).b (x n).a (x n).l);
+      0 < tgt ∧
+        0 < 1 + src ∧
+          Real.log (1 + src) ≤ ↑(x n).a * (Real.log (L n) + (↑d + 1) * Real.log (1 + y n) + C) ∧
+            ↑(x n).a * (Real.log (L n) + g * Real.log (1 + c * y n / g ^ 2) - C) ≤ Real.log tgt) :
+  ∀ᶠ (n : ℕ) in Filter.atTop, FixedRank.Compare (x n).a (x n).b (x n).l
+FixedRank.timesH_plethysm_zero {d : ℕ} (j a b : ℕ) (l : FixedRank.Shape d) (hl : Antitone l) (hj : l 0 < j) :
+  FixedRank.timesH j (FixedRank.cleared a b) (FixedRank.shifted l) = 0
+FixedRank.lengths_suffice (h : ∀ (d : ℕ), FixedRank.ExactLength d) : FixedRank.FixedRankFoulkes
+'FixedRank.exists_even_central_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.central_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.central_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.price_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.central_integer_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.central_integer_point {n ℓ : ℕ} (τ : FixedRank.Shape n) (h B μ : ℝ) (v g : FixedRank.ExponentReal n)
+  (hτ : Antitone τ) (hg : ∀ (i : Fin (n + 1)), 0 ≤ g i) (hb : ∀ (i : Fin (n + 1)), g i ≤ ↑(FixedRank.stripBound τ i))
+  (hlo : ∀ (i : Fin (n + 1)), h < v i → g i = 0)
+  (hhi : ∀ (i : Fin (n + 1)), v i < h → g i = ↑(FixedRank.stripBound τ i)) (hB : 0 ≤ B)
+  (hη : Antitone fun i => ↑(τ i) - g i) (hact : ∀ (i : Fin (n + 1)), B < ↑(τ i) - g i → h = 2 * v i)
+  (hμ : μ = ↑ℓ - ∑ i, g i - (∑ i, max (↑(τ i) - g i - B) 0) / 2) (hp : 0 < μ) :
+  ∃ t' β m j k,
+    (∀ (i : Fin (n + 1)), ⌊g i⌋₊ ≤ FixedRank.stripBound τ i) ∧
+      Antitone (FixedRank.stripAfter τ g) ∧
+        Antitone t' ∧
+          (∀ (i : Fin (n + 1)), Even (t' i)) ∧
+            Antitone β ∧
+              (∀ (i : Fin (n + 1)), β i + t' i = FixedRank.stripAfter τ g i) ∧
+                m = ∑ i, ⌊g i⌋₊ ∧
+                  2 * j = ∑ i, t' i ∧
+                    m + j + k = ℓ ∧
+                      0 < k ∧
+                        FixedRank.priceLoss τ h v (fun i => ⌊g i⌋₊) t' = 0 ∧
+                          μ ≤ ↑k ∧
+                            ↑k - μ ≤ ↑(n + 1) + 3 * ↑(n + 1) ^ 2 / 2 ∧
+                              ∀ (i : Fin (n + 1)),
+                                0 ≤ ↑(β i) - min (↑(τ i) - g i) B ∧ ↑(β i) - min (↑(τ i) - g i) B ≤ 1 + 3 * ↑(n + 1)
+'FixedRank.diag_conditions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.center_tableau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.TableauPoint.loss_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.TableauPoint.exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.constrained_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.BulkCheck.Saddle.cost_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.BulkCheck.no_uniform_L' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.BulkCheck.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.center_tableau {n ℓ : ℕ} (τ : FixedRank.Shape n) (h B μ : ℝ) (v g : FixedRank.ExponentReal n)
+  (hτ : Antitone τ) (hg : ∀ (i : Fin (n + 1)), 0 ≤ g i) (hb : ∀ (i : Fin (n + 1)), g i ≤ ↑(FixedRank.stripBound τ i))
+  (hlo : ∀ (i : Fin (n + 1)), h < v i → g i = 0)
+  (hhi : ∀ (i : Fin (n + 1)), v i < h → g i = ↑(FixedRank.stripBound τ i)) (hB : 0 ≤ B)
+  (hη : Antitone fun i => ↑(τ i) - g i) (hact : ∀ (i : Fin (n + 1)), B < ↑(τ i) - g i → h = 2 * v i)
+  (hμ : μ = ↑ℓ - ∑ i, g i - (∑ i, max (↑(τ i) - g i - B) 0) / 2) (hp : 0 < μ) :
+  ∃ w,
+    0 < w.k ∧
+      FixedRank.priceLoss τ h v w.g w.t = 0 ∧
+        μ ≤ ↑w.k ∧
+          ↑w.k - μ ≤ ↑(n + 1) + 3 * ↑(n + 1) ^ 2 / 2 ∧
+            ∀ (i : Fin (n + 1)),
+              0 ≤ ↑(w.β i) - min (↑(τ i) - g i) B ∧ ↑(w.β i) - min (↑(τ i) - g i) B ≤ 1 + 3 * ↑(n + 1)
+FixedRank.constrained_contraction.{u_1, u_2, u_3} {ι : Type u_1} {κ : Type u_2} {G : Type u_3} [Fintype ι] [Fintype κ]
+  [AddCommGroup G] (A : (ι → ℤ) →+ G) (B : (ι → ℤ) →+ κ → ℤ) :
+  ∃ C,
+    ∀ (b : κ → ℤ) (w₀ w : ι → ℤ),
+      A w = A w₀ →
+        b ≤ B w₀ →
+          b ≤ B w →
+            ∀ (q : ℕ),
+              0 < q →
+                ∃ y,
+                  A y = A w₀ ∧
+                    b ≤ B y ∧
+                      FixedRank.Rounded q C w₀ w y ∧
+                        (∀ (i : ι), min (w₀ i) (w i) ≤ y i ∧ y i ≤ max (w₀ i) (w i)) ∧
+                          ∀ (j : κ), min (B w₀ j) (B w j) ≤ B y j ∧ B y j ≤ max (B w₀ j) (B w j)
+FixedRank.BulkCheck.Saddle (a B : ℕ) (u v w : ℝ) : Prop
+FixedRank.BulkCheck.Saddle.cost_lower {a B : ℕ} {u v w : ℝ} (s : FixedRank.BulkCheck.Saddle a B u v w) (ha : 1 ≤ a)
+  (hB : 18 ≤ B) : 1 / 8 < ↑a * v
+FixedRank.BulkCheck.no_uniform_L :
+  ¬∃ C B₀,
+      ∀ (B : ℕ),
+        B₀ ≤ B → ∃ a₀, ∀ (a : ℕ), a₀ ≤ a → B < a → ∃ u v w, FixedRank.BulkCheck.Saddle a B u v w ∧ ↑a * v ≤ C / ↑B
+FixedRank.BulkCheck.family {a B : ℕ} (hB : 18 ≤ B) (ha : B < a) :
+  have b := (B + 1) * a;
+  have n := B * a;
+  a < n ∧
+    n < b ∧
+      b ≤ a ^ 2 ∧
+        FixedRank.IsShape a b (FixedRank.BulkCheck.label a b) ∧
+          FixedRank.IsShape a n (FixedRank.BulkCheck.label a n) ∧
+            FixedRank.BulkCheck.label a b 1 = a ^ 2 ∧
+              FixedRank.BulkCheck.label a b 2 = a ∧
+                (∀ (i : Fin (2 + 1)), 0 < FixedRank.BulkCheck.label a b i) ∧ 2 * a ^ 2 + a ≤ a * n
+'FixedRank.marked_size_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.marked_doubling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.marked_iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.marked_geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.marked_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.marked_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.marked_geometric {n N r : ℕ} (hr : N ≤ r) (hd : 4 * r.sqrt + 5 ≤ N - n) :
+  2 ^ ((N - n) / (4 * r.sqrt + 5)) * FixedRank.noOnesCount n ≤ FixedRank.noOnesCount N
+FixedRank.marked_shift {n N r m : ℕ} {a : ℝ} (hr : N ≤ r) (hd : 4 * r.sqrt + 5 ≤ N - n)
+  (hs : ↑(m - 1) * a / 2 ≤ ↑(N - n)) :
+  ↑(FixedRank.noOnesCount n) ≤ 2 * Real.exp (-↑(m - 1) * (Real.log 2 / 18 * a / √↑r)) * ↑(FixedRank.noOnesCount N)
+'FixedRank.coeff_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.coeff_cap {d b k : ℕ} (a : ℕ) (l : FixedRank.Shape (d + 1)) (hl : Antitone (FixedRank.tail l))
+  (hk : FixedRank.tail l 0 ≤ k) (hb : k ≤ b) : FixedRank.coeff a b l = FixedRank.coeff a k l
+'FixedRank.inner_increment_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.inner_increment_zero {d a b : ℕ} (l : FixedRank.Shape (d + 1)) (hl : Antitone (FixedRank.tail l))
+  (ha : FixedRank.tail l 0 ≤ a) (hab : a ≤ b) : FixedRank.increment a b a l = 0
+'FixedRank.Radial.Action.weyl_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Action.weyl_dimension.{u_1} {d : ℕ} {V : Type u_1} [AddCommGroup V] [Module ℂ V]
+  [FiniteDimensional ℂ V] (A : FixedRank.Radial.Action d V) (P : A.PositiveForm) (l : FixedRank.Shape d)
+  (hl : Antitone l) :
+  ∑ σ, ↑(Equiv.Perm.sign σ) * ↑(Module.finrank ℂ ↥(A.weight fun i => FixedRank.shifted l i + ↑↑(σ i))) =
+    ↑(Module.finrank ℂ ↥(A.highest fun i => ↑(l i)))
+'FixedRank.Radial.Words.grid_highest_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.grid_highest_coeff {d : ℕ} (a b : ℕ) (l : FixedRank.Shape d) (hl : FixedRank.IsShape a b l) :
+  FixedRank.coeff a b l = ↑(Module.finrank ℂ ↥((FixedRank.Radial.Words.gridAction a b d).highest fun i => ↑(l i)))
+'FixedRank.Radial.Words.gridPush_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.gridPush_injective {a b d : ℕ} : Function.Injective ⇑FixedRank.Radial.Words.gridPush
+'FixedRank.Radial.Words.highestPush_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.highestPush_injective {d : ℕ} (a b : ℕ) (p : FixedRank.Exponent d) :
+  Function.Injective ⇑(FixedRank.Radial.Words.highestPush a b p)
+'FixedRank.Radial.Words.outer_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.outer_step {a b d : ℕ} {l : FixedRank.Shape d} (hl : FixedRank.IsShape a b l) :
+  FixedRank.coeff a b l ≤ FixedRank.coeff (a + 1) b l
+'FixedRank.outer_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.outer_mono {a b d n : ℕ} {l : FixedRank.Shape d} (hl : FixedRank.IsShape a b l) (han : a ≤ n) :
+  FixedRank.coeff a b l ≤ FixedRank.coeff n b l
+'FixedRank.narrow_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.narrow_compare {a b d : ℕ} {l : FixedRank.Shape (d + 1)} (hl : Antitone (FixedRank.tail l))
+  (hr : FixedRank.tail l 0 ≤ a) (ht : FixedRank.mass (FixedRank.tail l) + FixedRank.tail l 0 ≤ a * a) (hab : a ≤ b) :
+  FixedRank.Compare a b l
+'FixedRank.narrow_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.narrow_rank {a b d : ℕ} {l : FixedRank.Shape (d + 1)} (hl : Antitone (FixedRank.tail l))
+  (hr : FixedRank.tail l 0 ≤ a) (ha : d + 2 ≤ a) (hab : a ≤ b) : FixedRank.Compare a b l
+'FixedRank.Sample.bad_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Sample.bad_width {d : ℕ} (x : FixedRank.Sample d) (h : x.Bad) (ha : d + 3 ≤ x.a) : x.a < x.r
+'FixedRank.fixedRank_iff_no_wide_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.fixedRank_iff_no_wide_escape :
+  FixedRank.FixedRankFoulkes ↔
+    ∀ (d : ℕ),
+      ¬FixedRank.Escape (FixedRank.Failing FixedRank.Sample.Wide) FixedRank.Sample.a FixedRank.Sample.r
+          FixedRank.Sample.s
+'FixedRank.fixedRank_of_wide_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.fixedRank_of_wide_estimates (H : ∀ (d : ℕ), FixedRank.RestrictedEstimates FixedRank.Sample.Wide) :
+  FixedRank.FixedRankFoulkes
+'FixedRank.schur_iff_no_wide_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.schur_iff_no_wide_escape :
+  (∀ (rank : ℕ), 0 < rank → FixedRank.SchurAsymptotic rank) ↔
+    ∀ (d : ℕ),
+      ¬FixedRank.Escape (FixedRank.Failing FixedRank.Sample.Wide) FixedRank.Sample.a FixedRank.Sample.r
+          FixedRank.Sample.s
+Audited FixedRank.Coefficients, 15 theorem declarations
+Audited FixedRank.Padding, 14 theorem declarations
+Audited FixedRank.Alternant, 18 theorem declarations
+Audited FixedRank.Schur, 9 theorem declarations
+Audited FixedRank.RadialBase, 6 theorem declarations
+Audited FixedRank.MatrixUnits, 20 theorem declarations
+Audited FixedRank.Words, 4 theorem declarations
+Audited FixedRank.PackEquiv, 2 theorem declarations
+Audited FixedRank.Units, 21 theorem declarations
+Audited FixedRank.Pack, 7 theorem declarations
+Audited FixedRank.WordLift, 7 theorem declarations
+Audited FixedRank.PackDelete, 5 theorem declarations
+Audited FixedRank.WordBracket, 5 theorem declarations
+Audited FixedRank.Restrict, 6 theorem declarations
+Audited FixedRank.GridInvariant, 9 theorem declarations
+Audited FixedRank.OuterMap, 8 theorem declarations
+Audited FixedRank.Weights, 2 theorem declarations
+Audited FixedRank.FiberFunctions, 1 theorem declarations
+Audited FixedRank.WordForm, 11 theorem declarations
+Audited FixedRank.WeightMaps, 13 theorem declarations
+Audited FixedRank.Central, 5 theorem declarations
+Audited FixedRank.ActionTraces, 11 theorem declarations
+Audited FixedRank.RadialAlgebra, 8 theorem declarations
+Audited FixedRank.RadialString, 12 theorem declarations
+Audited FixedRank.RadialInterior, 17 theorem declarations
+Audited FixedRank.RadialTrace, 4 theorem declarations
+Audited FixedRank.SplitInverse, 1 theorem declarations
+Audited FixedRank.TraceRank, 1 theorem declarations
+Audited FixedRank.CasGap, 3 theorem declarations
+Audited FixedRank.CasAction, 6 theorem declarations
+Audited FixedRank.CasForm, 12 theorem declarations
+Audited FixedRank.CasKernel, 8 theorem declarations
+Audited FixedRank.Character, 5 theorem declarations
+Audited FixedRank.GridWeight, 7 theorem declarations
+Audited FixedRank.OuterStep, 6 theorem declarations
+Audited FixedRank.Pieri, 22 theorem declarations
+Audited FixedRank.Symmetry, 8 theorem declarations
+Audited FixedRank.Expansion, 14 theorem declarations
+Audited FixedRank.Horizontal, 10 theorem declarations
+Audited FixedRank.FirstHit, 1 theorem declarations
+Audited FixedRank.Progression, 14 theorem declarations
+Audited FixedRank.Adams, 11 theorem declarations
+Audited FixedRank.TailAlt, 3 theorem declarations
+Audited FixedRank.SlotBase, 1 theorem declarations
+Audited FixedRank.AdamsSum, 7 theorem declarations
+Audited FixedRank.SlotRecurrence, 17 theorem declarations
+Audited FixedRank.SlotSymmetry, 5 theorem declarations
+Audited FixedRank.SlotSplit, 24 theorem declarations
+Audited FixedRank.Increment, 15 theorem declarations
+Audited FixedRank.FirstBoundary, 69 theorem declarations
+Audited FixedRank.Binary, 31 theorem declarations
+Audited FixedRank.RankTwo, 23 theorem declarations
+Audited FixedRank.TwoRows, 24 theorem declarations
+Audited FixedRank.Exhaustion, 3 theorem declarations
+Audited FixedRank.Reduction, 18 theorem declarations
+Audited FixedRank.WidthCap, 8 theorem declarations
+Audited FixedRank.Narrow, 10 theorem declarations
+Audited FixedRank.WideReduction, 8 theorem declarations
+Audited FixedRank.EvenRound, 16 theorem declarations
+Audited FixedRank.Center, 8 theorem declarations
+Audited FixedRank.Cap, 6 theorem declarations
+Audited FixedRank.Tableau, 22 theorem declarations
+Audited FixedRank.Contraction, 20 theorem declarations
+Audited FixedRank.Shells, 4 theorem declarations
+Audited FixedRank.GapBounds, 6 theorem declarations
+Audited FixedRank.Constrained, 4 theorem declarations
+Audited FixedRank.BulkUniformity, 17 theorem declarations
+Audited FixedRank.BulkFamily, 19 theorem declarations
+Audited FixedRank.Marked, 30 theorem declarations
+Audited FixedRank.Thin, 10 theorem declarations
+Audited FixedRank.MarkedRatio, 5 theorem declarations
+Audited FixedRank.Bulk, 3 theorem declarations
+Audited FixedRank.Unequal, 11 theorem declarations
+Audited FixedRank.Comparisons, 6 theorem declarations
+Audited FixedRank.DropLast, 14 theorem declarations
+Audited FixedRank, 12 theorem declarations
+Full audit passed for 848 theorem declarations in 76 modules
+Passed 91 axiom checks

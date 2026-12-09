@@ -1,0 +1,103 @@
+FixedRank.Saddle.exists_local_min.{u_1} {K : Type u_1} [Fintype K] {n : ℕ} (c : K → Fin n → ℝ) (w : Fin n → ℝ)
+  (hc : ∀ (k : K) (i : Fin n), 0 ≤ c k i) (hn : ∀ (k : K), ∑ i, c k i = 1)
+  (hpure : ∀ (i : Fin n), ∃ k, ∀ (j : Fin n), c k j = if j = i then 1 else 0) (hw : ∀ (i : Fin n), 0 < w i) :
+  ∃ t, (∀ (i : Fin n), 0 < t i) ∧ IsLocalMin (FixedRank.Saddle.energy c w) t
+'FixedRank.Saddle.exists_local_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Saddle.mean_equations.{u_1} {K : Type u_1} [Fintype K] {n : ℕ} (c : K → Fin n → ℝ) (w t : Fin n → ℝ)
+  (hmin : IsLocalMin (FixedRank.Saddle.energy c w) t) (hpos : ∀ (k : K), 0 < FixedRank.Saddle.cost c t k) (i : Fin n) :
+  ∑ k, c k i / (Real.exp (FixedRank.Saddle.cost c t k) - 1) = w i
+'FixedRank.Saddle.mean_equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Saddle.exists_calibration.{u_1} {K : Type u_1} [Fintype K] {n : ℕ} (c : K → Fin n → ℝ) (w : Fin n → ℝ)
+  (hc : ∀ (k : K) (i : Fin n), 0 ≤ c k i) (hn : ∀ (k : K), ∑ i, c k i = 1)
+  (hpure : ∀ (i : Fin n), ∃ k, ∀ (j : Fin n), c k j = if j = i then 1 else 0) (hw : ∀ (i : Fin n), 0 < w i) :
+  ∃ t,
+    (∀ (i : Fin n), 0 < t i) ∧
+      (∀ (k : K), 0 < FixedRank.Saddle.cost c t k) ∧
+        ∀ (i : Fin n), ∑ k, c k i / (Real.exp (FixedRank.Saddle.cost c t k) - 1) = w i
+'FixedRank.Saddle.exists_calibration' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Saddle.eq_of_response_eq.{u_1} {n : ℕ} {K : Type u_1} [Fintype K] (c : K → Fin n → ℝ) (t s : Fin n → ℝ)
+  (hpure : ∀ (i : Fin n), ∃ k, ∀ (j : Fin n), c k j = if j = i then 1 else 0)
+  (ht : ∀ (k : K), 0 < FixedRank.Saddle.cost c t k) (hs : ∀ (k : K), 0 < FixedRank.Saddle.cost c s k)
+  (hr : ∀ (i : Fin n), FixedRank.Saddle.response c t i = FixedRank.Saddle.response c s i) : t = s
+'FixedRank.Saddle.eq_of_response_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Saddle.le_of_response_lt {n g : ℕ} (t : Fin n → ℝ)
+  (ht : ∀ (k : FixedRank.Saddle.Cell n g), 0 < FixedRank.Saddle.cost FixedRank.Saddle.weight t k) {i j : Fin n}
+  (hij :
+    FixedRank.Saddle.response FixedRank.Saddle.weight t j < FixedRank.Saddle.response FixedRank.Saddle.weight t i) :
+  t i ≤ t j
+'FixedRank.Saddle.le_of_response_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Saddle.triangle_sum (a : ℕ) (F : ℕ → ℕ → ℝ) :
+  ∑ x, F (FixedRank.Saddle.power x 1) (FixedRank.Saddle.power x 2) =
+    FixedRank.BulkCheck.line a F + FixedRank.BulkCheck.off a F
+'FixedRank.Saddle.triangle_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Saddle.exists_bulk_saddle {a B : ℕ} (ha : B < a) (hB : 18 ≤ B) : ∃ u v w, FixedRank.BulkCheck.Saddle a B u v w
+'FixedRank.Saddle.exists_bulk_saddle' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Saddle.exists_repaired {a B : ℕ} (ha : B < a) (hB : 24 ≤ B) :
+  ∃ u v w, FixedRank.BulkCheck.Saddle a B u v w ∧ ↑B * u ≤ 4 ∧ 1 / 6 ≤ ↑a * v ∧ ↑a * v ≤ 3
+'FixedRank.Saddle.exists_repaired' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Saddle.violations_realized (C : ℝ) (B₀ : ℕ) (A₀ : ℕ → ℕ) :
+  ∃ a B u v w,
+    B₀ ≤ B ∧
+      B < a ∧
+        A₀ B ≤ a ∧
+          FixedRank.BulkCheck.Saddle a B u v w ∧
+            C / ↑B < ↑a * v ∧ C * ↑B ^ 2 * ↑a < FixedRank.BulkCheck.variance a u v w
+'FixedRank.Saddle.violations_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Saddle.exists_ordinary {n g : ℕ} (hg : 0 < g) (m : ℝ) (l : Fin (n + 1) → ℝ) (hl : Antitone l)
+  (hp : ∀ (i : Fin (n + 1)), 0 < l i) (hs : ∑ i, l i = m * ↑g) :
+  ∃ t,
+    (∀ (i : Fin (n + 1)), 0 < t i) ∧
+      Monotone t ∧
+        (∀ (v : FixedRank.Saddle.Cell (n + 1) g), 0 < FixedRank.Saddle.cost FixedRank.Saddle.weight t v) ∧
+          (∀ (i : Fin (n + 1)), FixedRank.Saddle.response FixedRank.Saddle.weight t i = l i / ↑g) ∧
+            ∑ v, FixedRank.Saddle.occupation (FixedRank.Saddle.cost FixedRank.Saddle.weight t v) = m ∧
+              ∀ (i : Fin (n + 1)),
+                ∑ v,
+                    ↑(FixedRank.Saddle.power v i) *
+                      FixedRank.Saddle.occupation (FixedRank.Saddle.cost FixedRank.Saddle.weight t v) =
+                  l i
+'FixedRank.Saddle.exists_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Saddle.ordinary_unique {n g : ℕ} (hg : 0 < g) (t s : Fin n → ℝ)
+  (ht : ∀ (v : FixedRank.Saddle.Cell n g), 0 < FixedRank.Saddle.cost FixedRank.Saddle.weight t v)
+  (hs : ∀ (v : FixedRank.Saddle.Cell n g), 0 < FixedRank.Saddle.cost FixedRank.Saddle.weight s v)
+  (he :
+    ∀ (i : Fin n),
+      ∑ v,
+          ↑(FixedRank.Saddle.power v i) *
+            FixedRank.Saddle.occupation (FixedRank.Saddle.cost FixedRank.Saddle.weight t v) =
+        ∑ v,
+          ↑(FixedRank.Saddle.power v i) *
+            FixedRank.Saddle.occupation (FixedRank.Saddle.cost FixedRank.Saddle.weight s v)) :
+  t = s
+'FixedRank.Saddle.ordinary_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Saddle.radii_occupation {n g : ℕ} (hg : 0 < g) (t : Fin (n + 1) → ℝ) (k : FixedRank.Saddle.Cell (n + 1) g) :
+  (FixedRank.Saddle.zOf t * ∏ i, FixedRank.Saddle.xOf g t i ^ FixedRank.Saddle.power k i) /
+      (1 - FixedRank.Saddle.zOf t * ∏ i, FixedRank.Saddle.xOf g t i ^ FixedRank.Saddle.power k i) =
+    FixedRank.Saddle.occupation (FixedRank.Saddle.cost FixedRank.Saddle.weight t k)
+'FixedRank.Saddle.radii_occupation' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Saddle.exists_positive_radii {g n : ℕ} (hg : 0 < g) (m : ℝ) (l : Fin (n + 1) → ℝ) (hl : Antitone l)
+  (hp : ∀ (i : Fin (n + 1)), 0 < l i) (hs : ∑ i, l i = m * ↑g) :
+  ∃ z x,
+    0 < z ∧
+      z < 1 ∧
+        x 0 = 1 ∧
+          Antitone x ∧
+            (∀ (i : Fin (n + 1)), 0 < x i ∧ x i ≤ 1) ∧
+              (∀ (k : FixedRank.Saddle.Cell (n + 1) g),
+                  0 < FixedRank.Saddle.monomialParam z x k ∧ FixedRank.Saddle.monomialParam z x k < 1) ∧
+                ∑ k, FixedRank.Saddle.monomialMean z x k = m ∧
+                  ∀ (i : Fin (n + 1)), ∑ k, ↑(FixedRank.Saddle.power k i) * FixedRank.Saddle.monomialMean z x k = l i
+'FixedRank.Saddle.exists_positive_radii' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Saddle.Alphabet, 21 theorem declarations
+Audited Saddle.Minimum, 7 theorem declarations
+Audited Saddle.Differential, 3 theorem declarations
+Audited Saddle.Triangle, 20 theorem declarations
+Audited Saddle.Unique, 12 theorem declarations
+Audited Saddle.Existence, 1 theorem declarations
+Audited Saddle.Order, 6 theorem declarations
+Audited Saddle.Radii, 16 theorem declarations
+Audited Saddle.Counterfamily, 12 theorem declarations
+Audited Saddle.Ordinary, 6 theorem declarations
+Audited Saddle.Variance, 13 theorem declarations
+Audited Saddle.MonomialCalibration, 1 theorem declarations
+Saddle audit passed for 118 theorem declarations in 12 modules

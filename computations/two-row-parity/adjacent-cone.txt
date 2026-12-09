@@ -1,0 +1,184 @@
+High lengths of the adjacent comparison by regrading and convolution
+6 December 2026 | Research draft
+
+Write G(M,i)=ch exterior^i U_(M-1), zero at invalid degrees, and
+      H(M,k)=G(M,k+1)-G(M,k),       C_d=x^d+x^(-d).
+For a Laurent polynomial B let mu_j(B)=B_(j-1)-B_(j+1), where
+subscripts are exponents. This gives the coefficient of [j] in a
+symmetric character when j>=1. For symmetric B,
+                 mu_j([a]B) = B_(|j-a|)-B_(j+a).                 (1)
+
+Induction step. Let n=2t-1, m in {2t-2,2t}, M=m+n, t>=87,
+and assume
+            [2]H(n,r)>=0   for 1<=r<=t-2.                        (2)
+Let 4<=k<=(M-3)/2. Regrade H(M,k) by halving the exponents.
+Every bracket coefficient of the resulting character at length
+j>=4t-7 is nonnegative. Equivalently this settles the lengths
+2j in [2]H(M,k) for those j. Indeed [2][j]_(x^2)=[2j]_x.
+
+The proof uses primitive-shifts.txt and odd-adjacent-wronskian.txt.
+The central lengths and initial induction cases are separate.
+The main point here is that the apparently unmultiplied H(n,k)
+in the regrading can be paid for by the exterior square.
+
+1. Sharpened convolution lemma
+
+Suppose F has only even exponents, [2]F and [N]F genuine for
+positive odd N. Suppose V is genuine with only even exponents
+and satisfies
+                C_d V>=0     for all odd d, 1<=d<=N.              (3)
+Then mu_j(V F)>=0 for j>=2N-1.
+
+Indeed, as in moment-cone.txt, the coefficients f_l=F_(2l)
+are nonnegative and decrease at steps 2 and N for l>=0. Split
+into the finitely many layers indicating f_l>=b for b=1,2,...
+Each consists of up to two intervals in l of step two, symmetric
+about zero. A single interval has endpoint <N by step N, so its
+weights have exponents of absolute value <=2N-2. A product of V
+by any symmetric nonnegative weight sum supported in that range
+has nonnegative multiplicity at j>=2N-1, by expansion into shifted
+positive-index multiplicities of V.
+
+For two intervals let E and O be the even and odd upper endpoints.
+Their difference in absolute value d is at most N by step N.
+With S=E+O+2 the layer is [S] C_d/[2], with S,d odd and S>d.
+For S<=N use the preceding support argument. Otherwise set
+X=C_d V/[2], a symmetric Laurent polynomial since d is odd.
+The coefficient mu_j([S]X) vanishes for even j. For odd j>=2N-1,
+traverse the distance from |j-S| to j+S by steps of 4 followed
+by one step of 2N. This is possible since min(j,S) is odd and
+at least N. The weights of X decrease at steps of four by
+[2]X>=0. The final difference is
+           X_(j+S-2N)-X_(j+S) = mu_(j+S-N)([N]X).
+The polynomial [N]C_d/[2]=[N+d]/[2]+[N-d]/[2] has nonnegative
+weights supported in absolute exponents <=2N-2. Thus the final
+difference is nonnegative by the support argument. Equation (1)
+finishes the lemma.
+
+2. Regrading and pairing
+
+The regraded weights of U_(M-1) are those of U_(m-1)+U_(n-1).
+By exterior convolution the regraded H(M,k) is
+                  sum_i G(m,i) H(n,k-i).
+Pair r and n-1-r in the second factor, using the negative sign
+under this reflection. The middle term r=t-1 vanishes. The
+result is a sum over -1<=r<=t-2, with terms
+             W_i H(n,r),    W_i=G(m,i)-G(m,i'),
+             i=k-r,        i'=2k-2t+2-i.                        (4)
+Here i'<i with both indices of the same parity and i+i'<=m-2.
+If i<0 the term is zero, and i<=k+1<=m. Thus each W_i is
+genuine, a sum of symplectic primitive characters
+         V_a=G(m,a)-G(m,a-2),    0<=a<=m/2,
+by reflecting i to min(i,m-i) and telescoping.
+
+For r=-1 the second factor is 1. For r=0 it is [n]-1, with
+nonnegative weights supported in absolute exponents <=n-1, so
+the high coefficients in question are nonnegative. For r>=1
+all even brackets times H(n,r) are genuine by (2) and ordinary
+Clebsch-Gordan in the regraded variable. This handles odd i.
+
+Let N be the odd member of {t,t+1}. By odd-adjacent-wronskian.txt,
+both [t]H(n,r) and [t+1]H(n,r) are genuine. For even i and
+r>=1, if i>=2 then i<=k-1<=m-2. The summands V_a in W_i with
+even a>=2 satisfy (3) by primitive-shifts.txt, since N<=m/2+2.
+If the term V_0 is present, combine it with V_2 to give G(m,2).
+Indeed
+                  G(m,2)=[1]+[5]+[9]+...+[2m-3].                 (5)
+For any odd d<=N a negative contribution of [l]C_d for l<d
+is matched by [2d-l]C_d, with 2d-l also 1 mod 4 and <=2N-1.
+Thus (3) holds even after any deletion of brackets of length >2N
+from (5). Section 1 now handles all these products at high length.
+
+The case i=0 occurs only when k<=t-2, and is H(n,k) alone.
+Then the i=2 term in (4) is exactly G(m,2)H(n,k-2). Delete
+from its multiplier the brackets
+              A0={a congruent to 1 mod 4, 2N<a<=4t-7}.
+This is a subset of (5) for either m. The retained part is covered
+by Section 1. We show for every odd j>=4t-7 that
+       sum_(a in A0) mu_j([a]H(n,k-2)) >= mu_j(G(n,k)).           (6)
+The even lengths vanish. This suffices since G(n,k+1) is genuine.
+
+3. Two interval facts
+
+Put h=t-k, F=H(n,k-2), Z=G(2t,k-1). In (6) we have
+4<=k<=t-2,  h>=2.  By the factorial identity in
+odd-adjacent-wronskian.txt,
+                         [t] F=[h+1] Z.                          (7)
+
+In the difference F_(j-a)-F_(j+a) from (1), use paths from
+j-a to j+a with increments 2b, recording their half-sizes b.
+All starting exponents are nonnegative since j>=4t-7.
+Steps b even give nonnegative weight differences by (2), or by
+repeated steps of size 2. Odd b>=N also work by a step N and
+then even steps. We may ignore zero steps. A step of half-size t
+centered at j+D gives mu_(j+D)([t]F). By (7) this is a sum of
+nonnegative Z multiplicities at lengths
+               j+D-h, j+D-h+2, ..., j+D+h.                       (8)
+The center is at least t and h<t, so no reflection is needed.
+An unused a in A0 has nonnegative contribution by the one-step
+path b=a.
+
+For any odd c with 1<=|c|<=2k-1 one has
+       mu_(j+c)([2t-k+1] Z) >= mu_j(G(n,k)).                     (9)
+Indeed [2t-k+1] Z=[k]G(2t,k). For positive c expand
+ G(2t,k)=x^k G(n,k)+x^(k-2t)G(n,k-1).
+After taking mu_(j+c) the first term with [k] has center
+j+c-k, differing from j by at most k-1, on the correct parity,
+and the other center is j+c-k+2t. For negative c invert the
+monomials, obtaining centers j+c+k and j+c+k-2t. All centers are
+at least k by j>=4t-7 and k<=t-2. Thus the first interval includes
+j and all contributions are nonnegative. Equivalently the left
+side of (9) sums Z multiplicities over j plus offsets
+              c-(t+h), c-(t+h)+2, ..., c+(t+h).                 (10)
+All these lengths are positive. It suffices to cover (10) by
+the intervals of offsets in (8). Their parities agree throughout.
+
+4. Case h>=8
+
+For each a in A0 except the second smallest, take the path
+                    a-2t-1, t, t+1.
+The first half-size is even and nonnegative. It gives (8) with
+D=a-t-2(t+1). Before the exception these centers progress by four
+from -t+c through t-9, with c=3 for even t and c=1 for odd t,
+because the first a is 2N+3. For the second smallest a take
+instead the path a-t,t. Here a-t is even or at least N.
+The new center is a-t=t+c+6. In the ordered list of centers the
+internal gap from deletion is eight and the last gap is <=18.
+Since 2h+2>=18, the intervals (8) cover (10), including the
+first and last offsets. The chosen c satisfies (9), proving (6).
+
+5. Case 2<=h<=7
+
+Use two copies of the left side of (6) and take (9) at both
+signs of c=2t-2h-3=2k-3. It is enough to supply both signs of
+every center D in the following step-four list,
+           D0, D0+4, ..., 3t-7,
+           D0=t-19 for t even,    D0=t-17 for t odd.
+Indeed D0<=t-2h-3 and 3t-7>=3t-2h-3. Thus the positive centers
+cover offsets from c-(t+h) through c+(t+h). Consecutive intervals
+have no gaps on their parity lattice because h>=2. The negatives
+give the other required coverage.
+
+Let A be the smallest integer congruent to 1 mod 4 with A>=3t+1.
+For D>=A-t the bracket a=D+t belongs to A0 and a>=A. Use one
+copy with path t,a-2t,t. The middle half-size is odd and >=N.
+The two outside steps give both centers -D and D.
+
+For each earlier D put a=D+t+40, again congruent to 1 mod 4,
+and greater than 2N. If a<A, use two copies of this a, one per
+sign. If instead a=A+4l, then 0<=l<=9 since D<A-t. Assign
+one spare copy at a'=A+8l and one at a'=A+8l+4 to the two signs.
+These are distinct across all such l and at most A+76<=4t-7
+since t>=87 and A<=3t+4. This uses at most two copies of each
+member of A0, including the earlier use for centers >=A-t.
+
+In either case the assigned bracket length a' is D+t+4p for some
+p>=10. Use the path
+                       a'-t-2p, t, 2p
+for the positive sign and reverse it for the negative sign. The
+first half-size D+2p>=t+1 is permitted, and the center is exactly
+as required. This proves twice (6) and completes the induction step.
+
+The optional check_adjacent_cone.py tests these path assignments
+on a bounded sample and checks the identities by direct Gaussian
+arrays at small ranks. The proof above is independent of that sample.

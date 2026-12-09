@@ -1,0 +1,93 @@
+FixedRank.Tilt.G_step (q : ℂ) (b a : ℕ) :
+  FixedRank.Tilt.G q (b + 1) (a + 1) = FixedRank.Tilt.G q (b + 1) a + q ^ (a + 1) * FixedRank.Tilt.G q b (a + 1)
+'FixedRank.Tilt.G_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Tilt.weight_sum {ρ : ℝ} {a : ℕ} (hρ : 0 < ρ) (hu : ρ ≤ 1) (ha : 0 < a) (b : ℕ) :
+  ∑ i ∈ Finset.range (a + b + 1), FixedRank.Tilt.weight ρ (FixedRank.Tilt.tilt ρ a b) (a + b) i ≤
+    (↑(a + b) + 1) * FixedRank.Tilt.weight ρ (FixedRank.Tilt.tilt ρ a b) (a + b) a
+'FixedRank.Tilt.weight_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Tilt.deficit {L : ℕ} {φ η : ℝ} (hL : 2 ≤ L) (hη : 0 < η) (hπ : 2 * η ≤ Real.pi) (hsize : 3 * η ≤ ↑L * |φ|)
+  (hφ : |φ| ≤ Real.pi) (x : ℝ) : ↑L * (1 - Real.cos η) ≤ 8 * ∑ i ∈ Finset.range L, (1 - Real.cos (x + ↑i * φ))
+'FixedRank.Tilt.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Tilt.gaussian_bound {ρ φ H : ℝ} {a b : ℕ} (hρ : 0 < ρ) (hu : ρ ≤ 1) (ha : 0 < a)
+  (hl : ∀ α ∈ Set.Icc (-Real.pi) Real.pi, H ≤ FixedRank.Tilt.loss ρ (FixedRank.Tilt.tilt ρ a b) (a + b) φ α) :
+  ‖FixedRank.Tilt.G (FixedRank.Tilt.point ρ φ) a b‖ ≤ (↑(a + b) + 1) * FixedRank.Tilt.realG ρ a b * Real.exp (-H)
+'FixedRank.Tilt.gaussian_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Tilt.window_variance {a b L : ℕ} {θ : ℝ} (ha : 0 < a) (hab : a ≤ b) (hL : 2 ≤ L) (ht : 0 ≤ θ)
+  (hl : θ * ↑L ≤ 1) (hcut : b = L ∨ 1 ≤ θ * (↑L + 1)) (i : ℕ) (hi : i ∈ Finset.range L) :
+  have ρ := Real.exp (-θ);
+  have z := FixedRank.Tilt.tilt ρ a b * ρ ^ (a - 1 + i + 1);
+  ↑(min a L) * Real.exp (-2) / (12 * ↑L) ≤ FixedRank.Tilt.prob z * (1 - FixedRank.Tilt.prob z)
+'FixedRank.Tilt.window_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Tilt.decay {a b L : ℕ} {θ φ η : ℝ} (ha : 0 < a) (hab : a ≤ b) (hL : 2 ≤ L) (hb : L ≤ b) (ht : 0 ≤ θ)
+  (hl : θ * ↑L ≤ 1) (hcut : b = L ∨ 1 ≤ θ * (↑L + 1)) (hη : 0 < η) (hπ : 2 * η ≤ Real.pi) (hsize : 3 * η ≤ ↑L * |φ|)
+  (hφ : |φ| ≤ Real.pi) :
+  ‖FixedRank.Tilt.G (FixedRank.Tilt.point (Real.exp (-θ)) φ) a b‖ ≤
+    (↑(a + b) + 1) * FixedRank.Tilt.realG (Real.exp (-θ)) a b *
+      Real.exp (-(↑(min a L) * Real.exp (-2) * (1 - Real.cos η) / 96))
+'FixedRank.Tilt.decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ProfileGain.ratio_exact {q : ℝ} (hq : 0 < q) {A : ℕ} (hA : 0 < A) (D E : ℕ) :
+  FixedRank.ProfileGain.ratio q A D E =
+    1 +
+      q ^ A * FixedRank.Tilt.br q D * FixedRank.Tilt.br q E / (FixedRank.Tilt.br q A * FixedRank.Tilt.br q (A + D + E))
+'FixedRank.ProfileGain.ratio_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ProfileGain.ratio_lower {q : ℝ} {a A D E : ℕ} (hq : 0 < q) (hu : q ≤ 1) (hA : 0 < A) (ha : A ≤ a)
+  (he : A + E ≤ 2 * a) : 1 + FixedRank.ProfileGain.increment q a D E ≤ FixedRank.ProfileGain.ratio q A D E
+'FixedRank.ProfileGain.ratio_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ProfileGain.profile_gain.{u_1} {q δ : ℝ} {a D : ℕ} {ι : Type u_1} (s : Finset ι) (A E : ι → ℕ) (hq : 0 < q)
+  (hu : q ≤ 1) (ha : 0 < a) (hA : ∀ i ∈ s, 0 < A i ∧ A i ≤ a ∧ A i + E i ≤ 2 * a) (hδ : δ * ↑a ^ 2 ≤ ∑ i ∈ s, ↑(E i)) :
+  Real.exp (δ * q ^ (4 * a) * ↑(min D a) / 6) ≤ ∏ i ∈ s, FixedRank.ProfileGain.ratio q (A i) D (E i)
+'FixedRank.ProfileGain.profile_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ProfileGain.unit_separation {k m : ℕ} (E : ℕ → ℕ) (hm : m ≤ k) (he : ∀ i < m, E i = 2 * i) :
+  ↑m * (↑m - 1) ≤ ∑ i ∈ Finset.range k, ↑(E i)
+'FixedRank.ProfileGain.unit_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Matched.base_ratio {q : ℝ} (hq : 0 < q) {a k : ℕ} (hk : k ≤ a) (D : ℕ) :
+  FixedRank.Tilt.realG q (a + D - k) a / FixedRank.Tilt.realG q (a - k) (a + D) =
+    ∏ i ∈ Finset.range k, FixedRank.Tilt.br q (a - i + D) / FixedRank.Tilt.br q (a - i)
+'FixedRank.Matched.base_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Matched.line_ratio {q : ℝ} (hq : 0 < q) (m t D : ℕ) :
+  FixedRank.Tilt.realG q m t / FixedRank.Tilt.realG q m (t + D) =
+    ∏ j ∈ Finset.range m, FixedRank.Tilt.br q (t + j + 1) / FixedRank.Tilt.br q (t + j + 1 + D)
+'FixedRank.Matched.line_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Matched.profile_ratio.{u_1} {ι : Type u_1} [Fintype ι] {a k D : ℕ} {q : ℝ} (hq : 0 < q) (m t : ι → ℕ)
+  (hk : ∑ i, m i = k) (ha : k ≤ a) (ht : ∀ (i : ι), t i ≤ a) (e : Fin k ≃ FixedRank.Matched.Slots m)
+  (he : ∀ (i : Fin k), t (e i).fst ≤ ↑i + ↑(e i).snd + 1) :
+  FixedRank.Matched.profile q (a + D) a m t / FixedRank.Matched.profile q a (a + D) m t =
+    ∏ i, FixedRank.ProfileGain.ratio q (a - ↑i) D (FixedRank.Matched.sep m t e i)
+'FixedRank.Matched.profile_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Matched.matched_gain.{u_1} {ι : Type u_1} [Fintype ι] {a D : ℕ} {q δ : ℝ} (hq : 0 < q) (hu : q ≤ 1)
+  (ha : 0 < a) (m t : ι → ℕ) (u : ι) (hk : ∑ i, m i ≤ a) (ht : ∀ (i : ι), t i ≤ a) (ht' : ∀ (i : ι), t i ≤ m u + 1)
+  (hone : t u = 1) (hm : δ * ↑a ^ 2 ≤ ↑(m u) * (↑(m u) - 1)) :
+  Real.exp (δ * q ^ (4 * a) * ↑(min D a) / 6) * FixedRank.Matched.profile q a (a + D) m t ≤
+    FixedRank.Matched.profile q (a + D) a m t
+'FixedRank.Matched.matched_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Matched.retained_gain.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} [Fintype ι] {a D : ℕ} {q δ R : ℝ} (hq : 0 < q)
+  (hu : q ≤ 1) (ha : 0 < a) (S T : Finset κ) (hsub : S ⊆ T) (m : κ → ι → ℕ) (t : ι → ℕ) (u : ι) (w : κ → ℝ)
+  (hw : ∀ j ∈ T, 0 ≤ w j) (ht : ∀ (i : ι), t i ≤ a) (hone : t u = 1)
+  (hgood : ∀ j ∈ S, ∑ i, m j i ≤ a ∧ (∀ (i : ι), t i ≤ m j u + 1) ∧ δ * ↑a ^ 2 ≤ ↑(m j u) * (↑(m j u) - 1))
+  (hret : R ≤ ∑ j ∈ S, w j * FixedRank.Matched.profile q a (a + D) (m j) t) :
+  Real.exp (δ * q ^ (4 * a) * ↑(min D a) / 6) * R ≤ ∑ j ∈ T, w j * FixedRank.Matched.profile q (a + D) a (m j) t
+'FixedRank.Matched.retained_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Tilt.Block, 4 theorem declarations
+Audited Tilt.Brackets, 12 theorem declarations
+Audited Tilt.Product, 4 theorem declarations
+Audited Tilt.Gaussian, 11 theorem declarations
+Audited Tilt.Mode, 6 theorem declarations
+Audited ProfileGain.Product, 3 theorem declarations
+Audited Matched.Slots, 2 theorem declarations
+Audited Tilt.Lag, 5 theorem declarations
+Audited Tilt.Scale, 3 theorem declarations
+Audited Tilt.Real, 7 theorem declarations
+Audited Tilt.Window, 1 theorem declarations
+Audited ProfileGain.Factor, 6 theorem declarations
+Audited Tilt.Weights, 9 theorem declarations
+Audited Matched.Base, 8 theorem declarations
+Audited Matched.Line, 3 theorem declarations
+Audited ProfileGain.Lower, 7 theorem declarations
+Audited Tilt.Condition, 7 theorem declarations
+Audited Tilt.Odds, 14 theorem declarations
+Audited ProfileGain.Gain, 2 theorem declarations
+Audited Tilt.Decay, 10 theorem declarations
+Audited Matched.Ratio, 7 theorem declarations
+Audited Matched.Separation, 4 theorem declarations
+Audited Matched.Sum, 1 theorem declarations
+Tilt audit passed for 136 theorem declarations in 23 modules

@@ -1,0 +1,105 @@
+Pairing both ends of the odd strip at third part ten
+6 December 2026 | Exact certificate for rows 5 through 12
+
+Let M>=31 be odd, c=13, w=10, z=13-i. Use ten-even.txt (1)
+with the odd transfers of ten-odd-low.txt, followed by
+        Y_i=sum_e Y[i][e] [iM+e],        5<=i<=12,
+where the displayed dictionary Y in ten_high.py is part of the
+certificate. Its i=4 row agrees exactly with ten-odd-low.txt.
+It has Y_12=0. All offsets e have odd positive values and all
+multiplicities are positive. The nonzero transfers after row four
+were selected in consecutive pairs of offsets to cover negative
+alternating sums. Only the final integer table is needed below.
+
+1. A different pairing range
+
+Every R_i has only even exponents, since D_(13-i) has parity
+10+i(M-1), and Y_i has exponent parity iM. Extend
+       m(H)=[x^(H-1)]R_i-[x^(H+1)]R_i
+to all H by the same formula. In particular m(-1)=-m(1).
+The following inequalities hold throughout the indicated ranges
+of odd H for each i=5,...,12.
+     m(H+2)-m(H) >= 0                for -1<=H<=M-4,              (1)
+     m(H)-m(H+2)+m(H+4)-... >= 0     for H>=M-2.                  (2)
+The second sum is finite. The proof uses the grids below.
+
+Let N0 be the odd member of {(M+1)/2,(M+3)/2}. Then m(1)>=0
+by (1), and the low multiplicities are nondecreasing up through
+M-2. Pair them from the bottom through N0-2, leaving nonnegative
+singles from N0 to M-4. Indeed each length consumes at most
+its own multiplicity from the next one. Pair all lengths >=M
+from the top downwards with their lower neighbors. The number
+of pairs used at H is the alternating sum in (2). The remaining
+number at M-2 is exactly that sum at M-2. The two pairing
+procedures are disjoint since N0<=M-4. Thus every row is genuine
+and its unpaired brackets are all between N0 and M-2.
+Every pair is [2][j] for some j. Consequently all products
+R_i Q_z are genuine by strip-odd-effective.txt for the singles
+and two-row-parity.txt Section 3 for the pairs. Both auxiliary
+exceptions require z>=14 when M>=31.
+
+2. Projection and alternating differences
+
+The raw coefficients are computed as in ten-even.txt with the
+virtual splits 0 through i and triangular inversion. The function
+raw uses the unsimplified val of check_newton_tail.py. The slope
+bound i of ten-even.txt Section 3 holds already for M>=0, using
+the signed convention for [M-13+i] in the first few samples.
+The ambient N=M+26 is at least 26 and each Gaussian with degree
+above its ambient dimension vanishes by its numerator. Thus we
+can project from M=0,...,i+1 despite only needing the signs for
+odd M>=31. Let p_u be the projected numerators in that section,
+with slopes u=-i,-i+2,...,i, and h=H-1.
+
+Remove one factor 1-x^(-2) from the projected denominator to
+take the first difference m(H). For (1) multiply each numerator
+by x^(-2)-1, since we want the coefficient at h+2 less the
+coefficient at h. For (2) instead divide by 1+x^(-2), namely
+take alternating partial sums from the largest exponent down.
+In each test put T=5+max |e| over the modified numerator exponents.
+Let V_u(t) be the resulting Laurent coefficient at exponent T-t
+after omitting x^(uM), with V_u(t)=0 if t<0. Then the left side
+of the desired inequality is
+                         sum_u V_u(T+uM-h).                      (3)
+
+Beyond t>=2T the sequence V_u(t) is quasipolynomial of degree
+at most D=i-2. The numerator terminates before this range.
+At x^2=1 the pole order is at most i-1. The extra alternating
+denominator can raise the pole order at x^2=-1 to at most
+floor(i/2)+1, which is <=i-1. Other orders are no larger.
+Hence use minper from check_height_two.py and include a factor
+four by least common multiple in (2). This is valid even when
+a numerator cancellation at x^2=-1 has occurred. As in
+newton-alt-eight.txt Section 4 the code takes the minimum of
+each coefficient of the polynomials in t-2T over residues of
+the same parity, using D! P^D to clear denominators for common
+period P. This produces a lower bound on the nonnegative axis.
+
+3. Coverage of the two domains
+
+For (1) write M=3+X+Y, h=Y-2. All nonnegative X,Y give exactly
+the inequalities -2<=h<=M-5. For (2) order the positive slopes
+together with 1. For each consecutive pair l<k take
+     M=X+Y,    h=lX+kY+r-3,       0<=r<k-l.
+Add the final sector M=X, h=iX+Y-3. These cover h>=M-3 by
+integer division. In both tests restrict to odd M and even h.
+The finite box omits M<31. On unbounded grids the program may
+also check some smaller values, which only strengthens the test.
+
+In each sector the argument in (3) has the form b+dX+eY,
+where de>=0 since no slope falls strictly between adjacent rays.
+In (1) the constant is T+2+3u, d=u and e=u-1. In (2) the
+constant is between T+2 and T+3. At cut T+5 an argument varying
+in an unbounded coordinate is either always negative or always
+at least 2T. For (1) this follows because positive movement
+requires u>=1, negative movement u<=0. Thus each moving term
+admits the preceding polynomial lower bound on every grid of
+step two. Constant terms are evaluated exactly. All initial
+mixed forward differences through order D in each unbounded
+coordinate are nonnegative by ten_high.py, proving both tests
+by the product binomial expansion. Finite boxes use (3) exactly.
+
+Run python3 -B ten_high.py with assertions enabled and compare
+ten_high_checks.txt. The program checks 1,109,946 individual
+points and 18,166 unbounded grids, plus 5,633 direct comparisons
+at M=31,33,55 on the unprojected rows.

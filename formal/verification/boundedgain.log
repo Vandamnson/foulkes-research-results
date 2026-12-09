@@ -1,0 +1,139 @@
+FixedRank.BoundedGain.count_upper {a m s : ℕ} {z t : ℝ} (hz : 0 < z) (hz1 : z < 1) (ht : 0 < t) (ht1 : t ≤ 1)
+  (hm : FixedRank.CompactEdge.tri a (FixedRank.CompactEdge.weight z 1 t) = ↑m)
+  (hs : (FixedRank.CompactEdge.tri a fun i j => ↑j * FixedRank.CompactEdge.weight z 1 t i j) = ↑s) :
+  ↑m ≤ (↑a + 1) * (z / (1 - z)) + ↑s
+'FixedRank.BoundedGain.count_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BoundedGain.weighted_geom {t : ℝ} (ht : 0 < t) (ht2 : t ≤ 1 / 2) (a : ℕ) :
+  ∑ j ∈ Finset.range (a + 1), ↑j * t ^ j ≤ 4 * t
+'FixedRank.BoundedGain.weighted_geom' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BoundedGain.small_line {z t : ℝ} (hz : 0 < z) (hz1 : z < 1) (ht : 0 < t) (ht1 : t ≤ 1) (ht2 : t ≤ 1 / 2)
+  (a j : ℕ) (hj : 0 < j) : FixedRank.Margin.total 1 (z * t ^ j) (a + 1 - j) ≤ 2 * ↑a * t ^ j
+'FixedRank.BoundedGain.small_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BoundedGain.radius_lower {a s : ℕ} {z t : ℝ} (ha : 1 ≤ a) (hz : 0 < z) (hz1 : z < 1) (ht : 0 < t)
+  (ht1 : t ≤ 1) (hs : (FixedRank.CompactEdge.tri a fun i j => ↑j * FixedRank.CompactEdge.weight z 1 t i j) = ↑s) :
+  min (1 / 2) (↑s / (8 * ↑a)) ≤ t
+'FixedRank.BoundedGain.radius_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BoundedGain.near_one {C η z : ℝ} {J a m s : ℕ} (hη : 0 < η) (hη1 : η ≤ 1) (hJ : C + 2 * (1 / η) ≤ ↑J)
+  (ha : 2 ≤ a) (hm : J * a ≤ m) (hs : ↑s ≤ C * ↑a) (hz : 0 < z) (hz1 : z < 1)
+  (hcount : ↑m ≤ (↑a + 1) * (z / (1 - z)) + ↑s) : 1 / 2 ≤ z ∧ Real.exp (-↑s * η) ≤ z ^ s
+'FixedRank.BoundedGain.near_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BoundedGain.quadratic {C η κ z t : ℝ} {a s : ℕ} (hη : 0 < η) (hηC : η * C ≤ κ ^ 2 / 8) (hκ : 0 < κ)
+  (ha : 2 ≤ a) (hs : ↑s ≤ C * ↑a) (hz : 1 / 2 ≤ z) (hz1 : z < 1) (ht : κ ≤ t) (ht1 : t ≤ 1) :
+  Real.exp (2 * (κ ^ 2 / 16) * ↑a) * (1 - z * t ^ 2) ^ (a - 1) ≤ Real.exp (-↑s * η)
+'FixedRank.BoundedGain.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BoundedGain.saving {c C : ℝ} (hc : 0 < c) (hC : 0 < C) :
+  ∃ J,
+    3 ≤ J ∧
+      ∃ δ,
+        0 < δ ∧
+          ∀ (a m s : ℕ),
+            2 ≤ a →
+              J * a ≤ m →
+                c * ↑a ≤ ↑s →
+                  ↑s ≤ C * ↑a →
+                    ∀ (z t : ℝ),
+                      0 < z →
+                        z < 1 →
+                          0 < t →
+                            t ≤ 1 →
+                              ↑m ≤ (↑a + 1) * (z / (1 - z)) + ↑s →
+                                min (1 / 2) (↑s / (8 * ↑a)) ≤ t →
+                                  Real.exp (2 * δ * ↑a) * (1 - z * t ^ 2) ^ (a - 1) ≤ z ^ s
+'FixedRank.BoundedGain.saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BoundedGain.binomial {z : ℝ} (a m : ℕ) (hz : 0 ≤ z) (hz1 : z ≤ 1) :
+  (1 - z) ^ a * z ^ m * ↑((a + m).choose a) ≤ 1
+'FixedRank.BoundedGain.binomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BoundedGain.marked {a s : ℕ} {z t : ℝ} (ha : 1 ≤ a) (hz : 0 < z) (hz1 : z < 1) (ht : 0 < t) (ht1 : t ≤ 1) :
+  (1 - z * t) ^ a * (z * t) ^ s * ↑((s + a - 1).choose (a - 1)) ≤ 1
+'FixedRank.BoundedGain.marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BoundedGain.normalized {a m s : ℕ} {z t δ P M : ℝ} (ha : 1 ≤ a) (hz : 0 < z) (hz1 : z < 1) (ht : 0 < t)
+  (ht1 : t ≤ 1) (hp : 0 < P) (hprod : P ≤ (1 - z) ^ a * (1 - z * t) ^ a * (1 - z * t ^ 2) ^ (a - 1))
+  (hsave : Real.exp (2 * δ * ↑a) * (1 - z * t ^ 2) ^ (a - 1) ≤ z ^ s)
+  (hl : Real.exp (-δ * ↑a) ≤ P * z ^ m * (t ^ s * M)) :
+  Real.exp (δ * ↑a) * ↑((a + m).choose a) * ↑((s + a - 1).choose (a - 1)) ≤ M
+'FixedRank.BoundedGain.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BoundedGain.first_three {a : ℕ} (ha : 2 ≤ a) (f : ℕ → ℝ) (hf : ∀ (i : ℕ), 0 ≤ f i) :
+  ↑a * f 0 + ↑a * f 1 + ↑(a - 1) * f 2 ≤ FixedRank.CompactEdge.tri a fun x j => f j
+'FixedRank.BoundedGain.first_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BoundedGain.prefactor_bound {a : ℕ} (ha : 2 ≤ a) {z : ℝ} {x : Fin 3 → ℝ} (hz : 0 < z) (hz1 : z < 1)
+  (hx : ∀ (i : Fin 3), 0 < x i ∧ x i ≤ 1) (hx0 : x 0 = 1) (hx1 : x 1 = 1) :
+  FixedRank.Conditioned.prefactor a z x ≤ (1 - z) ^ a * (1 - z * x 2) ^ a * (1 - z * x 2 ^ 2) ^ (a - 1)
+'FixedRank.BoundedGain.prefactor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BoundedGain.peak {ε ρ δ : ℝ} (hε : 0 < ε) (hr : 0 ≤ ρ) (hr1 : ρ < 1) (hδ : 0 < δ) :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        ∀ (l : FixedRank.Shape 2),
+          FixedRank.IsShape b a l →
+            ∀ (z : ℝ) (x : Fin 3 → ℝ),
+              0 < z →
+                z ≤ ρ →
+                  x 0 = 1 →
+                    x 1 = 1 →
+                      (∀ (i : Fin 3), 0 < x i ∧ x i ≤ 1) →
+                        x 2 ≤ ρ →
+                          ε ≤ x 1 ^ (a + 1) →
+                            ε ≤ z * x 2 →
+                              FixedRank.CompactEdge.tri a (FixedRank.CompactEdge.weight z (x 1) (x 2)) = ↑b →
+                                (FixedRank.CompactEdge.tri a fun i j =>
+                                      ↑i * FixedRank.CompactEdge.weight z (x 1) (x 2) i j) =
+                                    (↑(l 0) + ↑(l 1)) / 2 →
+                                  (FixedRank.CompactEdge.tri a fun i j =>
+                                        ↑j * FixedRank.CompactEdge.weight z (x 1) (x 2) i j) =
+                                      ↑(l 2) →
+                                    FixedRank.EdgeWall.width l ^ 2 ≤ 4 * ↑a ^ 3 →
+                                      Real.exp (-δ * ↑a) ≤
+                                        FixedRank.Conditioned.prefactor a z x * z ^ b *
+                                          (x 2 ^ l 2 * ↑(FixedRank.coeff b a l))
+'FixedRank.BoundedGain.peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BoundedGain.short {c C : ℝ} (hc : 0 < c) (hC : 0 < C) :
+  ∃ J,
+    3 ≤ J ∧
+      ∃ δ,
+        0 < δ ∧
+          ∃ M,
+            ∀ (a b : ℕ),
+              M ≤ a →
+                J * a ≤ b →
+                  b ≤ (J + 1) * a →
+                    ∀ (l : FixedRank.Shape 2),
+                      FixedRank.IsShape b a l →
+                        l 0 ≤ l 1 + 1 → c * ↑a ≤ ↑(l 2) → ↑(l 2) ≤ C * ↑a → FixedRank.BinarySource.Gain δ b a l
+'FixedRank.BoundedGain.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BoundedGain.bounded {c C : ℝ} (hc : 0 < c) (hC : 0 < C) :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        a ≤ b →
+          ∀ (l : FixedRank.Shape 2),
+            FixedRank.IsShape a b l → c * ↑a ^ 2 ≤ ↑(l 1) → c * ↑a ≤ ↑(l 2) → ↑(l 2) ≤ C * ↑a → FixedRank.Compare a b l
+'FixedRank.BoundedGain.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BoundedGain.dense {c : ℝ} (hc : 0 < c) :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        a ≤ b →
+          ∀ (l : FixedRank.Shape 2),
+            FixedRank.IsShape a b l → c * ↑a ^ 2 ≤ ↑(l 1) → c * ↑a ≤ ↑(l 2) → FixedRank.Compare a b l
+'FixedRank.BoundedGain.dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BoundedGain.schur_dense {c : ℝ} (hc : 0 < c) :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        a ≤ b →
+          ∀ (S T : Finset (FixedRank.Shape 2)) (m n : FixedRank.Shape 2 → ℤ),
+            FixedRank.SchurExpansion a b S m →
+              FixedRank.SchurExpansion b a T n →
+                ∀ (l : FixedRank.Shape 2), FixedRank.IsShape a b l → c * ↑a ^ 2 ≤ ↑(l 1) → c * ↑a ≤ ↑(l 2) → m l ≤ n l
+'FixedRank.BoundedGain.schur_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BoundedGain.bulk (k l : ℕ) (hk : 0 < k) (hl : 0 < l) (x : ℕ → FixedRank.Sample 0)
+  (hx : ∀ (n : ℕ), (x n).Wide ∧ n ≤ (x n).a ∧ (x n).a ≤ k * (x n).s ∧ (x n).a ^ 2 ≤ l * (x n).r) : ∃ n, (x n).Gain
+'FixedRank.BoundedGain.bulk' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited BoundedGain.Layers, 4 theorem declarations
+Audited BoundedGain.Moments, 5 theorem declarations
+Audited BoundedGain.Peak, 5 theorem declarations
+Audited BoundedGain.Saving, 4 theorem declarations
+Audited BoundedGain.Scalar, 3 theorem declarations
+Audited BoundedGain.Short, 8 theorem declarations
+Audited BoundedGain.Bulk, 6 theorem declarations
+BoundedGain audit passed for 35 theorem declarations in 7 modules

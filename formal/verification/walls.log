@@ -1,0 +1,42 @@
+FixedRank.Walls.det_row_sums {n : ℕ} (S : Fin n → Finset ℕ) (f : Fin n → ℕ → Fin n → ℂ) :
+  (Matrix.of fun i j => ∑ k ∈ S i, f i k j).det = ∑ t ∈ Fintype.piFinset S, (Matrix.of fun i j => f i (t i) j).det
+'FixedRank.Walls.det_row_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Walls.alternant_expand {n : ℕ} (L : Fin (n + 1) → ℕ) (y : Fin (n + 1) → ℂ) (hL : StrictMono L)
+  (hy : y 0 = 1) :
+  FixedRank.Walls.alternant L y =
+    (∏ j, (y j.succ - 1)) *
+      ∑ t ∈ Fintype.piFinset fun i => Finset.Ico (L i.castSucc) (L i.succ),
+        FixedRank.Walls.alternant t fun j => y j.succ
+'FixedRank.Walls.alternant_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Walls.gaps_split {n : ℕ} (L : Fin (n + 1) → ℕ) :
+  FixedRank.Walls.gaps L = (∏ i, ↑(L i.succ - L i.castSucc)) * FixedRank.Walls.crossGaps L
+'FixedRank.Walls.gaps_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Walls.alternant_le {n : ℕ} (L : Fin n → ℕ) (z : Fin n → ℂ) (hL : StrictMono L)
+  (hz : ∀ (i : Fin n), ‖z i‖ = 1) : ‖FixedRank.Walls.alternant L z‖ ≤ FixedRank.Walls.gaps L * FixedRank.Walls.chords z
+'FixedRank.Walls.alternant_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Walls.norm_shift_sum {n : ℕ} (l : Fin n → ℕ) (φ : Fin n → ℝ) :
+  ‖∑ π, ↑↑(Equiv.Perm.sign π) * FixedRank.Extraction.shiftMode (FixedRank.Conditioned.shift l π) φ‖ =
+    ‖FixedRank.Walls.alternant (FixedRank.Walls.wallIndex l) fun j => Complex.exp (Complex.I * ↑(φ j))‖
+'FixedRank.Walls.norm_shift_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Walls.gaps_wallIndex {n : ℕ} (l : Fin n → ℕ) (hl : Antitone l) :
+  FixedRank.Walls.gaps (FixedRank.Walls.wallIndex l) = ∏ j, ∏ i with i < j, ↑(l i - l j + (↑j - ↑i))
+'FixedRank.Walls.gaps_wallIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Walls.correction_le {n : ℕ} (l : Fin n → ℕ) (hl : Antitone l) (φ : Fin n → ℝ) :
+  ‖FixedRank.Conditioned.correction Finset.univ l φ‖ ≤
+    (↑(Fintype.card (Equiv.Perm (Fin n))))⁻¹ *
+      (FixedRank.Walls.gaps (FixedRank.Walls.wallIndex l) * FixedRank.Walls.angularProduct φ)
+'FixedRank.Walls.correction_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Walls.double_wall_le {n : ℕ} (l : Fin n → ℕ) (hl : Antitone l) (φ : Fin n → ℝ) (u : ℝ) (hu : 0 < u) :
+  ‖FixedRank.Coupling.weylFactor (fun x => u) φ * FixedRank.Conditioned.correction Finset.univ l φ‖ ≤
+    (↑(Fintype.card (Equiv.Perm (Fin n))))⁻¹ * FixedRank.Walls.gaps (FixedRank.Walls.wallIndex l) *
+      FixedRank.Walls.angularProduct φ ^ 2
+'FixedRank.Walls.double_wall_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Walls.Gap, 9 theorem declarations
+Audited Walls.Chord, 4 theorem declarations
+Audited Walls.Difference, 1 theorem declarations
+Audited Walls.Select, 2 theorem declarations
+Audited Walls.Expand, 2 theorem declarations
+Audited Walls.Bound, 4 theorem declarations
+Audited Walls.Phase, 14 theorem declarations
+Audited Walls.Estimate, 5 theorem declarations
+Walls audit passed for 41 theorem declarations in 8 modules

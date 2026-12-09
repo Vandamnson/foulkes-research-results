@@ -1,0 +1,136 @@
+Binary representation inclusions for the ordinary third-part-four character
+
+Use U_k=Sym^k(C^2), n=a-2, d=b-a, M=2n+d-1, W=U_M,
+H=wedge^n W, B=wedge^(n-1) W and C=wedge^(n+1) W. The character
+to be controlled is U_(d-1)(W H-B-C) + E H. Work over C.
+The assertions about E below are hypotheses on the separately computed
+character. No Hodge identification of distinct exterior powers enters.
+
+1. The orthogonal case, d odd.
+
+The invariant form on W is symmetric since M is even. Put N=dim W.
+There is an orthogonal-group equivariant surjection
+       W tensor H -> B direct-sum C
+given by contraction against the metric together with exterior
+multiplication. To see surjectivity jointly, embed C into W tensor H
+by the usual alternating coproduct. On this subspace multiplication
+is n+1 times the identity, while contraction vanishes because the
+metric is symmetric. Conversely metric contraction W tensor H -> B
+is onto: in an orthonormal basis, contract a wedge with any basis
+vector newly appended to it. Correct its exterior-product component
+using the embedded copy of C. Semisimplicity proves W H-B-C is
+an actual representation.
+
+Suppose E+1 contains U_2 direct-sum U_6 and its remaining summands
+have nonnegative multiplicities. For M>=4 there is an explicit
+injection H -> (U_2 direct-sum U_6) tensor H, as follows.
+Under the principal sl_2 action, End(W)=sum_(k=0)^M U_(2k) by
+Clebsch--Gordan. Let e,f,h denote the raising, lowering and diagonal
+endomorphisms of W with [e,f]=h and [h,e]=2e. In End(W) the highest
+vector of type U_(2k) is e^k, which is nonzero for k<=M. As e is
+skew-adjoint for the invariant form, e^k is skew-adjoint exactly
+when k is odd (apart from zero). Consequently the skew-adjoint Lie
+algebra so(W) is the direct sum of the U_(2k) for odd k<=M.
+
+The copies of U_2 and U_6 generate all of so(W) as a Lie algebra.
+They contain the principal triple and e^3. With the displayed
+commutator conventions one has
+        [f,e^k]=-k e^(k-1)(h+k-1),
+        [e^3,[f,e^k]]=6k e^(k+2).
+Indeed [f,e^k] is minus the sum of e^i h e^(k-1-i), and
+[e^3,h]=-6e^3 gives the second equality. From k=3 upward the
+brackets and sl_2 action generate all the odd summands.
+
+Take the equivariant map v |-> (A |-> A.v) on the exterior power,
+with A in U_2 direct-sum U_6. Its kernel is annihilated by the Lie
+algebra these generators span. No nonzero vector of H is fixed by
+SO(W) for 0<n<N. To see this, choose an orthonormal wedge basis and,
+for each n-subset, change the signs of one basis vector in the subset
+and one outside it. The corresponding special orthogonal matrix
+negates that wedge coefficient. The complex group SO(W) is connected,
+so Lie invariants coincide with group invariants. This proves injectivity.
+Both binary summands are self-dual, so this map proves that E H is
+honest even when E has one negative trivial summand. When E is itself
+honest no such correction is needed.
+
+2. The symplectic case, d even and d>=2.
+
+Now W has an invariant alternating form; write dim W=2s so that n<s.
+Let P_i be the primitive exterior power for 0<=i<=s:
+ P_0=C, P_1=W, and P_i=ker(wedge^i W -> wedge^(i-2)W).
+These are irreducible and pairwise distinct, with highest weights
+omega_i. Symplectic Lefschetz decomposition gives
+ wedge^k W=sum_(i=k,k-2,...)P_i for 0<=k<=s.
+See Fulton and Harris, Representation Theory: A First Course,
+Lecture 17, section 17.2 (https://doi.org/10.1007/978-1-4612-0979-9).
+
+For 1<=i<=n, W tensor P_i contains both P_(i-1) and P_(i+1).
+Indeed exterior multiplication followed by primitive projection is
+nonzero on isotropic basis wedges and hits P_(i+1). Metric contraction
+similarly hits P_(i-1) on an isotropic i-fold wedge and a vector
+paired to one of its entries. Irreducibility and semisimplicity give
+both summands. For i=0 one obtains P_1 alone. Further, at i=1
+the unused symmetric square Sym^2 W is the adjoint representation
+sp(W) and is disjoint from P_0 and P_2 in wedge^2 W.
+
+If n is even these summands already account for every copy in B+C.
+If n is odd they account for every copy except one extra P_0 demanded
+by B+C: W tensor P_1 supplies one P_0, whereas each of B and C has
+one. But the extra sp(W) just found remains available, so W H-B-C
+contains sp(W)-1 with an honest remainder. This counting needs no
+assumption on further summands in W tensor P_i.
+
+The adjoint sp(W) contains the principal U_2. For d>=2 the standard
+Lie algebra action gives the injection
+ U_(d-1) -> U_2^* tensor U_(d-1), v |-> (A |-> A.v);
+its kernel is the zero invariant space of a nontrivial irreducible.
+This absorbs the extra P_0 after tensoring by U_(d-1). Therefore
+U_(d-1)(W H-B-C) is honest for every n covered in the symplectic
+case. If E is honest then the entire asserted character is honest.
+
+3. Verifying the signed coefficients of E for a>=5 and d>=2.
+
+Let m_h be the multiplicity of U_(2h) in E. Define
+ S(x)=[q^x] [d]_q/(1-q^2), with S(x)=0 for x<0,
+ Delta S(x)=S(x)-S(x-1), and let y=d+1-h.
+The signed-shift formula for E simplifies to
+ m_h=S(y+a-5)-S(y-6)-1_(h<=d-2)-Delta S(y)-1_(h=1).      (*)
+For clarity the steps giving this formula are included here. At h>=0
+the coefficient index in the uncentered polynomial is a+b-4-h.
+The three shifts 4,5,6 of the numerator, relative to a-5, contribute
+ S(b-3-h)+S(b-4-h)-S(b-5-h).
+The first and third differ by 1_(0<=b-3-h<d), canceling precisely
+the multiplicity from subtracting U_(d-1)W by Clebsch--Gordan.
+The shifts at a with coefficient pattern -(1,-1,0,1,0,-1,1)
+contribute -Delta S(y)-1_(0<=y-3<d)-S(y-6). Those at b contribute
+-[S(1-h)-S(-h)] = -1_(h=1) for d>=2. The shifts at a+b lie beyond
+the extraction index. As y<=d+1, the surviving indicator is h<=d-2.
+This proves (*).
+
+For h>=2 one has y<=d-1 and Delta S(y)=1_(y>=0 and y even). For
+0<=y<d, S(y)=floor(y/2)+1. Once x>=d its value alternates between
+floor(d/2) and ceil(d/2), and equals d/2 if d is even. Thus a>=5
+implies S(y+a-5)>=S(y), with a possible loss of at most one only
+for odd d and y=d-1, equivalently h=2. Also
+ S(y)-S(y-6) = number of p in {0,2,4} with p<=y,
+by three applications of S(x)-S(x-2)=1_(0<=x<d). Consequently
+ m_h >= number of p in {0,2,4} with p<=y
+         -1_(y>=3)-1_(y>=0 and y even),
+with a possible extra subtraction of one at odd d, h=2. The displayed
+lower bound is zero for y<0 and y=0, and at least one for y>=1.
+In the exceptional case y=d-1>=2, so even the adjusted bound is
+nonnegative. At odd d>=3 and h=3 one has y=d-2>=1 and no exception,
+so m_3>=1.
+
+At h=0,1 formula (*) gives the following exact values:
+ d=2v:     m_0=min(v,2)-1,                m_1=0;
+ d=2v+1:   m_0=-1+1_(a odd), m_1=min(v,2)-1+1_(a even).
+In particular for a even and d odd the only negative summand is
+minus one trivial, and m_1,m_3 are both at least one. In all other
+cases E is honest. These are exactly the conditions in Sections 1-2.
+
+Independent ordinary audit: python3 check_fourth_part_residual.py uses
+(*) and the two exterior Gaussian characters to reconstruct the entire
+fourth-part result. It compares every valid second row against direct
+multiset weights and six-term Weyl extraction from both original
+plethysms at 5<=a<=11, 2<=d<=10. All 3,329 comparisons agree.

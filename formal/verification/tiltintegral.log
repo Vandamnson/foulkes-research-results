@@ -1,0 +1,123 @@
+FixedRank.TiltIntegral.integrate (d A m : ℕ) {c : ℝ} (hc : 0 < c) :
+  ∃ C,
+    0 < C ∧
+      ∀ (a g : ℕ),
+        1 ≤ a →
+          d + 2 ≤ g →
+            g ≤ A * a →
+              ∀ (Q Z : ℝ),
+                0 ≤ Q →
+                  0 < Z →
+                    ∀ (F : (Fin (d + 1) → ℝ) → ℂ),
+                      (∀ (θ : Fin (d + 1) → ℝ),
+                          (∀ (i : Fin (d + 1)), |θ i| ≤ Real.pi) →
+                            ‖F θ‖ * Z ≤
+                              Q *
+                                  FixedRank.TiltIntegral.poly m
+                                    (FixedRank.Weighted.scale d a g * FixedRank.Decay.radius θ) *
+                                Real.exp (-(↑a * (c * FixedRank.Decay.loss d g (FixedRank.Decay.radius θ))))) →
+                        ‖FixedRank.Extraction.average (d + 1) F‖ * Z * FixedRank.Weighted.scale d a g ^ (d + 1) ≤ Q * C
+'FixedRank.TiltIntegral.integrate' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TiltIntegral.scaled_remainder {d g : ℕ} (a : ℕ) (K : ℝ) (hg : d + 2 ≤ g) {t : ℝ} (ht : 0 ≤ t) :
+  have B := 2 * (↑g * t);
+  (B * Real.exp K + ↑a * (6 * B ^ 3) * Real.exp 1) * √↑a ≤
+    FixedRank.TiltIntegral.charge d K * FixedRank.TiltIntegral.poly 3 (FixedRank.Weighted.scale d a g * t)
+'FixedRank.TiltIntegral.scaled_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TiltIntegral.difference_le {d a g : ℕ} {x w : Fin (d + 2) → ℝ} {c K : ℝ} (hc : 0 < c)
+  (h : FixedRank.TiltIntegral.Regular a g x c K) (hw : FixedRank.TiltIntegral.Calibrated g x w) (θ : Fin (d + 1) → ℝ)
+  (hθ : ∀ (i : Fin (d + 1)), |θ i| ≤ Real.pi) :
+  ‖FixedRank.TiltIntegral.difference a g x w θ‖ * √↑a ≤
+    FixedRank.TiltIntegral.charge d K * FixedRank.Extraction.H a g x *
+        FixedRank.TiltIntegral.poly 3 (FixedRank.Weighted.scale d a g * FixedRank.Decay.radius θ) *
+      Real.exp (-(↑a * (c * FixedRank.Decay.loss d g (FixedRank.Decay.radius θ))))
+'FixedRank.TiltIntegral.difference_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TiltIntegral.integrated_error (d A m : ℕ) {c : ℝ} (hc : 0 < c) (K : ℝ) :
+  ∃ C,
+    0 < C ∧
+      ∀ (a g : ℕ),
+        1 ≤ a →
+          g ≤ A * a →
+            ∀ (x w : Fin (d + 2) → ℝ),
+              FixedRank.TiltIntegral.Regular a g x c K →
+                FixedRank.TiltIntegral.Calibrated g x w →
+                  ∀ (W : ℝ),
+                    0 ≤ W →
+                      ∀ (U : (Fin (d + 1) → ℝ) → ℂ),
+                        FixedRank.TiltIntegral.Controlled a g m W U →
+                          ‖FixedRank.Extraction.average (d + 1) fun θ =>
+                                    FixedRank.TiltIntegral.difference a g x w θ * U θ‖ *
+                                √↑a *
+                              FixedRank.Weighted.scale d a g ^ (d + 1) ≤
+                            C * W * FixedRank.Extraction.H a g x
+'FixedRank.TiltIntegral.integrated_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TiltIntegral.product_bound.{u_1} {ι : Type u_1} (S : Finset ι) (z : ι → ℂ) {D : ℝ} (hD : 0 ≤ D)
+  (hz : ∀ i ∈ S, ‖z i - 1‖ ≤ D) : ‖∏ i ∈ S, z i‖ ≤ (1 + D) ^ S.card
+'FixedRank.TiltIntegral.product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TiltIntegral.product_error.{u_1} {ι : Type u_1} (S : Finset ι) (z : ι → ℂ) {D : ℝ} (hD : 0 ≤ D)
+  (hz : ∀ i ∈ S, ‖z i - 1‖ ≤ D) : ‖∏ i ∈ S, z i - 1‖ ≤ ↑S.card * D * (1 + D) ^ S.card
+'FixedRank.TiltIntegral.product_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TiltIntegral.power_transfer.{u_1} {ι : Type u_1} {a g A : ℕ} {c : ℝ} {x : ι → ℝ} (hc : 0 ≤ c)
+  (hx : ∀ (i : ι), 0 ≤ x i ∧ x i ≤ 1) (h : ∀ (i : ι), c ≤ x i ^ a) (hg : g ≤ A * a) (i : ι) : c ^ A ≤ x i ^ g
+'FixedRank.TiltIntegral.power_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TiltIntegral.uniform_regular (d A : ℕ) (hd : 1 ≤ d) {c : ℝ} (hc : 0 < c) :
+  ∃ K,
+    0 < K ∧
+      ∃ N,
+        ∀ (a g : ℕ),
+          N ≤ a →
+            d + 2 ≤ g →
+              a ≤ A * g →
+                ∀ (x : Fin (d + 2) → ℝ),
+                  (∀ (i : Fin (d + 2)), 0 ≤ x i ∧ x i ≤ 1) →
+                    (∀ (i : Fin (d + 2)), c ≤ x i ^ g) → FixedRank.TiltIntegral.Regular a g x (c ^ (d + 2)) K
+'FixedRank.TiltIntegral.uniform_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TiltIntegral.source_le {d a g : ℕ} {x : Fin (d + 2) → ℝ} {c K : ℝ} (hc : 0 < c) (ha : 1 ≤ a)
+  (h : FixedRank.TiltIntegral.Regular a g x c K) (θ : Fin (d + 1) → ℝ) (hθ : ∀ (i : Fin (d + 1)), |θ i| ≤ Real.pi) :
+  ‖FixedRank.Extraction.tiltedCharacter a g x (Fin.cons 0 θ)‖ ≤
+    (1 + 2 * ↑(FixedRank.Decay.factor d) * Real.exp K) * FixedRank.Extraction.H a g x *
+        FixedRank.TiltIntegral.poly 1 (FixedRank.Weighted.scale d a g * FixedRank.Decay.radius θ) *
+      Real.exp (-(↑a * (c * FixedRank.Decay.loss d g (FixedRank.Decay.radius θ))))
+'FixedRank.TiltIntegral.source_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TiltIntegral.integrated_source (d A m : ℕ) {c : ℝ} (hc : 0 < c) (K : ℝ) :
+  ∃ C,
+    0 < C ∧
+      ∀ (a g : ℕ),
+        1 ≤ a →
+          g ≤ A * a →
+            ∀ (x : Fin (d + 2) → ℝ),
+              FixedRank.TiltIntegral.Regular a g x c K →
+                ∀ (W : ℝ),
+                  0 ≤ W →
+                    ∀ (U : (Fin (d + 1) → ℝ) → ℂ),
+                      FixedRank.TiltIntegral.Controlled a g m W U →
+                        ‖FixedRank.Extraction.average (d + 1) fun θ =>
+                                FixedRank.Extraction.tiltedCharacter a g x (Fin.cons 0 θ) * U θ‖ *
+                            FixedRank.Weighted.scale d a g ^ (d + 1) ≤
+                          C * W * FixedRank.Extraction.H a g x
+'FixedRank.TiltIntegral.integrated_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TiltIntegral.quadratic_continuous {d : ℕ} (a g : ℕ) (x w : Fin (d + 2) → ℝ) :
+  Continuous fun θ => ↑a * FixedRank.TiltIntegral.quadratic g x w θ
+'FixedRank.TiltIntegral.quadratic_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TiltIntegral.quadratic_le {d a g : ℕ} {x w : Fin (d + 2) → ℝ} {c K : ℝ} (hc : 0 < c)
+  (h : FixedRank.TiltIntegral.Regular a g x c K) (hw : FixedRank.TiltIntegral.Calibrated g x w) (θ : Fin (d + 1) → ℝ) :
+  ↑a * FixedRank.TiltIntegral.quadratic g x w θ ≤
+    ∑ i, (2 * ↑(FixedRank.Decay.factor d) * FixedRank.Weighted.scale d a g * θ i) ^ 2
+'FixedRank.TiltIntegral.quadratic_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TiltIntegral.wave_coord_pow {d a : ℕ} {w : Fin (d + 2) → ℝ} {l : FixedRank.Shape (d + 1)}
+  (hl : ∀ (i : Fin (d + 2)), ↑a * w i = ↑(l i)) (θ : Fin (d + 1) → ℝ) :
+  FixedRank.Conditioned.wave (FixedRank.TiltGaussian.coord w (Fin.cons 0 θ)) ^ a =
+    FixedRank.Extraction.phase (Fin.cons 0 θ) l
+'FixedRank.TiltIntegral.wave_coord_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TiltIntegral.lower (r : ℕ) {s : ℝ} (hs : 1 ≤ s) (E : (Fin r → ℝ) → ℝ) (he : Continuous E)
+  (hb : ∀ (θ : Fin r → ℝ), E θ ≤ ∑ i, (s * θ i) ^ 2) :
+  (Real.exp (-1) / Real.pi) ^ r ≤ (FixedRank.Extraction.average r fun θ => ↑(Real.exp (-E θ))).re * s ^ r
+'FixedRank.TiltIntegral.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited TiltIntegral.Envelope, 14 theorem declarations
+Audited TiltIntegral.Lower, 2 theorem declarations
+Audited TiltIntegral.Product, 2 theorem declarations
+Audited TiltIntegral.Scale, 4 theorem declarations
+Audited TiltIntegral.Error, 10 theorem declarations
+Audited TiltIntegral.Quadratic, 4 theorem declarations
+Audited TiltIntegral.Regular, 3 theorem declarations
+Audited TiltIntegral.Source, 3 theorem declarations
+TiltIntegral audit passed for 42 theorem declarations in 8 modules

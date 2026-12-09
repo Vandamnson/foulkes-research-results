@@ -1,0 +1,100 @@
+Transfer from ordinary adjacent pairs in a range of tail sizes
+5 December 2026
+
+Let a>=6, b>a, and let nu be a fixed tail, of size N and second part u
+(zero if absent). Write D(a,b;nu) for the coefficient of
+s_(ab-N,nu) in h_b[h_a]-h_a[h_b]. If N+u<=3a+2 then
+
+         D(a,b;nu) = sum_{n=a+1}^b D(n-1,n;nu).                (1)
+
+Every partition on the right has its first row adjusted to n(n-1)-N.
+The adjacent quantities are ordinary multiplicity differences. This
+identity transfers their signs without an injectivity hypothesis for
+the canonical map. It does not establish all the adjacent signs.
+The two-row case u=0 is Hermite reciprocity, regardless of N whenever
+the indicated shapes exist. Under the displayed bound all shapes exist:
+for a>=6, 2(3a+2)<=a(a+1). The empty tail is allowed.
+
+Proof. With E=prod(1-x), H_(<=g)=sum_{i=0}^g h_i and H_2=sum_{i>=2}h_i,
+put F(n,g)=E h_n[H_(<=g)]. Its s_nu coefficient is the multiplicity
+after removing the first row by Weyl extraction. Use its mixed increment
+
+ R(n,g)=F(n,g)-F(n-1,g)-F(n,g-1)+F(n-1,g-1).
+
+Telescoping over the triangle a<g<n<=b gives the exact identity
+
+ F(b,a)-F(a,b) - sum_{n=a+1}^b (F(n,n-1)-F(n-1,n))
+                = sum_{a<g<n<=b} (R(g,n)-R(n,g)).              (2)
+
+Removing the degree-zero letter from the outer increment gives
+ R(n,g)=E sum_{p=1}^n h_p[h_g] h_(n-p)[h_1+...+h_(g-1)].
+Take a nonempty tail with u>=1. Then N<=3a+1, and
+N<n+2g-2 whenever a<g<n. Thus both occurrences of R on the right
+of (2) only use p=1. In degree N we may also drop the upper cap
+on the other letters: even one degree-g letter there would require
+total degree n+2g-2. The same argument with n,g exchanged applies.
+Both increments start in degree n+g-1. Write t=N-(n+g-1).
+If t<0 there is no contribution. Otherwise 0<=t<g-1.
+
+Expanding the symmetric powers of h_1+H_2 and the exterior series E
+makes the degree-N part of R(g,n)-R(n,g) a sum over i,k>=0, k<=t-i,
+of
+
+ (-1)^i e_i (h_k[H_2])_(k+t-i)
+             times (h_n h_(g-1-k) - h_g h_(n-1-k)).
+
+The subscript after h_k specifies its homogeneous degree. Pieri shows
+that the parenthesized difference is minus a sum of two-row Schur
+functions whose second part is at least g-k: the two products have
+identical coefficients at second parts from 0 through g-1-k.
+Further products cannot shrink the second row, by Littlewood-Richardson.
+Thus a nonzero coefficient at nu requires
+
+       u>=g-k>=g-t=n+2g-1-N>=3a+3-N.
+
+This contradicts N+u<=3a+2, proving (1).
+
+There is a second sufficient condition for (1), effective on some
+longer partitions. For tails with ell(nu)<=a-1, it suffices that
+
+                        N-ell(nu)<=2a-1.                        (4)
+
+Indeed this implies N<=3a-2, so the same one-letter calculation applies.
+The common factor above has at most i+k rows in each Schur term: e_i
+has i rows, and h_k[H_2] sits in a k-fold tensor product of sums of
+one-row modules. Tensoring with a two-row character leaves at most
+2+i+k<=2+t rows. Because t=N-(n+g-1)<=N-2a-2, an error must have
+ell(nu)<=N-2a, contrary to (4). Here N-ell(nu) counts boxes of the
+tail outside its first column. For example, nu=(a+3,a-2,1^(a-4))
+has N=3a-3 and ell(nu)=a-2. For a>=8 this family lies outside the
+first sufficient condition but satisfies (4).
+
+For N<=2a+1 the mixed increments vanish by degree alone. In the very
+next degree, N=2a+2, the sole possible correction on the right of (2)
+for b>=a+2 is -s_(a+1,a+1), obtained from g=a+1,n=a+2. Thus (1)
+cannot be extended to all tails without a correction. This example
+attains N+u=3a+3 exactly. It concerns an identity between gaps; its
+negative correction does not give a violation of Foulkes' conjecture.
+
+There is also a defect where the second row is larger than b, the
+region that survives the independent width reduction. Take b=a+2,
+N=2a+3 and nu=(a+3,a). The single pair g=a+1,n=a+2 in (2) has
+t=1. The degree-N correction is
+   -h_2 s_(g,g-1) + h_1 s_(g,g),
+by the displayed expansion and Pieri. Its coefficient at (g+2,g-1)
+is -1. For example the tail (13,10) has gaps 275 at (10,11), 205 at
+(11,12), and 479 at (10,12). Thus even on this side of the width
+boundary one must control how large the correction is.
+
+Run check_adjacent_transfer.py for independent ordinary coefficient
+comparisons and for the sharp correction just outside the range.
+For (4), check_adjacent_transfer_tall.py uses three even variables and
+one odd variable to check the four examples a=8,9,10,11 and b=a+2.
+The original gaps are respectively 18, 6, 1, 0. They agree with the
+adjacent sums 13+5, 5+1, 1+0, and 0+0. The supersymmetric calculation
+uses arbitrary-precision integer weights. Splitting the inner space
+into Sym^g(X) and the odd t Sym^(g-1)(X) makes their contributions
+complete and exterior powers, respectively. After the binary terms
+cancel, the ordinary hook Schur factorization removes the common
+factor product_(x in X)(1+t/x); ternary Weyl extraction then retains
+exactly the requested multiplicity difference in degree t^k.

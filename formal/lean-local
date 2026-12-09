@@ -1,0 +1,11 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+base="${FOULKES_LEAN_ROOT:-$PWD/../../foulkes-howe-verification/math/lean}"
+base=$(cd "$base" && pwd -P)
+export LEAN_PATH="${FIXEDRANK_OUT:-$PWD}:$base/.lake/build/lib/lean"
+for dir in "$base"/.lake/packages/*/.lake/build/lib/lean; do
+    if [ -d "$dir" ]; then export LEAN_PATH="$LEAN_PATH:$dir"; fi
+done
+export PATH="$HOME/.elan/bin:$PATH"
+exec lean "$@"

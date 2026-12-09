@@ -1,0 +1,10 @@
+Working argument, 8 Dec. This is a proposal. Check formal status in phase progress files.
+For L>=10 let m=2L^2, free slots z=((h,k),bit), code e an L x L Boolean array.
+The two labels i=left z and j=right e z in TripleCode/Labels are positive even numbers <=8L, from disjoint ranges. Their joint multiset recovers e. Each sum is M=m(4L+1). Put K=2(4L+1), b=3M, U=4M.
+Use slots A,B,C and m free slots. For each code take the product
+C0^M prod_z w0^(b-i-j-K) [w,B,C]^i [w,C,A]^j [w,A,B]^K.
+All slot degrees equal b. All pads positive. Each tail row has weight U. Symmetrize. Aim for dimension >=2^(L^2) AFTER restricting to grids without a pure first row.
+Evaluate A=(0,1,0), B=(0,0,1), C=(1,0,T), free w=(1,x_z,y_z).
+Take the odd part in each y_z by signed summation over independent signs, then take coefficient of T^m. This kills grids containing a pure first row. At A or B they vanish, at C they are constant in T, at free z they miss y_z.
+Slot permutations must preserve {A,B} because of padding. If C moves, only one free factor sees T and its degree is <=8L<m. Otherwise after reindexing we get prod x_z^p (y_z-T)^q with (p,q)=(i,j) permuted, or swapped since signs disappear. The odd part of (y-T)^q has zero constant and linear coefficient -2q y^(q-1). Hence we extract prod x_z^p (-2q)y_z^(q-1). A chosen identity monomial detects its own code uniquely. Every copy contributes the same nonzero scalar. Use multivariate polynomial function extensionality over C.
+First aim at a wider band via WiderStrip upper estimate. Subsequently a bipartite partition Euler bound may allow a positive linear width. Remaining regimes and higher ranks require separate arguments.

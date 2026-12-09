@@ -1,0 +1,2 @@
+Direct pairs below N=50 477 labels 53329
+Both sample strip identities passed

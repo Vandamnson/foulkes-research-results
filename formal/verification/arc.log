@@ -1,0 +1,120 @@
+FixedRank.Cross.peel {d : ℕ} (F : FixedRank.Exponent (d + 1) → ℤ) (l : FixedRank.Shape (d + 1)) :
+  FixedRank.Series.clear F (FixedRank.shifted l) =
+    ∑ s,
+      (-1) ^ s.card *
+        FixedRank.Series.clear (fun p => F (Fin.cons (↑(l 0) + ↑s.card) p)) (FixedRank.Cross.lower (FixedRank.tail l) s)
+'FixedRank.Cross.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Cross.raw_nonneg (n g r : ℕ) {d : ℕ} (t : FixedRank.Shape d) (ht : Antitone t) :
+  0 ≤ (PowerSeries.coeff r) (FixedRank.Cross.rawSeries n g t)
+'FixedRank.Cross.raw_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Cross.corrected_reverse {d n g i j : ℕ} (t : FixedRank.Shape d) (ht : Antitone t)
+  (h : i + j + FixedRank.mass t = n * g + 2 * (d + 1)) :
+  (PowerSeries.coeff i) (FixedRank.Cross.corrected n g t) = (PowerSeries.coeff j) (FixedRank.Cross.corrected n g t)
+'FixedRank.Cross.corrected_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Cross.corrected_zero {d n g i : ℕ} (t : FixedRank.Shape d) (h : n * g + 2 * (d + 1) < i + FixedRank.mass t) :
+  (PowerSeries.coeff i) (FixedRank.Cross.corrected n g t) = 0
+'FixedRank.Cross.corrected_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Cross.schur_gap_pos_row {d : ℕ} {l : FixedRank.Shape (d + 2)} {a b : ℕ}
+  {S T : Finset (FixedRank.Shape (d + 2))} {c e : FixedRank.Shape (d + 2) → ℤ} (hc : FixedRank.SchurExpansion a b S c)
+  (he : FixedRank.SchurExpansion b a T e) (hl : FixedRank.IsShape a b l) (hgap : 1 ≤ l 1) :
+  e l - c l = (PowerSeries.coeff (l 1 + (d + 1))) (FixedRank.Cross.gapSeries a b (FixedRank.tail (FixedRank.tail l)))
+'FixedRank.Cross.schur_gap_pos_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Arc.extract {N k : ℕ} (hk : k ≤ N) (c : ℕ → ℂ) (ρ : ℂ) :
+  ∫ (t : ℝ) in -Real.pi..Real.pi,
+      FixedRank.Arc.eval N c (ρ * Complex.exp (↑t * Complex.I)) * Complex.exp (-(↑k * ↑t * Complex.I)) =
+    2 * ↑Real.pi * (c k * ρ ^ k)
+'FixedRank.Arc.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Arc.integral_gap {d a b : ℕ} {l : FixedRank.Shape (d + 2)} (hl : FixedRank.IsShape a b l) (hr : 1 ≤ l 1)
+  (ρ : ℝ) :
+  FixedRank.Arc.total a b l ρ =
+    2 * ↑Real.pi * (↑(FixedRank.coeff b a l - FixedRank.coeff a b l) * ↑ρ ^ FixedRank.Arc.frequency l)
+'FixedRank.Arc.integral_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Arc.gain_iff {d : ℕ} (x : FixedRank.Sample d) (hx : x.Admissible) {ρ : ℝ} (hρ : 0 < ρ) :
+  x.Gain ↔ 0 ≤ (FixedRank.Arc.total x.a x.b x.l ρ).re
+'FixedRank.Arc.gain_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Arc.product_bound.{u_1} {ι : Type u_1} (s : Finset ι) (p f : ι → ℝ) (hp : ∀ i ∈ s, 0 ≤ p i ∧ p i ≤ 1) :
+  ‖∏ i ∈ s, (1 - ↑(p i) + ↑(p i) * Complex.exp (↑(f i) * Complex.I))‖ ≤
+    Real.exp (-∑ i ∈ s, p i * (1 - p i) * (1 - Real.cos (f i)))
+'FixedRank.Arc.product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Arc.centered_real {d : ℕ} (a b : ℕ) (t : FixedRank.Shape d) (ht : Antitone t)
+  (hv : FixedRank.mass t ≤ a * b + 2 * (d + 1)) (x : ℝ) :
+  star (FixedRank.Arc.centered a b t x) = FixedRank.Arc.centered a b t x
+'FixedRank.Arc.centered_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Arc.coefficient_bound {N k : ℕ} (hk : k ≤ N) (c : ℕ → ℂ) (ρ : ℂ) (M : ℝ)
+  (h : ∀ t ∈ Set.Icc (-Real.pi) Real.pi, ‖FixedRank.Arc.eval N c (ρ * Complex.exp (↑t * Complex.I))‖ ≤ M) :
+  ‖c k * ρ ^ k‖ ≤ M
+'FixedRank.Arc.coefficient_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BulkCheck.rates.{u_1} {ι : Type u_1} {a : ℕ} {K u v B D : ℝ} (S : Finset ι) (m : ι → ℕ) (w : ι → ℝ)
+  (ha : 1 ≤ a) (hK : 0 < K) (hu : 0 < u) (hv : 0 ≤ v) (hw : ∀ j ∈ S, 0 < w j) (hB : 8 * (2 * K + 1) ≤ B * K)
+  (hD : 2 * D ≤ B * K)
+  (hcount : B * K * ↑a ≤ FixedRank.BulkCheck.countLine a u v + ∑ j ∈ S, FixedRank.BulkCheck.countLine (m j) (w j) v)
+  (hoff : ∑ j ∈ S, FixedRank.BulkCheck.countLine (m j) (w j) v ≤ D * ↑a)
+  (heq : FixedRank.BulkCheck.firstLine a u v + ∑ j ∈ S, FixedRank.BulkCheck.firstLine (m j) (w j) v = K * ↑a ^ 2) :
+  B * K * u ≤ 4 ∧ 1 / 2 ≤ (2 * K + 1) * (↑a * v) ∧ K * (↑a * v) ≤ 2 + D
+'FixedRank.BulkCheck.rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BulkCheck.Saddle.repaired {a B : ℕ} {u v w : ℝ} (s : FixedRank.BulkCheck.Saddle a B u v w) (ha : 1 ≤ a)
+  (hb : 24 ≤ B) : ↑B * u ≤ 4 ∧ 1 / 6 ≤ ↑a * v ∧ ↑a * v ≤ 3
+'FixedRank.BulkCheck.Saddle.repaired' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BulkCheck.third_lower {a M : ℕ} {u v w D U : ℝ} (ha : 1 ≤ a) (hM : 2 * M ≤ a) (hu : 0 < u) (hv : 0 ≤ v)
+  (hw : 0 ≤ w) (hU : u + ↑a * v ≤ U) (hm : 2 * D * Real.exp (U + 1) < ↑M)
+  (hoff : ∑ k ∈ Finset.range M, FixedRank.BulkCheck.countLine (a - (k + 1)) (u + (↑k + 1) * w) v ≤ D * ↑a) : 1 < ↑M * w
+'FixedRank.BulkCheck.third_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BulkCheck.transverse_upper {d a : ℕ} {w v c : ℝ} (S : Finset (Fin d → ℕ)) (m : (Fin d → ℕ) → ℕ)
+  (U : (Fin d → ℕ) → ℝ) (ha : 1 ≤ a) (hw : 2 ≤ w) (hv : 0 ≤ v) (hm : ∀ t ∈ S, m t ≤ a) (hu : ∀ t ∈ S, 0 < U t)
+  (ht : ∀ t ∈ S, w * ↑(∑ j, t j) ≤ U t)
+  (hc : c * ↑a ≤ ∑ t ∈ S, ↑(∑ j, t j) * FixedRank.BulkCheck.countLine (m t) (U t) v) : w * c ≤ 4 * 2 ^ d
+'FixedRank.BulkCheck.transverse_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BulkCheck.line_floor {a : ℕ} {u v W L : ℝ} (ha : 1 ≤ a) (hu : 0 < u) (hv : 0 ≤ v) (hW : 0 < W)
+  (hcost : ↑a * v ≤ W) (hcount : FixedRank.BulkCheck.countLine a u v ≤ L * ↑a) : W ≤ u * Real.exp (W * (L + 1))
+'FixedRank.BulkCheck.line_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BulkCheck.normalized_variance.{u_1} {a : ℕ} {u v C L : ℝ} {ι : Type u_1} (S : Finset ι) (x : ι → ℝ)
+  (ha : 1 ≤ a) (hu : 0 < u) (hv : 0 ≤ v) (hL : 1 ≤ L) (hC : 1 ≤ C) (hcost : L * (↑a * v) ≤ C)
+  (hcount : FixedRank.BulkCheck.countLine a u v ≤ L * ↑a) (hx : ∀ i ∈ S, u ≤ x i)
+  (htotal : ∑ i ∈ S, FixedRank.BulkCheck.cells (x i) 0 0 ≤ L * ↑a) :
+  ∑ i ∈ S, FixedRank.BulkCheck.cells (x i) 0 0 * (1 + FixedRank.BulkCheck.cells (x i) 0 0) ≤
+    (1 + Real.exp (2 * C)) * L ^ 2 * ↑a
+'FixedRank.BulkCheck.normalized_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BulkCheck.Saddle.variance_upper {a B : ℕ} {u v w : ℝ} (s : FixedRank.BulkCheck.Saddle a B u v w) (ha : 1 ≤ a)
+  (hb : 24 ≤ B) : FixedRank.BulkCheck.variance a u v w ≤ (1 + Real.exp (3 * (↑B + 1)) / 3) * (↑B * ↑a)
+'FixedRank.BulkCheck.Saddle.variance_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Cross.First, 11 theorem declarations
+Audited Cross.Strips, 10 theorem declarations
+Audited Cross.Vertical, 27 theorem declarations
+Audited Cross.Monomial, 7 theorem declarations
+Audited Cross.Slice, 25 theorem declarations
+Audited Cross.Vander, 4 theorem declarations
+Audited Arc.Bernoulli, 3 theorem declarations
+Audited Arc.Fourier, 10 theorem declarations
+Audited Bulk.Box, 3 theorem declarations
+Audited Bulk.Off, 4 theorem declarations
+Audited Cross.Weak, 10 theorem declarations
+Audited Cross.Subsets, 6 theorem declarations
+Audited Cross.Profile, 6 theorem declarations
+Audited Cross.Rect, 12 theorem declarations
+Audited Cross.Raw, 1 theorem declarations
+Audited Arc.Sup, 1 theorem declarations
+Audited Arc.Truncate, 6 theorem declarations
+Audited Bulk.Line, 1 theorem declarations
+Audited Cross.Commute, 4 theorem declarations
+Audited Cross.Unsigned, 6 theorem declarations
+Audited Cross.Peel, 3 theorem declarations
+Audited Arc.Center, 3 theorem declarations
+Audited Bulk.Rates, 4 theorem declarations
+Audited Cross.Nonnegative, 3 theorem declarations
+Audited Cross.Head, 4 theorem declarations
+Audited Bulk.Family, 7 theorem declarations
+Audited Bulk.Harmonic, 3 theorem declarations
+Audited Bulk.Third, 3 theorem declarations
+Audited Bulk.Upper, 2 theorem declarations
+Audited Cross.Double, 7 theorem declarations
+Audited Bulk.Count, 1 theorem declarations
+Audited Bulk.Normalized, 2 theorem declarations
+Audited Cross.Extract, 3 theorem declarations
+Audited Cross.Formula, 10 theorem declarations
+Audited Cross.Reciprocal, 2 theorem declarations
+Audited Cross.Equal, 9 theorem declarations
+Audited Cross.Signed, 9 theorem declarations
+Audited Cross.Reflection, 10 theorem declarations
+Audited Arc.Bridge, 12 theorem declarations
+Audited Arc.Phase, 5 theorem declarations
+Arc audit passed for 259 theorem declarations in 40 modules

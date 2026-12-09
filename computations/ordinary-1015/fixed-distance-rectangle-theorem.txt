@@ -1,0 +1,121 @@
+Eventual ordinary Foulkes inequalities at fixed distance from the rectangle
+
+Over C fix d>=3 and two partitions rho,delta of the same integer c.
+For every sufficiently large m, set a=m-d and b=m. From (m^a) move
+c cells, with upper row excesses delta and lower row deficits rho,
+to obtain lambda(m). The ordinary source multiplicity is at most the
+target multiplicity for all sufficiently large m. On the even
+subsequence the source is constant, and whenever this constant is
+positive the target tends to infinity. The proof does not supply a
+numerical threshold. For each d,c the claim holds simultaneously for
+all such rho,delta by finiteness. The effective d=1,2 cases are in
+adjacent-rectangle-theorem.txt and gap-two-rectangle-theorem.txt.
+
+Source and exact target series. Use the rectangular determinant twist
+and rational Cauchy argument of the adjacent note. For odd m and
+a>=c+2 the source vanishes. For even m and a>=c the stable source
+coefficient s is that of s_rho(X)s_delta(Y) in
+  Sym( sum_(i>=2) H_(i,i) ),   H_(r,s)=Sym^r X tensor Sym^s Y.
+The target rational highest weight has positive part (m^d,rho),
+negative part delta and common coordinate weight d. Peel its first d
+rows with the d-dimensional alphabet U, as in the distance-two proof.
+The separated Weyl denominators contribute Lambda_minus(U* tensor X).
+The rational Cauchy kernel contributes Lambda_minus(U tensor Y) P(X,Y),
+where P=Lambda_minus(X tensor Y). Denote the product of these three
+virtual exterior algebras by C. Put
+ W=Sym^d U,
+ B=sum_(j>=0,0<=i<=j+d, (i,j)!=(0,0))
+               Sym^(d+j-i)U tensor H_(i,j), and
+ M_l=[s_rho(X)s_delta(Y)] C Sym^l B.
+Each M_l is a virtual finite-dimensional GL(U) representation, and
+M_l=0 for l>2c. Scalar matrices act in degree dl on every term.
+For all sufficiently large even m the target multiplicity is exactly
+  T(m)=sum_l dim (Sym^(m-l)W tensor M_l)^G,    G=SL(U).         (1)
+The required GL(U) pairing is with det^m; the total scalar degree
+dm ensures that SL(U)-invariants give exactly that pairing.
+
+Ranks along an arithmetic progression. Write A=Sym(W) for the
+polynomial functions on W*, and R=A^G. Choose algebraically independent
+homogeneous parameters of R by graded Noether normalization. Replace
+them by powers with the same even degree L. Thus R is finite over
+a polynomial ring D_0 with all generators of degree L, and this
+remains true of R^(L), its L-th Veronese ring.
+For even r, 0<=r<L, consider m=Lq+r. Each honest summand of (1),
+as a function of q, is the Hilbert function (up to a fixed grading
+shift) of the finite covariant module
+  (A tensor M_l tensor eta^(l-r))^(G x mu_L),
+where eta is the usual character of mu_L, which acts on A_1=W by eta.
+The surviving degrees in A are congruent to r-l modulo L. This ring
+of group invariants is R^(L). Modules of covariants are finite over it,
+by reductive finite generation. After grading D_0 in degree one, the
+leading coefficient of the Hilbert polynomial of an honest module N is
+  rank_(R^(L)) N times rank_(D_0) R^(L) divided by (dim R-1)!.
+A module of lower dimension has zero coefficient of this degree.
+The same formula applies additively to virtual differences.
+
+Geometric generic rank. A generic orbit of G on W* is closed and has
+finite stabilizer. Indeed the Fermat form has finite stabilizer and
+is polystable, so the stable locus is nonempty and open. The same
+holds after adjoining the finite scalars mu_L. For a generic form f
+write Gamma for its projective stabilizer in G, and write gf=chi(g) f.
+We may choose f so that chi^2=1. To see this, the product of variables
+p=x_1...x_d is polystable. Its scalar multiples in its SL(U) orbit
+are precisely p and -p, since any projective stabilizer permutes its
+linear factors. Closed orbits are separated by invariant polynomials.
+Consequently the gcd of the degrees of homogeneous invariants nonzero
+at p is 2: the roots of unity annihilated by all these degrees are
+exactly the scalars fixing the orbit. Choose finitely many degrees
+realizing this gcd and take f in the open locus where all of their
+invariants are nonzero. Then chi(g) is annihilated by all those degrees.
+For the stabilizer and polystability inputs see Buergisser--Ikenmeyer,
+Fundamental invariants of orbit closures, Proposition 2.4 and Section 2,
+https://arxiv.org/abs/1511.02927 .
+
+On W* the additional scalar acts by eta^(-1), so the affine stabilizer
+in G x mu_L is the graph of chi: since L is even, chi(g) belongs to
+mu_L for every g in Gamma. For a stable affine representation the
+rank of an honest covariant module over the invariants is the
+dimension of the corresponding generic-stabilizer fixed space.
+This follows by passing to the geometric generic fiber of the
+quotient (one reduced homogeneous space), then evaluating equivariant
+regular maps on that orbit at the identity coset. Invariants commute
+with localization at invariant denominators and with field extension
+in characteristic zero. See also Panyushev, Semi-direct products of
+Lie algebras and their invariants, Sec. 4, p. 16 in the PDF,
+https://www.kurims.kyoto-u.ac.jp/~prims/pdf/43-4/43-4-50.pdf .
+Thus the combined rank governing (1), for even r, is
+  sum_l dim( M_l tensor chi^l )^Gamma
+   = [s_rho s_delta] ( C Sym(B tensor chi) )^Gamma.             (2)
+The use of a common generic stabilizer for the finite list M_l is
+legitimate. Equation (2) is a statement about virtual ranks.
+
+Positivity of the rank. A generic f is concise, meaning its d first
+derivatives are linearly independent. Contraction by f gives
+Gamma-equivariant surjections
+  Sym^(d-1)U tensor chi -> U*,
+  Sym^(d+1)U tensor chi -> U,
+  Sym^d U tensor chi -> C.
+The first is dual to the derivative map of f. The second is dual to
+multiplication by f on U*, and the third is evaluation at f. They
+split since Gamma is finite. They cancel, in bidegrees (1,0), (0,1)
+and (1,1), exactly the three exterior factors of C. Hence the virtual
+expression in (2) equals the coefficient in an honest invariant
+symmetric algebra. Moreover every diagonal bidegree (i,i), i>=2,
+contains H_(i,i) with a trivial Gamma factor by the last surjection.
+The algebra on these factors embeds into the invariants. This proves
+that the combined rank in (2) is at least s. No lower bound on a signed
+Hilbert function is inferred from term-by-term specialization.
+
+Finally dim R=binomial(2d-1,d)-(d^2-1)>=2 by generic stability.
+If s>0, the leading coefficient in (1) is positive on every even
+residue r, so T(m) tends to infinity along each such progression.
+If s=0 the inequality is automatic. There are only finitely many
+residues and pairs of partitions of a fixed c. This proves the theorem.
+
+Checks. From this directory run python3 check_fixed_distance_three.py.
+For d=3 it computes exact ordinary targets from ternary-cubic weights
+and Weyl extraction for single-row rho=delta of sizes 0,1,2, at every
+even m from 6 to 48. For sizes 0,1,2 at m=6,8 the independently
+implemented complementary wreath character calculation gives exactly
+the same source/target pairs. The size-zero results also agree with
+the Hilbert series of the classical ternary-cubic invariant ring.

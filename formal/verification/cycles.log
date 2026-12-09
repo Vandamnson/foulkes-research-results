@@ -1,0 +1,56 @@
+FixedRank.Cycles.marked_succ.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] (w : ι → ℂ) (k : ℕ) (v : ι) :
+  FixedRank.Cycles.marked w (k + 1) v = w v * (FixedRank.Conditioned.cChar w k + FixedRank.Cycles.marked w k v)
+'FixedRank.Cycles.marked_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Cycles.volume_succ.{u_1} (ι : Type u_1) [Fintype ι] [DecidableEq ι] (k : ℕ) :
+  (↑k + 1) * FixedRank.Cycles.volume ι (k + 1) = (↑(Fintype.card ι) + ↑k) * FixedRank.Cycles.volume ι k
+'FixedRank.Cycles.volume_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Cycles.character_step.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] [Nonempty ι] (w : ι → ℂ) (k : ℕ)
+  (z : ℂ) :
+  (↑k + 1) * FixedRank.Conditioned.cChar w (k + 1) =
+    (↑(Fintype.card ι) * FixedRank.Cycles.single w + ↑k * z) * FixedRank.Conditioned.cChar w k +
+      FixedRank.Cycles.residual w k z
+'FixedRank.Cycles.character_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Cycles.err_step.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] [Nonempty ι] (w : ι → ℂ) (k : ℕ) :
+  (↑k + 1) * FixedRank.Cycles.err w (k + 1) =
+    (↑(Fintype.card ι) + ↑k) * FixedRank.Cycles.single w * FixedRank.Cycles.err w k +
+      FixedRank.Cycles.residual w k (FixedRank.Cycles.single w)
+'FixedRank.Cycles.err_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Cycles.joint_bound.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] [Nonempty ι] (w : ι → ℂ)
+  (hw : ∀ (v : ι), ‖w v‖ = 1) {ρ q : ℝ} (hr : 0 ≤ ρ) (hr' : ρ ≤ 1) (hq : 1 / 2 ≤ q)
+  (hs : ‖FixedRank.Cycles.single w‖ + ρ ≤ q) (a : ℕ) (ha : 4 * ↑a ≤ ρ * ↑(Fintype.card ι)) :
+  ‖FixedRank.Conditioned.cChar w a‖ ≤ FixedRank.Cycles.volume ι a * q ^ a ∧
+    ∀ (v : ι), ‖FixedRank.Cycles.marked w a v‖ ≤ ρ * (FixedRank.Cycles.volume ι a * q ^ a)
+'FixedRank.Cycles.joint_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Cycles.error_bound.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] [Nonempty ι] (w : ι → ℂ)
+  (hw : ∀ (v : ι), ‖w v‖ = 1) {ρ q D : ℝ} (hr : 0 ≤ ρ) (hr' : ρ ≤ 1) (hq : 1 / 2 ≤ q)
+  (hs : ‖FixedRank.Cycles.single w‖ + ρ ≤ q) (hd : 0 ≤ D) (hdw : ∀ (v : ι), ‖w v - FixedRank.Cycles.single w‖ ≤ D)
+  (a : ℕ) (ha : 4 * ↑a ≤ ρ * ↑(Fintype.card ι)) :
+  ‖FixedRank.Cycles.err w a‖ ≤ 2 * ↑a * ρ * D * (FixedRank.Cycles.volume ι a * q ^ a)
+'FixedRank.Cycles.error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Cycles.iid_bound.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] [Nonempty ι] (w : ι → ℂ)
+  (hw : ∀ (v : ι), ‖w v‖ = 1) (a : ℕ) {c K D : ℝ} (hs : ‖FixedRank.Cycles.single w‖ ≤ 1 - c) (hc : c ≤ 1 / 2)
+  (hd : 0 ≤ D) (hdw : ∀ (v : ι), ‖w v - FixedRank.Cycles.single w‖ ≤ D) (ha : 4 * ↑a ≤ ↑(Fintype.card ι))
+  (hK : 4 * ↑a ^ 2 ≤ K * ↑(Fintype.card ι)) :
+  ‖FixedRank.Conditioned.cChar w a‖ ≤ FixedRank.Cycles.volume ι a * (Real.exp K * Real.exp (-(↑a * c))) ∧
+    ‖FixedRank.Cycles.err w a‖ ≤ 2 * K * D * (FixedRank.Cycles.volume ι a * (Real.exp K * Real.exp (-(↑a * c))))
+'FixedRank.Cycles.iid_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Cycles.ordinary_iid {d : ℕ} (a g : ℕ) (φ : Fin (d + 2) → ℝ) {δ c K : ℝ} (hφ : ∀ (i : Fin (d + 2)), |φ i| ≤ δ)
+  (hs : ‖FixedRank.Cycles.single (FixedRank.Cycles.letterWave g φ)‖ ≤ 1 - c) (hc : c ≤ 1 / 2)
+  (ha : 4 * ↑a ≤ ↑(Fintype.card (FixedRank.Concentration.Letters d g)))
+  (hK : 4 * ↑a ^ 2 ≤ K * ↑(Fintype.card (FixedRank.Concentration.Letters d g))) :
+  ‖FixedRank.Extraction.tiltedCharacter a g (fun x => 1) φ‖ ≤
+      (FixedRank.Extraction.H a g fun x => 1) * (Real.exp K * Real.exp (-(↑a * c))) ∧
+    ‖FixedRank.Extraction.tiltedCharacter a g (fun x => 1) φ -
+          ↑(FixedRank.Extraction.H a g fun x => 1) * FixedRank.Cycles.single (FixedRank.Cycles.letterWave g φ) ^ a‖ ≤
+      4 * K * ↑g * δ * ((FixedRank.Extraction.H a g fun x => 1) * (Real.exp K * Real.exp (-(↑a * c))))
+'FixedRank.Cycles.ordinary_iid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Cycles.Envelope, 2 theorem declarations
+Audited Cycles.Oscillation, 9 theorem declarations
+Audited Cycles.Marks, 5 theorem declarations
+Audited Cycles.Mean, 5 theorem declarations
+Audited Cycles.Size, 9 theorem declarations
+Audited Cycles.Step, 10 theorem declarations
+Audited Cycles.Decay, 2 theorem declarations
+Audited Cycles.Approximation, 1 theorem declarations
+Audited Cycles.Independent, 2 theorem declarations
+Cycles audit passed for 45 theorem declarations in 9 modules

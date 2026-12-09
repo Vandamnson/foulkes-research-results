@@ -1,0 +1,113 @@
+FixedRank.EdgeProfile.second_moment {b : ℝ} (hb : 0 < b) :
+  MeasureTheory.Integrable (fun x => x ^ 2 / 2 * Real.exp (-b * x ^ 2)) MeasureTheory.volume
+'FixedRank.EdgeProfile.second_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeProfile.second_pos {b : ℝ} (hb : 0 < b) : 0 < ∫ (x : ℝ), x ^ 2 / 2 * Real.exp (-b * x ^ 2)
+'FixedRank.EdgeProfile.second_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeProfile.gauss_sin_cos (b c : ℝ) (hb : 0 < b) :
+  2 * b * ∫ (x : ℝ), x * Real.sin (c * x) * Real.exp (-b * x ^ 2) =
+    c * ∫ (x : ℝ), Real.cos (c * x) * Real.exp (-b * x ^ 2)
+'FixedRank.EdgeProfile.gauss_sin_cos' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeProfile.split (a : ℕ) (z t u y v : ℝ) :
+  FixedRank.EdgeNormal.quad a z 1 t (u - ↑a * y / 2) y (v + y / 2) =
+    FixedRank.EdgeNormal.quad a z 1 t u 0 v + y ^ 2 * FixedRank.EdgeProfile.contrast a z t
+'FixedRank.EdgeProfile.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeProfile.contrast_lower {a : ℕ} (ha : 2 ≤ a) {z t ε : ℝ} (hz : 0 < z) (hz1 : z < 1) (ht : 0 < t)
+  (ht1 : t ≤ 1) (hε : 0 < ε) (hzt : ε ≤ z * t) : ε ^ 2 * ↑a ^ 3 / 500 ≤ FixedRank.EdgeProfile.contrast a z t
+'FixedRank.EdgeProfile.contrast_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeProfile.split_exp (a : ℕ) (z t u y v : ℝ) :
+  Real.exp (-FixedRank.EdgeNormal.quad a z 1 t (u - ↑a * y / 2) y (v + y / 2) / 2) =
+    Real.exp (-FixedRank.EdgeNormal.quad a z 1 t u 0 v / 2) *
+      Real.exp (-(FixedRank.EdgeProfile.contrast a z t / 2) * y ^ 2)
+'FixedRank.EdgeProfile.split_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeProfile.plane (a : ℕ) (z t u v : ℝ) :
+  FixedRank.EdgeNormal.quad a z 1 t u 0 v =
+    FixedRank.EdgeNormal.quad a z 1 t 1 0 0 * u ^ 2 +
+        (2 *
+              FixedRank.CompactEdge.tri a fun i j =>
+                FixedRank.EdgeNormal.variance (FixedRank.CompactEdge.weight z 1 t i j) * ↑j) *
+            u *
+          v +
+      FixedRank.EdgeNormal.quad a z 1 t 0 0 1 * v ^ 2
+'FixedRank.EdgeProfile.plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeProfile.marginal {Q : ℝ → ℝ → ℝ} {A B C : ℝ}
+  (he : ∀ (u v : ℝ), Q u v = A * u ^ 2 + 2 * B * u * v + C * v ^ 2) (ha : 0 < A) (hq : ∀ (u : ℝ), 0 < Q u 1) :
+  0 < ∫ (v : ℝ) (u : ℝ), Real.exp (-Q u v / 2)
+'FixedRank.EdgeProfile.marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeProfile.plane_pos {a : ℕ} (ha : 2 ≤ a) {z t ε : ℝ} (hz : 0 < z) (hz1 : z < 1) (ht : 0 < t) (ht1 : t ≤ 1)
+  (hε : 0 < ε) (hzt : ε ≤ z * t) : 0 < ∫ (v : ℝ) (u : ℝ), Real.exp (-FixedRank.EdgeNormal.quad a z 1 t u 0 v / 2)
+'FixedRank.EdgeProfile.plane_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeProfile.cos_integrable {b : ℝ} (hb : 0 < b) (c : ℝ) :
+  MeasureTheory.Integrable (fun x => Real.cos (c * x) * Real.exp (-b * x ^ 2)) MeasureTheory.volume
+'FixedRank.EdgeProfile.cos_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeProfile.cos_transform {b : ℝ} (hb : 0 < b) (c : ℝ) :
+  ∫ (x : ℝ), Real.cos (c * x) * Real.exp (-b * x ^ 2) = √(Real.pi / b) * Real.exp (-c ^ 2 / (4 * b))
+'FixedRank.EdgeProfile.cos_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeProfile.sine_transform {b : ℝ} (hb : 0 < b) (L : ℝ) :
+  ∫ (x : ℝ), 2 * Real.sin (x / 2) * Real.sin (L * x / 2) * Real.exp (-b * x ^ 2) =
+    √(Real.pi / b) * Real.exp (-(L + 1) ^ 2 / (16 * b)) * (Real.exp (L / (4 * b)) - 1)
+'FixedRank.EdgeProfile.sine_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeProfile.sine_lower {b : ℝ} (hb : 0 < b) (L : ℝ) :
+  √(Real.pi / b) * Real.exp (-(L + 1) ^ 2 / (16 * b)) * (L / (4 * b)) ≤
+    ∫ (x : ℝ), 2 * Real.sin (x / 2) * Real.sin (L * x / 2) * Real.exp (-b * x ^ 2)
+'FixedRank.EdgeProfile.sine_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeProfile.sine_pos {b L : ℝ} (hb : 0 < b) (hL : 0 < L) :
+  0 < ∫ (x : ℝ), 2 * Real.sin (x / 2) * Real.sin (L * x / 2) * Real.exp (-b * x ^ 2)
+'FixedRank.EdgeProfile.sine_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeProfile.slice (a : ℕ) (z t y : ℝ) :
+  ∫ (w : ℝ) (α : ℝ), Real.exp (-FixedRank.EdgeNormal.quad a z 1 t α y w / 2) =
+    FixedRank.EdgeProfile.mass a z t * Real.exp (-(FixedRank.EdgeProfile.contrast a z t / 2) * y ^ 2)
+'FixedRank.EdgeProfile.slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeProfile.model_eq (a : ℕ) (z t L : ℝ) :
+  FixedRank.EdgeProfile.model a z t L =
+    FixedRank.EdgeProfile.mass a z t *
+      ∫ (y : ℝ),
+        2 * Real.sin (y / 2) * Real.sin (L * y / 2) * Real.exp (-(FixedRank.EdgeProfile.contrast a z t / 2) * y ^ 2)
+'FixedRank.EdgeProfile.model_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeProfile.model_lower {a : ℕ} (ha : 2 ≤ a) {z t ε : ℝ} (hz : 0 < z) (hz1 : z < 1) (ht : 0 < t) (ht1 : t ≤ 1)
+  (hε : 0 < ε) (hzt : ε ≤ z * t) (L : ℝ) :
+  have b := FixedRank.EdgeProfile.contrast a z t / 2;
+  FixedRank.EdgeProfile.mass a z t * (√(Real.pi / b) * Real.exp (-(L + 1) ^ 2 / (16 * b)) * (L / (4 * b))) ≤
+    FixedRank.EdgeProfile.model a z t L
+'FixedRank.EdgeProfile.model_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeProfile.model_pos {a : ℕ} (ha : 2 ≤ a) {z t ε L : ℝ} (hz : 0 < z) (hz1 : z < 1) (ht : 0 < t) (ht1 : t ≤ 1)
+  (hε : 0 < ε) (hzt : ε ≤ z * t) (hL : 0 < L) : 0 < FixedRank.EdgeProfile.model a z t L
+'FixedRank.EdgeProfile.model_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeProfile.contrast_upper {ρ : ℝ} (hr : 0 ≤ ρ) (hr1 : ρ < 1) :
+  ∃ K,
+    0 < K ∧
+      ∀ (a : ℕ),
+        1 ≤ a → ∀ (z t : ℝ), 0 < z → z ≤ ρ → 0 ≤ t → t ≤ ρ → FixedRank.EdgeProfile.contrast a z t / 2 ≤ K * ↑a ^ 3
+'FixedRank.EdgeProfile.contrast_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeProfile.relative {A L c K b D : ℝ} (hA : 0 < A) (hL : 1 ≤ L) (hc : 0 < c) (hK : 0 < K) (hb : c * A ≤ b)
+  (hb' : b ≤ K * A) (hD : L ^ 2 ≤ D * A) :
+  Real.exp (-(D / (4 * c))) / (4 * K) * (L / A) ≤ Real.exp (-(L + 1) ^ 2 / (16 * b)) * (L / (4 * b))
+'FixedRank.EdgeProfile.relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeProfile.total_eq (a : ℕ) (z t : ℝ) :
+  FixedRank.EdgeProfile.total a z t =
+    FixedRank.EdgeProfile.mass a z t * √(Real.pi / (FixedRank.EdgeProfile.contrast a z t / 2))
+'FixedRank.EdgeProfile.total_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeProfile.uniform {ε ρ : ℝ} (hε : 0 < ε) (hr : 0 ≤ ρ) (hr1 : ρ < 1) (D : ℝ) :
+  ∃ δ,
+    0 < δ ∧
+      ∀ (a : ℕ),
+        2 ≤ a →
+          ∀ (z t L : ℝ),
+            0 < z →
+              z ≤ ρ →
+                0 < t →
+                  t ≤ ρ →
+                    ε ≤ z * t →
+                      1 ≤ L →
+                        L ^ 2 ≤ D * ↑a ^ 3 →
+                          0 < FixedRank.EdgeProfile.total a z t ∧
+                            FixedRank.EdgeProfile.total a z t * (δ * (L / ↑a ^ 3)) ≤ FixedRank.EdgeProfile.model a z t L
+'FixedRank.EdgeProfile.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited EdgeProfile.Fourier, 5 theorem declarations
+Audited EdgeProfile.IBP, 1 theorem declarations
+Audited EdgeProfile.Split, 5 theorem declarations
+Audited EdgeProfile.Zero, 2 theorem declarations
+Audited EdgeProfile.Marginal, 5 theorem declarations
+Audited EdgeProfile.Scale, 2 theorem declarations
+Audited EdgeProfile.Main, 9 theorem declarations
+Audited EdgeProfile.Uniform, 5 theorem declarations
+EdgeProfile audit passed for 34 theorem declarations in 8 modules

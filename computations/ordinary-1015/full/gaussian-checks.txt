@@ -1,0 +1,1 @@
+Independent Gaussian-character checks passed: 1979

@@ -1,0 +1,35 @@
+FixedRank.Moments.power_square_sum {n : ℕ} (g : ℕ) {i j : Fin n} (hij : i ≠ j) :
+  ∑ k, ↑(FixedRank.Saddle.power k i) ^ 2 =
+    ∑ k, ↑(FixedRank.Saddle.power k i) + 2 * ∑ k, ↑(FixedRank.Saddle.power k i) * ↑(FixedRank.Saddle.power k j)
+'FixedRank.Moments.power_square_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Moments.second_formula {n : ℕ} (g : ℕ) (hn : 2 ≤ n) (i j : Fin n) :
+  FixedRank.Moments.second g i j =
+    ↑(Fintype.card (FixedRank.Saddle.Cell n g)) *
+      (FixedRank.Moments.common n g + if i = j then FixedRank.Moments.variance n g else 0)
+'FixedRank.Moments.second_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Moments.evaluation_second {n : ℕ} (g : ℕ) (hn : 2 ≤ n) (φ : Fin n → ℝ) (hφ : ∑ i, φ i = 0) :
+  ∑ k, FixedRank.Moments.evaluation k φ ^ 2 =
+    ↑(Fintype.card (FixedRank.Saddle.Cell n g)) * (FixedRank.Moments.variance n g * ∑ i, φ i ^ 2)
+'FixedRank.Moments.evaluation_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Moments.single_center {d : ℕ} (g : ℕ) (φ : Fin (d + 2) → ℝ) :
+  FixedRank.Cycles.single (FixedRank.Cycles.letterWave g φ) =
+    FixedRank.Conditioned.wave (↑g * FixedRank.Moments.avg φ) *
+      FixedRank.Cycles.single fun k =>
+        FixedRank.Conditioned.wave (FixedRank.Moments.evaluation k (FixedRank.Moments.center φ))
+'FixedRank.Moments.single_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Moments.wave_taylor (t : ℝ) : ‖FixedRank.Conditioned.wave t - (1 + Complex.I * ↑t - ↑t ^ 2 / 2)‖ ≤ 5 * |t| ^ 3
+'FixedRank.Moments.wave_taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Moments.single_gaussian {n : ℕ} (g : ℕ) (hn : 2 ≤ n) (φ : Fin n → ℝ) (hφ : ∑ i, φ i = 0) {δ : ℝ}
+  (hδ : ∀ (i : Fin n), |φ i| ≤ δ) :
+  ‖(FixedRank.Cycles.single fun k => FixedRank.Conditioned.wave (FixedRank.Moments.evaluation k φ)) -
+        ↑(Real.exp (-FixedRank.Moments.energy g φ))‖ ≤
+    6 * (↑g * δ) ^ 3
+'FixedRank.Moments.single_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Moments.Transfer, 12 theorem declarations
+Audited Moments.Symmetry, 5 theorem declarations
+Audited Moments.Taylor, 2 theorem declarations
+Audited Moments.Covariance, 10 theorem declarations
+Audited Moments.Quadratic, 5 theorem declarations
+Audited Moments.Center, 8 theorem declarations
+Audited Moments.OneStep, 11 theorem declarations
+Moments audit passed for 53 theorem declarations in 7 modules

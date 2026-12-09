@@ -1,0 +1,90 @@
+FixedRank.TripleCode.key_eval {ι : Type} [Fintype ι] (p q : ι → ℕ) (a : ℂ) (v : ι ⊕ ι → ℂ) :
+  (MvPolynomial.eval v) ((MvPolynomial.monomial (FixedRank.TripleCode.key p q)) (a * FixedRank.TripleCode.factor q)) =
+    a * FixedRank.TripleCode.signature p q (v ∘ Sum.inl) (v ∘ Sum.inr)
+'FixedRank.TripleCode.key_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleCode.Matches.even_pos {L : ℕ} {e : FixedRank.TripleCode.Code L} {p q : FixedRank.TripleCode.Cells L → ℕ}
+  (h : FixedRank.TripleCode.Matches e p q) (z : FixedRank.TripleCode.Cells L) : Even (q z) ∧ 0 < q z
+'FixedRank.TripleCode.Matches.even_pos' depends on axioms: [propext, Quot.sound]
+FixedRank.TripleCode.recover {L : ℕ} {e f : FixedRank.TripleCode.Code L} {p q : FixedRank.TripleCode.Cells L → ℕ}
+  (h : FixedRank.TripleCode.Matches e p q)
+  (hk :
+    FixedRank.TripleCode.key p q = FixedRank.TripleCode.key FixedRank.TripleCode.left (FixedRank.TripleCode.right f)) :
+  e = f ∧ q = FixedRank.TripleCode.right f
+'FixedRank.TripleCode.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleCode.separate {L : ℕ} {α : Type} (s : Finset α)
+  (p q : FixedRank.TripleCode.Code L → α → FixedRank.TripleCode.Cells L → ℕ)
+  (hs : ∀ (e : FixedRank.TripleCode.Code L), ∀ i ∈ s, FixedRank.TripleCode.Matches e (p e i) (q e i))
+  (hi :
+    ∃ i ∈ s,
+      ∀ (e : FixedRank.TripleCode.Code L), p e i = FixedRank.TripleCode.left ∧ q e i = FixedRank.TripleCode.right e)
+  (c : FixedRank.TripleCode.Code L → ℂ)
+  (hz :
+    ∀ (x y : FixedRank.TripleCode.Cells L → ℂ),
+      ∑ e, c e * ∑ i ∈ s, FixedRank.TripleCode.signature (p e i) (q e i) x y = 0)
+  (e : FixedRank.TripleCode.Code L) : c e = 0
+'FixedRank.TripleCode.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleCode.Detects.unique {m : ℕ} {f : ℂ → ℂ} {c d : ℂ} (h : FixedRank.TripleCode.Detects m f c)
+  (k : FixedRank.TripleCode.Detects m f d) : c = d
+'FixedRank.TripleCode.Detects.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleCode.Detects.mul_left {m : ℕ} {f : ℂ → ℂ} {c : ℂ} (h : FixedRank.TripleCode.Detects m f c) (a : ℂ) :
+  FixedRank.TripleCode.Detects m (fun t => a * f t) (a * c)
+'FixedRank.TripleCode.Detects.mul_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleCode.detects_sum {m : ℕ} {α : Type} (s : Finset α) (F : α → ℂ → ℂ) (C : α → ℂ)
+  (h : ∀ i ∈ s, FixedRank.TripleCode.Detects m (F i) (C i)) :
+  FixedRank.TripleCode.Detects m (fun t => ∑ i ∈ s, F i t) (∑ i ∈ s, C i)
+'FixedRank.TripleCode.detects_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleCode.detects_const {m : ℕ} (hm : 0 < m) (a : ℂ) : FixedRank.TripleCode.Detects m (fun x => a) 0
+'FixedRank.TripleCode.detects_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleCode.detects_signature {ι : Type} [Fintype ι] (p q : ι → ℕ) (x y : ι → ℂ) (he : ∀ (z : ι), Even (q z))
+  (hp : ∀ (z : ι), 0 < q z) :
+  FixedRank.TripleCode.Detects (Fintype.card ι)
+    (FixedRank.TripleCode.oddSum (fun Y t => ∏ z, x z ^ p z * (Y z - t) ^ q z) y)
+    (FixedRank.TripleCode.signature p q x y)
+'FixedRank.TripleCode.detects_signature' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleCode.cells_card (L : ℕ) : Fintype.card (FixedRank.TripleCode.Cells L) = 2 * L ^ 2
+'FixedRank.TripleCode.cells_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleCode.code_card (L : ℕ) : Fintype.card (FixedRank.TripleCode.Code L) = 2 ^ L ^ 2
+'FixedRank.TripleCode.code_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleCode.left_even {L : ℕ} (z : FixedRank.TripleCode.Cells L) : Even (FixedRank.TripleCode.left z)
+'FixedRank.TripleCode.left_even' depends on axioms: [propext]
+FixedRank.TripleCode.right_even {L : ℕ} (e : FixedRank.TripleCode.Code L) (z : FixedRank.TripleCode.Cells L) :
+  Even (FixedRank.TripleCode.right e z)
+'FixedRank.TripleCode.right_even' depends on axioms: [propext]
+FixedRank.TripleCode.left_pos {L : ℕ} (z : FixedRank.TripleCode.Cells L) : 0 < FixedRank.TripleCode.left z
+'FixedRank.TripleCode.left_pos' depends on axioms: [propext, Quot.sound]
+FixedRank.TripleCode.right_pos {L : ℕ} (e : FixedRank.TripleCode.Code L) (z : FixedRank.TripleCode.Cells L) :
+  0 < FixedRank.TripleCode.right e z
+'FixedRank.TripleCode.right_pos' depends on axioms: [propext, Quot.sound]
+FixedRank.TripleCode.left_le {L : ℕ} (z : FixedRank.TripleCode.Cells L) : FixedRank.TripleCode.left z ≤ 8 * L
+'FixedRank.TripleCode.left_le' depends on axioms: [propext, Quot.sound]
+FixedRank.TripleCode.right_le {L : ℕ} (e : FixedRank.TripleCode.Code L) (z : FixedRank.TripleCode.Cells L) :
+  FixedRank.TripleCode.right e z ≤ 8 * L
+'FixedRank.TripleCode.right_le' depends on axioms: [propext, Quot.sound]
+FixedRank.TripleCode.left_ne_right {L : ℕ} (e : FixedRank.TripleCode.Code L) (z w : FixedRank.TripleCode.Cells L) :
+  FixedRank.TripleCode.left z ≠ FixedRank.TripleCode.right e w
+'FixedRank.TripleCode.left_ne_right' depends on axioms: [propext, Quot.sound]
+FixedRank.TripleCode.sum_left (L : ℕ) : ∑ z, FixedRank.TripleCode.left z = 2 * L ^ 2 * (4 * L + 1)
+'FixedRank.TripleCode.sum_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleCode.sum_right {L : ℕ} (e : FixedRank.TripleCode.Code L) :
+  ∑ z, FixedRank.TripleCode.right e z = 2 * L ^ 2 * (4 * L + 1)
+'FixedRank.TripleCode.sum_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleCode.decode {L : ℕ} {e f : FixedRank.TripleCode.Code L} (σ : Equiv.Perm (FixedRank.TripleCode.Cells L))
+  (hx : ∀ (z : FixedRank.TripleCode.Cells L), FixedRank.TripleCode.left (σ z) = FixedRank.TripleCode.left z)
+  (hy : ∀ (z : FixedRank.TripleCode.Cells L), FixedRank.TripleCode.right e (σ z) = FixedRank.TripleCode.right f z) :
+  e = f
+'FixedRank.TripleCode.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleCode.odd_eval (y t : ℂ) (j : ℕ) :
+  Polynomial.eval t (FixedRank.TripleCode.odd y j) = (y - t) ^ j - (-y - t) ^ j
+'FixedRank.TripleCode.odd_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleCode.odd_linear (y : ℂ) (j : ℕ) (he : Even j) (hp : 0 < j) :
+  (FixedRank.TripleCode.odd y j).coeff 1 = -2 * ↑j * y ^ (j - 1)
+'FixedRank.TripleCode.odd_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TripleCode.odd_product {ι : Type} [Fintype ι] (y : ι → ℂ) (j : ι → ℕ) (he : ∀ (i : ι), Even (j i))
+  (hp : ∀ (i : ι), 0 < j i) :
+  (∏ i, FixedRank.TripleCode.odd (y i) (j i)).coeff (Fintype.card ι) = ∏ i, -2 * ↑(j i) * y i ^ (j i - 1)
+'FixedRank.TripleCode.odd_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited TripleCode.Labels, 36 theorem declarations
+Audited TripleCode.Odd, 4 theorem declarations
+Audited TripleCode.Extract, 9 theorem declarations
+Audited TripleCode.Detector, 10 theorem declarations
+TripleCode audit passed for 59 theorem declarations in 4 modules

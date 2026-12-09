@@ -1,0 +1,31 @@
+start h0-h16 at 0 of 1
+h0-h16 1/1 elapsed_s=0.000450375 shapes_per_s=2220.37
+verified h0-h16 coefficients=1 dimension_mod_p=1 crc32=920527465
+start h1-h16 at 0 of 1
+h1-h16 1/1 elapsed_s=0.000367458 shapes_per_s=2721.4
+verified h1-h16 coefficients=1 dimension_mod_p=2042975 crc32=920527465
+start h2-h16 at 0 of 17
+h2-h16 17/17 elapsed_s=0.000414292 shapes_per_s=41033.9
+verified h2-h16 coefficients=17 dimension_mod_p=874432198 crc32=1397004244
+start h3-h16 at 0 of 217
+h3-h16 217/217 elapsed_s=0.0005045 shapes_per_s=430129
+verified h3-h16 coefficients=217 dimension_mod_p=952022784 crc32=1999879553
+start h4-h16 at 0 of 2280
+h4-h16 2280/2280 elapsed_s=0.000691917 shapes_per_s=3.29519e+06
+verified h4-h16 coefficients=2280 dimension_mod_p=397399008 crc32=2834059891
+start h5-h16 at 0 of 20282
+h5-h16 20282/20282 elapsed_s=0.00396512 shapes_per_s=5.1151e+06
+verified h5-h16 coefficients=20282 dimension_mod_p=364456340 crc32=3983004895
+start h6-h16 at 0 of 157532
+h6-h16 157532/157532 elapsed_s=0.0363174 shapes_per_s=4.33764e+06
+verified h6-h16 coefficients=157532 dimension_mod_p=501380197 crc32=2910614240
+start h7-h16 at 0 of 1090592
+h7-h16 1090592/1090592 elapsed_s=0.344646 shapes_per_s=3.16438e+06
+verified h7-h16 coefficients=1090592 dimension_mod_p=315582443 crc32=2075707974
+start h8-h16 at 0 of 6842599
+h8-h16 6842599/6842599 elapsed_s=5.00323 shapes_per_s=1.36764e+06
+verified h8-h16 coefficients=6842599 dimension_mod_p=405756493 crc32=3211524518
+start h9-h16 at 0 of 39405777
+h9-h16 28557312/39405777 elapsed_s=60.0276 shapes_per_s=475736
+h9-h16 39405777/39405777 elapsed_s=71.8418 shapes_per_s=548507
+verified h9-h16 coefficients=39405777 dimension_mod_p=734615110 crc32=4004226986

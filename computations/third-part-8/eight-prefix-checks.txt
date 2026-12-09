@@ -1,0 +1,12 @@
+1 gap, pairs 32, labels 8064, ties 325
+3 gap, pairs 33, labels 8723, ties 325
+5 gap, pairs 34, labels 9384, ties 326
+7 gap, pairs 34, labels 10047, ties 326
+9 gap, pairs 34, labels 10710, ties 325
+11 gap, pairs 34, labels 11373, ties 326
+13 gap, pairs 34, labels 12036, ties 325
+15 gap, pairs 34, labels 12699, ties 325
+17 gap, pairs 34, labels 13362, ties 325
+19 gap, pairs 34, labels 14025, ties 325
+21 gap, pairs 34, labels 14688, ties 325
+Totals 371 pairs, 125111 labels, 3578 ties

@@ -1,0 +1,154 @@
+Critical review of the adjacent exterior comparison
+6 December 2026
+
+Verdict
+
+The revised primitive, low-degree, midpoint and cone arguments fit
+together. I found no remaining gap in the proof that [2]H(M,k) is
+genuine for M odd and 1<=k<(M-1)/2. The endpoint k=0 is excluded.
+The review concerns the character inequality only. It does not use
+injectivity of any conjectural matrix-valued wedge operator.
+
+Two changes matter. The finite check for primitive degrees i>=32
+now includes even shifts, as required by its stronger standalone
+claim. The proof of the adjacent comparison itself uses only odd
+shifts there. Also, the revised midpoint bound goes through original
+length 2M+5. A bound only through M would not meet a cone starting
+at regraded length 4t-7. I checked both revisions.
+
+1. Common partial fractions
+
+The two polynomial certificates import partial and shifted_check
+from check_small_odd_transfer.py. For Q_h=product_(a=2)^h (1-z^a)
+the multiplicity u of the cyclotomic factor Phi_d is floor(h/d)
+minus the indicator of d=1. At J=Phi_d^u the code inverts Q_h/J
+modulo J over QQ and checks the remainder identity. With R this
+inverse, sum_d R/J is exactly 1/Q_h by the congruences at all
+coprime factors and the proper degree bound. The sign of Phi_1 is
+already accounted for by the inverse.
+
+For V=R(1-z^d)^u/J one has deg V<du. On a fixed residue the
+contribution at X is the sum over indices j congruent to X of
+ V_j times product_(b=1)^(u-1) (X-j+bd) / (d^(u-1)(u-1)!).
+This is the ascending-coefficient computation in partial. If
+0<=X<j, the product has a zero factor. At negative indices the
+sum of waves agrees with zero for -deg Q_h<X<0, by the homogeneous
+recurrence run backwards from positive indices. The proof never
+assumes that each separate wave vanishes in this interval.
+shifted_check clears denominators before the ordinary binomial
+translation, and swapping variables proves the second orthant.
+
+2. Primitive shifts
+
+For l=2q+1, m=2(q+v+1), the first difference at length l has
+index h(m-h)/2-q. Choosing a numerator subset S of size r shifts
+this down by rm-sum S. This gives exactly X in primitive-shifts.txt.
+Replacing l by l+4 changes X by -2. The omitted subsets r>=h/2
+give negative indices, since h is even. For r<h/2 one has
+ X-2 >= m-q-h^2/2-2 > 1-h(h+1)/2.
+Here m>=2h and q<=m/2-1. The h=2 term at i=4 really cancels,
+since the two lengths are congruent modulo four and l+4<=2m-3.
+For even m the exterior square always ends at [1].
+
+The order-one moment difference in lower_poly has the right sign
+and uses the constant h-2r-h^2/2+sum S. For other orders the
+translated residue is j-2 and the binomial expansion uses (-2)^(w-t).
+The cost is valid because at most 2^(h-1) subsets remain and
+|X|<=hm/2. The two signs of the primitive subtraction are used
+only at order one. Both errors are charged in full. If both q,v
+are below 80, then m<=318. In finite(), the index offset between
+the two Gaussian arrays equals m-2i+2. Its assertion k>w protects
+both first differences from negative list indexing. The running
+Pascal arrays skip degrees >46 only past m=304, outside every
+remaining rectangle needing those degrees.
+
+The two step-four exceptions are handled by shifts at m=12,14.
+The reflected tests index odd lengths 2d-l regardless of the
+parity of d. With the revised loop the count is 4,180 rectangles,
+470,244 shifts and 29,019,017 reflected inequalities. The earlier
+count 14,391,968 was for odd shifts alone. Analytically, the
+factor at the primitive central interval is bounded below by
+ (64/66)^3 (8/3) exp(-4/5) (0.97)^2 (0.93) > 0.956,
+so the stated margin 0.9 is valid from i=32.
+
+3. Small adjacent degrees
+
+At M=2p+1 let D_h=hp-h(h-1)/2. In [2]G(M,h) the multiplicity
+at [2L] is a_h(D_h+1-L)-a_h(D_h-1-L). In check_adjacent_base.py
+both arrays are padded on the left, and D_r-D_(r-1)=p+1-r.
+Thus the loop takes the right difference even at the two outer
+indices. For r=2 the exterior square after multiplication by [2]
+contains every even length 2 through 2M-2.
+
+In the sector L=cp+q+1, p=q+v+1, the numerator subset of size s
+has indices X and X+1 with
+ X=(h-2s-c)p-q-1-h(h-1)/2-s+sum S.
+If b=h-2s-c<=0 then X+1<0 for h>=2. For b>=1 the lower bound
+ X>=-h(h-1)/2-s > -deg Q_h
+follows from h-s-1>0. This also works at h=2. The loop in poly
+retains exactly these s. The routine data takes the constant and
+its translate by +1, and poly then inserts (b-1)q+bv+b.
+The other waves use j+1 and the positive binomial translation.
+Their sum of coefficientwise worst-case errors is valid since
+|X|<=hp and at most 2^(h-1) subsets remain. The checks at offset
+87 leave only p<=173, or M<=347. The two sectors c=0,1 cover
+all L<=M-1.
+
+At r=3,4 the sectors c=0 through r-2 include the full support of
+the subtracted Gaussian because D_(r-1)+1<=(r-1)p. The degree
+on each residue grid is <=r-2. When the least residue pair is
+inadmissible the two shifted starting points cover all remaining
+points, since the period is at least r. The loops include each
+mixed order of total degree at most r-2. The ordinary binomial
+basis therefore proves the sign throughout each grid.
+
+4. Revised midpoint and induction interface
+
+For n>=65 and j<=2n+5, the cutoff n theta<=1.5 gives
+ j theta<=1.5(2+5/65)<pi.
+On (n+1)theta<=2/sqrt(r) one has
+ sinc(j theta)>=1-(2+3/66)^2 (4/32)/6 > 0.90.
+The absolute tail constants with the changed cutoff also fit.
+At k=31 and n>=10k the moderate-ratio sum is below 0.426,
+and the large-ratio bound below 0.188. At k=46 and n>=4k in
+the moderate range the sum is below 0.01872. At k=75 and n>=2k
+in that range the sum is below 0.002624. These are the three
+terms in odd-midpoint.txt with Y=1.5 sqrt(k). The terms decrease
+from the corresponding lower endpoints, even after multiplication
+by k/75 in the last range. The revised exact loop includes the
+length 2n+5 and gives 4,185 pairs and 913,980 lengths.
+
+For odd M>349 choose M=4t-1 or 4t-3, so t>=88. At regraded
+length j<4t-7, original [2]H needs ordinary H at 2j-1 and 2j+1,
+both below 2M+5. For 5<=r<=31 use the direct sector bound
+j<=M-1, and r<=4 was already proved at every length. At r>=5
+the cone applies with k=r-1>=4. Its lower odd dimension 2t-1
+is strictly smaller, so induction is legitimate.
+
+I also checked the sparse covering in adjacent-cone.txt. Reflection
+gives i'=2k-2t+2-i and i+i'<=m-2, which justifies the primitive
+decomposition after reflection. In the layer proof the final
+[N] step is taken at j+S-N>=j. In the sparse inequality the two
+copies for 2<=h<=7 are copies of the entire inequality. Assigning
+spare copies at A+8l and A+8l+4 uses at most two copies of every
+bracket and A+76<=4t-7. At h>=8 the largest spacing is 18,
+permitted since 2h+2>=18. No cost is charged twice.
+
+A shorter check of (9) uses [2t-k+1]Z=[2t]G(n,k-1). Choose w of
+parity k-1 with |w|<=k-1 and |c-w|<=k, possible because c is odd
+with |c|<=2k-1. The length interval of [2t] at j+c contains that
+of [2t-k] at j+w. The latter product equals [k]G(n,k) and its
+interval contains j. All lower endpoints are positive in the
+stated range j>=4t-7.
+
+5. Reproduction
+
+I reran the polynomial checks in check_primitive_shifts.py and
+check_adjacent_low.py with Python and SymPy 1.14.0, then reran the
+revised finite primitive loop and check_adjacent_midpoint.py. The
+outputs agreed with the recorded transcripts at each revision.
+The low-degree grids include 234 and 2,700 exact binomial
+coefficients for r=3,4 respectively, plus the two sector bounds
+at each r from 5 through 31.
+I also reran check_adjacent_base.py. It agrees at 15,051 pairs,
+78,154,826 labels and 1,209 zeros.

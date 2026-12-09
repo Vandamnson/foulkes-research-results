@@ -1,0 +1,69 @@
+Reproducing the ordinary (10,16) comparison
+
+The companion archive is foulkes-ordinary-10-15-reproduction.zip. The
+SHA-256 of the copy used here is
+
+  c7369b622a50858b33e504ad9d57e5c4f0e4b7440f5c21bc0ae710b8e611c2ed
+
+Extract the archives into two sibling directories. Both ZIPs contain
+paths relative to the corresponding case directory.
+
+  mkdir -p ordinary-1015 ordinary-1016
+  unzip -q foulkes-ordinary-10-15-reproduction.zip -d ordinary-1015
+  unzip -q foulkes-ordinary-10-16-reproduction.zip -d ordinary-1016
+
+The resulting layout includes
+
+  ordinary-1015/full/run_full.sh
+  ordinary-1015/full/audit.py
+  ordinary-1015/full/bounds.py
+  ordinary-1015/full/character_audit.cpp
+  ordinary-1016/run.sh
+  ordinary-1016/expected/streamed/blocks.txt
+  ordinary-1016/expected/streamed/result.txt
+
+From the parent directory, check the packaged files.
+
+  (cd ordinary-1015 && shasum -a 256 -c SHA256SUMS.txt)
+  (cd ordinary-1016 && shasum -a 256 -c SHA256SUMS.txt)
+
+The small manifest audit needs only Python 3. It checks the recorded
+hash chain, partition counts, exact dimensions and character sums.
+
+  (cd ordinary-1016 && python3 verify_manifest.py expected/streamed/blocks.txt)
+
+For fresh arithmetic reproduction, generate the old tables first.
+The tested setup used clang++, Python 3, zlib, Homebrew GMP and Homebrew
+OpenSSL on an Apple-silicon Mac. Its tables use native little endian.
+
+  (cd ordinary-1015/full && sh run_full.sh 6 > reproduced.log 2>&1)
+  (cd ordinary-1016 && sh run.sh 6 > reproduced.log 2>&1)
+  (cd ordinary-1016 && shasum -a 256 -c inputs.sha256)
+  (cd ordinary-1016 && cmp streamed/blocks.txt expected/streamed/blocks.txt)
+  (cd ordinary-1016 && cmp streamed/result.txt expected/streamed/result.txt)
+
+The first step creates the (10,15) prerequisites in ordinary-1015/full/tables.
+The old complete calculation uses 6.42 GiB. The second step regenerates
+the new precursor tables and constructs the final manifest in an initially
+empty streamed directory. Its total additional disk use in the recorded
+run was approximately 678 MiB. Packaged receipts live under expected
+so the default run performs all final arithmetic afresh.
+
+The two-modulus and rectangle auditors use the published unbatched header
+verification/plethysm.hpp from Galuisss/foulkes-verification at commit
+351cfd82b8fb782f1cc2dcd7b5f95d450eb471bc. Its SHA-256 is checked by
+build_reference.py. From ordinary-1016, the remaining verification steps
+can be run as follows.
+
+  mkdir -p reference-input
+  curl -fsSL https://raw.githubusercontent.com/Galuisss/foulkes-verification/351cfd82b8fb782f1cc2dcd7b5f95d450eb471bc/verification/plethysm.hpp -o reference-input/plethysm.hpp
+  python3 precursor_characters.py > precursor-characters.txt
+  python3 build_reference.py reference-input/plethysm.hpp
+  ./raw107 ../ordinary-1015/full/tables tables streamed/blocks.txt > raw107-final.txt
+  ./raw31 ../ordinary-1015/full/tables tables streamed/blocks.txt > raw31-final.txt
+  clang++ -O3 -std=c++17 -I reference-input rectangle.cpp -o rectangle
+  ./rectangle > rectangle-check.txt
+  python3 report.py
+
+RESULTS.txt summarizes the theorem. README.txt explains the coefficient
+kernel, precision bounds and independent verification methods.

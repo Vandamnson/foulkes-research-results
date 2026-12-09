@@ -1,0 +1,170 @@
+Third part eight for every odd gap through twenty-one
+6 December 2026 | Computer-assisted proof draft
+
+For every positive a, every odd d from 1 through 21, b=a+d and
+every partition (ab-j-8,j,8), its coefficient in h_b[h_a]-h_a[h_b]
+is nonnegative. There is no upper bound on a. Together with
+newton-alt-eight.txt this leaves odd d>=23 for the general
+third-part-eight comparison. Some of those cases also follow
+from other results such as the incidence bound. This proof uses
+the Gaussian expansion of seventh-part-general.tex with different
+row lifts, a new repeated-pole calculation and univariate bounds.
+
+1. Identity in independent variables
+
+Use t for the binary weight variable, q=t^2, T=t^a,
+D_i=product_(k=1)^i(1-q^k), [L]=(t^L-t^(-L))/(t-t^(-1)).
+Write Z for the centered binary character of the eighth slice of
+the ternary difference, including the two cross factors. Explicitly
+ Z=t^(-ab+8) [z^8](1-z)(1-z/q)(h_b[h_a]-h_a[h_b])(1,q,z).
+The multiplicities in question are [t^(-ab+8+2j)](1-q)Z.
+For large a we prove that Z itself is a genuine character.
+
+Fix d. Put H_i=G(a+b-8,a-i), with G centered. The checker constructs
+multisets J_i and an integer Laurent polynomial E(T,t) such that
+       Z = H_4 E/D_6 + sum_(i!=4) H_i sum_(j in J_i) [2a+j],    (1)
+for i from 0 through 8. It uses ternary_gaussian.extract(8,d,4).
+The order for the construction is 0,1,2,3,8,7,6,5. At each step
+evaluate the current remainder divided by the normalized H_i at
+T=t^i on the left or T=t^(8-i-d) on the right, differentiating
+at a shared zero if needed. At this value a=a0 lift each signed
+interval of length l to [2a+l-2a0], using negative lengths to
+represent negative terms. This only suggests a decomposition.
+The following cross multiplication verifies (1) exactly.
+
+With x=T^2 and y=T^2 q^d form P by adding over partitions of
+8,7,6 with respective factors 1,-1-1/q,1/q. For k positive parts
+with multiplicities m_j the term is
+ D_8 prod_(l=k)^7(1-xy/q^l) prod_(l=0)^(k-1)(1-y/q^l)
+           prod_j prod_(l=1)^(m_j) (1-xq^(l-j))/(1-q^l)
+minus the same expression with x and y exchanged. This follows
+by separating the k slots containing z and using the Gaussian
+for each size and for the empty slots. The normalization of the
+uncentered difference is D_8 D_a D_b/D_(a+b-8). Accounting for
+the centering in Z and H_i, write
+ B_i=T^8 t^(-8-i(8-i-d)) prod_(l=0)^(i-1)(1-x/q^l)
+                                prod_(l=0)^(7-i)(1-y/q^l).
+The identity tested in verify is
+ (1-q)P=D_8 sum_(i!=4) B_i sum_(j in J_i)(t^(1-j)/T^2-t^(1+j)T^2)
+          +(1-q)B_4 E(1-q^7)(1-q^8).
+Every exponent of T and t in E is even, the T degrees lie in
+[-6,6], and E(T,t)=t^42 E(1/T,1/t). The outer lengths 2a+j are
+nonnegative for a>=A, with A=35 except A=37 for d=21.
+
+2. Moving the poles
+
+For direction + take (u,v)=(a-4,b-3), for direction - take
+(u,v)=(b-4,a-3). The ratio H_(4+direction*i)/H_4 is the product
+of [u-l]/[v+l] for 0<=l<i. Subtract from E/D_6 the cost
+       [L] prod_(l=0)^(i-1)[u-l]/[n]                           (2)
+where [n] divides the product only once. Add to the coefficient
+of H_(4+direction*i) the corresponding expression with [v+l]
+instead of [u-l]. This preserves (1). Use i=1 or 2 such that
+n divides v+i-1. For i=1 take L=v-n+j and for i=2 take L=1+j
+where 0<=j<2n. Only even-weight costs are used. The bonus is
+genuine because [v+i-1]/[n] is a symmetric string with extreme
+centers ±(v+i-1-n). For i=1 the interval [L] translated by
+each center ends at or above -1. For i=2 use [v] in its place,
+then tensor with [L]. Thus no negative first difference can
+occur at a nonpositive exponent. The formula for cost in the
+code gives the numerator over D_6.
+
+Here are the checks proving that the adjusted central expression
+is a Laurent polynomial. At a primitive q-root of order n the
+denominator order is floor(6/n). Use the moments of its numerator,
+multiplying the coefficient at t^e by e^r and reducing q^(e/2)
+modulo Phi_n(q). These are Euler derivatives. The function residue
+implements these reductions using differences of coefficients,
+and q^2=q-1, q^3=-1 at order six. The moments of the raw E for
+orders 1,2 and moment zero for order 3 vanish to the required
+extent. For moment r the check takes r+1 values on each class
+mod n, since the moment is polynomial in a of degree at most r
+there. All costs are regular at orders 1 and 2, by the parity of
+u when n is even and i=1.
+
+At orders 4,5 the selected rules depend only on a mod n. For
+each class, match the moment zero by a positive integer multiple
+of (2). These two costs are regular at all remaining relevant
+orders. For orders 6 and 3 use a mod 6. Remove the order-six
+pole first, with constant multiplicity on each class, and keep
+its effect at order three. The remaining first moment at order
+three is affine in a on this class. The first moment of each
+order-three cost numerator is constant there because it has
+the factor 1-q^6, vanishing at the root, and the remaining
+powers have fixed residues. The checker at a and a+6 computes
+the required multiplicity and its nonnegative slope per six
+steps. In these arguments every cost numerator expands as a
+bounded sum of monomials with t-slopes 0 or ±2 after retaining
+the fixed factors. In particular the residue tests persist for
+all a in the given class. The resulting divisibility gives an
+integral Laurent polynomial by monic division. It is symmetric
+by reciprocity of each summand.
+
+3. Lower bound on the central coefficient
+
+At t^(-2h), h>=0, multiply (2) by 1-q and expand at zero.
+For i=1 the answer is a translate of the coefficient in
+ (1-q^u)(1-q^L)/(1-q^n).
+It is at most one, since the last positive term starts at a
+strictly positive t-exponent. For i=2 use u-1 in place of L
+and sum over the L weights of [L]. The last term still has
+strictly positive exponent since L<=10 and u>=31. This costs
+at most L. The total cost at any h is at most (a+d+60)/3
+by poles, adding at most one for order 4 and ten for order 5.
+The bound also holds when no order-three correction is needed,
+since the other costs sum to at most twelve. Every cost is
+zero at h>a+d+6 by its initial exponent.
+
+For each term T^(-2i)t^(2j) with coefficient c in E, add
+c p(v-j) to g_i(v), where p(l) counts partitions of l into
+parts 2 through 6 and is zero at negative l. The raw central
+first difference is exactly
+                       sum_i g_i(ia-h).                          (3)
+The signs of (3) after the preceding upper bound are tested on
+integer grids as follows. Let R=2+max |j|. Each g_i vanishes
+below -R and is a polynomial of degree at most four on each class
+modulo 60 above or at R by partial fractions. The checker uses
+the lower envelope from check_diagonal_layers.py, interpolating
+each class in powers of v-R and taking the smallest coefficient
+of each power. This is a lower bound for v>=R. The doubled
+indices and period 120 allow reuse of that routine. The scaling
+factor is divided by 16 to convert 4!120^4 to 4!60^4.
+
+For ell=0,1,2 set a=x+y, h=ell*a+y with x,y>=0, and append
+a=x,h=3x+y in the last sector. These cover every pair. Split
+each coordinate into exact values below K=max(80,A,R+2,d+7)
+and an infinite progression starting at K. Then membership in
+a>=A and h<=a+d+6 is fixed on each grid since A>d+6. Each ia-h
+has weakly same-sign coefficients in x,y. If it varies along
+a free axis it is therefore either below -R or at least R.
+Use zero or the lower polynomial accordingly, retaining exact
+values for constant arguments. The checker takes all initial
+mixed forward differences through degree four in each free
+axis. Their nonnegativity proves the lower bound by the binomial
+basis on the whole grid. The finite points are tested directly.
+This proves genuineness in (1) for a>=A.
+
+4. Finite overlap and reproduction
+
+The subtracted module has no three-row constituent at a<=2 by
+Pieri. For 3<=a<=36 the independent C++ program builds the
+positive z slots by unbounded multiset recurrence, retaining z
+degrees through 8. Empty slots contribute Gaussian rectangles
+by Pascal recursion. It evaluates at q=2^192 with one extra
+digit to remove the negative power in the cross factors. In
+each orientation the positive-slot count at fixed k<=8 is at
+most (8*57)^k, and the empty count at most 2^(a+b). The eight
+signed raw terms per orientation after both Weyl differences
+therefore give absolute coefficient below half a digit base.
+Adding half a base to each digit prevents borrowing in the
+tested prefix. The highest bit detects the sign. It checks all
+125,111 eligible labels across 371 pairs and finds 3,578 ties.
+
+Run in the proof directory with Python assertions enabled and
+a C++17 compiler with GMP.
+  python3 -B check_eight_fixed.py
+  c++ -O3 -std=c++17 check_eight_prefix.cpp -lgmpxx -lgmp -o /tmp/ef8
+  /tmp/ef8
+On Apple Silicon add -I/opt/homebrew/include -L/opt/homebrew/lib.
+Compare with eight-fixed-checks.txt and eight-prefix-checks.txt.
+No extrapolation to arbitrary odd d is used.

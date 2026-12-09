@@ -1,0 +1,136 @@
+A lower twist for the paired truncation
+6 December 2026 | Research draft for independent review
+
+Theorem. In diagonal-structural-general.txt keep r>=1, N>=2r+2
+and 0<=s<y<=floor(N/2). Use the same signed F^r, T and h_x.
+For odd N one needs only h_y>=0. For even N with y-s even,
+the conclusion (-1)^r(F^r_y-F^r_s)>=0 holds if
+                      h_y >= max(0,y-r-2).                      (1)
+Thus the twist can be lowered by r+2 at y>=r+2. This proof does
+not claim individual unimodality of the unmultiplied q-hook factors.
+
+1. The paired comparison
+
+For odd N the bare Z_r is genuine by the single contraction in the
+cited note, and h_x>=h_y. For even N, group x,x-1 starting at y.
+Put A=N-x, D=A-x+2, h=h_x, E(i)=G(N-r-1,i)G(i-1,r). Each pair
+consists of
+   [h+D]E(x-1)-[h]E(A+1),                                      (2)
+   [h]E(x)-[h+D]E(A+2).                                        (3)
+At x<=r+1 the two subtracted terms vanish. For x>=r+2 the proof
+of (2) in the cited note uses surjectivity on H^1 of a bundle map
+and works unchanged for all h>=0, including H^1(O(-1))=0.
+Equivalently (2) is exactly
+                     [h+A+1] Z_r(A,x-1)
+in ambient size N-1, which is odd. This follows from
+ [A+1]E(A+1)=[x-1]E(x-1),
+ [h+D][A+1]-[h][x-1]=[D][h+A+1],
+ Z_r(A,x-1)=[D] E(x-1)/[A+1].
+Here the first equality is the Gaussian factorial formula.
+
+2. Two shifts of the same contraction
+
+We prove (3) at all h between u=x-r-1 and x. The earlier argument
+already applies for h>=x. Put v=A+1-r, so v-u=D is positive even,
+and set M=N-r-1, W=U_(M-1). The scalar-interpolation.txt map with
+polynomial degree I=r+1 and exterior parameters u-1,v-1 acts on W
+since (u-1)+(v-1)+(r+1)=M. Write S_i=Sym^i(U_(r+1)^*).
+
+At shift c=0,1, drop one exterior degree on both sides to get
+   wedge^(v-2) W^* S_(u-1+c) -> wedge^(u-2) W^* S_(v-1+c).       (4)
+Both maps are onto. At shift zero this follows by inserting any
+constant vector into the zero-shift isomorphism. The contraction
+has even degree, so insertion commutes with it, and these insertions
+span the entire next target. At shift one use polynomial linearity
+and the fact that multiplication by S_1 spans the next degree. When
+u=1 the target in (4) is zero and both assertions still hold.
+
+Let K_0,K_1 denote the two genuine kernel characters. Multiplying
+their character identities by [r+1] gives
+   [r+1]K_0 = [u]E(x)-[v]E(A+2),
+   [r+1]K_1 = [x]E(x)-[A+2]E(A+2).                             (5)
+Indeed wedge^(v-2) W^* has character G(M,x), and
+wedge^(u-2) W^* has character G(M,A+2). For the first symmetric
+factor use [r+1]G(x-1,r+1)=[u]G(x-1,r) at shift zero, and
+[r+1]G(x,r+1)=[x]G(x-1,r) at shift one. The target uses the
+same identities with x replaced by A+2.
+
+Now the exact interpolation formula is
+ [h]E(x)-[h+D]E(A+2) = [x-h]K_0 + [h-u]K_1.                    (6)
+Substitute (5) and use
+  [x-h][u]+[h-u][x]=[x-u][h],
+  [x-h][v]+[h-u][A+2]=[x-u][h+D]
+with x-u=r+1. Both multipliers in (6) are genuine when u<=h<=x.
+Thus (3) holds throughout the new range. In particular this argument
+does not divide a character inequality by a nonconstant bracket.
+3. The extra step at h=u-1
+
+At u=1 the term E(A+2) vanishes. Suppose u>=2 and put
+  I=r+1, p=v-2, q=u-2, M=I+p+q+2, L=p+q+2.
+At shift -1 the map (4) is
+         wedge^p W^* S_q -> wedge^q W^* S_p.                    (7)
+It is onto. We give the proof since the ordinary insertion
+argument only gives shifts >=0. Let W0=U_(L-1) and omega its
+inverse alternating bivector. The matrix inserts the image of
+omega^((p-q)/2) under multiplication by the variable H in U_I.
+
+Take M generic distinct interpolation nodes and identify W with
+their coordinate values. Delete two nodes B, writing pi for the
+projection of W to the remaining M-2 coordinates. Forms pulled
+back along pi constitute subspaces of both exterior powers in
+(7). The restricted matrix on them inserts the projected tensor.
+For every I-subset C of the remaining nodes take H_C with roots C.
+Projection of H_C W0 has support on the p+q remaining nodes outside
+C. Its map from W0 has a two-dimensional kernel spanned by the
+Lagrange basis vectors of the two deleted nodes for the L nodes
+outside C. This plane is symplectic at generic nodes. Indeed its
+forms are g times all linear forms, with g the product of the p+q
+linear factors at the nodes outside B and C. The pairing on this
+plane is generically nonzero, since specializing g to
+X^((p+q)/2)Y^((p+q)/2) gives two opposite nonzero paired weights.
+The finitely many required open conditions hold simultaneously.
+
+The projection of omega is therefore symplectic on the p+q
+coordinates in question. At H_C the induced contraction there
+from exterior degree p to q is an isomorphism by Lefschetz.
+For degree k=p or q, restriction of forms to each of those
+coordinate subspaces at H_C is itself an isomorphism from
+  wedge^k (C^(M-2))^* S_(p+q-k)
+onto the direct sum of the restricted exterior powers over C.
+For a fixed k-set of coordinates this is scalar interpolation
+at the I-sets disjoint from it, by the products of evaluation
+functions in scalar-interpolation.txt. This proves that (7) on
+the pulled-back subspaces is an isomorphism. As B varies, the
+pulled-back targets span the whole target, proving surjectivity.
+
+Consequently S_1 K_0 -> K_1 is onto, writing K_i also for the
+kernel spaces. To see this, write a vector in K_1 as a sum of
+linear forms times source elements at shift zero. Their images
+in the target give a linear syzygy of monomials, hence a sum of
+Koszul relations from wedge^2 S_1 tensored with the target at
+shift -1. Lift those relations using (7) and subtract them from
+the expression. The remaining coefficients are in K_0. At h=u-1
+formula (6) now reads [r+2]K_0-K_1, the character of the kernel
+of this multiplication. Since h_x is nonincreasing with x and
+x-r-2 is increasing, the hypothesis at y suffices for all pairs.
+This proves (1).
+
+4. Application to centered-polar.txt
+
+Use its l summand at r=j, N=a+b-l, T=ab+j+1-|mu|, s=a-l and
+y=min(a,b-l), with b-a positive even. On its stated support h_y>=0.
+If y<=j all adjacent differences are zero, otherwise N>=2j+2.
+For l even, y-s=min(l,b-a) is even. Since
+                h_y=la+j+1-|mu|-y,
+the summand is genuine provided
+              |mu| <= la+2j+3-2y.                              (8)
+In particular |mu|<=(l-2)a+2j+3 suffices. When l=2 its support
+has mu=(1^q), q even and q<=a-1, and (8) reduces to q<=2j+2 by parity.
+This includes every such l=2 contribution when a<=2j+4 since
+q is even. For larger a the sign outside (8) is not settled by
+this argument. Nor is a sign of the residual inferred.
+
+For a separate general multiplier, marked-hooks.tex Section 10
+with its parameters a'=x,b'=A+1,j'=r gives [r]Z_r(A,x)>=0
+at every x>=r+1 and either parity of N. Genuineness for one
+bracket length does not on its own justify arbitrary other lengths.

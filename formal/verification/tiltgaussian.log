@@ -1,0 +1,47 @@
+FixedRank.TiltGaussian.taylor.{u_1} {ι : Type u_1} [Fintype ι] {r y : ι → ℝ} {B : ℝ} (hr : ∀ (i : ι), 0 ≤ r i)
+  (hp : 0 < FixedRank.WeightedCycles.total r) (hy : ∀ (i : ι), |y i| ≤ B) (hc : ∑ i, r i * y i = 0) :
+  ‖FixedRank.TiltGaussian.oscillation r y - ↑(1 - FixedRank.TiltGaussian.energy r y)‖ ≤ 5 * B ^ 3
+'FixedRank.TiltGaussian.taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TiltGaussian.energy_lower.{u_1} {ι : Type u_1} [Fintype ι] {r y : ι → ℝ} (hr : ∀ (i : ι), 0 ≤ r i)
+  (hp : 0 < FixedRank.WeightedCycles.total r) {c : ℝ} (hc : ‖FixedRank.TiltGaussian.oscillation r y‖ ≤ 1 - c) :
+  c ≤ FixedRank.TiltGaussian.energy r y
+'FixedRank.TiltGaussian.energy_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TiltGaussian.gaussian_error.{u_1} {ι : Type u_1} [Fintype ι] {r y : ι → ℝ} {B c : ℝ} (hr : ∀ (i : ι), 0 ≤ r i)
+  (hp : 0 < FixedRank.WeightedCycles.total r) (hB : 0 ≤ B) (hy : ∀ (i : ι), |y i| ≤ B) (hcenter : ∑ i, r i * y i = 0)
+  (hc : ‖FixedRank.TiltGaussian.oscillation r y‖ ≤ 1 - c) (a : ℕ) :
+  ‖FixedRank.TiltGaussian.oscillation r y ^ a - ↑(Real.exp (-(↑a * FixedRank.TiltGaussian.energy r y)))‖ ≤
+    ↑a * (6 * B ^ 3) * Real.exp 1 * Real.exp (-(↑a * c))
+'FixedRank.TiltGaussian.gaussian_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TiltGaussian.centered {d g : ℕ} {x w : Fin (d + 2) → ℝ} (φ : Fin (d + 2) → ℝ)
+  (hm : ∀ (i : Fin (d + 2)), FixedRank.TiltGain.marked x g i = w i * FixedRank.Concentration.charSum x g) :
+  ∑ v, FixedRank.Extraction.basisWeight x v * FixedRank.TiltGaussian.residual w φ v = 0
+'FixedRank.TiltGaussian.centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TiltGaussian.factor_wave {d : ℕ} (x w φ : Fin (d + 2) → ℝ) (g : ℕ) :
+  FixedRank.WeightedCycles.mean (FixedRank.Extraction.basisWeight x) (FixedRank.Cycles.letterWave g φ) =
+    FixedRank.Conditioned.wave (FixedRank.TiltGaussian.coord w φ) *
+      FixedRank.TiltGaussian.oscillation (FixedRank.Extraction.basisWeight x) (FixedRank.TiltGaussian.residual w φ)
+'FixedRank.TiltGaussian.factor_wave' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TiltGaussian.ordinary_gaussian {d a g : ℕ} {x w : Fin (d + 2) → ℝ} {c K : ℝ} (hc : 0 < c)
+  (hx :
+    ∀ (v : FixedRank.Concentration.Letters d g),
+      c ≤ FixedRank.Extraction.basisWeight x v ∧ FixedRank.Extraction.basisWeight x v ≤ 1)
+  (hw : ∀ (i : Fin (d + 2)), 0 ≤ w i) (htot : ∑ i, w i = ↑g)
+  (hm : ∀ (i : Fin (d + 2)), FixedRank.TiltGain.marked x g i = w i * FixedRank.Concentration.charSum x g)
+  (hg : d + 2 ≤ g) (hM : 4 * ↑a ≤ FixedRank.WeightedCycles.total (FixedRank.Extraction.basisWeight x))
+  (hK : 9 * ↑a ^ 2 ≤ K * FixedRank.WeightedCycles.total (FixedRank.Extraction.basisWeight x)) (θ : Fin (d + 1) → ℝ)
+  (hθ : ∀ (i : Fin (d + 1)), |θ i| ≤ Real.pi) :
+  have φ := Fin.cons 0 θ;
+  have E := FixedRank.TiltGaussian.energy (FixedRank.Extraction.basisWeight x) (FixedRank.TiltGaussian.residual w φ);
+  have B := 2 * (↑g * FixedRank.Decay.radius θ);
+  have L := c * FixedRank.Decay.loss d g (FixedRank.Decay.radius θ);
+  L ≤ E ∧
+    ‖FixedRank.Extraction.tiltedCharacter a g x φ -
+          FixedRank.Conditioned.wave (FixedRank.TiltGaussian.coord w φ) ^ a * ↑(Real.exp (-(↑a * E))) *
+            ↑(FixedRank.Extraction.H a g x)‖ ≤
+      (B * Real.exp K + ↑a * (6 * B ^ 3) * Real.exp 1) * Real.exp (-(↑a * L)) * FixedRank.Extraction.H a g x
+'FixedRank.TiltGaussian.ordinary_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited TiltGaussian.Taylor, 4 theorem declarations
+Audited TiltGaussian.Bounds, 4 theorem declarations
+Audited TiltGaussian.Center, 9 theorem declarations
+Audited TiltGaussian.Ordinary, 1 theorem declarations
+TiltGaussian audit passed for 18 theorem declarations in 4 modules

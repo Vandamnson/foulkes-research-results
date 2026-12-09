@@ -1,0 +1,142 @@
+Parity unimodality for standard tableaux with at most two rows
+6 December 2026 | Computer-assisted proof draft for independent review
+
+Claim. For any two-row partition, the major-index generating
+polynomial of its standard Young tableaux is parity-unimodal.
+That is, its sequences of coefficients in even and in odd degrees
+are each weakly increasing up to a maximum and then weakly
+decreasing. The same holds for two columns by transposition.
+
+This is the two-row and two-column case of Conjecture 4.3 in
+Billey, Konvalinka and Swanson, FPSAC 2020, page 10,
+https://users.fmf.uni-lj.si/konvalinka/fpsac2020b.pdf#page=10
+Their statement concerns all partitions. The present proof is a
+research draft with exact computer-assisted steps, without a
+priority claim or formal verification.
+
+1. The comparison that implies the claim
+
+Use [l]=(x^l-x^(-l))/(x-x^(-1)) for a binary character of
+length l. A symmetric integral Laurent polynomial is genuine
+if all its coefficients in the basis [l], l>=1, are nonnegative.
+The coefficient at [l] is its weight at l-1 minus that at l+1.
+Let G(M,r) be the character of the r-th exterior power of [M].
+Set it to zero outside 0<=r<=M. It is the ordinary Gaussian
+binomial evaluated at q=x^2 and multiplied by x^(-r(M-r)).
+Put H(M,k)=G(M,k+1)-G(M,k).
+
+Adjacent comparison. For M=2p+1 and every 1<=k<=p-1,
+                      [2]H(M,k) >= 0.                            (A)
+The middle k=p gives zero by exterior duality. The lower
+endpoint k=0 is deliberately excluded. At M>=5,
+            [2]H(M,0)=[M+1]+[M-1]-[2]
+has multiplicity -1 at length 2.
+
+Consider a partition (N-r,r), 0<=2r<=N. The one-row case is
+constant, and at r=1 the centered fake degree is [N-1].
+For r>=2 put M=N-1. The q-hook formula for the major index
+gives the following identity after centering, with q=x^2.
+       f = [N-2r+1]G(N+1,r)/[N+1]
+         = G(M,r)-G(M,r-2).                                     (B)
+Indeed the hook lengths in row one are N-r+1 down to N-2r+2
+and N-2r down to 1. Row two has hooks r down to 1. In the last
+equality cancel Gaussian factorials and use
+  [M-r+2][M-r+1]-[r][r-1]=[M+2][M-2r+2].
+Centering means multiplying the original f(x^2) by x^(-A-B)
+if A and B are the least and greatest degrees of f(q).
+
+For M even, r<=M/2 and the right side of (B) is genuine by
+symplectic Lefschetz on the irreducible of even dimension M.
+Explicitly the invariant nondegenerate alternating tensor of
+degree two induces an injection from exterior degree r-2 to r.
+Thus the coefficients are unimodal and symmetric, giving both
+parity subsequences unimodal as well. For M odd, r>=3, multiply
+(B) by [2] and use (A) at k=r-2 and r-1, allowing the zero
+middle comparison. At r=2 the exterior square of odd [M] contains
+[3]. Thus [2](G(M,2)-1) is genuine since [2][3]=[4]+[2].
+
+The exponents of f in (B) are even for M odd. Put d_l=[x^(2l)]f.
+The multiplicity of [2l+2] in [2]f is d_l-d_(l+2) for every
+l>=0. Nonnegativity and symmetry give exactly the two required
+unimodal subsequences. Restoring the initial q-shift may swap
+their names and leaves unimodality unchanged. Transposition of
+a standard tableau complements its descent set, hence reverses
+the polynomial up to a power of q. This gives the two-column
+case too.
+
+2. Proof of the adjacent comparison
+
+We prove (A) by strong induction on odd M. Equivalently, form
+the polynomial H(M,k) with all exponents halved and prove it
+genuine. Every exponent is even before this operation and
+       [2] [j]_(x^2) = [2j]_x,
+so the coefficient at length j after halving is the original
+coefficient of [2]H(M,k) at length 2j. Put r=k+1.
+
+The following citations to proof files are parts of this proof.
+All necessary files are in the reproduction archive.
+
+* For M<=349 and, separately, for r<=4, all lengths are
+  covered by adjacent-low.txt. Thus assume M>=351 and r>=5.
+
+* At lengths 1<=j<=M-1 after halving, use adjacent-low.txt
+  for 5<=r<=31. For r>=32 the multiplicity is the sum of the
+  ordinary multiplicities of H(M,k) at 2j-1 and 2j+1. Both are
+  positive by adjacent-midpoint.txt Section 1, since 2j+1<=2M-1.
+  The proof uses the sine estimates of odd-gaussian.txt Sections
+  1 to 5 and odd-midpoint.txt. It needs no coprimality.
+
+* Write M=m+n with n=2t-1 odd and m even, m in {2t-2,2t}.
+  This chooses t uniquely and gives t>=88. The hypothesis
+  [2]H(n,u)>=0 for 1<=u<=t-2 follows by induction since n<M.
+  For j>=M use adjacent-cone.txt. Its threshold is 4t-7<=M,
+  and k>=4, so every hypothesis holds. The proof regrades the
+  weights into the direct sum [m]+[n]. It pairs reflected indices
+  before applying the induction hypothesis. The two multipliers
+  required at the smaller rank are proved independently in
+  odd-adjacent-wronskian.txt. Primitive-shifts.txt supplies the
+  inequalities on the even side. The isolated unmultiplied term
+  is covered by the intervals in Sections 3 to 5 of adjacent-cone.txt.
+
+The two length ranges exhaust every j>=1. The low-degree proof
+and the central estimates use Gaussian identities and coefficient
+bounds independent of (A). The Wronskian and primitive arguments
+do not invoke (A) either. This closes the induction.
+
+3. Exact consequence for the Foulkes expansion
+
+For M=2p+1, 0<=u<=p, z>=1, let
+               Q_z=G(M,u+z)-G(M,u-z).
+Then [2]Q_z is genuine except exactly when M>=5, u=z=p. Indeed
+for L=u-z<0 the claim is immediate. Otherwise exterior duality
+gives Q_z=G(M,R)-G(M,L), where R=min(u+z,M-u-z), L<R<=p.
+For L>=1 telescope with (A). For L=0 and R>=2 start with the
+comparison from 0 to 2 proved in Section 1 and telescope from 2.
+The only remaining possibility L=0,R=1 is u=z=p. Use the explicit
+endpoint in Section 1. When M=3 it is genuine.
+
+If [2]Q_z is genuine then [2b]Q_z is genuine for all b>=1.
+Write Q_z(x)=F(x^2) for a genuine character F by regrading.
+Now [2b]Q_z=[2]([b]F)(x^2). Thus in an odd-gap expansion
+with genuine multipliers made of even brackets this gives the
+required sign away from the stated endpoint. Construction of
+such multipliers for arbitrary tails is a separate problem.
+No full Foulkes inequality follows directly from the theorem.
+
+4. Reproduction
+
+From the unpacked archive run python3 -B verify_two_row.py with
+SymPy installed and assertions enabled. The required checks are
+adjacent-base, adjacent-low, adjacent-midpoint and primitive-shifts.
+The other four transcripts are supplementary cross-checks of
+the interval covering, the Wronskian, the reflection formula and
+the passage to major indices. The last one enumerates 1,434,575
+tableaux through size 22 directly as ballot words and compares
+the centered polynomials with subset-weight counts. None of the
+finite runs alone proves the unbounded statement.
+
+The text of small-odd-transfer.txt is used only for the coefficient
+continuation and partial fractions, Sections 2 and 4. Its own
+transfer result is independent. The new comparison relies neither
+on the older conditional doublet map nor on the separate coprime
+result in Section 2 of adjacent-midpoint.txt.

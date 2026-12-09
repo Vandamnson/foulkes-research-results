@@ -1,0 +1,84 @@
+FixedRank.Contrast.symmetric {d : ℕ} (a g : ℕ) (x w : Fin (d + 2) → ℝ) (i j : Fin (d + 2)) :
+  FixedRank.Contrast.cov a g x w i j = FixedRank.Contrast.cov a g x w j i
+'FixedRank.Contrast.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Contrast.cov_sum {d : ℕ} (a g : ℕ) (x w : Fin (d + 2) → ℝ) (hw : ∑ i, w i = ↑g) (i : Fin (d + 2)) :
+  ∑ j, FixedRank.Contrast.cov a g x w i j = 0
+'FixedRank.Contrast.cov_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Contrast.lin_deriv {n : ℕ} (k : Fin n → ℝ) (i : Fin n) (θ : Fin n → ℝ) (t : ℝ) :
+  HasDerivAt (fun u => FixedRank.Contrast.lin k (Function.update θ i u)) (k i) t
+'FixedRank.Contrast.lin_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Contrast.energy_deriv {d : ℕ} (a g : ℕ) (x w : Fin (d + 2) → ℝ) (i : Fin (d + 1)) (θ : Fin (d + 1) → ℝ)
+  (t : ℝ) :
+  HasDerivAt (fun u => ↑a * FixedRank.TiltIntegral.quadratic g x w (Function.update θ i u))
+    (FixedRank.Contrast.grad a g x w i (Function.update θ i t)) t
+'FixedRank.Contrast.energy_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Contrast.cov_permute {d : ℕ} (a g : ℕ) {x w : Fin (d + 2) → ℝ} (π : Equiv.Perm (Fin (d + 2)))
+  (hx : ∀ (i : Fin (d + 2)), x (π i) = x i) (hw : ∀ (i : Fin (d + 2)), w (π i) = w i) (i j : Fin (d + 2)) :
+  FixedRank.Contrast.cov a g x w (π i) (π j) = FixedRank.Contrast.cov a g x w i j
+'FixedRank.Contrast.cov_permute' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Contrast.equal_mean {d a g : ℕ} {x w : Fin (d + 2) → ℝ} {c K : ℝ} (hc : 0 < c)
+  (h : FixedRank.TiltIntegral.Regular a g x c K) (hw : FixedRank.TiltIntegral.Calibrated g x w) {i j : Fin (d + 2)}
+  (he : x i = x j) : w i = w j
+'FixedRank.Contrast.equal_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Contrast.swap_invariant {d a g : ℕ} {x w : Fin (d + 2) → ℝ} {c K : ℝ} (hc : 0 < c)
+  (h : FixedRank.TiltIntegral.Regular a g x c K) (hw : FixedRank.TiltIntegral.Calibrated g x w) {i j : Fin (d + 2)}
+  (he : x i = x j) (k l : Fin (d + 2)) :
+  FixedRank.Contrast.cov a g x w ((Equiv.swap i j) k) ((Equiv.swap i j) l) = FixedRank.Contrast.cov a g x w k l
+'FixedRank.Contrast.swap_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Contrast.pair_bounds {d a g : ℕ} {x w : Fin (d + 2) → ℝ} {c K : ℝ} (hc : 0 < c)
+  (h : FixedRank.TiltIntegral.Regular a g x c K) {i j : Fin (d + 2)} (hij : i ≠ j) (hw : w i = w j)
+  (he : FixedRank.Contrast.cov a g x w i i = FixedRank.Contrast.cov a g x w j j) :
+  c * ↑a * FixedRank.Moments.variance (d + 2) g ≤
+      FixedRank.Contrast.cov a g x w i i - FixedRank.Contrast.cov a g x w i j ∧
+    FixedRank.Contrast.cov a g x w i i - FixedRank.Contrast.cov a g x w i j ≤ ↑a * ↑g ^ 2
+'FixedRank.Contrast.pair_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Contrast.action {n : ℕ} {x k t : Fin n → ℝ} {C : Fin n → Fin n → ℝ} (hs : FixedRank.Contrast.Swaps x C)
+  (hk : FixedRank.Contrast.Balanced x k) (ht : ∀ (i j : Fin n), i ≠ j → x i = x j → t i = C i i - C i j) (i : Fin n) :
+  ∑ j, C i j * k j = t i * k i
+'FixedRank.Contrast.action' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Contrast.rates {n : ℕ} {x : Fin n → ℝ} {C : Fin n → Fin n → ℝ} (hs : FixedRank.Contrast.Swaps x C)
+  (fallback : ℝ) :
+  ∃ t,
+    (∀ (i j : Fin n), x i = x j → t i = t j) ∧
+      (∀ (i j : Fin n), i ≠ j → x i = x j → t i = C i i - C i j) ∧
+        ∀ (i : Fin n), t i = fallback ∨ ∃ j, i ≠ j ∧ x i = x j ∧ t i = C i i - C i j
+'FixedRank.Contrast.rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Contrast.dual_product {n : ℕ} {k x : Fin (n + 1) → ℝ} (hk : FixedRank.Contrast.Balanced x k)
+  (t : Fin (n + 1) → ℝ) :
+  ∑ i, FixedRank.Contrast.relative (FixedRank.Contrast.dual k t) i * FixedRank.Contrast.free k i =
+    FixedRank.Contrast.normSq k t
+'FixedRank.Contrast.dual_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Contrast.dual_action {d a g : ℕ} {x w k t : Fin (d + 2) → ℝ} {c K : ℝ} (hc : 0 < c)
+  (hr : FixedRank.TiltIntegral.Regular a g x c K) (hw : FixedRank.TiltIntegral.Calibrated g x w)
+  (hk : FixedRank.Contrast.Balanced x k) (ht : ∀ (i j : Fin (d + 2)), x i = x j → t i = t j)
+  (hp : ∀ (i : Fin (d + 2)), 0 < t i)
+  (he :
+    ∀ (i j : Fin (d + 2)),
+      i ≠ j → x i = x j → t i = FixedRank.Contrast.cov a g x w i i - FixedRank.Contrast.cov a g x w i j)
+  (θ : Fin (d + 1) → ℝ) :
+  ∑ i, FixedRank.Contrast.relative (FixedRank.Contrast.dual k t) i * FixedRank.Contrast.grad a g x w i θ =
+    FixedRank.Contrast.lin (FixedRank.Contrast.free k) θ
+'FixedRank.Contrast.dual_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Contrast.spectrum {d a g : ℕ} {x w : Fin (d + 2) → ℝ} {c K : ℝ} (hc : 0 < c)
+  (hr : FixedRank.TiltIntegral.Regular a g x c K) (hw : FixedRank.TiltIntegral.Calibrated g x w) :
+  ∃ t, FixedRank.Contrast.Spectrum a g x w t c
+'FixedRank.Contrast.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Contrast.face_bound {d a g : ℕ} {x w : Fin (d + 2) → ℝ} {c K : ℝ} (hc : 0 < c)
+  (hr : FixedRank.TiltIntegral.Regular a g x c K) (hw : FixedRank.TiltIntegral.Calibrated g x w) (i : Fin (d + 1))
+  (θ : Fin (d + 1) → ℝ) (hθ : ∀ (j : Fin (d + 1)), |θ j| ≤ Real.pi) (hi : |θ i| = Real.pi) :
+  Real.exp (-(↑a * FixedRank.TiltIntegral.quadratic g x w θ)) ≤ Real.exp (-(↑a * (c * FixedRank.Decay.rate d)))
+'FixedRank.Contrast.face_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Contrast.transform {d a g : ℕ} {x w t k : Fin (d + 2) → ℝ} {c K : ℝ} (hc : 0 < c) (ha : 1 ≤ a)
+  (hr : FixedRank.TiltIntegral.Regular a g x c K) (hw : FixedRank.TiltIntegral.Calibrated g x w)
+  (ht : FixedRank.Contrast.Spectrum a g x w t c) (hk : FixedRank.Contrast.Balanced x k) :
+  have E := fun θ => ↑a * FixedRank.TiltIntegral.quadratic g x w θ;
+  ‖(FixedRank.Extraction.average (d + 1) fun θ =>
+          ↑(Real.exp (-E θ)) * FixedRank.Conditioned.wave (FixedRank.Contrast.lin (FixedRank.Contrast.free k) θ)) -
+        ↑(Real.exp (-FixedRank.Contrast.normSq k t / 2)) *
+          FixedRank.Extraction.average (d + 1) fun θ => ↑(Real.exp (-E θ))‖ ≤
+    (∑ i, |FixedRank.Contrast.relative (FixedRank.Contrast.dual k t) i|) *
+      Real.exp (-(↑a * (c * FixedRank.Decay.rate d)))
+'FixedRank.Contrast.transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Contrast.Basics, 26 theorem declarations
+Audited Contrast.Modes, 21 theorem declarations
+Contrast audit passed for 47 theorem declarations in 2 modules

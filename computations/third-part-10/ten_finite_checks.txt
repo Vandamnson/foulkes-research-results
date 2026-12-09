@@ -1,0 +1,5 @@
+All admissible pairs with a>=3, a<b and a+b<= 60
+Counts ordered as small a, even gap, odd gap, additional overlap
+Pairs [191, 91, 120, 345] total 747
+Labels [9223, 19586, 28000, 67047] total 123856
+Required finite triangle 402 pairs and 56809 labels

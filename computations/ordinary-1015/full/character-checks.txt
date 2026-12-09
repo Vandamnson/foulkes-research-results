@@ -1,0 +1,2 @@
+h10[h15] 128005367 coefficients, q=37 mod 2147483647, character agrees at 512322062
+h15[h10] 128005367 coefficients, q=37 mod 2147483647, character agrees at 1690638881

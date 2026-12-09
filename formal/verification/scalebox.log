@@ -1,0 +1,132 @@
+FixedRank.ScaleBox.line (n : ℕ) (hn : 2 ≤ n) (x y : ℝ) (hy : |y| ≤ Real.pi) :
+  ↑n * (1 - Real.cos x + min ((↑n * y) ^ 2) 1) ≤ 3000 * FixedRank.EdgeEnergy.e x y n
+'FixedRank.ScaleBox.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ScaleBox.rectangle {m n : ℕ} (hm : 2 ≤ m) (hn : 2 ≤ n) (x y w : ℝ) (hx : |x| ≤ Real.pi) (hy : |y| ≤ Real.pi)
+  (hw : |w| ≤ Real.pi) :
+  ↑m * ↑n * (x ^ 2 + min ((↑m * y) ^ 2) 1 + min ((↑n * w) ^ 2) 1) ≤
+    72000000 * ∑ j ∈ Finset.range n, FixedRank.EdgeEnergy.e (x + ↑j * w) y m
+'FixedRank.ScaleBox.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ScaleBox.select {a : ℕ} (ha : 8 ≤ a) {t : ℝ} (ht : 0 < t) (ht1 : t ≤ 1)
+  (hw : 8 ≤ FixedRank.Tilt.br t (a + 1)) :
+  ∃ m n, 2 ≤ m ∧ 2 ≤ n ∧ m + n ≤ a + 1 ∧ ↑a ≤ 8 * ↑m ∧ FixedRank.Tilt.br t (a + 1) ≤ 8 * ↑n ∧ ∀ j < n, 1 / 2 ≤ t ^ j
+'FixedRank.ScaleBox.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ScaleBox.clip {x y : ℝ} (hx : 0 ≤ x) (h : x ≤ 8 * y) (w : ℝ) : min ((x * w) ^ 2) 1 ≤ 64 * min ((y * w) ^ 2) 1
+'FixedRank.ScaleBox.clip' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ScaleBox.restrict {a m n : ℕ} (hab : m + n ≤ a + 1) {z q t ε : ℝ} (hz : 0 < z) (hq : 0 < q) (hq1 : q ≤ 1)
+  (ht : 0 < t) (hqa : ε ≤ q ^ (a + 1)) (htn : ∀ j < n, 1 / 2 ≤ t ^ j) (x y w : ℝ) :
+  ε * (z / 2) * ∑ j ∈ Finset.range n, FixedRank.EdgeEnergy.e (x + ↑j * w) y m ≤
+    FixedRank.CompactEdge.tri a (FixedRank.EdgeEnergy.loss z q t x y w)
+'FixedRank.ScaleBox.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ScaleBox.lower {a : ℕ} (ha : 8 ≤ a) {z q t ε : ℝ} (hz : 0 < z) (hq : 0 < q) (hq1 : q ≤ 1) (ht : 0 < t)
+  (ht1 : t ≤ 1) (he : 0 < ε) (hqa : ε ≤ q ^ (a + 1)) (hJ : 8 ≤ FixedRank.Tilt.br t (a + 1))
+  (hzJ : 1 / 4 ≤ z * FixedRank.Tilt.br t (a + 1)) {x y w : ℝ} (hx : |x| ≤ Real.pi) (hy : |y| ≤ Real.pi)
+  (hw : |w| ≤ Real.pi) :
+  ε * ↑a * FixedRank.ScaleBox.energy a (FixedRank.Tilt.br t (a + 1)) x y w ≤
+    2359296000000 * FixedRank.CompactEdge.tri a (FixedRank.EdgeEnergy.loss z q t x y w)
+'FixedRank.ScaleBox.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ScaleBox.joint_decay {a : ℕ} (ha : 8 ≤ a) {z ε : ℝ} {x φ : Fin 3 → ℝ} (hz : 0 < z) (hz1 : z < 1)
+  (hx : ∀ (i : Fin 3), 0 < x i ∧ x i ≤ 1) (hx0 : x 0 = 1) (he : 0 < ε) (hqA : ε ≤ x 1 ^ (a + 1))
+  (hJ : 8 ≤ FixedRank.Tilt.br (x 2) (a + 1)) (hzJ : 1 / 4 ≤ z * FixedRank.Tilt.br (x 2) (a + 1)) {α : ℝ}
+  (hα : |α| ≤ Real.pi) (hφ : φ 0 = 0) (hy : |φ 1| ≤ Real.pi) (hw : |φ 2| ≤ Real.pi) :
+  ‖FixedRank.Conditioned.joint a z x φ α‖ ≤
+    Real.exp (-(ε / 7077888000000) * ↑a * FixedRank.ScaleBox.energy a (FixedRank.Tilt.br (x 2) (a + 1)) α (φ 1) (φ 2))
+'FixedRank.ScaleBox.joint_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ScaleBox.span_nonneg (a : ℕ) {J : ℝ} (hJ : 0 ≤ J) (x y w : ℝ) : 0 ≤ FixedRank.ScaleBox.span a J x y w
+'FixedRank.ScaleBox.span_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ScaleBox.cube_add {a b : ℝ} (ha : 0 ≤ a) (hb : 0 ≤ b) : (a + b) ^ 3 ≤ 4 * (a ^ 3 + b ^ 3)
+'FixedRank.ScaleBox.cube_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ScaleBox.angle_bound {a i : ℕ} (hi : i ≤ a) (j : ℕ) {J : ℝ} (hJ : 0 ≤ J) (x y w : ℝ) :
+  |FixedRank.EdgeNormal.angle x y w i j| ^ 3 ≤ 4 * (FixedRank.ScaleBox.span a J x y w ^ 3 + ↑j ^ 3 * |w| ^ 3)
+'FixedRank.ScaleBox.angle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ScaleBox.cell {z q t : ℝ} (hz : 0 < z) (hz2 : z ≤ 1 / 2) (hq : 0 < q) (hq1 : q ≤ 1) (ht : 0 < t) (ht1 : t ≤ 1)
+  (i j : ℕ) :
+  0 ≤ FixedRank.CompactEdge.weight z q t i j ∧
+    FixedRank.CompactEdge.weight z q t i j ≤ 1 ∧
+      FixedRank.EdgeNormal.cubic (FixedRank.CompactEdge.weight z q t i j) ≤ 6 * z * t ^ j
+'FixedRank.ScaleBox.cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ScaleBox.cubic_sum {t z D w J K : ℝ} (ht : 0 < t) (ht1 : t ≤ 1) (hz : 0 < z) (hd : 0 ≤ D) {n : ℕ}
+  (he : FixedRank.Tilt.br t n = J) (hk : z * J ≤ K) (hw : J * |w| ≤ D) :
+  ∑ j ∈ Finset.range n, 6 * z * t ^ j * (4 * (D ^ 3 + ↑j ^ 3 * |w| ^ 3)) ≤ 6168 * K * D ^ 3
+'FixedRank.ScaleBox.cubic_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ScaleBox.triangle {a : ℕ} {z q t K : ℝ} (hz : 0 < z) (hz2 : z ≤ 1 / 2) (hq : 0 < q) (hq1 : q ≤ 1) (ht : 0 < t)
+  (ht1 : t ≤ 1) (hk : z * FixedRank.Tilt.br t (a + 1) ≤ K) (x y w : ℝ) :
+  (FixedRank.CompactEdge.tri a fun i j =>
+      FixedRank.EdgeNormal.cubic (FixedRank.CompactEdge.weight z q t i j) *
+        |FixedRank.EdgeNormal.angle x y w i j| ^ 3) ≤
+    (↑a + 1) * (6168 * K * FixedRank.ScaleBox.span a (FixedRank.Tilt.br t (a + 1)) x y w ^ 3)
+'FixedRank.ScaleBox.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ScaleBox.approximation {a : ℕ} {z K : ℝ} {x φ : Fin 3 → ℝ} (hz : 0 < z) (hz2 : z ≤ 1 / 2) (hx0 : x 0 = 1)
+  (hx : ∀ (i : Fin 3), 0 < x i ∧ x i ≤ 1) (hk : z * FixedRank.Tilt.br (x 2) (a + 1) ≤ K) (hφ : φ 0 = 0) (α : ℝ) :
+  ‖FixedRank.Conditioned.wave (-FixedRank.EdgeNormal.linear a z (x 1) (x 2) α (φ 1) (φ 2)) *
+          FixedRank.Conditioned.joint a z x φ α -
+        ↑(Real.exp (-FixedRank.EdgeNormal.quad a z (x 1) (x 2) α (φ 1) (φ 2) / 2))‖ ≤
+    86352 * K * (↑a + 1) * FixedRank.ScaleBox.span a (FixedRank.Tilt.br (x 2) (a + 1)) α (φ 1) (φ 2) ^ 3
+'FixedRank.ScaleBox.approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ScaleBox.loss_le_quad {a : ℕ} {z q t : ℝ} (hz : 0 < z) (hz2 : z ≤ 1 / 2) (hq : 0 < q) (hq1 : q ≤ 1)
+  (ht : 0 < t) (ht1 : t ≤ 1) (x y w : ℝ) :
+  FixedRank.CompactEdge.tri a (FixedRank.EdgeEnergy.loss z q t x y w) ≤ FixedRank.EdgeNormal.quad a z q t x y w
+'FixedRank.ScaleBox.loss_le_quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ScaleBox.quad_scale (a : ℕ) (z q t x y w v : ℝ) :
+  FixedRank.EdgeNormal.quad a z q t (v * x) (v * y) (v * w) = v ^ 2 * FixedRank.EdgeNormal.quad a z q t x y w
+'FixedRank.ScaleBox.quad_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ScaleBox.coercive {a : ℕ} (ha : 8 ≤ a) {z q t ε : ℝ} (hz : 0 < z) (hz2 : z ≤ 1 / 2) (hq : 0 < q) (hq1 : q ≤ 1)
+  (ht : 0 < t) (ht1 : t ≤ 1) (he : 0 < ε) (hqa : ε ≤ q ^ (a + 1)) (hJ : 8 ≤ FixedRank.Tilt.br t (a + 1))
+  (hzJ : 1 / 4 ≤ z * FixedRank.Tilt.br t (a + 1)) (x y w : ℝ) :
+  ε * ↑a * (x ^ 2 + (↑a * y) ^ 2 + (FixedRank.Tilt.br t (a + 1) * w) ^ 2) ≤
+    2359296000000 * FixedRank.EdgeNormal.quad a z q t x y w
+'FixedRank.ScaleBox.coercive' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ScaleBox.mixed {m D : ℝ} (hm : 0 ≤ m) (hd : 0 ≤ D) (u : ℝ) :
+  D * (FixedRank.EdgeNormal.variance m * u ^ 2) ≤
+    FixedRank.EdgeNormal.cubic m * |u| ^ 3 + D ^ 3 * FixedRank.EdgeNormal.cubic m
+'FixedRank.ScaleBox.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ScaleBox.upper {a : ℕ} (ha : 1 ≤ a) {z q t K : ℝ} (hz : 0 < z) (hz2 : z ≤ 1 / 2) (hq : 0 < q) (hq1 : q ≤ 1)
+  (ht : 0 < t) (ht1 : t ≤ 1) (hj : 1 ≤ FixedRank.Tilt.br t (a + 1)) (hk : z * FixedRank.Tilt.br t (a + 1) ≤ K)
+  (x y w : ℝ) :
+  FixedRank.EdgeNormal.quad a z q t x y w ≤
+    (↑a + 1) * (12336 * K) * FixedRank.ScaleBox.span a (FixedRank.Tilt.br t (a + 1)) x y w ^ 2
+'FixedRank.ScaleBox.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ScaleBox.gap {a : ℕ} (ha : 1 ≤ a) {z q t U : ℝ} (hz : 0 < z) (hzr : z ≤ 1 / 2) (hq : 0 < q) (hq1 : q ≤ 1)
+  (ht : 0 ≤ t) (htr : t ≤ 1) (hU : z * FixedRank.Tilt.br t (a + 1) ≤ U) {b r s : ℝ}
+  (hb : FixedRank.CompactEdge.tri a (FixedRank.CompactEdge.weight z q t) = b)
+  (hi : (FixedRank.CompactEdge.tri a fun i j => ↑i * FixedRank.CompactEdge.weight z q t i j) = r)
+  (hj : (FixedRank.CompactEdge.tri a fun i j => ↑j * FixedRank.CompactEdge.weight z q t i j) = s) :
+  ↑a * b - s - 2 * r ≤ 8 * ↑a ^ 3 * (1 - q) * U
+'FixedRank.ScaleBox.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ScaleBox.width_upper {a : ℕ} (ha : 1 ≤ a) {t : ℝ} (ht : 0 < t) (ht1 : t ≤ 1) :
+  FixedRank.Tilt.br t (a + 1) ≤ 2 * ↑a
+'FixedRank.ScaleBox.width_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ScaleBox.contrast_bounds {a : ℕ} (ha : 8 ≤ a) {z t K : ℝ} (hz : 0 < z) (hz2 : z ≤ 1 / 2) (ht : 0 < t)
+  (ht1 : t ≤ 1) (hJ : 8 ≤ FixedRank.Tilt.br t (a + 1)) (hzJ : 1 / 4 ≤ z * FixedRank.Tilt.br t (a + 1))
+  (hk : z * FixedRank.Tilt.br t (a + 1) ≤ K) :
+  1 / 4718592000000 * ↑a ^ 3 ≤ FixedRank.EdgeProfile.contrast a z t / 2 ∧
+    FixedRank.EdgeProfile.contrast a z t / 2 ≤ 111024 * K * ↑a ^ 3
+'FixedRank.ScaleBox.contrast_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ScaleBox.profile {K : ℝ} (hK : 0 < K) (D : ℝ) :
+  ∃ δ,
+    0 < δ ∧
+      ∀ (a : ℕ),
+        8 ≤ a →
+          ∀ (z t L : ℝ),
+            0 < z →
+              z ≤ 1 / 2 →
+                0 < t →
+                  t ≤ 1 →
+                    8 ≤ FixedRank.Tilt.br t (a + 1) →
+                      1 / 4 ≤ z * FixedRank.Tilt.br t (a + 1) →
+                        z * FixedRank.Tilt.br t (a + 1) ≤ K →
+                          1 ≤ L →
+                            L ^ 2 ≤ D * ↑a ^ 3 →
+                              0 < FixedRank.EdgeProfile.total a z t ∧
+                                FixedRank.EdgeProfile.total a z t * (δ * (L / ↑a ^ 3)) ≤
+                                  FixedRank.EdgeProfile.model a z t L
+'FixedRank.ScaleBox.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited ScaleBox.Cubic, 5 theorem declarations
+Audited ScaleBox.Gap, 3 theorem declarations
+Audited ScaleBox.Rectangle, 2 theorem declarations
+Audited ScaleBox.Select, 5 theorem declarations
+Audited ScaleBox.Approximation, 2 theorem declarations
+Audited ScaleBox.Loss, 6 theorem declarations
+Audited ScaleBox.Upper, 5 theorem declarations
+Audited ScaleBox.Coercive, 5 theorem declarations
+Audited ScaleBox.Profile, 6 theorem declarations
+ScaleBox audit passed for 39 theorem declarations in 9 modules

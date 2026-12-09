@@ -1,0 +1,13 @@
+Independent Newton prefix: 371 125111 3578
+Gap 1 rules 6 residue classes verified 60
+Gap 3 rules 6 residue classes verified 60
+Gap 5 rules 4 residue classes verified 60
+Gap 7 rules 5 residue classes verified 60
+Gap 9 rules 7 residue classes verified 60
+Gap 11 rules 6 residue classes verified 60
+Gap 13 rules 5 residue classes verified 60
+Gap 15 rules 5 residue classes verified 60
+Gap 17 rules 5 residue classes verified 60
+Gap 19 rules 6 residue classes verified 60
+Gap 21 rules 7 residue classes verified 60
+Direct corrected numerator divisibility and central signs: 660

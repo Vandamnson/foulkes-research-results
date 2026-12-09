@@ -1,0 +1,56 @@
+FixedRank.WeightedCycles.err_le.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {r : ι → ℝ} {w : ι → ℂ} {z : ℂ} {D : ℝ}
+  (hr : ∀ (v : ι), 0 ≤ r v) (hw : ∀ (v : ι), ‖w v‖ ≤ 1) (hz : ∑ v, w v = z * ↑(∑ v, r v))
+  (hd : ∀ (v : ι), ‖w v - z * ↑(r v)‖ ≤ D) (k : ℕ) :
+  (↑k + 1) * ‖FixedRank.WeightedCycles.err r w z (k + 1)‖ ≤
+    (∑ v, r v) * ‖z‖ * ‖FixedRank.WeightedCycles.err r w z k‖ + FixedRank.WeightedCycles.totalErr r w z k +
+      D * ‖z‖ ^ k * ↑k * FixedRank.Concentration.charSum r k
+'FixedRank.WeightedCycles.err_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.WeightedCycles.total_le.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {r : ι → ℝ} {w : ι → ℂ} {z : ℂ}
+  {D : ℝ} (hr : ∀ (v : ι), 0 ≤ r v) (hw : ∀ (v : ι), ‖w v‖ ≤ r v) (hr1 : ∀ (v : ι), r v ≤ 1)
+  (hd : ∀ (v : ι), ‖w v - z * ↑(r v)‖ ≤ D * r v) (k : ℕ) :
+  FixedRank.WeightedCycles.totalErr r w z (k + 1) ≤
+    (∑ v, r v) * ‖FixedRank.WeightedCycles.err r w z k‖ + FixedRank.WeightedCycles.totalErr r w z k +
+      D * ‖z‖ ^ k * (↑k + 1) * FixedRank.Concentration.charSum r (k + 1)
+'FixedRank.WeightedCycles.total_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.WeightedCycles.joint.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {r : ι → ℝ} {w : ι → ℂ} {z : ℂ}
+  {D q : ℝ} {a : ℕ} (hr : ∀ (v : ι), 0 ≤ r v) (hr1 : ∀ (v : ι), r v ≤ 1) (hw : ∀ (v : ι), ‖w v‖ ≤ r v)
+  (hz : ∑ v, w v = z * ↑(∑ v, r v)) (hD : 0 ≤ D) (hd : ∀ (v : ι), ‖w v - z * ↑(r v)‖ ≤ D * r v) (hq : 1 / 2 ≤ q)
+  (hpos : 0 < ∑ v, r v) (hM : 4 * ↑a ≤ ∑ v, r v) (hslack : ‖z‖ * ∑ v, r v + 9 * ↑a ≤ q * ∑ v, r v) (k : ℕ)
+  (hk : k ≤ a) :
+  ‖FixedRank.WeightedCycles.err r w z k‖ ≤ D * q ^ k * FixedRank.Concentration.charSum r k ∧
+    FixedRank.WeightedCycles.totalErr r w z k ≤ 8 * D * q ^ k * ↑k * FixedRank.Concentration.charSum r k
+'FixedRank.WeightedCycles.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.WeightedCycles.deficit.{u_1} {ι : Type u_1} [Fintype ι] [Nonempty ι] {r : ι → ℝ} {w : ι → ℂ} {c t : ℝ}
+  (hc : 0 ≤ c) (hr : ∀ (i : ι), c ≤ r i ∧ r i ≤ 1) (hp : 0 < FixedRank.WeightedCycles.total r)
+  (hw : ∀ (i : ι), ‖w i‖ ≤ 1) (ht : 0 ≤ t) (h : ‖FixedRank.Cycles.single w‖ ≤ 1 - t) :
+  ‖FixedRank.WeightedCycles.mean r w‖ ≤ 1 - c * t
+'FixedRank.WeightedCycles.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.WeightedCycles.iid.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {r : ι → ℝ} {w : ι → ℂ} {c K D : ℝ}
+  (a : ℕ) (hr : ∀ (i : ι), 0 ≤ r i) (hr1 : ∀ (i : ι), r i ≤ 1) (hw : ∀ (i : ι), ‖w i‖ ≤ 1) (hc : c ≤ 1 / 2)
+  (hs : ‖FixedRank.WeightedCycles.mean r w‖ ≤ 1 - c) (hD : 0 ≤ D)
+  (hd : ∀ (i : ι), ‖w i - FixedRank.WeightedCycles.mean r w‖ ≤ D) (hp : 0 < FixedRank.WeightedCycles.total r)
+  (hM : 4 * ↑a ≤ FixedRank.WeightedCycles.total r) (hK : 9 * ↑a ^ 2 ≤ K * FixedRank.WeightedCycles.total r) :
+  ‖FixedRank.Conditioned.cChar (FixedRank.WeightedCycles.weighted r w) a -
+        FixedRank.WeightedCycles.mean r w ^ a * ↑(FixedRank.Concentration.charSum r a)‖ ≤
+    D * (Real.exp K * Real.exp (-(↑a * c))) * FixedRank.Concentration.charSum r a
+'FixedRank.WeightedCycles.iid' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.WeightedCycles.ordinary_iid {d a g : ℕ} {x : Fin (d + 2) → ℝ} {c K : ℝ} (hc : 0 < c)
+  (hx :
+    ∀ (v : FixedRank.Concentration.Letters d g),
+      c ≤ FixedRank.Extraction.basisWeight x v ∧ FixedRank.Extraction.basisWeight x v ≤ 1)
+  (hg : d + 2 ≤ g) (hM : 4 * ↑a ≤ FixedRank.WeightedCycles.total (FixedRank.Extraction.basisWeight x))
+  (hK : 9 * ↑a ^ 2 ≤ K * FixedRank.WeightedCycles.total (FixedRank.Extraction.basisWeight x)) (θ : Fin (d + 1) → ℝ)
+  (hθ : ∀ (i : Fin (d + 1)), |θ i| ≤ Real.pi) :
+  have φ := Fin.cons 0 θ;
+  have z := FixedRank.WeightedCycles.mean (FixedRank.Extraction.basisWeight x) (FixedRank.Cycles.letterWave g φ);
+  ‖FixedRank.Extraction.tiltedCharacter a g x φ - z ^ a * ↑(FixedRank.Extraction.H a g x)‖ ≤
+    2 * (↑g * FixedRank.Decay.radius θ) *
+        (Real.exp K * Real.exp (-(↑a * (c * FixedRank.Decay.loss d g (FixedRank.Decay.radius θ))))) *
+      FixedRank.Extraction.H a g x
+'FixedRank.WeightedCycles.ordinary_iid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited WeightedCycles.Mean, 8 theorem declarations
+Audited WeightedCycles.Step, 6 theorem declarations
+Audited WeightedCycles.Induction, 5 theorem declarations
+Audited WeightedCycles.Envelope, 1 theorem declarations
+Audited WeightedCycles.Ordinary, 2 theorem declarations
+WeightedCycles audit passed for 22 theorem declarations in 5 modules

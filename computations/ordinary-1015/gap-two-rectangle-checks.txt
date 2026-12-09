@@ -1,0 +1,3 @@
+m=8 cells moved=0 ordinary pairs checked=1
+m=8 cells moved=1 ordinary pairs checked=1
+m=8 cells moved=2 ordinary pairs checked=4

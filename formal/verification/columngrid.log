@@ -1,0 +1,93 @@
+FixedRank.ColumnGrid.detects {a b d : ℕ} {ι : Type} {f : ι → FixedRank.Radial.Words.GridFun a b d}
+  {w : ι → FixedRank.Radial.Words.Grid a b d}
+  (h :
+    ∀ (i j : ι) (ρ : Equiv.Perm (Fin a)) (τ : Fin a → Equiv.Perm (Fin b)),
+      f i (w j ∘ ⇑(FixedRank.Radial.Words.permGrid ρ τ)) ≠ 0 →
+        i = j ∧ f i (w j ∘ ⇑(FixedRank.Radial.Words.permGrid ρ τ)) = 1)
+  (hp : ∀ (i : ι), f i (w i) ≠ 0) (i j : ι) : FixedRank.Radial.Words.symGrid (f i) (w j) ≠ 0 ↔ i = j
+'FixedRank.ColumnGrid.detects' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ColumnGrid.dimension {a b d : ℕ} {ι : Type} [Fintype ι] {l : FixedRank.Shape d}
+  {f : ι → FixedRank.Radial.Words.GridFun a b d} {w : ι → FixedRank.Radial.Words.Grid a b d}
+  (hf : ∀ (i : ι), FixedRank.Radial.Words.RawHighest l (f i))
+  (hw : ∀ (j : ι), FixedRank.Radial.Words.pureRow b d ∉ FixedRank.Radial.Words.pack (w j))
+  (h : ∀ (i j : ι), FixedRank.Radial.Words.symGrid (f i) (w j) ≠ 0 ↔ i = j) :
+  Fintype.card ι ≤ FixedRank.RankLayer.dim a b fun i => ↑(l i)
+'FixedRank.ColumnGrid.dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ColumnGrid.wedge_perm {d h : ℕ} (hh : h ≤ d + 1) (σ : Equiv.Perm (Fin h)) :
+  FixedRank.Radial.Words.wedge (Fin.castLE hh) (Fin.castLE hh ∘ ⇑σ) = ↑↑(Equiv.Perm.sign σ)
+'FixedRank.ColumnGrid.wedge_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ColumnGrid.wedge_support {d h : ℕ} {hh : h ≤ d + 1} {w : FixedRank.Radial.Words.Word (Fin h) d}
+  (hw : FixedRank.Radial.Words.wedge (Fin.castLE hh) w ≠ 0) : ∃ σ, w = Fin.castLE hh ∘ ⇑σ
+'FixedRank.ColumnGrid.wedge_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ColumnGrid.wedge_iff {d h : ℕ} (hh : h ≤ d + 1) (w : FixedRank.Radial.Words.Word (Fin h) d) :
+  FixedRank.Radial.Words.wedge (Fin.castLE hh) w ≠ 0 ↔ ∃ σ, w = Fin.castLE hh ∘ ⇑σ
+'FixedRank.ColumnGrid.wedge_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ColumnGrid.wedge_injective {d h : ℕ} {hh : h ≤ d + 1} {w : FixedRank.Radial.Words.Word (Fin h) d}
+  (hw : FixedRank.Radial.Words.wedge (Fin.castLE hh) w ≠ 0) : Function.Injective w
+'FixedRank.ColumnGrid.wedge_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ColumnGrid.wedge_lt {d h : ℕ} {hh : h ≤ d + 1} {w : FixedRank.Radial.Words.Word (Fin h) d}
+  (hw : FixedRank.Radial.Words.wedge (Fin.castLE hh) w ≠ 0) (j : Fin h) : ↑(w j) < h
+'FixedRank.ColumnGrid.wedge_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ColumnGrid.wedge_unique {d h : ℕ} {hh : h ≤ d + 1} {w : FixedRank.Radial.Words.Word (Fin h) d}
+  (hw : FixedRank.Radial.Words.wedge (Fin.castLE hh) w ≠ 0) (i : Fin h) : ∃! j, w j = Fin.castLE hh i
+'FixedRank.ColumnGrid.wedge_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ColumnGrid.wedge_forced {d h : ℕ} {hh : h ≤ d + 1} {w : FixedRank.Radial.Words.Word (Fin h) d}
+  (hw : FixedRank.Radial.Words.wedge (Fin.castLE hh) w ≠ 0) (i j : Fin h)
+  (hexcl : ∀ (k : Fin h), k ≠ j → w k ≠ Fin.castLE hh i) : w j = Fin.castLE hh i
+'FixedRank.ColumnGrid.wedge_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ColumnGrid.wedge_even {d h : ℕ} {hh : h ≤ d + 1} {w : FixedRank.Radial.Words.Word (Fin h) d}
+  (hw : FixedRank.Radial.Words.wedge (Fin.castLE hh) w ≠ 0) {m : ℕ} (hm : Even m) :
+  FixedRank.Radial.Words.wedge (Fin.castLE hh) w ^ m = 1
+'FixedRank.ColumnGrid.wedge_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ColumnGrid.bundle_word_update {κ : Type} [Fintype κ] [DecidableEq κ] {h : κ → ℕ} {d : ℕ}
+  (f : (c : κ) → FixedRank.Radial.Words.Space (Fin (h c)) d) (w : FixedRank.Radial.Words.Word ((c : κ) × Fin (h c)) d)
+  (c : κ) (z : Fin (h c)) (j : FixedRank.Radial.Ix d) :
+  FixedRank.ColumnGrid.bundle f (Function.update w ⟨c, z⟩ j) =
+    f c (Function.update (fun t => w ⟨c, t⟩) z j) * ∏ k ∈ Finset.univ.erase c, f k fun t => w ⟨k, t⟩
+'FixedRank.ColumnGrid.bundle_word_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ColumnGrid.bundle_update {κ : Type} [Fintype κ] [DecidableEq κ] {h : κ → ℕ} {d : ℕ}
+  (f : (c : κ) → FixedRank.Radial.Words.Space (Fin (h c)) d) (c : κ) (g : FixedRank.Radial.Words.Space (Fin (h c)) d)
+  (w : FixedRank.Radial.Words.Word ((c : κ) × Fin (h c)) d) :
+  FixedRank.ColumnGrid.bundle (Function.update f c g) w =
+    (g fun z => w ⟨c, z⟩) * ∏ k ∈ Finset.univ.erase c, f k fun z => w ⟨k, z⟩
+'FixedRank.ColumnGrid.bundle_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ColumnGrid.E_bundle {κ : Type} [Fintype κ] [DecidableEq κ] {h : κ → ℕ} {d : ℕ} (i j : FixedRank.Radial.Ix d)
+  (f : (c : κ) → FixedRank.Radial.Words.Space (Fin (h c)) d) :
+  (FixedRank.Radial.Words.E i j) (FixedRank.ColumnGrid.bundle f) =
+    ∑ c, FixedRank.ColumnGrid.bundle (Function.update f c ((FixedRank.Radial.Words.E i j) (f c)))
+'FixedRank.ColumnGrid.E_bundle' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ColumnGrid.bundle_high {κ : Type} [Fintype κ] [DecidableEq κ] {h : κ → ℕ} {d : ℕ} {l : κ → FixedRank.Shape d}
+  {f : (c : κ) → FixedRank.Radial.Words.Space (Fin (h c)) d}
+  (hf : ∀ (c : κ), FixedRank.Radial.Words.RawHighest (l c) (f c)) :
+  FixedRank.Radial.Words.RawHighest (∑ c, l c) (FixedRank.ColumnGrid.bundle f)
+'FixedRank.ColumnGrid.bundle_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ColumnGrid.columns_high {κ : Type} [Fintype κ] [DecidableEq κ] {h : κ → ℕ} {d : ℕ}
+  (hh : ∀ (c : κ), h c ≤ d + 1) :
+  FixedRank.Radial.Words.RawHighest (∑ c, FixedRank.Radial.Words.colShape d (h c)) (FixedRank.ColumnGrid.columns hh)
+'FixedRank.ColumnGrid.columns_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ColumnGrid.make_grid {a b : ℕ} {R α : Type} [DecidableEq R] [Fintype α] (u : R ≃ Fin a) (s : α → R)
+  (hs : ∀ (r : R), (∑ z, if s z = r then 1 else 0) = b) : ∃ e, ∀ (z : α), (e z).1 = u (s z)
+'FixedRank.ColumnGrid.make_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ColumnGrid.counts_grid {a b d : ℕ} {R α : Type} [DecidableEq R] [Fintype α] (u : R ≃ Fin a) {s : α → R}
+  (e : α ≃ Fin a × Fin b) (he : ∀ (z : α), (e z).1 = u (s z)) (w : FixedRank.Radial.Words.Grid a b d) (r : R) :
+  FixedRank.ColumnGrid.counts s (w ∘ ⇑e) r = FixedRank.Radial.Words.row w (u r)
+'FixedRank.ColumnGrid.counts_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.ColumnGrid.direct {a b d : ℕ} {R : Type} [DecidableEq R] {ι : Type} [Fintype ι] {A : ι → Type}
+  [(i : ι) → Fintype (A i)] [(i : ι) → DecidableEq (A i)] (u : R ≃ Fin a) {l : FixedRank.Shape d}
+  (s : (i : ι) → A i → R) (f : (i : ι) → FixedRank.Radial.Words.Space (A i) d)
+  (w : (i : ι) → FixedRank.Radial.Words.Word (A i) d) (hs : ∀ (i : ι) (r : R), (∑ z, if s i z = r then 1 else 0) = b)
+  (hf : ∀ (i : ι), FixedRank.Radial.Words.RawHighest l (f i))
+  (hw : ∀ (j : ι) (r : R), FixedRank.ColumnGrid.counts (s j) (w j) r ≠ FixedRank.Radial.Words.pureRow b d)
+  (hp : ∀ (i : ι), f i (w i) ≠ 0)
+  (ht :
+    ∀ (i j : ι) (π : Equiv.Perm R) (x : FixedRank.Radial.Words.Word (A i) d),
+      f i x ≠ 0 →
+        (∀ (r : R), FixedRank.ColumnGrid.counts (s i) x r = FixedRank.ColumnGrid.counts (s j) (w j) (π r)) →
+          i = j ∧ f i x = 1) :
+  Fintype.card ι ≤ FixedRank.RankLayer.dim a b fun i => ↑(l i)
+'FixedRank.ColumnGrid.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited ColumnGrid.Detect, 3 theorem declarations
+Audited ColumnGrid.Support, 8 theorem declarations
+Audited ColumnGrid.Tensor, 5 theorem declarations
+Audited ColumnGrid.Transport, 4 theorem declarations
+ColumnGrid audit passed for 20 theorem declarations in 4 modules

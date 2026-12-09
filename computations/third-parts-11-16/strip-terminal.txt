@@ -1,0 +1,322 @@
+A stable terminal certificate by finite differences
+6 December 2026 | Research draft for independent review
+
+Fix a row tail (w), cutoff c>=w and M=N-2c. Use the strip D_z of
+newton-alt-eight.txt with 1<=z<=c. Write i=c-z,
+ K_z=iM+c^2+z^2-w,      H_z(h)=K_z-2h+1.
+At fixed h let a_z(h) be the stable multiplicity at H_z(h) in
+the raw D_z for z<c. Treat z=c by the actual fixed cover below.
+Write b_z for the cumulative count of new brackets in the descending
+upper-edge cover. The condition of interest is
+                       a_1(h)>=b_2(h)   for every integer h.     (T)
+
+Results
+
+* At c=floor(3(w-1)/2), (T) holds at every depth for 3<=w<=27.
+  At every fixed w>=5, b_2(h) is eventually constant and the
+  slack in (T) tends to positive infinity. For w>27 this leaves
+  a finite interval depending on w.
+* The formula for a_1 below is coefficientwise nonnegative for
+  every w and c>=w, independently of all cover choices.
+* A second all-depth test uses the paired initial cover for even w
+  and an odd cutoff, as specified in Section 6.
+
+These are statements about the stable terminal test. Its use for
+actual strips also needs the interior and repair arguments in
+strip-low-repair.txt and the corresponding parity hypotheses.
+
+1. Exact stable generating functions
+
+Use q=x^(-2), (q)_l=product_(k=1)^l(1-q^k), Q_l=(q)_l/(1-q)
+for l>=1, and (v;q)_infty=product_(j>=0)(1-v q^j). For each
+fixed small split l, normalize Z(l) at exponent l(N-l)-w as in
+newton-tail.txt (3). Multiply its upper first-difference series by
+q^w so that all exponents become nonnegative. Denote this series
+by Y_(l,w). It is computed as follows, with t marking the row size.
+
+ A_0=(1-t)(1-tq) product_(s>=2) product_(j=1)^(s-1)(1-t^s q^j),
+ A_l=A_(l-1) product_(s>=1)(1-t^s q^l)^(-1),
+ B_l=[v^l] product_(s>=0) (v t^s q^s;q)_infty^(-1),
+ Y_(l,w)=(1-q)[t^w]( A_l/(q)_l - (1-t)(1-tq) B_l ).          (1)
+
+Indeed an alphabet [l-s+1] contributes normalized weights
+q^s,...,q^l when l>=s, zero when l=s-1 and the negative
+weights -q^(l+1),...,-q^(s-1) in the virtual convention when
+l<s-1. These are signed letters with their usual Adams operations.
+Increasing l by one therefore adds a letter at the new q^l for
+each s. The cross terms give (1-t)(1-tq). The direct Gaussian
+at fixed degree l tends at its upper edge to 1/(q)_l. In the
+swapped orientation size s contributes all weights q^j for j>=s
+and the unoccupied slots give s=0. Coefficientwise stabilization
+follows because only finitely many degrees in t and q are used.
+The checker computes B_(l,w)=[t^w]B_l from
+ B_(l,0)=1/(q)_l,
+ B_(l,w)=sum_(j=1)^min(l,w) q^j B_(j,w-j)/(q)_(l-j)  for w>0,
+by lowering every occupied size by one.
+
+Write a_z(q)=sum_h a_z(h)q^h. At z=c use the antisymmetric
+continuation to all integer lengths only for this algebraic
+formula, and restrict to positive lengths before taking covers.
+Inversion of the strip as in newton-alt-edge.txt gives
+ q^w a_z(q)=sum_(j=0)^i (-1)^j q^(z^2+jz+j(j+1)/2)
+                                   Y_(i-j,w)/(q)_j.            (2)
+The exponent is half the difference of K_z and the sum of the
+Gaussian top j(M-1) and the split top (i-j)(N-i+j)-w.
+In particular a_z vanishes for h<z^2-w. The fixed row and the
+row of slope one cannot influence any earlier depth than
+(c-1)^2-w. All polynomial recurrences in (1)-(2) thus use only
+nonnegative shifts after the q^w normalization.
+
+2. Positive formula for the first strip
+
+Set P(t)=product_(s>=1) (t^s q^s;q)_infty^(-1). Then
+ q^w a_1(q)=q^(c+1)[t^w](1-tq) P(t)
+                   (product_(s>=2)(1-t^s q^(s-1))^(-1)-1).     (3)
+This is nonnegative because 1-tq cancels one factor of P.
+Its first nonzero depth is c+1-floor(w/2), with coefficient one.
+Indeed achieving the largest possible number floor(w/2) of parts
+of size >=2 uses all twos for even w, and one three and the rest
+twos for odd w. Leaving one letter of size one at its minimum
+weight is impossible because of the cancelled factor.
+
+Here is a derivation. For fixed w the quantity (q)_l Y_(l,w)/(1-q)
+is a polynomial sum_r f_r(q) U^r of degree <=w in U=q^l. By (1)
+its direct expression before taking [t^w] and after removal of
+the common factor (1-t)(1-tq) is
+                   P(t) product_(s>=1)(Uq t^s;q)_infty.
+The swapped expression after the same removal is
+ sum_(I>=0) h_I product_(j=0)^(I-1)(1-U q^(-j)),
+ where sum_I h_I v^I=product_(s>=1)(v t^s q^s;q)_infty^(-1).
+This holds even for I>l because the falling product then vanishes.
+The constant terms cancel. The finite q-binomial theorem in (2)
+now gives
+ q^w a_z(q)=(1-q)q^(z^2) sum_(r=1)^z f_r(q) q^(ir)
+                                             G_q(c-r,z-r),     (4)
+where G_q is the ordinary Gaussian. Indeed
+(q^(z+1-r);q)_i/(q)_i vanishes for z<r<=w<=c. The coefficient
+at U in the direct expression is -q P(t) t/((1-q)(1-t)).
+In the swapped expression it is
+ -q P(t) (product_(s>=1)(1-t^s q^(s-1))^(-1)-1)/(1-q),
+by evaluating the h_I series at v=1/q and v=1. Subtraction
+cancels the factor at s=1 and gives (3).
+
+3. The initial fixed row and the actual recurrence
+
+For each negative multiplicity at positive length l in D_c, taken
+in ascending order and after the previous additions, add that
+many copies of [c-l+1] to the initial cover. This is Section 1
+of strip-low-repair.txt. Every length to be repaired is <=w-1.
+A bracket [y] of this cover debits the row z=c-1 through
+[M-c+1][y]. Its contribution in the shifted index n=h+w is one
+copy at each of y consecutive positions starting at
+                         (2c^2-c+2+w-y)/2.
+With this finite charge in place of b_c in the next row, take
+ b_z(h)=max(b_z(h-1), b_z(h-z)+b_(z+1)(h)-a_z(h)),             (5)
+for z=c-1 down to 2, starting with zero far to the left.
+No other baselines are used.
+
+The fixed-row treatment is essential. Extending a_c to nonpositive
+lengths by antisymmetry and applying (5) starting at z=c is a
+different formal test. It gives slack -25 at w=5,h=166. This is
+an artifact of propagating a fixed, finite-length cover as if its
+debit were a growing interval. With the actual initial cover
+there is no such failure.
+
+For clarity, at w=3,4 one has D_c=0. At w=3 the raw a_2 is -q^3
+and a_1=q^3/(1-q), yielding equality in (T). At w=4 the raw
+a_3=-q^8, a_2=-q^3-q^5+q^6+2q^8/(1-q^2), and a_1(h)=floor(h/2)
+for h>=3, zero earlier. These formulas follow from (1)-(2).
+Here b_3 is one from depth 8, b_2 is zero before depth 3, one
+at 3,4 and two at 5,6,7. From h=8 onward (5) gives
+b_2(h)=floor((h-3)/2) by induction, which proves (T).
+
+4. Uniform algebraic bound for the denominator and numerator
+
+For i>=2 put d=min(i,w-1). Then
+           q^w a_z(q)=N_z(q)/Q_d(q),    deg N_z<=c^2.           (6)
+First use denominator Q_i. For l=i-j multiplying (1) by
+(q)_l/(1-q) gives a polynomial H_l of degree at most
+max(lw,w+binom(l,2)). In fact the direct factors at l>=1 have
+q-degree at most l times their t-degree. At l=0 this bound is
+replaced by the t-degree. For the swapped product, a partition
+of s into occupied sizes contributes q^s times a Gaussian
+multinomial after multiplication by (q)_l, the remaining
+slots being zeros. Its degree excluding q^s is at most binom(l,2).
+The cross factors do not increase the displayed bound.
+
+In the numerator of (2) over Q_i, the factor besides H_l and the
+monomial is G_q(i,j). Thus the degree is at most
+ z^2+iz+binom(i+1,2)-lz-binom(l+1,2)+max(lw,w+binom(l,2)).
+For lw use l(w-z)-binom(l+1,2)<=binom(i,2), since w-z<=i.
+For the other choice use iz+binom(i,2)>=c>=w when i>=2.
+Both yield degree <=c^2.
+
+To reduce the denominator when i>=w, write R=c-w and denote by
+a_k^[w] the profiles at cutoff w. Separating the 2R new extreme
+weights as in newton-alt-eight.txt gives the stable identity
+ a_z(q)=sum_(k=max(1,z-R))^min(w,z) q^(z^2+(R-z)k)
+                            G_q(R,z-k) a_k^[w](q).              (7)
+Indeed the old ambient size is M+2R and an old Q_k contributes
+e_(R+k-z)-e_(R+k+z) to Q_z, where the extreme weights are
+x^(+/- (M+2j-1)), 1<=j<=R. The old D_k has slope w-k.
+For the full slope c-z only the first elementary function can
+contribute, using only positive extremes. This requires
+0<=R+k-z<=R. Their top exponent is p(M+2R-p) with p=R+k-z
+and the residual Gaussian polynomial is G_q(R,z-k).
+Subtract the combined old and extreme tops from the new top K_z
+and divide by two to get the power in (7). For k=w the old
+fixed row uses its full signed Laurent series after differencing,
+including nonpositive lengths, as appropriate for multiplying
+characters. This algebraic use differs from taking actual covers.
+The index-one and index-zero rows in the old reversed indexing
+are polynomials after normalization by q^w. All other rows have
+denominator dividing Q_(w-1). This proves (6), as cancellation
+cannot raise the numerator degree.
+
+5. Eventual sign for each fixed w>=5
+
+Take c=floor(3(w-1)/2). The following also explains why a finite
+test can in principle suffice at each fixed width. At z=c-1 both
+the raw profile and the incoming charge are finitely supported.
+The raw profile is supported through n=h+w<=c^2: in (2) its two
+terms are q^((c-1)^2)[t^w]A_1 and
+-q^((c-1)^2+c)[t^w]A_0. Here the swapped term at l=1 cancels for
+w>=3. The second degree is <=c^2-c+1+w and in the present range
+c>=w+1. The fixed charge also ends by n=c^2+w. Thus b_(c-1) is
+eventually constant. Write p_1 for an upper bound on this constant.
+
+Here is a scalar bound independent of higher-row interior repairs.
+The absolute coefficient sums of [t^w]A_0 and [t^w]A_1 are at most
+7 times 2^w and 3 times 2^w respectively. Evaluate the absolute
+majorants at t=1/2, getting (9/4)e and (3/2)exp(1/2), since A_1
+retains just 1-t and the factors with j>=2 in A_0. The sum of
+deficits in the actual fixed row is at most the weight norm
+of D_c, by taking first differences. Each covering bracket has
+length at most c. Hence p_1=10c 2^w suffices by (5), since
+10+7c<=10c. At 5<=w<=12 instead use the exact eventual count,
+recorded by the checker through h=260, beyond the supports above
+as c<=16.
+
+Let alpha_i and C_2 be as in strip-leading.txt and strip-four.txt.
+For 2<=i<=w-2 choose the least nonnegative integer p_i with
+ alpha_i+(c-i)p_i-i p_(i-1) > |C_2| if i=2, and >0 otherwise.   (8)
+Then p_i=0 at all i>=J=ceil(w/2) in this range. For 5<=w<=603
+this is checked directly. For w>=600 take I,L,A,B from Sections
+3-4 of strip-leading.txt. From i=2 through I, the only extra
+target |C_2| contributes at most 70 times 2^(w/2). Beyond I,
+alpha_i is positive. Since i/(c-i)<=1 for i<J, we obtain
+ J p_(J-1) <= B+J(10c 2^w+70 times 2^(w/2)) <= 2B.
+For the last inequality it suffices that
+  (20w+70)(w-I) <= 15 (5/2)^I.
+This holds at w=600,...,603 already with 2^150 in place of
+(5/2)^I. On increasing w by four the left side grows by a
+factor less than two and the right side by 5/2. Now A>8B and
+alpha_J>A/4 by strip-four.txt and strip-leading.txt. This proves
+the stopping bound.
+
+For i=2 one has a_z(h)>=(alpha_2-|C_2|)/2 for large h by (4)
+of strip-four.txt, applied to the uncorrected row. For i>=3
+through w-1 the edge asymptotic is
+ a_z(h)=alpha_i h^(i-2)/(i!(i-2)!)+O_w((1+h)^(i-3)).           (9)
+Indeed the numerator decomposition in strip-interior.txt
+expresses the row by finitely many fixed shifts of G(M-j+i,i).
+At a fixed upper depth each shifted first difference is a shift
+of 1/Q_i. The pole at 1 gives the stated leading term since the
+sum of the numerator dimensions is alpha_i. Every other pole has
+order at most floor(i/2)<=i-2. Equivalently the Gaussian limit
+gives (9) by direct partial fractions.
+
+For 2<=i<=w-2 compare b_z with the nondecreasing function
+     T_i(h)=p_i h^(i-1)/(i!(i-1)!)   for h>=0.
+We claim b_z(h)<=T_i(h)+O_w(1) as h grows. At i=2 the increment
+T_i(h)-T_i(h-z)=zp_i/2 strictly exceeds the eventual upper bound
+p_1-(alpha_2-|C_2|)/2 for the net charge. At i>=3, by induction
+and (9) the same increment exceeds b_(z+1)(h)-a_z(h) for all
+sufficiently large h. The difference has a strictly positive
+leading lower bound of degree i-2 by (8). Adding a constant to
+T_i to dominate the finite starting window now proves the claim
+by (5). In particular b_(c-w+2) is bounded since p_(w-2)=0.
+
+Finally for every z<=R+1, (7) gives
+ a_z(h)=binom(R,z-1) (w-1) h^(w-3)/((w-1)!(w-3)!)
+                                                +O_w(h^(w-4)).
+Only k=1 contributes at this degree and alpha_(w-1)=w-1 from
+strip-leading.txt (2). Each such a_z tends to positive infinity.
+Starting with z=R+1 and descending to 2, the incoming prefix is
+bounded, so the net charge is eventually negative. Equation (5)
+then makes b_z eventually constant. This proves the asserted
+eventual behavior of the slack. The argument gives no common
+depth cutoff valid at every w.
+
+6. Exact all-depth certificates
+
+The run of strip-terminal.py uses c=floor(3(w-1)/2) at w=3,...,27.
+It also uses even w=6,8,...,26 at the odd cutoff
+             c=floor(3(w-1)/2)+[4 divides w].
+In these extra cases use paired(w,c,D[w],A[w]) of
+check_strip_odd_low.py with the two exterior_data arrays from
+check_strip_low_repair.py. This changes the initial cover. Each
+weight e in its Y0 contributes a charge at shifted index
+                  n=(2c^2-c+1+w-e)/2
+with its multiplicity. This follows from [M-c+1]Y0 at length
+M-c+1+e. After evaluating (5) in z=c-1 the checker converts each
+prefix increment at n to the translated bracket of length
+                  M+2c^2-3c+4+w-2n.
+It verifies equality with the entire Y1 list returned by paired.
+Everything below applies to these extra tests as well.
+
+Compute the true greedy prefixes through n=L=1600+w. For w>=5
+this exceeds c^2+11. The actual b_(c-1) is constant by this point
+in all tests. For the paired case this also follows directly
+from the checked finite translated list and its full support.
+At each row put P_i(n)=[q^n]1/(q)_i. Use a nondecreasing upper
+bound U_z(n)=p P_i(n)+b with p,b nonnegative integers. Here the
+numbers are selected separately from the asymptotic proof.
+Initialize U_(c-1) to the exact constant. At each z=c-2 down to 1
+certify the following inequalities for every n>L:
+ a_z(n-w)+p(P_i(n)-P_i(n-z))-U_(z+1)(n) >= 0.                  (10)
+Force p=0 for i>=w-1, in particular at z=1. For z>1 choose b
+large enough that U_z dominates b_z(n-w) on L-z+1<=n<=L.
+Then it dominates for every larger n, by (10), monotonicity
+of U_z and the two branches in (5). At z=1, (10) thus proves
+(T) for n>L.
+
+To verify (10), its generating function in n has denominator
+Q_d for d=min(i,w-1), with numerator of degree at most c^2.
+For the raw part this is (6). When present the increment has
+numerator p(1+...+q^(z-1)) over Q_i. A preceding multiple of
+P_(i-1) has numerator a multiple of 1+...+q^(i-1) over Q_i.
+A constant sequence has numerator a multiple of Q_d/(1-q).
+In the reduced rows i>=w both p and the preceding such multiple
+are zero. All these polynomial degrees are within the bound.
+
+Here are the finite tests used by tests(A,d), starting with the
+coefficients of the left side of (10) through n=L. For j=d
+down through 4 check that the last j consecutive values are
+nonnegative, then multiply by 1-q^j, keeping the same prefix.
+When d=2 only check the last two values, since the tail past
+the numerator degree has period dividing two. Otherwise the final
+series is N/((1-q^2)(1-q^3)). Check that the last six values
+and their differences from six positions earlier are nonnegative.
+Indeed (1-q^6)/((1-q^2)(1-q^3))=(1+q^2+q^4)/(1-q^3), whose
+coefficients equal one from index 4 onward. The differences
+therefore equal N(1) for n>=deg N+4, already throughout the
+checked window. This proves positivity of the remaining tail
+in the weak sense. Restoring each denominator 1-q^j by forward
+recurrence uses precisely the stored j starting values.
+
+All these tests are linear in p. For i<=w-2 the checker uses
+the largest ceiling required by a negative test at p=0 and then
+checks every test again with the selected integer. The choice is
+only a search device. It is the final inequalities that prove
+the bound. The fixed inputs in (1)-(2) are computed by integer
+power-series multiplication, with each array index n=h+w.
+The cross-check compares 1,422 raw coefficients to the ordinary
+virtual Laurent calculation at M=60,61. Run
+             python3 -B strip-terminal.py
+with assertions enabled. The ordinary check gives 40,400 finite
+slack comparisons and 54,650 inequalities proving the infinite
+tails for w=5,...,27. The 11 paired choices give 17,787 finite
+comparisons and 25,592 tail inequalities. Neither a counterexample
+to the genuine fixed-cover condition nor a proof of (T) for
+unbounded w at every depth follows from these finite width lists.

@@ -1,0 +1,196 @@
+FixedRank.Extraction.coeff_le_weightCount {d a b : ℕ} {l : FixedRank.Shape d} (hl : FixedRank.IsShape a b l) :
+  FixedRank.coeff a b l ≤ ↑(FixedRank.weightCount a b fun i => ↑(l i))
+'FixedRank.Extraction.coeff_le_weightCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Extraction.average_extract.{u_1} {r : ℕ} {ι : Type u_1} (S : Finset ι) (A : ι → ℂ) (m : ι → Fin r → ℤ)
+  (k : Fin r → ℤ) :
+  (FixedRank.Extraction.average r fun θ => ∑ j ∈ S, A j * FixedRank.Extraction.mode (m j) k θ) =
+    ∑ j ∈ S with m j = k, A j
+'FixedRank.Extraction.average_extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Extraction.average_expanded {d a g : ℕ} {l : FixedRank.Shape (d + 1)} (hl : FixedRank.IsShape a g l)
+  (x : Fin (d + 2) → ℝ) (hx : ∀ (i : Fin (d + 2)), 0 < x i) :
+  FixedRank.Extraction.average (d + 2) (FixedRank.Extraction.expandedIntegrand a g l x) =
+    ↑(FixedRank.Extraction.mon x l) * ↑(FixedRank.coeff a g l)
+'FixedRank.Extraction.average_expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Extraction.expanded_factor {d : ℕ} (a g : ℕ) (l : FixedRank.Shape (d + 1)) (x θ : Fin (d + 2) → ℝ)
+  (hx : ∀ (i : Fin (d + 2)), 0 < x i) :
+  FixedRank.Extraction.expandedIntegrand a g l x θ =
+    (FixedRank.Extraction.tiltedCharacter a g x θ *
+        ∏ j, ∏ i with i < j, (1 - FixedRank.Extraction.torusPoint x θ j / FixedRank.Extraction.torusPoint x θ i)) *
+      (FixedRank.Extraction.phase θ l)⁻¹
+'FixedRank.Extraction.expanded_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Extraction.weyl_denominator {r : ℕ} (z : Fin r → ℂ) (hz : ∀ (i : Fin r), z i ≠ 0) :
+  ∑ σ, (↑↑(Equiv.Perm.sign σ) * ∏ i, z i ^ ↑i) / ∏ i, z i ^ ↑(σ i) = ∏ j, ∏ i with i < j, (1 - z j / z i)
+'FixedRank.Extraction.weyl_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Extraction.bulk_target_suffices (d : ℕ) {p c v : ℝ} (hp : 0 < p) (hp1 : p < 1) (hc : 0 < c) (hv : 0 < v) :
+  ∃ κ,
+    0 < κ ∧
+      ∀ᶠ (a : ℕ) in Filter.atTop,
+        ∀ (D : ℕ) (q : ℝ) (y : Fin d → ℝ) (u : FixedRank.Concentration.Beta d (a + D)) (l : FixedRank.Shape (d + 1)),
+          0 < D →
+            a + D ≤ a ^ 2 →
+              0 < q →
+                q ≤ 1 →
+                  v ≤ q ^ a →
+                    (∀ (j : Fin d), 0 < y j ∧ y j ≤ p ^ 2) →
+                      FixedRank.Concentration.betaDegree u = 1 →
+                        c ≤ FixedRank.Concentration.betaAmp y u →
+                          FixedRank.IsShape a (a + D) l →
+                            Real.exp (-(κ * ↑(min D a))) ≤
+                                FixedRank.Extraction.density (a + D) a l (Fin.cons 1 (Fin.cons q y)) →
+                              FixedRank.Compare a (a + D) l
+'FixedRank.Extraction.bulk_target_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Extraction.poisson_det_pos {n : ℕ} (ω : Fin n → ℕ) (hω : Antitone ω) :
+  0 < (FixedRank.Extraction.poissonMatrix ω).det
+'FixedRank.Extraction.poisson_det_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Extraction.poisson_signed_pos {n : ℕ} (ω : Fin n → ℕ) (hω : Antitone ω) (hp : ∀ (i : Fin n), 0 < ω i) :
+  0 < ∑ σ, ↑↑(Equiv.Perm.sign σ) * FixedRank.Extraction.poissonRatio ω σ * FixedRank.Extraction.poissonShift ω σ
+'FixedRank.Extraction.poisson_signed_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Extraction.signed_integral {d a g : ℕ} {l : FixedRank.Shape (d + 1)} (hl : FixedRank.IsShape a g l)
+  (x : Fin (d + 2) → ℝ) (hx : ∀ (i : Fin (d + 2)), 0 < x i) :
+  FixedRank.Extraction.average (d + 1) (FixedRank.Extraction.signedFunction a g l x) =
+    ↑(FixedRank.Extraction.mon x l) * ↑(FixedRank.coeff a g l)
+'FixedRank.Extraction.signed_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Extraction.normalized_signed {d a g : ℕ} {l : FixedRank.Shape (d + 1)} (hl : FixedRank.IsShape a g l)
+  (x : Fin (d + 2) → ℝ) (hx : ∀ (i : Fin (d + 2)), 0 < x i) :
+  (FixedRank.Extraction.average (d + 1) (FixedRank.Extraction.signedFunction a g l x)).re /
+      FixedRank.Extraction.H a g x =
+    FixedRank.Extraction.density a g l x
+'FixedRank.Extraction.normalized_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Extraction.uniform_relative_test (d : ℕ) {p c v : ℝ} (hp : 0 < p) (hp1 : p < 1) (hc : 0 < c) (hv : 0 < v) :
+  ∃ R,
+    1 < R ∧
+      ∀ᶠ (a : ℕ) in Filter.atTop,
+        ∀ (D : ℕ) (q : ℝ) (y : Fin d → ℝ) (u : FixedRank.Concentration.Beta d (a + D)) (l : FixedRank.Shape (d + 1)),
+          0 < D →
+            a + D ≤ a ^ 2 →
+              0 < q →
+                q ≤ 1 →
+                  v ≤ q ^ a →
+                    (∀ (j : Fin d), 0 < y j ∧ y j ≤ p ^ 2) →
+                      FixedRank.Concentration.betaDegree u = 1 →
+                        c ≤ FixedRank.Concentration.betaAmp y u →
+                          FixedRank.IsShape a (a + D) l →
+                            FixedRank.Extraction.density a (a + D) l (Fin.cons 1 (Fin.cons q y)) ≤
+                                R * FixedRank.Extraction.density (a + D) a l (Fin.cons 1 (Fin.cons q y)) →
+                              FixedRank.Compare a (a + D) l
+'FixedRank.Extraction.uniform_relative_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Extraction.geometric_pgf {m : ℝ} {z : ℂ} (hm : 0 ≤ m) (hz : ‖z‖ ≤ 1) :
+  HasSum (fun k => ↑(FixedRank.Extraction.geometricProb m k) * z ^ k) (FixedRank.Extraction.rarePhi m z)
+'FixedRank.Extraction.geometric_pgf' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Extraction.geometric_mean {m : ℝ} (hm : 0 ≤ m) :
+  HasSum (fun k => ↑k * FixedRank.Extraction.geometricProb m k) m
+'FixedRank.Extraction.geometric_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Extraction.mean_poisson_entry {n : ℕ} (ω : Fin n → ℕ) (i j : Fin n) :
+  FixedRank.Extraction.mean (FixedRank.Extraction.poissonWave (↑(ω i)) (↑(ω i) + ↑↑j - ↑↑i)) =
+    ↑(FixedRank.Extraction.poissonEntry ω i j)
+'FixedRank.Extraction.mean_poisson_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Extraction.signed_block_error.{u_1} {ι : Type u_1} {n : ℕ} (S : Finset ι) (m : ι → ℝ) (J : ι → Fin n)
+  (ω : Fin n → ℕ) (hm : ∀ i ∈ S, 0 ≤ m i ∧ m i ≤ 1 / 2) :
+  |FixedRank.Extraction.signedBlock S m J ω - FixedRank.Extraction.poissonMargin ω| ≤
+    FixedRank.Extraction.cost ω * FixedRank.Extraction.blockError S m J ω
+'FixedRank.Extraction.signed_block_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Extraction.positive_sparse_block.{u} {n : ℕ} (ω : Fin n → ℕ) (hmono : Antitone ω)
+  (hp : ∀ (j : Fin n), 0 < ω j) :
+  ∃ δ,
+    0 < δ ∧
+      δ ≤ 1 / 2 ∧
+        ∀ {ι : Type u} (S : Finset ι) (m : ι → ℝ) (J : ι → Fin n),
+          (∀ i ∈ S, 0 ≤ m i ∧ m i ≤ δ) →
+            FixedRank.Extraction.rateDiscrepancy S m J ω ≤ δ →
+              FixedRank.Extraction.poissonMargin ω / 2 ≤ FixedRank.Extraction.signedBlock S m J ω
+'FixedRank.Extraction.positive_sparse_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Extraction.mixed_phase_error.{u_1} {ι : Type u_1} [DecidableEq ι] (S G : Finset ι) (hG : G ⊆ S) (m : ι → ℝ)
+  (z w : ι → ℂ) (hm : ∀ i ∈ S, 0 ≤ m i) (hz : ∀ i ∈ S, ‖z i‖ ≤ 1) (hw : ∀ i ∈ G, ‖w i‖ ≤ 1) :
+  ‖∏ i ∈ S, FixedRank.Extraction.rarePhi (m i) (z i) - ∏ i ∈ G, FixedRank.Extraction.rarePhi (m i) (w i)‖ ≤
+    ∑ i ∈ G, m i * ‖z i - w i‖ + 2 * ∑ i ∈ S \ G, m i
+'FixedRank.Extraction.mixed_phase_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Extraction.positive_mixed_sparse.{u} {n : ℕ} (ω : Fin n → ℕ) (hmono : Antitone ω)
+  (hp : ∀ (j : Fin n), 0 < ω j) :
+  ∃ δ,
+    0 < δ ∧
+      δ ≤ 1 / 2 ∧
+        ∀ {ι : Type u} [inst : DecidableEq ι] (S G : Finset ι),
+          G ⊆ S →
+            ∀ (m : ι → ℝ) (J : ι → Fin n) (z : ι → (Fin n → ℝ) → ℂ) (E : ℝ),
+              (∀ i ∈ S, 0 ≤ m i) →
+                (∀ i ∈ G, m i ≤ δ) →
+                  FixedRank.Extraction.rateDiscrepancy G m J ω ≤ δ →
+                    (∀ i ∈ S, Continuous (z i)) →
+                      (∀ i ∈ S, ∀ (θ : Fin n → ℝ), ‖z i θ‖ ≤ 1) →
+                        (∀ (θ : Fin n → ℝ), FixedRank.Extraction.phaseError S G m J z θ ≤ E) →
+                          FixedRank.Extraction.cost ω * E ≤ FixedRank.Extraction.poissonMargin ω / 4 →
+                            FixedRank.Extraction.poissonMargin ω / 4 ≤ FixedRank.Extraction.mixedSigned S m z ω
+'FixedRank.Extraction.positive_mixed_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Extraction.weylZ_ne_zero {n : ℕ} (l : Fin n → ℝ) (μ t : ℝ) (i : Fin n) :
+  FixedRank.Extraction.weylZ l μ t i ≠ 0
+'FixedRank.Extraction.weylZ_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Extraction.gaussShift_eq {n : ℕ} (l : Fin n → ℝ) (μ t : ℝ) (σ : Equiv.Perm (Fin n)) :
+  FixedRank.Extraction.gaussShift l μ t σ =
+    FixedRank.Extraction.gaussShift l μ t 1 *
+      ((∏ i, FixedRank.Extraction.weylZ l μ t i ^ ↑i) / ∏ i, FixedRank.Extraction.weylZ l μ t i ^ ↑(σ i))
+'FixedRank.Extraction.gaussShift_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Extraction.alternating_gaussian_sum {n : ℕ} (l : Fin n → ℝ) (μ t : ℝ) :
+  ∑ σ, ↑↑(Equiv.Perm.sign σ) * FixedRank.Extraction.gaussShift l μ t σ =
+    FixedRank.Extraction.gaussShift l μ t 1 * ∏ j, ∏ i with i < j, (1 - Real.exp (-(l i - l j + (↑↑j - ↑↑i)) / t))
+'FixedRank.Extraction.alternating_gaussian_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Extraction.gaussian_gap_pos {n : ℕ} {l : Fin n → ℝ} (hl : Antitone l) {i j : Fin n} (hij : i < j) :
+  0 < FixedRank.Extraction.gaussianGap l i j
+'FixedRank.Extraction.gaussian_gap_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Extraction.gaussian_factor_bounds {x B : ℝ} (hx : 0 ≤ x) (hB : x ≤ B) :
+  Real.exp (-B) * x ≤ 1 - Real.exp (-x) ∧ 1 - Real.exp (-x) ≤ x
+'FixedRank.Extraction.gaussian_factor_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Extraction.gaussian_product_pos {n : ℕ} {l : Fin n → ℝ} (hl : Antitone l) {τ : ℝ} (hτ : 0 < τ) :
+  0 < FixedRank.Extraction.gaussianProduct l τ
+'FixedRank.Extraction.gaussian_product_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Extraction.gaussian_floor_pos {n : ℕ} {l : Fin n → ℝ} (hl : Antitone l) {τ : ℝ} (hτ : 0 < τ) (B : ℝ) :
+  0 < FixedRank.Extraction.gaussianFloor l τ B
+'FixedRank.Extraction.gaussian_floor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Extraction.gaussian_product_bounds {n : ℕ} {l : Fin n → ℝ} (hl : Antitone l) {τ B : ℝ} (hτ : 0 < τ)
+  (hg : ∀ (i j : Fin n), i < j → FixedRank.Extraction.gaussianGap l i j ≤ B * τ) :
+  FixedRank.Extraction.gaussianFloor l τ B ≤ FixedRank.Extraction.gaussianProduct l τ ∧
+    FixedRank.Extraction.gaussianProduct l τ ≤ ∏ j, ∏ i < j, FixedRank.Extraction.gaussianGap l i j / τ
+'FixedRank.Extraction.gaussian_product_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Extraction.gaussian_pos_of_error {n : ℕ} {l : Fin n → ℝ} (hl : Antitone l) {τ B : ℝ} (hτ : 0 < τ)
+  (hg : ∀ (i j : Fin n), i < j → FixedRank.Extraction.gaussianGap l i j ≤ B * τ) {c : ℝ}
+  (herr : |c - FixedRank.Extraction.gaussianProduct l τ| < FixedRank.Extraction.gaussianFloor l τ B) : 0 < c
+'FixedRank.Extraction.gaussian_pos_of_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Extraction.gaussian_model {n : ℕ} (l : Fin n → ℝ) (μ t : ℝ) :
+  ∑ σ, ↑↑(Equiv.Perm.sign σ) * FixedRank.Extraction.gaussShift l μ t σ =
+    FixedRank.Extraction.gaussShift l μ t 1 * FixedRank.Extraction.gaussianProduct l t
+'FixedRank.Extraction.gaussian_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Extraction.gaussian_model_lower {n : ℕ} {l : Fin n → ℝ} (hl : Antitone l) (μ : ℝ) {t B : ℝ} (ht : 0 < t)
+  (hg : ∀ (i j : Fin n), i < j → FixedRank.Extraction.gaussianGap l i j ≤ B * t) :
+  FixedRank.Extraction.gaussShift l μ t 1 * FixedRank.Extraction.gaussianFloor l t B ≤
+    ∑ σ, ↑↑(Equiv.Perm.sign σ) * FixedRank.Extraction.gaussShift l μ t σ
+'FixedRank.Extraction.gaussian_model_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Extraction.Full, 20 theorem declarations
+Audited Extraction.Torus, 13 theorem declarations
+Audited Extraction.Denominator, 4 theorem declarations
+Audited Extraction.Upper, 2 theorem declarations
+Audited Extraction.Falling, 2 theorem declarations
+Audited Extraction.GaussianBounds, 8 theorem declarations
+Audited Extraction.Rare, 10 theorem declarations
+Audited Extraction.Weights, 7 theorem declarations
+Audited Extraction.AverageBounds, 13 theorem declarations
+Audited Extraction.RealDenom, 1 theorem declarations
+Audited Extraction.Poisson, 6 theorem declarations
+Audited Extraction.GeometricLaw, 6 theorem declarations
+Audited Extraction.Perturb, 11 theorem declarations
+Audited Extraction.RareBlock, 9 theorem declarations
+Audited Extraction.Alternating, 7 theorem declarations
+Audited Extraction.Gaussian, 6 theorem declarations
+Audited Extraction.PoissonMass, 8 theorem declarations
+Audited Extraction.ApproxBlock, 8 theorem declarations
+Audited Extraction.Density, 7 theorem declarations
+Audited Extraction.Integral, 5 theorem declarations
+Audited Extraction.GaussianModel, 4 theorem declarations
+Audited Extraction.PoissonFourier, 13 theorem declarations
+Audited Extraction.Comparison, 5 theorem declarations
+Audited Extraction.Anchor, 9 theorem declarations
+Audited Extraction.Factor, 17 theorem declarations
+Audited Extraction.RareSign, 6 theorem declarations
+Audited Extraction.Threshold, 2 theorem declarations
+Audited Extraction.Signed, 3 theorem declarations
+Audited Extraction.Sparse, 4 theorem declarations
+Audited Extraction.MixedSign, 5 theorem declarations
+Extraction audit passed for 221 theorem declarations in 30 modules

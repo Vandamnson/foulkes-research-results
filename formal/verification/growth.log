@@ -1,0 +1,32 @@
+FixedRank.Growth.letters_volume (d g : ℕ) :
+  ↑(Fintype.card (FixedRank.Concentration.Letters d g)) = FixedRank.Cycles.volume (Fin (d + 2)) g
+'FixedRank.Growth.letters_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Growth.H_volume (d a g : ℕ) :
+  (FixedRank.Extraction.H a g fun x => 1) = FixedRank.Cycles.volume (FixedRank.Concentration.Letters d g) a
+'FixedRank.Growth.H_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Growth.volume_exponential.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} [Fintype ι] [DecidableEq ι] [Fintype κ]
+  [DecidableEq κ] {x : ℝ} (hx : 0 ≤ x) (h : ↑(Fintype.card ι) ≤ (1 + x) * ↑(Fintype.card κ)) (k : ℕ) :
+  FixedRank.Cycles.volume ι k ≤ Real.exp (↑k * x) * FixedRank.Cycles.volume κ k
+'FixedRank.Growth.volume_exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Growth.inner_step {a g : ℕ} (d : ℕ) (hag : a ≤ g) :
+  FixedRank.Growth.dim d a (g + 1) ≤ Real.exp (↑d + 1) * FixedRank.Growth.dim d a g
+'FixedRank.Growth.inner_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Growth.outer_step {d a g A : ℕ} (hd : 1 ≤ d) (ha : d + 2 ≤ a) (hg : g + 1 ≤ A * a) :
+  ↑a * FixedRank.Growth.dim d g a ≤ ↑A * ↑(FixedRank.Decay.factor d) ^ 2 * FixedRank.Growth.dim d (g + 1) a
+'FixedRank.Growth.outer_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Growth.ratio {d a b A : ℕ} (hd : 1 ≤ d) (ha : d + 2 ≤ a) (hab : a < b) (hb : b ≤ A * a)
+  (hc : FixedRank.Growth.charge d A ≤ ↑a) :
+  ↑a * FixedRank.Growth.dim d a b ≤ FixedRank.Growth.charge d A * FixedRank.Growth.dim d b a
+'FixedRank.Growth.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Growth.arbitrary_gain (d A : ℕ) (hd : 1 ≤ d) (K : ℝ) :
+  ∃ N, ∀ (a b : ℕ), N ≤ a → a < b → b ≤ A * a → K * FixedRank.Growth.dim d a b ≤ FixedRank.Growth.dim d b a
+'FixedRank.Growth.arbitrary_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Growth.root_gain (d A : ℕ) (hd : 1 ≤ d) {K : ℝ} (hK : 0 < K) :
+  ∃ N, ∀ (a b : ℕ), N ≤ a → a < b → b ≤ A * a → K * √↑a * FixedRank.Growth.dim d a b ≤ FixedRank.Growth.dim d b a
+'FixedRank.Growth.root_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Growth.Alphabet, 11 theorem declarations
+Audited Growth.Compare, 2 theorem declarations
+Audited Growth.Step, 7 theorem declarations
+Audited Growth.Ratio, 11 theorem declarations
+Audited Growth.Root, 3 theorem declarations
+Growth audit passed for 34 theorem declarations in 5 modules

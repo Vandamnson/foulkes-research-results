@@ -1,0 +1,89 @@
+Third parts 12, 14, 16 at even gaps and in the finite and small ranges
+6 December 2026 | Computer-assisted research proof draft
+
+For each w in the table and a<=b the comparison at every three-row
+partition (ab-j-w,j,w) holds in the union of these three ranges.
+
+    b-a even        or        a<B        or        a+b<=4B+3.
+
+    w       c    B   4B+3   finite pairs  finite labels   difference entries
+   12      16   17     71         383         142562          3057982
+   14      19   19     79         477         216843          7182248
+   16      22   23     95         679         449633         19563953
+
+This leaves, at each width, odd gaps with a>=B and odd
+M'=a+b-2B>=2B+5. A separate proof is needed for that range.
+No assertion at arbitrary widths follows from this list.
+
+1. Even strip
+
+Use odd_width.txt Sections 1, 3 and 4 with the indicated c in
+place of 3(w-1)/2. The Newton change of basis applies since
+w<=c<=2w-4, as explained in strip-comparison.txt. For a>=c,
+M=a+b-2c>=2c+4, put u=a-c. In the notation there take
+
+  Q_z=G(M,u+z)-G(M,u-z),   T_z=[M-z+1]Q_(z-1)-[z]Q_z,
+  R_i=D_(c-i)+[c-i]Y_i-[M-c+i]Y_(i-1).
+
+For a=b the difference vanishes, so assume a<b. At even M the
+required Q_z and T_z are genuine by newton-alt-eight.txt Section 1.
+It suffices to make R_i and Y_i genuine in (2) of odd_width.txt.
+The checker actually certifies these latter two factors at both
+parities, without asserting the same for their products with Q_z
+at odd M. As usual Y_(-1)=Y_(c-1)=0.
+
+Define Y_0 and Y_1 by the descending cover of odd_width.txt
+applied at M=m,m+2,m+6 where m=2c+4. The lengths selected are
+iM plus integer offsets, with the same multiplicities at every M.
+Use the following fixed choices for the next two transfers.
+
+    w            Y_2                       Y_3
+   12        [8]G(M+14,2)             [9]G(M+28,3)
+   14           G(M+2,2)              [26]G(M+28,3)
+   16               0                 [39]G(M+30,3)
+
+For i=4,...,c-2 in order choose the descending cover at M equal
+to m,m+1,m+4,m+8,m+12. At each visit retain all previous offsets.
+For a remaining deficit of size t at length l take t brackets of
+length |l-(c-i)|+1 and record their offset from iM. The lengths
+are positive at m and increase weakly with M. The signed bracket
+formula is used for the formal small-M evaluations in projection.
+
+To verify the infinite range, the slope of row i is bounded by i
+by triangular inversion in odd_width.txt. All transfer formulas
+preserve the slope list i,i-2,...,-i, including bracket products
+with a translated Gaussian of index i. The exponent parity of
+R_i is w+i+iM modulo 2, checked also on the individual offsets.
+The period-free certificate of Section 4 there uses cap min(i,w-1)
+and cutoff m. The exact denominator rewrites are checked by division.
+The sample visits merely choose transfers. The finite differences
+certify their effect at all larger degrees.
+
+2. Small and finite cases
+
+Use Strip(w,B) in odd_width.py for the true slices. The optional
+cutoff selects the size of the tables. In this part it does not
+change the true characters. At each 3<=a<B, use the modified small
+slice in odd_width.txt Section 2, with b>=max(w,a+1). The added
+brackets are positive lengths since a>=3 and b>=w. They affect only
+indices j<w. The slope bound is a, the initial parameter b-w is
+max(0,a+1-w), and the offset parity is aw-w. Use cap a.
+
+The two triangles 3<=a<b<w and B<=a<b with a+b<=4B+3 are tested
+directly by the packed first differences of Section 3 there.
+Its proof applies with table limit 3B+3, and separately 3c+3
+for virtual evaluations. No eligible label exists when ab<3w.
+At a<=2 the source vanishes in length three by Pieri.
+The ranges cover every even gap since B>=c and a+b>4B+3
+implies M>=2c+4. With odd gap the first possible uncovered
+degree sum is 4B+5.
+
+3. Checks
+
+Run python3 -B even_width.py and compare even_width_checks.txt.
+For each width four actual slices, including the largest value of
+b at a=B in the large finite triangle, are checked independently
+by occupied slots. Every virtual row at M=0,3 is also compared
+with the cycle-index formula. These extra sample checks support
+the implementation. The proof depends on the symbolic identities,
+the exhaustive triangular checks and the infinite sign certificate.

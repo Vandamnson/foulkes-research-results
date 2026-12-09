@@ -1,0 +1,156 @@
+The interior of the extended Newton strip and its remaining endpoint
+6 December 2026 | Research draft for independent review
+
+Fix w>=6, q=w-1 and w<=c<=2w-4. Set R=c-w and M=N-2c.
+The range includes c=floor(3(w-1)/2), where the reflected
+obstruction to nonnegativity of the whole character disappears
+(see newton-alt-edge.txt). Work in both parities of M. These
+statements concern the strip coefficients, before multiplying by
+the exterior differences Q_z.
+
+Write i=c-z, 1<=z<=c. In the rows 5<=i<=c-1 put
+    F_i=D_z+[z]Y_z-[M-z]Y_(z+1),                                (1)
+using the even beta_i of strip-leading.txt, extended by zeros.
+Take Y_(c-i)=beta_i G(M+i,i) for w+c odd and
+Y_(c-i)=(beta_i/2)[2]G(M+i,i) for w+c even.
+These choices ensure exponent parity w+i(M-1) in (1).
+
+Theorem. There are constants K,M0 depending on w,c such that,
+for M>=M0, F_i has strictly positive multiplicity at every
+compatible length 1<=H<=iM-K and zero multiplicity for H>iM+K.
+At fixed iM-H each multiplicity eventually stabilizes. In fact
+the multiplicities tend to infinity along every compatible
+sequence with M and iM-H both tending to infinity.
+
+For i<q this follows at once from strip-interior.txt. Replacing
+the cutoff w by c raises the leading dimension sign by
+(c-w)beta_i, and the same slope and parity proof works. The
+divergence follows from its lower bounds of order H M^(i-3)
+and (iM-H)^(i-2) in the two ranges. The argument also allows a
+different baseline in these rows as long as it has the same
+slope bound, parity and strictly positive leading dimension.
+
+For i>=q, both beta terms vanish. Here the leading dimension in
+degree i is zero when i>q. The next argument is needed because
+strip-interior.txt does not apply directly with slope i.
+
+1. The lower degree in the long rows
+
+Write i=q+r for 0<=r<=R<=q-3. With e_k(h) defined on the h
+extreme pairs as in newton-alt-eight.txt, the strip formula is
+  D_z=sum_(j=0)^q B_j(N) (e_(i-j)(c-j-1)-e_(i-j-2)(c-j-1)).    (2)
+Each B_j is of slope bound j and exponent parity w+j(M-1).
+Indeed apply (2) at cutoff w, in order of increasing i<=q.
+The diagonal multiplier is 1, the earlier multipliers have
+the required slopes and parities, and the strip rows themselves
+have those bounds by the triangular argument of strip-interior.txt.
+Shifting the parameter by 2(c-w) does not alter this conclusion.
+The top formula of newton-tail.txt gives
+      B_q=[w(w-1)]G(N-w,q)/[w],    lim q! B_q(1)/M^q=q.         (3)
+
+Group the monomials x^(sM+a) of the j=q multiplier by s, dropping
+the constant shift a. The resulting polynomial W(y)=sum W_s y^s
+is the primitive part of exterior degree r on R copies of [2],
+namely exterior degree r minus degree r-2. It is genuine by the
+invariant symplectic form and r<=R. For R=r=0 it is 1.
+Its longest bracket is [r+1], with multiplicity binom(R,r).
+
+2. The signed asymptotic
+
+For symmetric B use mu_H(B)=B_(H-1)-B_(H+1) even at H<=0,
+so mu is odd in H. Put
+     f_j(v)=sum_s (-1)^s binom(j,s) (j-2s-v)_+^(j-2)
+where s runs from 0 to j. Uniformly for |H|<=CM of compatible
+parity, C fixed, v=H/M, one has
+ mu_H(B_q)=a M^(q-2) f_q(v)+M^(q-3)g(v)+O(M^(q-4)),             (4)
+     a=q/(2^(q-2) q! (q-2)!),
+with g odd and continuously differentiable. Indeed equation (2)
+of strip-interior.txt holds on any such bounded scaled interval
+by exactly the same truncated-power estimate. Expand its terms
+L^(q-2) f_q(H/L) at L=M, with L-M fixed. The first correction
+is a constant multiple of (q-2)f_q(v)-v f_q'(v). Here f_q is
+odd and C^2, including at all knots, since q>=5. For B_(q-1)
+the leading term alone to error O(M^(q-4)) suffices. Its profile
+is odd and C^1. For q=5 this uses the degree-two main term of
+P_4(X) with error O(1+|X|), valid by the order-two pole at -1
+and the order-three pole at 1. For j<=q-2 the entire contribution
+is O(M^(q-4)) by the first-difference expansion, since P_j(X)
+is O((1+|X|)^(j-2)) for j>=2, and the j=0,1 cases are bounded.
+
+For each shift x^(sM+b) substitute H-sM-b for H. Opposite
+shifts occur with the same coefficient, so the order M^(q-3)
+term in (2) is again an odd C^1 function of v times M^(q-3).
+This includes the correction -b f_q'(v-s) from (4).
+Consequently for 1<=H<=(i-1)M we have
+    mu_H(D_z)=a M^(q-2) sum_s W_s f_q(v-s)
+                             +O((H+1) M^(q-4)).                 (5)
+
+The leading sum divided by v extends continuously to a strictly
+positive function on [0,i-1]. To see this, f_q is a positive
+multiple of minus the derivative of the density of q independent
+uniforms on [-1,1]. A bracket [l] in W replaces one of those
+uniforms by l times the uniform probability measure on [-l,l],
+since its translated intervals tile that interval. If p is the
+density of the remaining q-1 uniforms, the derivative with sign
+reversed is proportional to p(v-l)-p(v+l). This is nonnegative
+for v>0, strictly positive up to v<q-1+l, with positive derivative
+at zero because p'(l)<0 for 1<=l<=r+1<q-1. The strict derivative
+follows from the density recurrence of strip-interior.txt. The
+longest bracket reaches q-1+l=i. Compactness gives a positive
+lower bound after division by v. This proves the interior bound
+of order H M^(q-3).
+
+3. The remaining interval
+
+For H>(i-1)M only the maximal slope i-j can contribute from
+the j-th multiplier, and only the empty subset in the Gaussian
+first difference of B_j. Other slopes drop by at least two.
+Thus with g=iM-H>=0 the result is
+   mu_H(D_z)=binom(R,r) a g^(q-2) + O((1+g)^(q-3)).
+Here each maximal shift has fixed offset, and only j=q reaches
+degree q-2. The same expansion gives eventual constancy at any
+fixed g, also negative, and vanishing above iM+O(1). This
+finishes the theorem.
+
+4. A finite condition at the terminal row for fixed w,c
+
+In the range i>=5, fix the baseline (1). Allow also a prescribed
+finite number of extra incoming brackets at the top of row i=5,
+of lengths 4M+constant in Y_(c-4) with compatible parity. Such
+a perturbation has bounded multiplicities after multiplication
+by [M-z]. It does not change the divergence conclusion.
+Set
+     K_z=c(N-c)-w-z(M-z)=(c-z)M+c^2+z^2-w.
+Write a_z(h) for the eventual multiplicity at H=K_z-2h+1,
+including any such prescribed incoming charges. Use arbitrary
+integer h. Set b_(c-4)=0. For z=c-5,...,2 successively take
+     b_z(h)=max(b_z(h-1), b_z(h-z)+b_(z+1)(h)-a_z(h)),          (6)
+starting at zero far enough to the left. The increment at h
+specifies that many extra brackets of length K_z-2h-z+2 in Y_z.
+Each covers precisely depths h through h+z-1 at this row.
+The charge from row z+1 starts at depth h in row z because
+K_(z+1)-K_z=-M+2z+1, and covers M-z consecutive depths.
+At each fixed depth it therefore charges the full prefix of
+the preceding transfer once M is sufficiently large.
+
+Equation (6) is the least possible cumulative coverage at every
+depth, by induction on rows and then depths. Indeed every feasible
+prefix must be nondecreasing and its difference over z steps
+must pay the incoming prefix less a_z. The recursion attains that
+bound. Each prefix stabilizes at a finite integer since a_z(h)
+tends to infinity as h tends to infinity by the outer expansion.
+Thus the remaining condition is exactly
+                          a_1(h)>=b_2(h) for every h.             (7)
+If c=6 there is no step in (6) and the right side is zero.
+Only finitely many depths matter for each w,c. To justify passing
+back from fixed depths to large finite M, a bounded list of added
+brackets costs bounded multiplicity at all lengths. A sequence of
+failures with M unbounded would therefore have bounded iM-H by
+the divergence result and the support bound, contrary to eventual
+stability and the selected corrections.
+
+This equivalence concerns extra brackets at bounded distances
+from the top with the baseline fixed. The rows i<5 need their
+own construction. In particular (7) is not proved uniformly.
+For odd M and even w one also needs a multiplier argument for
+Q_z. Nothing here gives a threshold uniform as w grows.

@@ -1,0 +1,1 @@
+GL(6) rectangle (16^6), coefficient in h16[h6] 718663

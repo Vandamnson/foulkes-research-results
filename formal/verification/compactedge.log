@@ -1,0 +1,184 @@
+FixedRank.CompactEdge.tri_swap (a : ℕ) (f : ℕ → ℕ → ℝ) :
+  FixedRank.CompactEdge.tri a f = FixedRank.CompactEdge.tri a fun i j => f j i
+'FixedRank.CompactEdge.tri_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CompactEdge.tri_sum (a : ℕ) (f : ℕ → ℕ → ℝ) :
+  ∑ k, f (FixedRank.Saddle.power k 1) (FixedRank.Saddle.power k 2) = FixedRank.CompactEdge.tri a f
+'FixedRank.CompactEdge.tri_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CompactEdge.ordered {a : ℕ} (ha : 0 < a) (b : ℕ) (l : Fin 3 → ℝ) (hl : Antitone l)
+  (hp : ∀ (i : Fin 3), 0 < l i) (hs : ∑ i, l i = ↑b * ↑a) :
+  ∃ z q t,
+    0 < z ∧
+      z < 1 ∧
+        0 < t ∧
+          t ≤ q ∧
+            q ≤ 1 ∧
+              FixedRank.CompactEdge.tri a (FixedRank.CompactEdge.weight z q t) = ↑b ∧
+                (FixedRank.CompactEdge.tri a fun i j => ↑i * FixedRank.CompactEdge.weight z q t i j) = l 1 ∧
+                  (FixedRank.CompactEdge.tri a fun i j => ↑j * FixedRank.CompactEdge.weight z q t i j) = l 2
+'FixedRank.CompactEdge.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CompactEdge.calibrated {a : ℕ} (ha : 0 < a) (b : ℕ) (l : Fin 3 → ℝ) (hl : Antitone l)
+  (hp : ∀ (i : Fin 3), 0 < l i) (hs : ∑ i, l i = ↑b * ↑a) :
+  ∃ z x,
+    0 < z ∧
+      z < 1 ∧
+        x 0 = 1 ∧
+          Antitone x ∧
+            (∀ (i : Fin 3), 0 < x i ∧ x i ≤ 1) ∧
+              (∀ (i j : Fin 3), l i = l j → x i = x j) ∧
+                FixedRank.CompactEdge.tri a (FixedRank.CompactEdge.weight z (x 1) (x 2)) = ↑b ∧
+                  (FixedRank.CompactEdge.tri a fun i j => ↑i * FixedRank.CompactEdge.weight z (x 1) (x 2) i j) = l 1 ∧
+                    (FixedRank.CompactEdge.tri a fun i j => ↑j * FixedRank.CompactEdge.weight z (x 1) (x 2) i j) = l 2
+'FixedRank.CompactEdge.calibrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CompactEdge.low_lines {a L : ℕ} {p : ℕ → ℝ} {M : ℝ} (hL : L ≤ a + 1) (hp : ∀ (j : ℕ), 0 ≤ p j)
+  (hm : ∀ (j : ℕ), p j ≤ M) (hb : ↑a ≤ ∑ j ∈ Finset.range (a + 1), p j)
+  (hs : ∑ j ∈ Finset.range (a + 1), ↑j * p j ≤ (↑L - 1) * ↑a) : ↑a ≤ ↑L ^ 2 * M
+'FixedRank.CompactEdge.low_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CompactEdge.line_bounds {z q t : ℝ} (hz : 0 < z) (hz1 : z < 1) (hq : 0 < q) (hq1 : q ≤ 1) (ht : 0 < t)
+  (ht1 : t ≤ 1) (a j : ℕ) :
+  0 ≤ FixedRank.Margin.total q (z * t ^ j) (a + 1 - j) ∧
+    FixedRank.Margin.total q (z * t ^ j) (a + 1 - j) ≤ (↑a + 1) * FixedRank.Margin.occ z
+'FixedRank.CompactEdge.line_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CompactEdge.base_lower {a L : ℕ} {z q t : ℝ} (ha : 0 < a) (hL : L ≤ a + 1) (hz : 0 < z) (hz1 : z < 1)
+  (hq : 0 < q) (hq1 : q ≤ 1) (ht : 0 < t) (ht1 : t ≤ 1)
+  (hb : ↑a ≤ ∑ j ∈ Finset.range (a + 1), FixedRank.Margin.total q (z * t ^ j) (a + 1 - j))
+  (hs : ∑ j ∈ Finset.range (a + 1), ↑j * FixedRank.Margin.total q (z * t ^ j) (a + 1 - j) ≤ (↑L - 1) * ↑a) :
+  1 / (1 + 2 * ↑L ^ 2) ≤ z
+'FixedRank.CompactEdge.base_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CompactEdge.line_moment {q u : ℝ} (hq : 0 < q) (hq1 : q ≤ 1) (hu : 0 ≤ u) (hu1 : u < 1) (h : ℕ) :
+  (1 - q) * ∑ i ∈ Finset.range h, ↑i * FixedRank.Margin.occ (q ^ i * u) ≤ q * FixedRank.Margin.total q u h
+'FixedRank.CompactEdge.line_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CompactEdge.power_lower_of_pos {a b : ℕ} {c q : ℝ} (hc : 0 < c) (hq : 0 < q) (hq1 : q ≤ 1)
+  (hs : (1 - q) * (c * ↑a ^ 2) ≤ q * ↑b) (hb : b ≤ 2 * a) (ha : 0 < a) : Real.exp (-4 / c) ≤ q ^ (a + 1)
+'FixedRank.CompactEdge.power_lower_of_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CompactEdge.peak_bound {C : ℝ} (hC : 0 < C) {a : ℕ} (ha : 1 ≤ a) {z q : ℝ} (hz : 0 < z) (hz1 : z < 1)
+  (hq : 0 < q) (hq1 : q ≤ 1) (hc : ↑a * (1 - q) ≤ C) (ht : FixedRank.Margin.total q z (a + 1) ≤ 2 * ↑a) :
+  z ≤ 1 - C / Real.exp (3 * C)
+'FixedRank.CompactEdge.peak_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CompactEdge.transverse {c : ℝ} (hc : 0 < c) :
+  ∃ ρ,
+    0 < ρ ∧
+      ρ < 1 ∧
+        ∃ N,
+          ∀ (a : ℕ),
+            N ≤ a →
+              ∀ (z q t : ℝ),
+                0 < z →
+                  z < 1 →
+                    0 < q →
+                      q ≤ 1 →
+                        0 < t →
+                          t ≤ 1 →
+                            c ≤ z * q ^ (a + 1) →
+                              ∑ j ∈ Finset.range (a + 1), FixedRank.Margin.total q (z * t ^ j) (a + 1 - j) ≤ 2 * ↑a →
+                                t ≤ ρ
+'FixedRank.CompactEdge.transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CompactEdge.first_moment {z q t : ℝ} (hz : 0 < z) (hz1 : z < 1) (hq : 0 < q) (hq1 : q ≤ 1) (ht : 0 < t)
+  (ht1 : t ≤ 1) (a : ℕ) :
+  ((1 - q) * FixedRank.CompactEdge.tri a fun i j => ↑i * FixedRank.CompactEdge.weight z q t i j) ≤
+    q * FixedRank.CompactEdge.tri a (FixedRank.CompactEdge.weight z q t)
+'FixedRank.CompactEdge.first_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CompactEdge.last_moment {z q t : ℝ} (hz : 0 < z) (hz1 : z < 1) (hq : 0 < q) (hq1 : q ≤ 1) (ht : 0 < t)
+  (ht1 : t ≤ 1) (a : ℕ) :
+  ((1 - t) * FixedRank.CompactEdge.tri a fun i j => ↑j * FixedRank.CompactEdge.weight z q t i j) ≤
+    t * FixedRank.CompactEdge.tri a (FixedRank.CompactEdge.weight z q t)
+'FixedRank.CompactEdge.last_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CompactEdge.padded_count {a b : ℕ} (hab : a ≤ b) (z q t : ℝ) :
+  ∑ j ∈ Finset.range (b + 1), FixedRank.Margin.total q (z * t ^ j) (a + 1 - j) =
+    FixedRank.CompactEdge.tri a (FixedRank.CompactEdge.weight z q t)
+'FixedRank.CompactEdge.padded_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CompactEdge.uniform {c C : ℝ} (hc : 0 < c) (_Cpos : 0 < C) :
+  ∃ ε ρ,
+    0 < ε ∧
+      0 < ρ ∧
+        ρ < 1 ∧
+          ∃ N,
+            ∀ (a b : ℕ),
+              N ≤ a →
+                a ≤ b →
+                  b ≤ 2 * a →
+                    ∀ (z q t : ℝ),
+                      0 < z →
+                        z < 1 →
+                          0 < t →
+                            t ≤ q →
+                              q ≤ 1 →
+                                FixedRank.CompactEdge.tri a (FixedRank.CompactEdge.weight z q t) = ↑b →
+                                  (c * ↑a ^ 2 ≤
+                                      FixedRank.CompactEdge.tri a fun i j =>
+                                        ↑i * FixedRank.CompactEdge.weight z q t i j) →
+                                    (c * ↑a ≤
+                                        FixedRank.CompactEdge.tri a fun i j =>
+                                          ↑j * FixedRank.CompactEdge.weight z q t i j) →
+                                      (FixedRank.CompactEdge.tri a fun i j =>
+                                            ↑j * FixedRank.CompactEdge.weight z q t i j) ≤
+                                          C * ↑a →
+                                        z ≤ ρ ∧ t ≤ ρ ∧ ε ≤ q ^ (a + 1) ∧ ε ≤ z * t
+'FixedRank.CompactEdge.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.CompactEdge.comparison_data {c C : ℝ} (hc : 0 < c) (hC : 0 < C) :
+  ∃ ε ρ κ,
+    0 < ε ∧
+      0 < ρ ∧
+        ρ < 1 ∧
+          0 < κ ∧
+            ∃ N,
+              ∀ (a b : ℕ),
+                N ≤ a →
+                  a < b →
+                    ↑b ≤ (1 + κ) * ↑a →
+                      ∀ (l : Fin 3 → ℝ),
+                        Antitone l →
+                          (∀ (i : Fin 3), 0 < l i) →
+                            ∑ i, l i = ↑b * ↑a →
+                              c * ↑a ^ 2 ≤ l 1 →
+                                c * ↑a ≤ l 2 →
+                                  l 2 ≤ C * ↑a →
+                                    ∃ z x,
+                                      0 < z ∧
+                                        z ≤ ρ ∧
+                                          x 0 = 1 ∧
+                                            Antitone x ∧
+                                              (∀ (i : Fin 3), 0 < x i ∧ x i ≤ 1) ∧
+                                                (∀ (i j : Fin 3), l i = l j → x i = x j) ∧
+                                                  x 2 ≤ ρ ∧
+                                                    ε ≤ x 1 ^ (a + 1) ∧
+                                                      ε ≤ z * x 2 ∧
+                                                        FixedRank.CompactEdge.tri a
+                                                              (FixedRank.CompactEdge.weight z (x 1) (x 2)) =
+                                                            ↑b ∧
+                                                          (FixedRank.CompactEdge.tri a fun i j =>
+                                                                ↑i * FixedRank.CompactEdge.weight z (x 1) (x 2) i j) =
+                                                              l 1 ∧
+                                                            (FixedRank.CompactEdge.tri a fun i j =>
+                                                                  ↑j * FixedRank.CompactEdge.weight z (x 1) (x 2) i j) =
+                                                                l 2 ∧
+                                                              (∀ r ∈ Finset.Ioc a b,
+                                                                  FixedRank.Shells.scalar z (x 1) (x 2) r ≤
+                                                                    Real.exp (-κ)) ∧
+                                                                (∀ (ψ : Fin 3 → ℝ),
+                                                                    ‖FixedRank.Shells.multiplier a b z x ψ‖ ≤
+                                                                      Real.exp (-κ * ↑(b - a))) ∧
+                                                                  ∀ (μ : FixedRank.Shape 2),
+                                                                    FixedRank.IsShape a b μ →
+                                                                      ∀ (S : Finset (Equiv.Perm (Fin 3))),
+                                                                        S.Nonempty →
+                                                                          (∀ π ∈ S, ∀ (i : Fin 3), l (π i) = l i) →
+                                                                            (FixedRank.Compare a b μ ↔
+                                                                              (FixedRank.Extraction.average 3 fun ψ =>
+                                                                                    FixedRank.Shells.corrected a b μ z x
+                                                                                        S ψ *
+                                                                                      FixedRank.Shells.multiplier a b z
+                                                                                        x ψ).re ≤
+                                                                                (FixedRank.Extraction.average 3
+                                                                                    (FixedRank.Shells.corrected a b μ z
+                                                                                      x S)).re)
+'FixedRank.CompactEdge.comparison_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited CompactEdge.Lower, 6 theorem declarations
+Audited CompactEdge.Triangle, 7 theorem declarations
+Audited CompactEdge.Slopes, 3 theorem declarations
+Audited CompactEdge.Peak, 3 theorem declarations
+Audited CompactEdge.Transverse, 6 theorem declarations
+Audited CompactEdge.Ties, 1 theorem declarations
+Audited CompactEdge.Means, 7 theorem declarations
+Audited CompactEdge.Uniform, 5 theorem declarations
+Audited CompactEdge.Calibrated, 5 theorem declarations
+CompactEdge audit passed for 43 theorem declarations in 9 modules

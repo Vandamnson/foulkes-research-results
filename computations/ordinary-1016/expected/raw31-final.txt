@@ -1,0 +1,10 @@
+source precursor 1 matched 1
+source precursor 2 matched 17
+source precursor 3 matched 217
+source precursor 4 matched 2048
+source precursor 5 matched 2048
+source precursor 6 matched 2048
+source precursor 7 matched 2048
+source precursor 8 matched 2048
+source precursor 9 matched 2048
+matched 3212 source and target samples among 210440370 streamed positions

@@ -1,0 +1,71 @@
+FixedRank.BinarySource.pick_eq {b : ℕ} {v : FixedRank.Shape 2} (h : FixedRank.mass v = b) :
+  ↑(FixedRank.BinarySource.pick b v) = v 1
+'FixedRank.BinarySource.pick_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinarySource.recover_row {b : ℕ} {v w : FixedRank.Shape 2} (hv : FixedRank.mass v = b)
+  (hw : FixedRank.mass w = b) (h1 : FixedRank.BinarySource.pick b v = FixedRank.BinarySource.pick b w)
+  (h2 : v 2 = w 2) : v = w
+'FixedRank.BinarySource.recover_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinarySource.ordered (b : ℕ) (s : Multiset (FixedRank.Shape 2)) :
+  ∃ w, ↑w = s ∧ List.Pairwise (fun x1 x2 => x1 ≤ x2) (List.map (FixedRank.BinarySource.pick b) w)
+'FixedRank.BinarySource.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinarySource.component_sum (s : Multiset (FixedRank.Shape 2)) (i : Fin 3) :
+  (Multiset.map (fun v => v i) s).sum = s.sum i
+'FixedRank.BinarySource.component_sum' depends on axioms: [propext, Quot.sound]
+FixedRank.BinarySource.binary_record {a b : ℕ} {l : FixedRank.Shape 2} (s : FixedRank.BinarySource.Config3 a b l) :
+  ∃ u, ↑↑u = Multiset.map (FixedRank.BinarySource.pick b) ↑s
+'FixedRank.BinarySource.binary_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinarySource.ordered_record {a b : ℕ} {l : FixedRank.Shape 2} (s : FixedRank.BinarySource.Config3 a b l)
+  (w : List (FixedRank.Shape 2)) (hw : ↑w = ↑s) : ∃ y, ↑y = List.map (fun v => v 2) w
+'FixedRank.BinarySource.ordered_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinarySource.recover_list {b : ℕ} {w z : List (FixedRank.Shape 2)} (hw : ∀ v ∈ w, FixedRank.mass v = b)
+  (hz : ∀ v ∈ z, FixedRank.mass v = b)
+  (h1 : List.map (FixedRank.BinarySource.pick b) w = List.map (FixedRank.BinarySource.pick b) z)
+  (h2 : List.map (fun v => v 2) w = List.map (fun v => v 2) z) : w = z
+'FixedRank.BinarySource.recover_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinarySource.source (a b : ℕ) (l : FixedRank.Shape 2) :
+  (FixedRank.weightCount a b fun i => ↑(l i)) ≤
+    FixedRank.binaryCount a b (l 1) * Nat.card (FixedRank.BinaryBridge.Word (l 2) a (l 2))
+'FixedRank.BinarySource.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinarySource.listWord_bijective (a s : ℕ) : Function.Bijective (FixedRank.BinarySource.listWord a s)
+'FixedRank.BinarySource.listWord_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinarySource.word_card_choose_sum (a s : ℕ) :
+  Nat.card (FixedRank.BinaryBridge.Word s a s) = (s + a - 1).choose s
+'FixedRank.BinarySource.word_card_choose_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinarySource.word_card (a s : ℕ) (ha : 1 ≤ a) :
+  Nat.card (FixedRank.BinaryBridge.Word s a s) = (s + a - 1).choose (a - 1)
+'FixedRank.BinarySource.word_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinarySource.choose_bound (a s : ℕ) (ha : 1 ≤ a) : (s + a - 1).choose (a - 1) ≤ (s + a).choose a
+'FixedRank.BinarySource.choose_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinarySource.word_card_le (a s : ℕ) : Nat.card (FixedRank.BinaryBridge.Word s a s) ≤ (s + a).choose a
+'FixedRank.BinarySource.word_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinarySource.schur_upper {a b : ℕ} {l : FixedRank.Shape 2} (ha : 1 ≤ a) (hl : FixedRank.IsShape a b l) :
+  ↑(FixedRank.coeff a b l) ≤ ↑(FixedRank.binaryCount a b (l 1)) * ↑((l 2 + a - 1).choose (a - 1))
+'FixedRank.BinarySource.schur_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinarySource.sufficient (J : ℕ) {δ : ℝ} (hδ : 0 < δ) :
+  ∃ N C,
+    ∀ (a b B m : ℕ),
+      N ≤ a →
+        b ≤ a ^ 2 →
+          b = B + m →
+            m ≤ J * a →
+              ∀ (l ν μ : FixedRank.Shape 2),
+                FixedRank.IsShape a b l →
+                  FixedRank.IsShape B a ν →
+                    ν 2 = 0 →
+                      FixedRank.IsShape m a μ →
+                        ν + μ = l → C * a ^ 2 ≤ l 1 → FixedRank.BinarySource.Gain δ m a μ → FixedRank.Compare a b l
+'FixedRank.BinarySource.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinarySource.composition_cost {a s : ℕ} (ha : 1 ≤ a) :
+  ↑((s + a - 1).choose (a - 1)) ≤ Real.exp ↑a * (1 + ↑s / ↑a) ^ a
+'FixedRank.BinarySource.composition_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinarySource.binary_cost {a m : ℕ} (hm : m ≤ 4 * a) : ↑((a + m).choose a) ≤ 32 ^ a
+'FixedRank.BinarySource.binary_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinarySource.margin_cost {a m s : ℕ} (ha : 1 ≤ a) (hm : m ≤ 4 * a) :
+  Real.exp (1 * ↑a) * ↑((a + m).choose a) * ↑((s + a - 1).choose (a - 1)) ≤
+    (Real.exp 3 * (2 * (1 + 15) * (1 + ↑s / ↑a))) ^ a
+'FixedRank.BinarySource.margin_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited BinarySource.Compositions, 8 theorem declarations
+Audited BinarySource.Source, 11 theorem declarations
+Audited BinarySource.Margin, 6 theorem declarations
+Audited BinarySource.Cost, 4 theorem declarations
+BinarySource audit passed for 29 theorem declarations in 4 modules

@@ -1,0 +1,69 @@
+An explicit interval for odd exterior multipliers
+6 December 2026 | Computer-assisted research draft
+
+Keep M=2p+1, N the odd number among p+1 and p+2, and Q_z as
+in strip-odd-multipliers.txt. Its multiplier theorem holds in
+the following explicit range, without an unspecified cutoff.
+           M>=19 odd,    N<=A<=2M-3,    0<=u<=p,    z>=1.
+There is exactly one possible failure, at u=p, z=p-1, A=M,
+M congruent to 1 modulo 4. In that case the coefficient at [1]
+is -1. This is a result about a sufficient multiplier condition,
+not a negative Foulkes multiplicity.
+
+1. Reduction
+
+The proof of Section 2 there only needs the following assertion.
+For 3<=r<=p and odd N-2<=H<=2M-3,
+        mu_H(G(M,r)-G(M,r-1)) >= 0.                              (1)
+Indeed when L=u-z>=2, telescope. For L=0 or 1 and R>=3 start
+with G(M,3)-G(M,L) instead. At L=0 the subtracted term [1]
+is outside the interval. At L=1, G(M,3) contains [M] since
+its multiplicity equals [x^(M-4)] 1/((1-x^2)(1-x^3)).
+To see this, expand at the top of the rectangle. The first
+numerator loss comes at M-2, and M-4 is representable by twos
+and threes. The cases R=1,2 are handled separately as before.
+
+The two-row parity theorem supplies [2]Q_z and the Wronskian
+theorem supplies [N]Q_z in the R>=3 case. As before, when j<N
+one unpaired term at A or A-2 is all that is needed, and for
+j>=N the two step sizes alone suffice. Thus (1) suffices.
+
+2. Exact verification
+
+Run python3 -B check_strip_odd_effective.py with SymPy installed
+and assertions enabled. For 19<=M<=349 the finite routine uses
+ordinary Gaussian arrays by Pascal recurrence and checks (1)
+directly. For M>=351, r>=32 use adjacent-midpoint.txt Section 1.
+
+For 3<=r<=31, M>=351 put H=2L+1 and write L=cp+q with
+c=0 or 1, p=q+v+1, q,v nonnegative. This exhausts the interval
+since H<=4p-1. As in adjacent-low.txt, let P_h be the continued
+coefficient function of product_(a=2)^h(1-x^a)^(-1). At h=r
+and h=r-1 the ordinary multiplicity at H is
+   sum_(S subset {0,...,h-1}, h-2s>c) (-1)^s P_h(X),
+   X=(h-2s-c)p-q-h(h-1)/2-s+sum S,       s=|S|.                  (2)
+Here we use just one first difference. Expanding the numerator
+of the ordinary Gaussian immediately gives this formula with
+negative indices set to zero. If h-2s<=c then X<0. In retained
+terms X>=1-h(h-1)/2-s+s(s-1)/2>=-h(h-1)/2. This is strictly
+above -sum_(j=2)^h j, so continuation agrees with zero at all
+negative arguments used, by small-odd-transfer.txt Section 2.
+Also |X|<=hp.
+
+The checker builds the exact polynomial contribution of the
+pole at 1 in (2), with the two h signs subtracted. For every
+other root order d, with residue polynomials B_j, it subtracts
+the absolute error bound for each h given by
+     2^(h-1) sum_t (max_(j mod d) |[X^t] B_j(X)|) h^t p^t.
+There are at most 2^(h-1) retained subsets, which justifies
+the bound. As in adjacent-low.txt, data groups subsets by size
+and sum, cost gives this error and poly takes the difference
+less both errors. Exact partial fractions and shifted coefficient
+checks use check_small_odd_transfer.py.
+
+For c=0, q=(H-1)/2>=(N-3)/2>=85. For c=1, p>=175 ensures
+q>=85 or v>=85. The program checks that all coefficients of
+the lower polynomial after the indicated shift by 85 in either
+required variable are nonnegative. Hence it is nonnegative
+throughout the required quadrant. The transcript is in
+strip-odd-effective-checks.txt.

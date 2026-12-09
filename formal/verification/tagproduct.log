@@ -1,0 +1,116 @@
+FixedRank.TagProduct.observed.{u_1, u_3, u_4, u_5, u_6, u_7} {K : Type u_1} {X : Type u_3} {Y : Type u_4} {Z : Type u_5}
+  {A : Type u_6} {B : Type u_7} [Field K] [AddCommGroup X] [Module K X] [AddCommGroup Y] [Module K Y] [AddCommGroup Z]
+  [Module K Z] [Module.Finite K Z] [AddCommGroup A] [Module K A] [AddCommGroup B] [Module K B] {C : ℕ} (x : X →ₗ[K] A)
+  (z : Z →ₗ[K] B) (P : X → Y →ₗ[K] Z) (cap : Module.finrank K ↥x.range ≤ C)
+  (prod : ∀ (v : X) (w : Y), z ((P v) w) = 0 ↔ x v = 0 ∨ w = 0) :
+  Module.finrank K ↥x.range * Module.finrank K Y ≤ C * Module.finrank K ↥z.range
+'FixedRank.TagProduct.observed' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TagProduct.filtration.{u_1, u_2, u_3, u_4, u_5, u_6, u_7} {K : Type u_1} {ι : Type u_2} {X : Type u_3}
+  {Y : Type u_4} {Z : Type u_5} {A : Type u_6} {B : Type u_7} [Field K] [AddCommGroup X] [Module K X]
+  [Module.Finite K X] [AddCommGroup Y] [Module K Y] [AddCommGroup Z] [Module K Z] [Module.Finite K Z] [AddCommGroup A]
+  [Module K A] [AddCommGroup B] [Module K B] {C : ℕ} (S : Finset ι) (x : ι → X →ₗ[K] A) (z : ι → Z →ₗ[K] B)
+  (P : X → Y →ₗ[K] Z) (sep : ∀ (v : X), (∀ i ∈ S, (x i) v = 0) → v = 0)
+  (cap : ∀ i ∈ S, Module.finrank K ↥(x i).range ≤ C)
+  (prod : ∀ (v : X) (w : Y), ∀ i ∈ S, (z i) ((P v) w) = 0 ↔ (x i) v = 0 ∨ w = 0) :
+  Module.finrank K X * Module.finrank K Y ≤ C * Module.finrank K Z
+'FixedRank.TagProduct.filtration' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TagProduct.split_tag (s : Multiset (FixedRank.Shape 2)) :
+  FixedRank.TagProduct.tag s + FixedRank.TagProduct.binaryPart s = s
+'FixedRank.TagProduct.split_tag' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TagProduct.tag_add (s t : Multiset (FixedRank.Shape 2)) :
+  FixedRank.TagProduct.tag (s + t) = FixedRank.TagProduct.tag s + FixedRank.TagProduct.tag t
+'FixedRank.TagProduct.tag_add' depends on axioms: [propext, Quot.sound]
+FixedRank.TagProduct.tag_zero_of_sum {s : Multiset (FixedRank.Shape 2)} (h : s.sum 2 = 0) :
+  FixedRank.TagProduct.tag s = 0
+'FixedRank.TagProduct.tag_zero_of_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TagProduct.restore_second {b : ℕ} {v : FixedRank.Shape 2} (hb : ∑ i, v i = b) (hv : v 2 = 0) :
+  FixedRank.TagProduct.restore (FixedRank.TagProduct.second b v) = v
+'FixedRank.TagProduct.restore_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TagProduct.restore_binary {b : ℕ} {s : Multiset (FixedRank.Shape 2)} (hbs : ∀ v ∈ s, ∑ i, v i = b) :
+  Multiset.map FixedRank.TagProduct.restore
+      (Multiset.map (FixedRank.TagProduct.second b) (FixedRank.TagProduct.binaryPart s)) =
+    FixedRank.TagProduct.binaryPart s
+'FixedRank.TagProduct.restore_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TagProduct.code_eq {m : ℕ} {s : Multiset (FixedRank.Shape 2)} (b : ℕ) (hs : s.card = m) :
+  ↑(FixedRank.TagProduct.code b m s) =
+    Multiset.map (FixedRank.TagProduct.second b) (FixedRank.TagProduct.binaryPart s) +
+      Multiset.replicate (FixedRank.TagProduct.tag s).card 0
+'FixedRank.TagProduct.code_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TagProduct.tag_code_injective {b m : ℕ} {s t : Multiset (FixedRank.Shape 2)} (hs : s.card = m)
+  (ht : t.card = m) (hbs : ∀ v ∈ s, ∑ i, v i = b) (hbt : ∀ v ∈ t, ∑ i, v i = b)
+  (htag : FixedRank.TagProduct.tag s = FixedRank.TagProduct.tag t)
+  (hcode : FixedRank.TagProduct.code b m s = FixedRank.TagProduct.code b m t) : s = t
+'FixedRank.TagProduct.tag_code_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TagProduct.code_card (b m : ℕ) : Nat.card (Sym (Fin (b + 1)) m) = (b + m).choose b
+'FixedRank.TagProduct.code_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TagProduct.chop_invariant.{u_1} {a b : ℕ} {ι : Type u_1} [DecidableEq ι]
+  (t : Multiset (FixedRank.Shape 2) → ι) (i : ι) {f : FixedRank.Radial.Words.GridFun a b 2}
+  (hf : f ∈ FixedRank.Radial.Words.invariant a b 2) :
+  FixedRank.TagProduct.chop t i f ∈ FixedRank.Radial.Words.invariant a b 2
+'FixedRank.TagProduct.chop_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TagProduct.chop_sym.{u_1} {a b : ℕ} {ι : Type u_1} [DecidableEq ι] (t : Multiset (FixedRank.Shape 2) → ι)
+  (i : ι) (f : FixedRank.Radial.Words.GridFun a b 2) :
+  FixedRank.TagProduct.chop t i (FixedRank.Radial.Words.symGrid f) =
+    FixedRank.Radial.Words.symGrid (FixedRank.TagProduct.chop t i f)
+'FixedRank.TagProduct.chop_sym' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TagProduct.binary_support {a b : ℕ} {p : FixedRank.Exponent 2} (hp : p 2 = 0)
+  (v : ↥(FixedRank.Radial.Words.HighGrid a b p)) (w : FixedRank.Radial.Words.Grid a b 2) (hw : ↑↑↑v w ≠ 0) :
+  (FixedRank.Radial.Words.pack w).sum 2 = 0
+'FixedRank.TagProduct.binary_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TagProduct.chop_tensor.{u_1} {a b c : ℕ} {p : FixedRank.Exponent 2} {ι : Type u_1} [DecidableEq ι]
+  (t : Multiset (FixedRank.Shape 2) → ι) (ht : ∀ (s u : Multiset (FixedRank.Shape 2)), s.sum 2 = 0 → t (s + u) = t u)
+  (i : ι) (hp : p 2 = 0) (v : ↥(FixedRank.Radial.Words.HighGrid a b p)) (f : FixedRank.Radial.Words.GridFun c b 2) :
+  FixedRank.TagProduct.chop t i (FixedRank.Radial.Words.tensorGrid (↑↑↑v) f) =
+    FixedRank.Radial.Words.tensorGrid (↑↑↑v) (FixedRank.TagProduct.chop t i f)
+'FixedRank.TagProduct.chop_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TagProduct.part_zero.{u_1} {a b c : ℕ} {p q : FixedRank.Exponent 2} {ι : Type u_1} [DecidableEq ι]
+  (t : Multiset (FixedRank.Shape 2) → ι) (ht : ∀ (s u : Multiset (FixedRank.Shape 2)), s.sum 2 = 0 → t (s + u) = t u)
+  (hp : p 2 = 0) (g : ↥(FixedRank.Radial.Words.HighGrid c b q)) (v : ↥(FixedRank.Radial.Words.HighGrid a b p)) (i : ι) :
+  (FixedRank.TagProduct.part t (a + c) b (p + q) i) ((FixedRank.Radial.Words.multiplyHigh a p g) v) = 0 ↔
+    (FixedRank.TagProduct.part t c b q i) g = 0 ∨ v = 0
+'FixedRank.TagProduct.part_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TagProduct.separates.{u_1} {b c : ℕ} {q : FixedRank.Exponent 2} {ι : Type u_1} [DecidableEq ι]
+  (t : Multiset (FixedRank.Shape 2) → ι) (g : ↥(FixedRank.Radial.Words.HighGrid c b q))
+  (h :
+    ∀ i ∈ Finset.image (fun w => t (FixedRank.Radial.Words.pack w)) Finset.univ,
+      (FixedRank.TagProduct.part t c b q i) g = 0) :
+  g = 0
+'FixedRank.TagProduct.separates' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TagProduct.fiber_bound.{u_1, u_2} {X : Type u_1} {I : Type u_2} [Fintype I] (S : Submodule ℂ (X → ℂ))
+  (active : X → Prop) (key : X → I) (hs : ∀ f ∈ S, ∀ (x : X), ¬active x → f x = 0)
+  (he : ∀ f ∈ S, ∀ (x y : X), active x → active y → key x = key y → f x = f y) : Module.finrank ℂ ↥S ≤ Nat.card I
+'FixedRank.TagProduct.fiber_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TagProduct.observation_bound (a b : ℕ) (p : FixedRank.Exponent 2) (i : Multiset (FixedRank.Shape 2)) :
+  Module.finrank ℂ ↥(FixedRank.TagProduct.part FixedRank.TagProduct.tag a b p i).range ≤ (b + a).choose b
+'FixedRank.TagProduct.observation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TagProduct.grid_product {a b c : ℕ} {p : FixedRank.Exponent 2} (hp : p 2 = 0) (q : FixedRank.Exponent 2) :
+  Module.finrank ℂ ↥(FixedRank.Radial.Words.HighGrid c b q) *
+      Module.finrank ℂ ↥(FixedRank.Radial.Words.HighGrid a b p) ≤
+    (b + c).choose b * Module.finrank ℂ ↥(FixedRank.Radial.Words.HighGrid (a + c) b (p + q))
+'FixedRank.TagProduct.grid_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TagProduct.coefficient_product {a b c : ℕ} {l m : FixedRank.Shape 2} (hl : FixedRank.IsShape a b l)
+  (hm : FixedRank.IsShape c b m) (hz : l 2 = 0) :
+  FixedRank.coeff c b m * FixedRank.coeff a b l ≤ ↑((b + c).choose b) * FixedRank.coeff (a + c) b (l + m)
+'FixedRank.TagProduct.coefficient_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.TagProduct.lift_loss (J : ℕ) {δ : ℝ} (hδ : 0 < δ) :
+  ∃ N C,
+    ∀ (a b B m : ℕ),
+      N ≤ a →
+        b ≤ a ^ 2 →
+          b = B + m →
+            m ≤ J * a →
+              ∀ (ν μ : FixedRank.Shape 2),
+                FixedRank.IsShape B a ν →
+                  ν 2 = 0 →
+                    FixedRank.IsShape m a μ →
+                      C * a ^ 2 ≤ (ν + μ) 1 →
+                        ↑(FixedRank.binaryCount a b ((ν + μ) 1)) * ↑(FixedRank.coeff m a μ) ≤
+                          Real.exp (δ * ↑a) * ↑((a + m).choose a) * ↑(FixedRank.coeff b a (ν + μ))
+'FixedRank.TagProduct.lift_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited TagProduct.Chop, 10 theorem declarations
+Audited TagProduct.Filtration, 2 theorem declarations
+Audited TagProduct.Tags, 24 theorem declarations
+Audited TagProduct.Observe, 2 theorem declarations
+Audited TagProduct.Product, 2 theorem declarations
+Audited TagProduct.Combine, 5 theorem declarations
+TagProduct audit passed for 45 theorem declarations in 6 modules

@@ -1,0 +1,54 @@
+Odd reflection in the exterior comparison
+6 December 2026 | Correction and exact reduction
+
+Write M=2s+1, 0<=u<=s, v=M-u, d=v-u and z>=1. In the notation
+of newton-alt-eight.txt let Q_z=G(M,u+z)-G(M,u-z). Set L=u-z.
+When L<0 the subtracted term vanishes. Otherwise set
+                R=min(u+z,v-z)=L+min(2z,d).
+Then 0<=L<R<=s and Q_z=G(M,R)-G(M,L). Define
+    P(M,r)=G(M,r+2)-G(M,r),    H(M,r)=G(M,r+1)-G(M,r).
+
+If 2z<d the expansion of Q_z is the sum of P(M,L+2i)
+over 0<=i<z. If 2z>d, the correct expansion is
+   Q_z = sum_(0<=i<(d-1)/2) P(M,L+2i) + H(M,R-1).
+This follows by telescoping. The missing adjacent term arises
+because reflection k -> M-k changes parity. In particular, a
+proof for all [2]P would leave a separate comparison for [2]H.
+Every [2]H(M,r) for 0<=r<s actually occurs as [2]Q_z by
+taking u=s and z=s-r.
+
+The endpoint is a genuine obstruction to one proposed sufficient
+condition. For M>=5 odd, u=s and z=s, one has Q_z=[M]-[1], so
+                   [2]Q_z = [M+1]+[M-1]-[2].
+Its multiplicity at [2] is -1. More generally [2b]Q_z for b>=1
+is genuine precisely when 4b>=M+1, by Clebsch-Gordan. The shortest
+length in [2b][M] is |M-2b|+1 and the required length is 2b.
+This pinpoints how large a multiplier can pay for the defect.
+The obstruction concerns a sufficient term-by-term comparison.
+Neither the ordinary Foulkes difference nor the third-part-eight
+proof requires this false uniform sign.
+
+For r>=1 the adjacent comparison [2]H(M,r)>=0 is a separate
+research question. It holds in the finite test below. Cancellation
+gives H(M,r)=[s-r]G(M+1,r+1)/[s+1]. Indeed the numerator
+[M-r]-[r+1] equals (x^(s+1)+x^(-s-1))[s-r], and the same
+cosine factor cancels from [M+1]. Thus when s is even, s+1
+is an odd bracket giving an unconditional multiplier.
+Run python3 -B check_odd_reflection.py and compare the transcript
+in odd-reflection-checks.txt.
+
+Uniform consequence of the Wronskian argument
+
+There is a replacement valid for every odd M=2s+1. Both
+                  [s+1] Q_z and [s+2] Q_z
+are genuine for all u,z as above. If L<0 this is immediate.
+Otherwise telescope directly in adjacent steps H(M,i) for
+L<=i<R<=s and apply odd-adjacent-wronskian.txt with t=s+1
+to each summand. Consequently [s+1] is the smallest bracket
+length which works uniformly at fixed M>=3. For necessity
+take u=s,z=s. At this endpoint [b]([M]-[1]) is genuine
+exactly when 2b>=M+1 by the same tensor calculation as above.
+For M=1 the minimum positive length is 1 as well.
+
+This does not permit division by either bracket. At large coprime
+ranks a separate result in adjacent-midpoint.txt supplies [2]H.

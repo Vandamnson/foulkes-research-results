@@ -1,0 +1,154 @@
+FixedRank.PowerEdge.radius {r a : ℕ} (hr : 0 < r) (ha : 0 < a) :
+  0 < FixedRank.PowerEdge.rad r a ∧
+    FixedRank.PowerEdge.rad r a < 1 ∧
+      1 / (1 - FixedRank.PowerEdge.rad r a) = 1 + ↑r / ↑a ∧ Real.exp (-↑a) ≤ FixedRank.PowerEdge.rad r a ^ r
+'FixedRank.PowerEdge.radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.PowerEdge.cost {z : ℝ} {x : Fin 3 → ℝ} (hz : 0 < z) (hz2 : z ≤ 1 / 2) (hx0 : x 0 = 1) (hq : 0 < x 1 ∧ x 1 < 1)
+  (ht : 0 < x 2 ∧ x 2 < 1) (b : ℕ) :
+  -Real.log (FixedRank.Conditioned.prefactor b z x) ≤ 1 / (1 - x 1) * (2 * (z * (1 / (1 - x 2))))
+'FixedRank.PowerEdge.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.PowerEdge.scalar {a : ℕ} {X P Q M : ℝ} (hX : 0 < X) (hp : Real.exp (-↑a) ≤ P)
+  (hq : Real.exp (-↑a) * Real.exp (-↑a) ≤ Q) (h : P * (1 / X) ^ a * (Q * M) ≤ 1) : M ≤ (Real.exp 3 * X) ^ a
+'FixedRank.PowerEdge.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.PowerEdge.source {a b : ℕ} {l : FixedRank.Shape 2} (hl : FixedRank.IsShape a b l) (ha : 1 ≤ a) (hr : 0 < l 1)
+  (hs : 0 < l 2) : ↑(FixedRank.coeff a b l) ≤ (Real.exp 3 * (2 * (1 + ↑(l 1) / ↑a ^ 2) * (1 + ↑(l 2) / ↑a))) ^ a
+'FixedRank.PowerEdge.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.PowerEdge.balanced_parts {a b m k p r s L : ℕ} (he : p + r + s = b * a) (hord : r ≤ p) (hb : b = m + 2 * k)
+  (hsmall : 3 * s ≤ m * a) (hlarge : m * a + L ≤ r) :
+  ∃ u,
+    ∃ v ≤ u,
+      s ≤ v ∧ u ≤ v + 1 ∧ u + v + s = m * a ∧ u ≤ p ∧ v ≤ r ∧ r - v ≤ p - u ∧ L ≤ r - v ∧ p - u + (r - v) = 2 * k * a
+'FixedRank.PowerEdge.balanced_parts' depends on axioms: [propext, Quot.sound]
+FixedRank.PowerEdge.sorted {p r s : ℕ} (hr : r ≤ p) (hs : s ≤ r) : Antitone ![p, r, s]
+'FixedRank.PowerEdge.sorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.PowerEdge.transfer :
+  ∃ L N,
+    ∀ (a b m : ℕ),
+      N ≤ a →
+        m + N ≤ b →
+          ∀ (k : ℕ),
+            b = m + 2 * k →
+              ∀ (l : FixedRank.Shape 2),
+                FixedRank.IsShape a b l →
+                  3 * l 2 ≤ m * a →
+                    m * a + L ≤ l 1 →
+                      ∃ μ,
+                        FixedRank.IsShape m a μ ∧
+                          μ 2 = l 2 ∧ μ 0 ≤ μ 1 + 1 ∧ FixedRank.coeff m a μ ≤ FixedRank.coeff b a l
+'FixedRank.PowerEdge.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.PowerEdge.loss {B κ : ℝ} (hb : 0 < B) (hk : 0 < κ) :
+  ∃ N,
+    ∀ (a : ℕ),
+      N ≤ a →
+        ∀ (r F J : ℝ),
+          1 ≤ r →
+            κ ^ 2 ≤ F * J ^ 2 → 0 < J → J ≤ 2 * ↑a → Real.exp (-1 * ↑a) * (↑a ^ 2 * √↑a * J) ≤ B / 2 * (r / ↑a ^ 3 * F)
+'FixedRank.PowerEdge.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.PowerEdge.grouped {ε K κ : ℝ} (he : 0 < ε) (hK : 0 < K) (hκ : 0 < κ) (D : ℝ) :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        ∀ (l : FixedRank.Shape 2),
+          Antitone l →
+            ∀ (z : ℝ) (x : Fin 3 → ℝ),
+              FixedRank.ScaleWeyl.Control a ε K κ z x →
+                x 1 = 1 →
+                  FixedRank.EdgeWall.width l ^ 2 ≤ D * ↑a ^ 3 →
+                    FixedRank.CompactEdge.tri a (FixedRank.CompactEdge.weight z (x 1) (x 2)) = ↑b →
+                      (FixedRank.CompactEdge.tri a fun i j => ↑i * FixedRank.CompactEdge.weight z (x 1) (x 2) i j) =
+                          (↑(l 0) + ↑(l 1)) / 2 →
+                        (FixedRank.CompactEdge.tri a fun i j => ↑j * FixedRank.CompactEdge.weight z (x 1) (x 2) i j) =
+                            ↑(l 2) →
+                          Real.exp (-1 * ↑a) ≤
+                            (FixedRank.Extraction.average 3
+                                (FixedRank.Shells.corrected a b l z x FixedRank.EdgeWall.swaps)).re
+'FixedRank.PowerEdge.grouped' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.PowerEdge.recover {a m : ℕ} {l : FixedRank.Shape 2} (hl : FixedRank.IsShape m a l) {z : ℝ} {x : Fin 3 → ℝ}
+  (hz : 0 < z) (hz1 : z < 1) (hx : ∀ (i : Fin 3), 0 < x i ∧ x i ≤ 1) (htie : x 0 = x 1)
+  (ht :
+    Real.exp (-↑a) ≤
+      (FixedRank.Extraction.average 3 (FixedRank.Shells.corrected a m l z x FixedRank.EdgeWall.swaps)).re) :
+  Real.exp (-↑a) ≤ z ^ m * ↑(FixedRank.coeff m a l)
+'FixedRank.PowerEdge.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.PowerEdge.last_cost {a m : ℕ} (ha : 0 < a) {z q t B K s : ℝ} (hm : ↑m ≤ B * ↑a) (hz : 0 < z) (hz1 : z < 1)
+  (hq : 0 < q) (hq1 : q ≤ 1) (ht : 0 < t) (ht1 : t ≤ 1) (hk : z * FixedRank.Tilt.br t (a + 1) ≤ K)
+  (hcount : FixedRank.CompactEdge.tri a (FixedRank.CompactEdge.weight z q t) = ↑m)
+  (hj : (FixedRank.CompactEdge.tri a fun i j => ↑j * FixedRank.CompactEdge.weight z q t i j) = s) (hs : s ≤ ↑a * ↑m) :
+  z * (s / ↑a) ≤ 2 * B * K
+'FixedRank.PowerEdge.last_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.PowerEdge.balanced {B : ℝ} (hB : 0 < B) :
+  ∃ D K u,
+    0 < D ∧
+      0 < K ∧
+        0 < u ∧
+          u ≤ 1 ∧
+            ∃ N,
+              ∀ (a b : ℕ),
+                N ≤ a →
+                  3 * a ≤ b →
+                    ↑b ≤ B * ↑a →
+                      ∀ (l : FixedRank.Shape 2),
+                        FixedRank.IsShape b a l →
+                          l 0 ≤ l 1 + 1 →
+                            D * ↑a ≤ ↑(l 2) →
+                              ↑(l 2) ≤ u * ↑a ^ 2 →
+                                ∃ z,
+                                  0 < z ∧
+                                    z ≤ 1 ∧ z * (↑(l 2) / ↑a) ≤ K ∧ Real.exp (-↑a) ≤ z ^ b * ↑(FixedRank.coeff b a l)
+'FixedRank.PowerEdge.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.PowerEdge.cut {a b J L N : ℕ} (ha : L + N + 1 ≤ a) (hJ : 3 ≤ J) {l : FixedRank.Shape 2}
+  (hl : FixedRank.IsShape a b l) (hr : (J + 2) * a ^ 2 ≤ l 1) (hs : l 2 ≤ a ^ 2) :
+  ∃ m k, J * a ≤ m ∧ m ≤ (J + 1) * a ∧ m + N ≤ b ∧ b = m + 2 * k ∧ 3 * l 2 ≤ m * a ∧ m * a + L ≤ l 1
+'FixedRank.PowerEdge.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.PowerEdge.crossover (p : ℕ) {C K : ℝ} (hc : 0 < C) :
+  ∃ T,
+    1 ≤ T ∧
+      ∀ (a m : ℕ) (R S z : ℝ),
+        (p + 3) * a ≤ m →
+          0 ≤ R →
+            T ≤ S →
+              R ≤ C * S ^ p →
+                0 < z → z ≤ 1 → z * S ≤ K → z ^ m * (Real.exp 3 * (2 * (1 + R) * (1 + S))) ^ a ≤ Real.exp (-↑a)
+'FixedRank.PowerEdge.crossover' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.PowerEdge.dense (p : ℕ) {c C : ℝ} (hc : 0 < c) (hC : 0 < C) :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        a ≤ b →
+          ∀ (l : FixedRank.Shape 2),
+            FixedRank.IsShape a b l →
+              c * ↑a ^ 2 ≤ ↑(l 1) → c * ↑a ≤ ↑(l 2) → ↑(l 1) / ↑a ^ 2 ≤ C * (↑(l 2) / ↑a) ^ p → FixedRank.Compare a b l
+'FixedRank.PowerEdge.dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.PowerEdge.schur_dense (p : ℕ) {c C : ℝ} (hc : 0 < c) (hC : 0 < C) :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        a ≤ b →
+          ∀ (S T : Finset (FixedRank.Shape 2)) (m n : FixedRank.Shape 2 → ℤ),
+            FixedRank.SchurExpansion a b S m →
+              FixedRank.SchurExpansion b a T n →
+                ∀ (l : FixedRank.Shape 2),
+                  FixedRank.IsShape a b l →
+                    c * ↑a ^ 2 ≤ ↑(l 1) → c * ↑a ≤ ↑(l 2) → ↑(l 1) / ↑a ^ 2 ≤ C * (↑(l 2) / ↑a) ^ p → m l ≤ n l
+'FixedRank.PowerEdge.schur_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.PowerEdge.cap {a b : ℕ} {l : FixedRank.Shape 2} (hl : FixedRank.IsShape a b l) (ha : 1 ≤ a) (hb : 1 ≤ b)
+  (hbad : ¬FixedRank.Compare a b l) : ↑(l 1) / ↑a ^ 2 ≤ ↑a
+'FixedRank.PowerEdge.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.PowerEdge.high (p : ℕ) {c C : ℝ} (hc : 0 < c) (hC : 0 < C) :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        a ≤ b →
+          ∀ (l : FixedRank.Shape 2),
+            FixedRank.IsShape a b l →
+              c * ↑a ^ 2 ≤ ↑(l 1) → c * ↑a ≤ ↑(l 2) → ↑a ≤ C * (↑(l 2) / ↑a) ^ p → FixedRank.Compare a b l
+'FixedRank.PowerEdge.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.PowerEdge.bulk_escape {k l : ℕ} (hk : 0 < k) (hl : 0 < l) (x : ℕ → FixedRank.Sample 0)
+  (hx : ∀ (n : ℕ), (x n).Bad ∧ n ≤ (x n).a ∧ (x n).a ≤ k * (x n).s ∧ (x n).a ^ 2 ≤ l * (x n).r) (p : ℕ) (B : ℝ) :
+  ∃ N, ∀ (n : ℕ), N ≤ n → B * (↑(x n).s / ↑(x n).a) ^ p < ↑(x n).r / ↑(x n).a ^ 2 ∧ ↑(x n).r / ↑(x n).a ^ 2 ≤ ↑(x n).a
+'FixedRank.PowerEdge.bulk_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited PowerEdge.Bounds, 33 theorem declarations
+Audited PowerEdge.Target, 9 theorem declarations
+Audited PowerEdge.Dense, 19 theorem declarations
+Audited PowerEdge.Escape, 7 theorem declarations
+PowerEdge audit passed for 68 theorem declarations in 4 modules

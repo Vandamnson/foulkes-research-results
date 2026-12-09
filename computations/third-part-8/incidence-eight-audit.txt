@@ -1,0 +1,262 @@
+Audit of the incidence threshold for the three-row case
+6 December 2026 | Review of bounded-third-part.tex and incidence-threshold.tex
+
+Verdict. I find no gap affecting the three-row conclusion with
+s=T=8. For a>=3 the canonical pullback is injective on the
+multiplicity spaces of (ab-j-8,j,8) when b>=13(a-1)+1.
+Thus the remaining positive odd gaps end at 12a-13, as used
+in eight-uniform.txt. The equality case in the one-root estimate
+matters. The weaker one-root estimate of the original companion
+alone would not yield this threshold.
+
+I checked the steps used by the two notes and give the details
+below. Two simplifications isolate the precise dependencies of
+the three-row result. It suffices to work with one additional
+ordinary variable throughout, and only a weak vanishing statement
+on the universal divisor is needed. Neither the arbitrary-length
+superalgebra argument nor the sharp dimension calculation of first
+sections is needed for this conclusion.
+
+1. Ordinary pullback and the selected degree
+
+Over C put V=C^3 and write U_j for binary forms of degree j.
+The pullback along multiplication of b linear forms sends degree-a
+polynomials in the coefficients of a degree-b form to symmetric
+polynomials of degree a in each of the b factors. This is the
+canonical equivariant map from Sym^a(Sym^b V) to Sym^b(Sym^a V)
+when the forms are on the dual side. A nonzero kernel on a
+three-row multiplicity space contains a highest-weight vector.
+Its degree for the third diagonal coordinate is the third part.
+Thus it suffices to rule out a nonzero relation of total degree
+a in the coefficient blocks and third-coordinate degree exactly 8.
+
+Write the ternary form as
+       f(X,Y)+Z g(X,Y)+sum_(r>=2) Z^r f_r(X,Y),
+with f_r in U_(b-r). The blocks are independent variables before
+pullback. Separate a proposed relation by their multidegrees.
+Let v be the number of g factors, p the number of nonsingleton
+f_r factors, and d_1,...,d_p their degrees in Z. Then
+     W=sum d_i=8-v,       q=a-p-v,        2<=d_i<=8.
+Choose a nonzero block with maximal W and then minimal p. Its
+polarization A is homogeneous of degree q in f and multilinear
+in the p marked forms and v singletons. Equal-size slots are
+symmetric. This polarization is faithful in characteristic zero.
+
+2. Collision extraction without odd letters
+
+On a monic chart put f(x)=product_j(x-z_j), x=X/Y. On the open
+set of distinct z_j, use factors x-z_j+alpha_j Z. Their coefficient
+of Z is an arbitrary polynomial g of degree <=b-1, since
+           alpha_j=g(z_j)/f'(z_j).
+The other coefficients are
+ f_r(x)=f(x) sum_(|I|=r) product_(j in I)
+                    g(z_j)/((x-z_j) f'(z_j)).
+The factor f(x) cancels every selected x-z_j. This formula is the
+ordinary counterpart of (5) in the companion. No exterior signs
+enter. If the selected W is zero the whole relation involves
+only f and g, contradicted by this freedom and homogeneity.
+
+For each selected mark choose d_i distinct roots in a cluster
+c_i+epsilon_i*zeta with zeta running over the d_i-th roots of unity.
+All centers and all other roots are generically distinct. There
+are enough slots since b>=8. Keep g fixed independently of the
+roots. Extract the simultaneous coefficient at
+          product_i epsilon_i^(-d_i(d_i-1)).
+A selection at cluster i costs at most d_i-1 inverse powers of
+epsilon_i. Cross-cluster denominators are units in the formal
+series ring, so there are no other sources of poles. Neither
+the f block nor the free g block introduces poles. Thus any
+contributing term needs at least d_i selections per cluster,
+counting possible reuse across different marks. Maximality of W
+forces equality for every cluster, no selections elsewhere, and
+the top inverse power from each selection.
+
+For one mark group its subset sum by its counts k_i in the
+clusters. Each such sum is invariant under rotating epsilon_i by
+a d_i-th root of unity, which permutes the cluster. Its coefficient
+of order -k_i(d_i-1) therefore vanishes unless d_i divides k_i.
+Within a mark 0<=k_i<=d_i, so each cluster is used in its entirety
+by just one mark. All marked factors must be used, so there are
+at most p such factors. The minimality of p for this W implies
+there are exactly p, yielding a bijection. This excludes terms
+with larger marks that might otherwise combine several clusters.
+In one ordinary third coordinate the surviving multiset of sizes
+uniquely specifies the chosen multidegree.
+
+Set f_0=F product_i(x-c_i)^(d_i) and K_i=f_0/(x-c_i)^(d_i).
+The leading term from the full cluster in f_(d_i) is a nonzero
+scalar depending on its roots and K_i(c_i), times
+                     K_i(x) g(c_i)^(d_i).
+Indeed the derivative at its root has leading coefficient
+d_i zeta^(d_i-1) K_i(c_i), which is nonzero. Permutations of
+equal-size marks give the same scalar and the same polarized
+value. Their factorial is nonzero. The selected coefficient of
+the relation is consequently a nonzero root-dependent scalar
+times
+      product_i g(c_i)^(d_i) A(f_0;K_1,...,K_p;g,...,g).
+For generic centers the displayed product of evaluations is a
+nonzero polynomial in the coefficients of g. The ordinary
+polynomial ring is a domain. Cancelling it and polarizing g gives
+      A(f_0; K_1,...,K_p; w_1,...,w_v)=0                         (I)
+for arbitrary singleton forms w_j. This is stronger than requiring
+them to vanish at the centers. Scaling the residual form and the
+linear factors only scales the multilinear identity. Polynomial
+continuation therefore removes the monic chart and all genericity
+conditions. In particular (I) holds as a polynomial identity in
+F and the linear factors.
+
+3. Single-root restriction and its bundle model
+
+The required input, for d>=2 and N>=d, is injectivity of
+        A(f;H) -> A(ell^d H;H),
+where A has degree q in f in U_N and degree one in H in U_(N-d).
+At q=0 this is immediate. For q>=1 put n=q+1, t=N-d,
+h=(d-1)q. On B=P^n the finite flat universal marked divisor
+pi:D=P^q times P^1 -> B sends (P,v) to Pv. It is finite free
+of rank n on monic charts by adjoining a root of a monic
+polynomial of degree n. Put M=pi_* O(d,0).
+
+By binary duality, evaluating a degree-j binary form on all
+k roots and taking the product identifies Sym^k U_j with
+H^0(P^k,O(j)). More explicitly, pullback from the symmetric
+product to (P^1)^k gives an inclusion into the symmetric
+multidegree-(j,...,j) space. The dimensions on the two sides
+are both binom(k+j,k), giving the identification. Under this
+map the dual restriction on sections is
+  W tensor H^0(B,O(t)) -> H^0(B,M(t)),
+where W is the space of coefficients of P^d, dimension dq+1.
+Indeed ell^(dq) tensor H^(q+1) maps to (ell^d H)^q tensor H,
+which on the marked divisor multiplies the section pulled back
+from Pv by the product of evaluations of ell on P to the d-th
+power. Such evaluations span W. Linear independence of the
+dq+1 coefficient functions follows also by taking P a q-th
+power of a linear form, whose d-th powers span U_(dq).
+
+At a fiber with roots c of multiplicity m_c, the restrictions of
+the coordinate functions of P^d are tested by the jets j<m_c
+of (H(X)/(X-v))^d, with H now denoting the base divisor. The
+jets are nonzero multiples of H(X)^d/(X-c)^(d+j). These are
+polynomials since d+j<=d m_c. Dividing by H(X)^d proves
+independence by distinct principal parts. This checks repeated
+roots as well as simple ones and proves W tensor O -> M onto.
+
+The divisor has bidegree (1,q+1) inside B times P^1. Its defining
+bundle for M is O(d,-d), giving after pushforward
+    0 -> M -> O(d-1)^(q+d) -> O(d)^(d-1) -> 0.
+Thus K=ker(W tensor O -> M) has rank h and determinant O(-h).
+The goal is H^1(K(t))=0.
+
+4. Critical vanishing and endpoint arithmetic
+
+Resolve K=wedge^(h-1) K^* tensor O(-h) using the short exact
+sequence with subbundle M^* of the trivial bundle W^* tensor O.
+In position m the variable bundle is Sym^m M^*(t-h), apart
+from the constant exterior factor. Exactness follows locally
+from the split exterior-power resolution. To kill H^1 it
+suffices to kill H^(m+1) of those terms, for
+0<=m<=min(q,h-1), by the long exact sequences.
+
+For m<q, the symmetric-power resolution of the preceding dual
+presentation of M has twists t-h-m(d-1)-i in position i.
+Only m+i=q can contribute, by line-bundle cohomology on P^(q+1).
+The degree at that position is t-h-m(d-2)-q. At
+              N=(2d-3)q+1
+we have t=h+(q-1)(d-2)-1, so the degree is at least -q-1.
+It has no top cohomology. Increasing N only improves this bound.
+
+For m=q, if present, Serre duality gives the space of sections of
+     Sym^q E^*(u),   E^*=M(1-d),   u=h+q(d-1)-t-q-2.
+At the same endpoint u=d-3 and at larger N this decreases.
+Here is a short independent argument excluding these sections.
+In the ambient divisor coordinates E^* comes from O(1,-d).
+A section of Sym^m E^*(u) is a symmetric section on the m-fold
+fiber product with base twist u+m and marked twists -d. Finite
+flat base change and the projection formula identify the tensor
+product with the pushforward from that fiber product. Invariants
+give the symmetric power in characteristic zero. Over distinct
+roots these fibers are the ordered marked tuples. They detect a
+nonzero section because the pushforward is locally free.
+
+Pull back to ordered roots. Among nonzero tuple restrictions choose
+one with largest single-root occupancy k maximal, attained at c_1.
+The restriction has degree u+m-dk in c_1. On a monic chart lift
+the section to a polynomial in the base coefficients and marked
+coordinates. For each of the m-k slots not at c_1, take the
+difference between its assigned value and the value at c_1,
+holding the base divisor fixed. Every nonempty set of replacements
+gives a tuple with higher occupancy at c_1, hence a zero restriction.
+The iterated difference therefore equals the original restriction.
+It is divisible by the product of all m-k differences c_j-c_1,
+counting repetitions. This forces
+              u+m-dk >= m-k,     u >= (d-1)k >= d-1.
+It contradicts u<=d-3. The argument also covers m=k by the
+nonnegative degree of a nonzero restriction. This proves the
+needed vanishing without any sharp dimension formula.
+
+The stronger order-2l observation of incidence-threshold.tex is
+consistent with this check. In a symmetric polynomial lift the
+order-h Taylor coefficient in a coalescence is polynomial of
+degree <=h in the number of reassigned slots, because a term
+of order h uses increments at at most h distinct positions.
+The two forbidden occupancy ranges give 2l distinct zeros.
+Only the lower bound is used here. No construction of sections
+at equality is needed. When d=2 the term m=q never occurs.
+This completes the improved single-root input.
+
+5. Mixed tensor induction
+
+At a stage with base degree N and current mark size d, fix ell
+and replace the base by ell^d G, this mark by G, and the other
+arguments by ell^d times arbitrary smaller-degree forms. The new
+polynomial has base degree q+1 as a polynomial in G, and its
+binary form degree is N-d. On the remaining incidence locus
+it vanishes by (I). Induction on the number of marks makes
+the smaller tensor identically zero for fixed ell. At no marks
+the base is arbitrary, proving the starting case for induction.
+
+Fix G. The original coefficient tensor in the auxiliary arguments
+is a section in ell of twist dq. On an argument of binary degree
+D=N-d_j, including d_j=1 for a singleton, restriction gives
+  U_D^* tensor O -> U_(D-d)^* tensor O(d).
+It is onto by duality to multiplication. Its kernel is
+O(d-1-D)^d. The order-(d-1) partial derivatives evaluated at
+the root supply d functionals homogeneous of degree D-d+1 in
+ell. In coordinates where the root is a coordinate point they
+are independent and annihilate exactly the forms divisible by
+ell^d. The numerical bounds below ensure D>=d throughout.
+Thus the kernel description is uniform, without exceptional
+root positions.
+
+Filter the tensor restriction kernel by imposing one restriction
+at a time. Earlier targets have twist d, later factors are
+trivial, and the current kernel contributes d-1-D. If there
+are m auxiliary arguments, q+m=a-1 and the maximal degree after
+twisting is
+             dq+d(m-1)+d-1-N+e=d(a-1)+e-1-N,
+where e is the largest auxiliary mark, counting singletons as
+one. When N>=d(a-1)+e every filtration piece has no sections.
+All auxiliary arguments are therefore free. If m=0 there is no
+restriction to remove. The single-root input now applies to the
+remaining base and selected mark, with each auxiliary argument
+independent. It forces A=0.
+
+6. All inequalities at s=T=8
+
+At a stage after removed weight R, N=b-R, the current base
+polynomial degree q' is <=a-1 and R+d<=8. Thus N>=d and
+  R+(2d-3)q'+1 <= 8-d+(2d-3)(a-1)+1 <= 13(a-1)+1.
+The middle expression is increasing in d for a>=3. With an
+auxiliary argument of largest size e we have R+d+e<=8, so
+  R+d(a-1)+e <= 8+d(a-2) <= 8(a-1) <= 13(a-1)+1.
+The inequalities persist for every order of removing marks.
+As a check, enumerating all ordered lists of entries >=2 with
+sum <=8 gives 33 nonempty lists, with 71 single-root stages
+and 58 stages having auxiliary arguments. Set v=8-sum d_i
+and start at a=max(3,p+v), b=13(a-1)+1. The least single-root
+margin is zero, at the one mark of size eight, and the least
+auxiliary margin is twelve. All margins are nondecreasing in a.
+
+Consequently (I) contradicts the choice of a nonzero block.
+This proves the needed large-gap injectivity on three-row
+multiplicity spaces. The audit establishes the bridge required
+in eight-uniform.txt without a new assumption on other tails.

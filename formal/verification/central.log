@@ -1,0 +1,55 @@
+FixedRank.Central.energy_lower {d : ℕ} (g : ℕ) (θ : Fin (d + 1) → ℝ) :
+  FixedRank.Decay.loss d g (FixedRank.Decay.radius θ) ≤
+    FixedRank.Moments.energy g (FixedRank.Moments.center (Fin.cons 0 θ))
+'FixedRank.Central.energy_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Central.powers_error (u v : ℂ) (a : ℕ) {c D : ℝ} (hc : c ≤ 1) (hd : 0 ≤ D) (hu : ‖u‖ ≤ Real.exp (-c))
+  (hv : ‖v‖ ≤ Real.exp (-c)) (he : ‖u - v‖ ≤ D) : ‖u ^ a - v ^ a‖ ≤ ↑a * D * Real.exp 1 * Real.exp (-(↑a * c))
+'FixedRank.Central.powers_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Central.independent_gaussian {d : ℕ} (a g : ℕ) (hg : d + 2 ≤ g) (θ : Fin (d + 1) → ℝ)
+  (hθ : ∀ (i : Fin (d + 1)), |θ i| ≤ Real.pi) :
+  ‖FixedRank.Decay.independent a g θ - FixedRank.Central.gaussian a g θ‖ ≤
+    ↑a * (48 * ↑g ^ 3 * FixedRank.Decay.radius θ ^ 3) * Real.exp 1 *
+      Real.exp (-(↑a * FixedRank.Decay.loss d g (FixedRank.Decay.radius θ)))
+'FixedRank.Central.independent_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Central.integrated_gaussian (d A : ℕ) (hd : 1 ≤ d) :
+  ∃ C,
+    0 < C ∧
+      ∀ (a g : ℕ),
+        1 ≤ a →
+          FixedRank.Decay.threshold d A ≤ g →
+            a ≤ A * g →
+              g ≤ A * a →
+                (FixedRank.Weighted.weighted d fun θ =>
+                        FixedRank.Decay.actual a g θ - FixedRank.Central.gaussian a g θ) *
+                      FixedRank.Weighted.scale d a g ^ FixedRank.Weighted.order d *
+                    √↑a ≤
+                  C
+'FixedRank.Central.integrated_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Central.signed_error {d a g : ℕ} {l : FixedRank.Shape (d + 1)} (hl : FixedRank.IsShape a g l) :
+  ‖↑(FixedRank.coeff a g l) / ↑(FixedRank.Extraction.H a g fun x => 1) - FixedRank.Central.gaussianIntegral a g l‖ ≤
+    FixedRank.Central.wallScale l *
+      FixedRank.Weighted.weighted d fun θ => FixedRank.Decay.actual a g θ - FixedRank.Central.gaussian a g θ
+'FixedRank.Central.signed_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Central.signed_gaussian (d A : ℕ) (hd : 1 ≤ d) :
+  ∃ C,
+    0 < C ∧
+      ∀ (a g : ℕ),
+        1 ≤ a →
+          FixedRank.Decay.threshold d A ≤ g →
+            a ≤ A * g →
+              g ≤ A * a →
+                ∀ (l : FixedRank.Shape (d + 1)),
+                  FixedRank.IsShape a g l →
+                    ‖↑(FixedRank.coeff a g l) / ↑(FixedRank.Extraction.H a g fun x => 1) -
+                              FixedRank.Central.gaussianIntegral a g l‖ *
+                          FixedRank.Weighted.scale d a g ^ FixedRank.Weighted.order d *
+                        √↑a ≤
+                      FixedRank.Central.wallScale l * C
+'FixedRank.Central.signed_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Central.Triangle, 5 theorem declarations
+Audited Central.Powers, 1 theorem declarations
+Audited Central.Lower, 5 theorem declarations
+Audited Central.Gaussian, 5 theorem declarations
+Audited Central.Comparison, 3 theorem declarations
+Audited Central.Signed, 3 theorem declarations
+Central audit passed for 22 theorem declarations in 6 modules

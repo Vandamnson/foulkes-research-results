@@ -1,0 +1,125 @@
+FixedRank.Allocation.assign {T d a b n g C : ℕ} {l : FixedRank.Shape (d + 2)} {p : FixedRank.Placement.CoreSet T d}
+  (hr : p ∈ FixedRank.Placement.relevant T n g l) (hp : FixedRank.Placement.peak p l ≠ 0) (ha : a ≤ n) (hg : a ≤ g)
+  (hab : a < b) (hl : Antitone l) (h₂ : 2 ≤ l 2)
+  (hsep :
+    5 * FixedRank.mass (FixedRank.tail (FixedRank.tail l)) +
+          FixedRank.Allocation.overhead d (FixedRank.mass (FixedRank.tail (FixedRank.tail l))) +
+        FixedRank.Placement.buffer a (l 1) C ≤
+      a) :
+  Nonempty (FixedRank.Allocation.Assignment a b g C p l)
+'FixedRank.Allocation.assign' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Capture.targets_le {d : ℕ} (S : Finset FixedRank.Capture.Target) (a b r : ℕ) (t : FixedRank.Shape d)
+  (hab : a < b) (ht : Antitone t) (hv : ∀ y ∈ S, FixedRank.Capture.valid a r t y) :
+  ∑ y ∈ S, FixedRank.Capture.pay a r t y ≤ FixedRank.Boundary.gainSum (r + FixedRank.mass t) a b r t
+'FixedRank.Capture.targets_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Capture.assigned_sum {T d a b g C R : ℕ} {l : FixedRank.Shape (d + 2)}
+  {S : Finset (FixedRank.Placement.CoreSet T d)} (hrep : ∀ p ∈ S, p ∈ FixedRank.Placement.reps T d)
+  (A : (x : ↥S) → FixedRank.Allocation.Assignment a b g C (↑x) l) (hR : T + FixedRank.Allocation.width d ≤ R)
+  (hV : FixedRank.mass (FixedRank.tail (FixedRank.tail l)) ≤ R) (hab : a < b) (hl : Antitone l) :
+  ↑((a + 2) ^ C) * ∑ x, FixedRank.Placement.peak (↑x) l ≤
+    ↑(Fintype.card (FixedRank.Capture.Rec R)) * ↑(FixedRank.mass (FixedRank.tail (FixedRank.tail l)) + 1) ^ 2 *
+      FixedRank.Boundary.gainSum (l 1 + FixedRank.mass (FixedRank.tail (FixedRank.tail l))) a b (l 1)
+        (FixedRank.tail (FixedRank.tail l))
+'FixedRank.Capture.assigned_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Capture.bound {d a b n g C : ℕ} {l : FixedRank.Shape (d + 2)} (ha : a ≤ n) (hg : a ≤ g) (hab : a < b)
+  (hl : Antitone l) (h₂ : 2 ≤ l 2)
+  (hsep :
+    5 * FixedRank.mass (FixedRank.tail (FixedRank.tail l)) +
+          FixedRank.Allocation.overhead d (FixedRank.mass (FixedRank.tail (FixedRank.tail l))) +
+        FixedRank.Placement.buffer a (l 1) C ≤
+      a) :
+  ↑((a + 2) ^ C) * FixedRank.Placement.peakSum n g l ≤
+    ↑((2 * FixedRank.mass (FixedRank.tail l) + FixedRank.Allocation.width d + 2) ^ 16) *
+        ↑(FixedRank.mass (FixedRank.tail (FixedRank.tail l)) + 1) ^ 2 *
+      FixedRank.Boundary.gainSum (FixedRank.mass (FixedRank.tail l)) a b (l 1) (FixedRank.tail (FixedRank.tail l))
+'FixedRank.Capture.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Capture.short_comparison (d : ℕ) :
+  ∃ N,
+    ∀ (a b : ℕ) (l : FixedRank.Shape (d + 2)),
+      N ≤ a →
+        a < b →
+          Antitone l →
+            2 ≤ l 2 →
+              l 1 ≤ a ^ 2 →
+                5 * FixedRank.mass (FixedRank.tail (FixedRank.tail l)) +
+                        FixedRank.Allocation.overhead d (FixedRank.mass (FixedRank.tail (FixedRank.tail l))) +
+                      FixedRank.Placement.buffer a (l 1) 52 ≤
+                    a →
+                  FixedRank.coeff a b l ≤ FixedRank.coeff b a l
+'FixedRank.Capture.short_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Capture.short_eventually {d : ℕ} (x : ℕ → FixedRank.Sample d)
+  (ha : Filter.Tendsto (fun n => (x n).a) Filter.atTop Filter.atTop)
+  (hx : ∀ᶠ (n : ℕ) in Filter.atTop, (x n).a ≤ (x n).b ∧ FixedRank.IsShape (x n).a (x n).b (x n).l)
+  (hv : (fun n => ↑(x n).belowTwo) =o[Filter.atTop] fun n => ↑(x n).a)
+  (hr : (fun n => √↑(x n).r * Real.log (↑(x n).a + 2)) =o[Filter.atTop] fun n => ↑(x n).a) :
+  ∀ᶠ (n : ℕ) in Filter.atTop, FixedRank.coeff (x n).a (x n).b (x n).l ≤ FixedRank.coeff (x n).b (x n).a (x n).l
+'FixedRank.Capture.short_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Capture.schur_short_eventually {d : ℕ} (x : ℕ → FixedRank.Sample d)
+  (ha : Filter.Tendsto (fun n => (x n).a) Filter.atTop Filter.atTop)
+  (hx : ∀ᶠ (n : ℕ) in Filter.atTop, (x n).a ≤ (x n).b ∧ FixedRank.IsShape (x n).a (x n).b (x n).l)
+  (hv : (fun n => ↑(x n).belowTwo) =o[Filter.atTop] fun n => ↑(x n).a)
+  (hr : (fun n => √↑(x n).r * Real.log (↑(x n).a + 2)) =o[Filter.atTop] fun n => ↑(x n).a) :
+  ∀ᶠ (n : ℕ) in Filter.atTop,
+    ∀ (S T : Finset (FixedRank.Shape (d + 2))) (c e : FixedRank.Shape (d + 2) → ℤ),
+      FixedRank.SchurExpansion (x n).a (x n).b S c →
+        FixedRank.SchurExpansion (x n).b (x n).a T e → c (x n).l ≤ e (x n).l
+'FixedRank.Capture.schur_short_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BulkCheck.Saddle.variance_lower {a B K m : ℕ} {u v w : ℝ} (s : FixedRank.BulkCheck.Saddle a B u v w)
+  (hk : 1 ≤ K) (hm : 1 ≤ m) (ha : a = K * m) (hb : B = 2 * K + 1) : ↑K ^ 3 * ↑a ≤ FixedRank.BulkCheck.variance a u v w
+'FixedRank.BulkCheck.Saddle.variance_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BulkCheck.no_uniform_variance :
+  ¬∃ C B₀,
+      ∀ (B : ℕ),
+        B₀ ≤ B →
+          ∃ a₀,
+            ∀ (a : ℕ),
+              a₀ ≤ a →
+                B < a →
+                  ∃ u v w, FixedRank.BulkCheck.Saddle a B u v w ∧ FixedRank.BulkCheck.variance a u v w ≤ C * ↑B ^ 2 * ↑a
+'FixedRank.BulkCheck.no_uniform_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BulkCheck.choose_cutoff {c δ : ℝ} (hc : 0 < c) (hδ : 0 < δ) (C : ℝ) :
+  ∀ᶠ (B : ℕ) in Filter.atTop,
+    ∀ (M : ℝ),
+      0 < M →
+        ∀ (k : ℕ), ∀ᶠ (a : ℕ) in Filter.atTop, M * ↑a ^ k * Real.exp (C * Real.exp (-(δ * ↑B)) * ↑a) ≤ Real.exp (c * ↑a)
+'FixedRank.BulkCheck.choose_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Allocation.Blocks, 6 theorem declarations
+Audited Allocation.Positive, 5 theorem declarations
+Audited Capture.Payment, 2 theorem declarations
+Audited Capture.SmallCode, 9 theorem declarations
+Audited Capture.Cutoff, 1 theorem declarations
+Audited Capture.LogBound, 5 theorem declarations
+Audited Capture.Variance, 4 theorem declarations
+Audited Allocation.ProdBlock, 6 theorem declarations
+Audited Allocation.Trivial, 5 theorem declarations
+Audited Allocation.Evaluate, 4 theorem declarations
+Audited Capture.VarianceFailure, 8 theorem declarations
+Audited Allocation.Character, 4 theorem declarations
+Audited Allocation.Peak, 5 theorem declarations
+Audited Allocation.Degree, 4 theorem declarations
+Audited Allocation.Extras, 10 theorem declarations
+Audited Allocation.Refinement, 8 theorem declarations
+Audited Allocation.Detach, 8 theorem declarations
+Audited Allocation.LinearPair, 5 theorem declarations
+Audited Allocation.SplitLinear, 20 theorem declarations
+Audited Capture.Pairs, 5 theorem declarations
+Audited Allocation.LowTags, 9 theorem declarations
+Audited Allocation.Relabel, 5 theorem declarations
+Audited Allocation.Reserve, 12 theorem declarations
+Audited Capture.Gain, 3 theorem declarations
+Audited Allocation.Move, 5 theorem declarations
+Audited Capture.Profile, 7 theorem declarations
+Audited Allocation.Cost, 22 theorem declarations
+Audited Allocation.Recover, 8 theorem declarations
+Audited Allocation.Size, 6 theorem declarations
+Audited Capture.Realize, 10 theorem declarations
+Audited Allocation.Assignment, 23 theorem declarations
+Audited Capture.Targets, 6 theorem declarations
+Audited Capture.Count, 26 theorem declarations
+Audited Capture.Polynomial, 5 theorem declarations
+Audited Capture.Separation, 4 theorem declarations
+Audited Capture.Inject, 3 theorem declarations
+Audited Capture.Bound, 6 theorem declarations
+Audited Capture.Short, 6 theorem declarations
+Audited Capture.Eventual, 8 theorem declarations
+Capture audit passed for 298 theorem declarations in 39 modules

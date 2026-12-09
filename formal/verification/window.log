@@ -1,0 +1,111 @@
+FixedRank.Window.normalized_product {n : ℕ} (l : Fin n → ℕ) (hl : Antitone l) {t B : ℝ} (ht : 0 < t)
+  (hg : ∀ (i j : Fin n), i < j → FixedRank.Extraction.gaussianGap (fun i => ↑(l i)) i j ≤ B * t) :
+  FixedRank.Walls.gaps (FixedRank.Walls.wallIndex l) * Real.exp (-B) ^ FixedRank.Weighted.pairs n ≤
+      FixedRank.Extraction.gaussianProduct (fun i => ↑(l i)) t * t ^ FixedRank.Weighted.pairs n ∧
+    FixedRank.Extraction.gaussianProduct (fun i => ↑(l i)) t * t ^ FixedRank.Weighted.pairs n ≤
+      FixedRank.Walls.gaps (FixedRank.Walls.wallIndex l)
+'FixedRank.Window.normalized_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Window.variance_order {d a b : ℕ} (hab : a ≤ b) :
+  ↑b * FixedRank.Moments.variance (d + 2) a ≤ ↑a * FixedRank.Moments.variance (d + 2) b
+'FixedRank.Window.variance_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Window.tail_decay (r m : ℕ) :
+  ∃ C, 0 < C ∧ ∀ (t : ℝ), 1 ≤ t → FixedRank.Diagonal.diagonalError r t * √t ^ m ≤ C
+'FixedRank.Window.tail_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Window.scaled_integral {d a g : ℕ} {l : FixedRank.Shape (d + 1)} (hl : FixedRank.IsShape a g l)
+  (ht : 1 ≤ FixedRank.Window.spread d a g) :
+  have t := FixedRank.Window.spread d a g;
+  |FixedRank.Window.beta d * √t ^ FixedRank.Weighted.order d * (FixedRank.Central.gaussianIntegral a g l).re -
+        FixedRank.Window.alpha d * t ^ FixedRank.Weighted.pairs (d + 2) *
+          FixedRank.Window.gaussianCore l (FixedRank.Window.centerRow d a g) t| ≤
+    ↑(Fintype.card (Equiv.Perm (Fin (d + 2)))) * FixedRank.Diagonal.diagonalError (d + 1) t *
+      √t ^ (FixedRank.Weighted.order d + 1)
+'FixedRank.Window.scaled_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Window.approximation (d A : ℕ) (hd : 1 ≤ d) :
+  ∃ C,
+    0 < C ∧
+      ∀ (a g : ℕ),
+        1 ≤ a →
+          FixedRank.Decay.threshold d A ≤ g →
+            a ≤ A * g →
+              g ≤ A * a →
+                ∀ (l : FixedRank.Shape (d + 1)),
+                  FixedRank.IsShape a g l →
+                    |FixedRank.Window.multiplier d a g * FixedRank.Window.normCoeff a g l -
+                          FixedRank.Window.prediction a g l| ≤
+                      FixedRank.Walls.gaps (FixedRank.Walls.wallIndex l) * C / √↑a
+'FixedRank.Window.approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Window.prediction_bounds {d a g : ℕ} {l : FixedRank.Shape (d + 1)} (hl : FixedRank.IsShape a g l) (ha : 1 ≤ a)
+  (hg : (d + 2) ^ 2 ≤ g) :
+  FixedRank.Walls.gaps (FixedRank.Walls.wallIndex l) *
+        (FixedRank.Window.floorConst d * FixedRank.Window.density a g l) ≤
+      FixedRank.Window.prediction a g l ∧
+    FixedRank.Window.prediction a g l ≤ FixedRank.Walls.gaps (FixedRank.Walls.wallIndex l) * FixedRank.Window.alpha d
+'FixedRank.Window.prediction_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Window.decide_window {x y U V S T p q D L R E G : ℝ} (hU : 0 < U) (hV : 0 < V) (hS : 0 < S) (hST : S ≤ T)
+  (hp : 1 ≤ p) (hpq : p ≤ q) (hD : 0 < D) (hR : 0 < R) (hE : 0 < E) (ht : D * (L * G) ≤ S * (y / V) + D * E / q)
+  (hs : T * (x / U) ≤ D * R + D * E / p) (hG : E + 2 ≤ L * G * p) (hgain : (R + E) * p * U ≤ V) : x < y
+'FixedRank.Window.decide_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Window.density_comparison (d A : ℕ) (hd : 1 ≤ d) :
+  ∃ K,
+    0 < K ∧
+      ∃ N,
+        ∀ (a b : ℕ),
+          N ≤ a →
+            a < b →
+              b ≤ A * a →
+                ∀ (l : FixedRank.Shape (d + 1)),
+                  FixedRank.IsShape a b l →
+                    K ≤ FixedRank.Window.density b a l * √↑a → FixedRank.coeff a b l < FixedRank.coeff b a l
+'FixedRank.Window.density_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Window.logarithmic_window (d A : ℕ) (hd : 1 ≤ d) :
+  ∃ B,
+    0 ≤ B ∧
+      ∃ N,
+        ∀ (a b : ℕ),
+          N ≤ a →
+            a < b →
+              b ≤ A * a →
+                ∀ (l : FixedRank.Shape (d + 1)),
+                  FixedRank.IsShape a b l →
+                    ∑ i, (↑(l i) - ↑b * ↑a / ↑(d + 2)) ^ 2 ≤
+                        ↑b * FixedRank.Moments.variance (d + 2) a * (Real.log ↑a - B) →
+                      FixedRank.coeff a b l < FixedRank.coeff b a l
+'FixedRank.Window.logarithmic_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.schur_logarithmic_window (d A : ℕ) (hd : 1 ≤ d) :
+  ∃ B,
+    0 ≤ B ∧
+      ∃ N,
+        ∀ (a b : ℕ),
+          N ≤ a →
+            a < b →
+              b ≤ A * a →
+                ∀ (S T : Finset (FixedRank.Shape (d + 1))) (c e : FixedRank.Shape (d + 1) → ℤ),
+                  FixedRank.SchurExpansion a b S c →
+                    FixedRank.SchurExpansion b a T e →
+                      ∀ (l : FixedRank.Shape (d + 1)),
+                        FixedRank.IsShape a b l →
+                          ∑ i, (↑(l i) - ↑a * ↑b / ↑(d + 2)) ^ 2 ≤
+                              ↑b * FixedRank.Moments.variance (d + 2) a * (Real.log ↑a - B) →
+                            c l < e l
+'FixedRank.schur_logarithmic_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.restrict_to_outside (d A : ℕ) :
+  ∃ B,
+    0 ≤ B ∧
+      (¬FixedRank.Escape (FixedRank.Failing FixedRank.Sample.Unresolved) FixedRank.Sample.a FixedRank.Sample.r
+            FixedRank.Sample.s ↔
+        ¬FixedRank.Escape (FixedRank.Failing (FixedRank.Sample.Outside A B)) FixedRank.Sample.a FixedRank.Sample.r
+            FixedRank.Sample.s)
+'FixedRank.restrict_to_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.schur_iff_no_outside_escape (A : ℕ) :
+  (∀ (rank : ℕ), 0 < rank → FixedRank.SchurAsymptotic rank) ↔
+    ∀ (d : ℕ) (B : ℝ),
+      0 ≤ B →
+        ¬FixedRank.Escape (FixedRank.Failing (FixedRank.Sample.Outside A B)) FixedRank.Sample.a FixedRank.Sample.r
+            FixedRank.Sample.s
+'FixedRank.schur_iff_no_outside_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Window.Bounds, 23 theorem declarations
+Audited Window.Real, 13 theorem declarations
+Audited Window.Logarithmic, 25 theorem declarations
+Audited Window.Exclusion, 3 theorem declarations
+Audited Window.Schur, 1 theorem declarations
+Window audit passed for 65 theorem declarations in 5 modules

@@ -1,0 +1,50 @@
+FixedRank.BinaryLoss.polynomial {a : ℕ} {X ε : ℝ} (he : 0 < ε) (hx : 0 ≤ X) (hX : X ≤ 3 * ↑a ^ 2)
+  (ha : 3 ≤ ε ^ 3 * ↑a) : X ^ 16 ≤ Real.exp (48 * ε * ↑a)
+'FixedRank.BinaryLoss.polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLoss.raise {a m : ℕ} {X Y W ε : ℝ} (hx : 0 ≤ X) (hy : 0 < Y) (h : X ≤ Y + W)
+  (he : ↑m * (W / Y) ≤ ε * ↑a) : X ^ m ≤ Y ^ m * Real.exp (ε * ↑a)
+'FixedRank.BinaryLoss.raise' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLoss.bound {a h m : ℕ} {X Y Z W ε P Q : ℝ} (he : 0 < ε) (hh : h ≤ a) (ha : 3 ≤ ε ^ 3 * ↑a) (hx : 0 ≤ X)
+  (hX : X ≤ 3 * ↑a ^ 2) (hy : 0 < Y) (hz : 0 < Z) (hw : 0 ≤ W) (hxy : X ≤ Y + ε * Y) (hwz : W ≤ Z + ↑a)
+  (hm : ↑m ≤ ε * Z) (hq : 0 ≤ Q) (hc : Y ^ h * Z ^ m * P ≤ X ^ 16 * W ^ m * X ^ h * Q) : P ≤ Real.exp (50 * ε * ↑a) * Q
+'FixedRank.BinaryLoss.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLoss.parameters {a b B r J T : ℕ} (ha : 17 ≤ a) (hb : b ≤ a ^ 2) (hB : B ≤ b) (hgap : b ≤ B + J * a)
+  (hr : r ≤ a * b) (hbig : (T + J + 50) * a ^ 2 ≤ r) {l : FixedRank.Shape 2} (hl : FixedRank.IsShape B a l)
+  (hnear : r ≤ l 1 + J * a ^ 2) :
+  ∃ h d s j,
+    a = h + 16 ∧
+      1 ≤ h ∧
+        d + 8 * a = B ∧
+          36 * a ≤ B ∧
+            l 1 = s + FixedRank.BinaryLift.twist (h + 4) B ∧
+              j = min s (h * d / 2) ∧
+                r + a * (a - 1) / 2 ≤ j + (J + 13) * a ^ 2 ∧
+                  T * a ^ 2 ≤ j ∧ T * a ≤ d ∧ b + a + 1 ≤ d + 1 + (J + 13) * a
+'FixedRank.BinaryLoss.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLoss.slack {T J : ℕ} {ε : ℝ} (he : 0 < ε) (hT : ↑J + 13 ≤ ε * ↑T) {u v : ℕ} (hu : T * u ≤ v) :
+  ↑((J + 13) * u) ≤ ε * (↑v + 1)
+'FixedRank.BinaryLoss.slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLoss.controlled {a b B r T J : ℕ} {ε : ℝ} (he : 0 < ε) (hT : ↑J + 13 ≤ ε * ↑T) (ha : 17 ≤ a)
+  (ha' : 3 ≤ ε ^ 3 * ↑a) (hb : b ≤ a ^ 2) (hB : B ≤ b) (hgap : b ≤ B + J * a) (hr : r ≤ a * b)
+  (hbig : (T + J + 50) * a ^ 2 ≤ r) {l : FixedRank.Shape 2} (hl : FixedRank.IsShape B a l) (hz : l 2 = 0)
+  (hnear : r ≤ l 1 + J * a ^ 2) : ↑(FixedRank.binaryCount a b r) ≤ Real.exp (50 * ε * ↑a) * ↑(FixedRank.coeff B a l)
+'FixedRank.BinaryLoss.controlled' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLoss.uniform (J : ℕ) {δ : ℝ} (hδ : 0 < δ) :
+  ∃ N C,
+    ∀ (a b B r : ℕ),
+      N ≤ a →
+        b ≤ a ^ 2 →
+          B ≤ b →
+            b ≤ B + J * a →
+              r ≤ a * b →
+                C * a ^ 2 ≤ r →
+                  ∀ (l : FixedRank.Shape 2),
+                    FixedRank.IsShape B a l →
+                      l 2 = 0 →
+                        r ≤ l 1 + J * a ^ 2 →
+                          ↑(FixedRank.binaryCount a b r) ≤ Real.exp (δ * ↑a) * ↑(FixedRank.coeff B a l)
+'FixedRank.BinaryLoss.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited BinaryLoss.Cost, 3 theorem declarations
+Audited BinaryLoss.Data, 16 theorem declarations
+Audited BinaryLoss.Uniform, 6 theorem declarations
+BinaryLoss audit passed for 25 theorem declarations in 3 modules

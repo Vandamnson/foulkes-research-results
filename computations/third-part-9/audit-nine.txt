@@ -1,0 +1,27 @@
+Independent finite cross-check of the third-part-nine comparison
+6 December 2026
+
+The direct count in audit_nine.py uses three variables. For
+every inner degree m, list the ordinary monomials X^(m-y-z)
+Y^y Z^z, retaining 0<=z<=9. Inserting each in order and increasing
+the outer degree in the update counts multisets with unrestricted
+repetition. Omitting monomials with z>9 cannot affect the answer.
+In every entry the Y-index is packed as a base-2^b digit. The
+digit capacity strictly exceeds the total number of multisets of
+the largest required outer degree in the full ternary alphabet.
+Counts are nonnegative and cannot carry between digits.
+
+The binary slice at Y-index j after the two cross factors has
+value A(9,j)-A(8,j)-A(8,j+1)+A(7,j+1). The code compares both
+orientations against the production slot expansion. It then tests
+the final Weyl difference at every dominant label in the range
+a>=3, a<b, ab>=27, a+b<=55. It checks 477 pairs below total
+degree 50 and 141 at totals 50 through 55, covering 86,826 labels.
+
+For totals 50 through 55 it also evaluates the character identities
+at x=2 modulo 1000003 and 1000033. The 282 comparisons use Gaussian
+factorial ratios and the independent formula for T_z. These are
+samples of the identities. They do not replace the interpolation
+and infinite-grid arguments of newton-nine.txt.
+
+Run python3 -B audit_nine.py. See audit-nine-checks.txt.

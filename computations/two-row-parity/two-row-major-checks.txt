@@ -1,0 +1,2 @@
+Two-row partitions through size 22
+142 shapes, 1434575 tableaux, all centered identities and parity checks passed

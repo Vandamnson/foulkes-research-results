@@ -1,0 +1,17 @@
+Finite primitive rectangles 4180
+Step-four exceptions [(12, 6, 7), (14, 6, 13)]
+Direct shifts 470244 reflected inequalities 29019017
+Both shifted bounds passed for i = 4
+Both shifted bounds passed for i = 6
+Both shifted bounds passed for i = 8
+Both shifted bounds passed for i = 10
+Both shifted bounds passed for i = 12
+Both shifted bounds passed for i = 14
+Both shifted bounds passed for i = 16
+Both shifted bounds passed for i = 18
+Both shifted bounds passed for i = 20
+Both shifted bounds passed for i = 22
+Both shifted bounds passed for i = 24
+Both shifted bounds passed for i = 26
+Both shifted bounds passed for i = 28
+Both shifted bounds passed for i = 30

@@ -1,0 +1,12 @@
+.DS_Store
+.lake/
+__pycache__/
+*.py[cod]
+*.olean
+*.ilean
+*.ir
+formal/build/
+verification/local/
+computations/ordinary-1015/full/tables/
+computations/ordinary-1016/tables/
+computations/ordinary-1016/streamed/

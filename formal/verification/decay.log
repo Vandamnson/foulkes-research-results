@@ -1,0 +1,48 @@
+FixedRank.Decay.pair_deficit.{u_1, u_2} {ι : Type u_1} {β : Type u_2} [Fintype ι] [Nonempty ι] [Fintype β] (w : ι → ℂ)
+  (hw : ∀ (i : ι), ‖w i‖ = 1) (e f : β ↪ ι) (u : ℂ) (hu : ∀ (i : β), w (e i) = u * w (f i)) :
+  ↑(Fintype.card β) * ‖u - 1‖ ^ 2 ≤ 8 * ↑(Fintype.card ι) * (1 - ‖FixedRank.Cycles.single w‖)
+'FixedRank.Decay.pair_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Decay.box_wave {d g L : ℕ} (j : Fin (d + 1)) (h : ℕ) (hb : (d + 1) * L + h ≤ g) (θ : Fin (d + 1) → ℝ)
+  (v : Fin (d + 1) → Fin L) :
+  FixedRank.Cycles.letterWave g (Fin.cons 0 θ) ((FixedRank.Decay.box j h hb) v) =
+    FixedRank.Conditioned.wave (↑h * θ j) * FixedRank.Cycles.letterWave g (Fin.cons 0 θ) ((FixedRank.Decay.box j 0 ⋯) v)
+'FixedRank.Decay.box_wave' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Decay.letters_quadratic {d g : ℕ} (hd : 1 ≤ d) (hg : d + 2 ≤ g) :
+  FixedRank.Decay.width d g ^ 2 ≤ Fintype.card (FixedRank.Concentration.Letters d g)
+'FixedRank.Decay.letters_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Decay.exists_multiple {L : ℕ} (t : ℝ) (ht : |t| ≤ Real.pi) :
+  ∃ h ≤ L, min 1 (↑L * |t|) ≤ |↑h * t| ∧ |↑h * t| ≤ Real.pi
+'FixedRank.Decay.exists_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Decay.wave_lower (t : ℝ) (ht : |t| ≤ Real.pi) :
+  4 / Real.pi ^ 2 * |t| ^ 2 ≤ ‖FixedRank.Conditioned.wave t - 1‖ ^ 2
+'FixedRank.Decay.wave_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Decay.letter_deficit {d g : ℕ} (hg : d + 2 ≤ g) (θ : Fin (d + 1) → ℝ) (j : Fin (d + 1))
+  (ht : |θ j| ≤ Real.pi) :
+  ‖FixedRank.Cycles.single (FixedRank.Cycles.letterWave g (Fin.cons 0 θ))‖ ≤ 1 - FixedRank.Decay.loss d g (θ j)
+'FixedRank.Decay.letter_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Decay.ordinary_decay {d g a A : ℕ} (hd : 1 ≤ d) (hg : FixedRank.Decay.threshold d A ≤ g) (ha : a ≤ A * g)
+  (θ : Fin (d + 1) → ℝ) (hθ : ∀ (i : Fin (d + 1)), |θ i| ≤ Real.pi) :
+  ‖FixedRank.Decay.actual a g θ‖ ≤ FixedRank.Decay.envelope d A a g (FixedRank.Decay.radius θ) ∧
+    ‖FixedRank.Decay.actual a g θ - FixedRank.Decay.independent a g θ‖ ≤
+      4 * FixedRank.Decay.cost d A * ↑g * FixedRank.Decay.radius θ *
+        FixedRank.Decay.envelope d A a g (FixedRank.Decay.radius θ)
+'FixedRank.Decay.ordinary_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Decay.uniform_decay (d A : ℕ) (hd : 1 ≤ d) :
+  ∀ᶠ (g : ℕ) in Filter.atTop,
+    ∀ a ≤ A * g,
+      ∀ (θ : Fin (d + 1) → ℝ),
+        (∀ (i : Fin (d + 1)), |θ i| ≤ Real.pi) →
+          ‖FixedRank.Decay.actual a g θ‖ ≤ FixedRank.Decay.envelope d A a g (FixedRank.Decay.radius θ) ∧
+            ‖FixedRank.Decay.actual a g θ - FixedRank.Decay.independent a g θ‖ ≤
+              4 * FixedRank.Decay.cost d A * ↑g * FixedRank.Decay.radius θ *
+                FixedRank.Decay.envelope d A a g (FixedRank.Decay.radius θ)
+'FixedRank.Decay.uniform_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Decay.Box, 12 theorem declarations
+Audited Decay.Chord, 1 theorem declarations
+Audited Decay.Multiple, 2 theorem declarations
+Audited Decay.Pair, 3 theorem declarations
+Audited Decay.Scale, 11 theorem declarations
+Audited Decay.Constants, 6 theorem declarations
+Audited Decay.Single, 7 theorem declarations
+Audited Decay.Uniform, 7 theorem declarations
+Decay audit passed for 49 theorem declarations in 8 modules

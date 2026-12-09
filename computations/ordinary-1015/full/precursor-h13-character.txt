@@ -1,0 +1,1 @@
+h13[h10] 43211575 coefficients, q=37 mod 2147483647, character agrees at 101959535

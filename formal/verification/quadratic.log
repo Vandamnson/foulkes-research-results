@@ -1,0 +1,29 @@
+'FixedRank.noOnes_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.Radial.Words.liftGrid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.Radial.Words.shuffle_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.Radial.Words.quadratic_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.Sample.lower_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.schur_iff_no_remaining_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedRank.schur_of_remaining_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.quadratic_compare {a b d : ℕ} {l : FixedRank.Shape d} (hl : FixedRank.IsShape a b l) (ha : 1 ≤ a)
+  (hb : 1 ≤ b) (hab : a * (a - 1) ≤ b) : FixedRank.Compare a b l
+FixedRank.Sample.lower_degree {d : ℕ} (x : FixedRank.Sample d) (hx : FixedRank.Failing FixedRank.Sample.Wide x)
+  (ha : d + 3 ≤ x.a) : ∃ y, y.a = x.a ∧ FixedRank.Failing FixedRank.Sample.Frontier y
+def FixedRank.Sample.Frontier : {d : ℕ} → FixedRank.Sample d → Prop :=
+fun {d} x => x.Admissible ∧ x.b ≤ x.r
+def FixedRank.Sample.Remaining : {d : ℕ} → FixedRank.Sample d → Prop :=
+fun {d} x => x.Frontier ∧ x.b < x.a * (x.a - 1) ∧ d + 3 ≤ x.a
+FixedRank.schur_iff_no_remaining_escape :
+  (∀ (rank : ℕ), 0 < rank → FixedRank.SchurAsymptotic rank) ↔
+    ∀ (d : ℕ),
+      ¬FixedRank.Escape (FixedRank.Failing FixedRank.Sample.Remaining) FixedRank.Sample.a FixedRank.Sample.r
+          FixedRank.Sample.s
+FixedRank.schur_of_remaining_estimates (H : ∀ (d : ℕ), FixedRank.RestrictedEstimates FixedRank.Sample.Remaining)
+  (rank : ℕ) : 0 < rank → FixedRank.SchurAsymptotic rank
+Audited Quadratic.Frontier, 4 theorem declarations
+Audited Quadratic.Descend, 5 theorem declarations
+Audited Quadratic.Shuffle, 10 theorem declarations
+Audited Quadratic.ShuffleHighest, 9 theorem declarations
+Audited Quadratic.Proof, 8 theorem declarations
+Audited Library.PartitionSeries, 1 theorem declarations
+Extension audit passed for 37 theorem declarations in 6 modules

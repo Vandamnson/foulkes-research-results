@@ -1,0 +1,163 @@
+FixedRank.Separated.perturb_bounds {n : ℕ} {x : Fin n → ℝ} (hx : ∀ (i : Fin n), 0 < x i) (ho : StrictAnti x) {s ε t : ℝ}
+  (hs : 0 ≤ s) (he : 0 ≤ ε) (hg : FixedRank.Separated.Gap x s ε) (ht : 0 ≤ t) (φ : Fin n → ℝ)
+  (hφ : ∀ (i : Fin n), |φ i| ≤ t) :
+  ‖FixedRank.Separated.perturb x φ‖ ≤ (1 + ε * (s * t)) ^ FixedRank.Weighted.pairs n ∧
+    ‖FixedRank.Separated.perturb x φ - 1‖ ≤
+      ↑(FixedRank.Weighted.pairs n) * (ε * (s * t)) * (1 + ε * (s * t)) ^ FixedRank.Weighted.pairs n
+'FixedRank.Separated.perturb_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Separated.controlled {d a g : ℕ} {x : Fin (d + 2) → ℝ} (hx : ∀ (i : Fin (d + 2)), 0 < x i) (ho : StrictAnti x)
+  {ε : ℝ} (he : 0 ≤ ε) (he1 : ε ≤ 1) (hg : FixedRank.Separated.Gap x (FixedRank.Weighted.scale d a g) ε)
+  (l : FixedRank.Shape (d + 1)) :
+  FixedRank.TiltIntegral.Controlled a g (FixedRank.Weighted.pairs (d + 2)) (FixedRank.Separated.amp d)
+      (FixedRank.Separated.U x l) ∧
+    FixedRank.TiltIntegral.Controlled a g (1 + FixedRank.Weighted.pairs (d + 2)) (ε * FixedRank.Separated.drift d)
+      (FixedRank.Separated.V x)
+'FixedRank.Separated.controlled' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Separated.rows_gap {d a g : ℕ} {ε : ℝ} {x w : Fin (d + 2) → ℝ} {l : FixedRank.Shape (d + 1)} (ha : 1 ≤ a)
+  (hg : d + 2 ≤ g) (he : 0 < ε) (hx : ∀ (i : Fin (d + 2)), 0 < x i ∧ x i ≤ 1) (hx0 : x 0 = 1)
+  (hw : FixedRank.TiltIntegral.Calibrated g x w) (hwl : ∀ (i : Fin (d + 2)), ↑a * w i = ↑(l i)) (hl : StrictAnti l)
+  (hrows : ∀ (i j : Fin (d + 1 + 1)), i < j → 2 * ↑(FixedRank.Decay.factor d) * ↑g * √↑a ≤ ε * (↑(l i) - ↑(l j))) :
+  FixedRank.Separated.Gap x (FixedRank.Weighted.scale d a g) ε ∧ StrictAnti x
+'FixedRank.Separated.rows_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Separated.scale_transfer {d a b A : ℕ} (ha : 1 ≤ a) (hab : a ≤ b) (hd : d + 2 ≤ a) (hba : b ≤ A * a) :
+  FixedRank.Weighted.scale d b a ≤ (↑A + 1) * FixedRank.Weighted.scale d a b ∧
+    FixedRank.Weighted.scale d a b ≤ (↑A + 1) * ↑(FixedRank.Decay.factor d) * FixedRank.Weighted.scale d b a
+'FixedRank.Separated.scale_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Separated.gap_transfer {d a b A n : ℕ} (ha : 1 ≤ a) (hab : a ≤ b) (hd : d + 2 ≤ a) (hba : b ≤ A * a)
+  {x : Fin n → ℝ} {ε : ℝ} (he : 0 < ε) (hg : FixedRank.Separated.Gap x (FixedRank.Weighted.scale d b a) ε) :
+  FixedRank.Separated.Gap x (FixedRank.Weighted.scale d a b) ((↑A + 1) * ε)
+'FixedRank.Separated.gap_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Separated.compare_values {d a g : ℕ} {x : Fin (d + 2) → ℝ} (hx : ∀ (i : Fin (d + 2)), 0 < x i)
+  (ho : StrictAnti x) {l : FixedRank.Shape (d + 1)} (hl : FixedRank.IsShape a g l)
+  (h : FixedRank.Separated.value a g l x < FixedRank.Separated.value g a l x) :
+  FixedRank.coeff a g l < FixedRank.coeff g a l
+'FixedRank.Separated.compare_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Separated.gaussian_mass {d a g : ℕ} {x w : Fin (d + 2) → ℝ} {c K : ℝ} (hc : 0 < c) (ha : 1 ≤ a)
+  (h : FixedRank.TiltIntegral.Regular a g x c K) (hw : FixedRank.TiltIntegral.Calibrated g x w) :
+  FixedRank.Separated.minimumMass d ≤
+    (FixedRank.Extraction.average (d + 1) (FixedRank.Separated.gaussian a g x w)).re *
+      FixedRank.Weighted.scale d a g ^ (d + 1)
+'FixedRank.Separated.gaussian_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Separated.gaussian_control (d A m : ℕ) {c : ℝ} (hc : 0 < c) :
+  ∃ C,
+    0 < C ∧
+      ∀ (a g : ℕ),
+        1 ≤ a →
+          g ≤ A * a →
+            ∀ (x w : Fin (d + 2) → ℝ) (K : ℝ),
+              FixedRank.TiltIntegral.Regular a g x c K →
+                FixedRank.TiltIntegral.Calibrated g x w →
+                  ∀ (W : ℝ),
+                    0 ≤ W →
+                      ∀ (U : (Fin (d + 1) → ℝ) → ℂ),
+                        FixedRank.TiltIntegral.Controlled a g m W U →
+                          ‖FixedRank.Extraction.average (d + 1) fun θ => FixedRank.Separated.gaussian a g x w θ * U θ‖ *
+                              FixedRank.Weighted.scale d a g ^ (d + 1) ≤
+                            W * C
+'FixedRank.Separated.gaussian_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Separated.source_upper (d A : ℕ) {c : ℝ} (hc : 0 < c) (K : ℝ) :
+  ∃ C,
+    0 < C ∧
+      ∀ (a g : ℕ),
+        1 ≤ a →
+          g ≤ A * a →
+            ∀ (l : FixedRank.Shape (d + 1)) (x : Fin (d + 2) → ℝ),
+              (∀ (i : Fin (d + 2)), 0 < x i) →
+                StrictAnti x →
+                  FixedRank.TiltIntegral.Regular a g x c K →
+                    ∀ (ε : ℝ),
+                      0 ≤ ε →
+                        ε ≤ 1 →
+                          FixedRank.Separated.Gap x (FixedRank.Weighted.scale d a g) ε →
+                            FixedRank.Separated.value a g l x * FixedRank.Weighted.scale d a g ^ (d + 1) ≤
+                              C * FixedRank.Extraction.H a g x
+'FixedRank.Separated.source_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Separated.target_lower (d A : ℕ) {c : ℝ} (hc : 0 < c) (K : ℝ) :
+  ∃ η,
+    0 < η ∧
+      η ≤ 1 ∧
+        ∃ N,
+          ∀ (a g : ℕ),
+            N ≤ a →
+              g ≤ A * a →
+                ∀ (l : FixedRank.Shape (d + 1)) (x w : Fin (d + 2) → ℝ),
+                  (∀ (i : Fin (d + 2)), 0 < x i) →
+                    StrictAnti x →
+                      FixedRank.TiltIntegral.Regular a g x c K →
+                        FixedRank.TiltIntegral.Calibrated g x w →
+                          (∀ (i : Fin (d + 2)), ↑a * w i = ↑(l i)) →
+                            ∀ (ε : ℝ),
+                              0 ≤ ε →
+                                ε ≤ η →
+                                  FixedRank.Separated.Gap x (FixedRank.Weighted.scale d a g) ε →
+                                    FixedRank.Separated.minimumMass d / 2 * FixedRank.Extraction.H a g x ≤
+                                      FixedRank.Separated.value a g l x * FixedRank.Weighted.scale d a g ^ (d + 1)
+'FixedRank.Separated.target_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Separated.prepare {d a b : ℕ} {l : FixedRank.Shape (d + 1)} (hl : FixedRank.IsShape a b l) (ha : d + 2 ≤ a)
+  (hab : a < b) {δ ε : ℝ} (hδ : 0 < δ) (he : 0 < ε) (hint : ∀ (i : Fin (d + 1 + 1)), δ * ↑a * ↑b ≤ ↑(l i))
+  (hgap : ∀ (i j : Fin (d + 1 + 1)), i < j → 2 * ↑(FixedRank.Decay.factor d) / ε * ↑a * √↑b ≤ ↑(l i) - ↑(l j)) :
+  ∃ x w,
+    (∀ (i : Fin (d + 2)), 0 < x i ∧ x i ≤ 1) ∧
+      StrictAnti x ∧
+        (∀ (i : Fin (d + 2)), Real.exp (-(1 / δ)) ≤ x i ^ a) ∧
+          FixedRank.TiltIntegral.Calibrated a x w ∧
+            (∀ (i : Fin (d + 2)), ↑b * w i = ↑(l i)) ∧ FixedRank.Separated.Gap x (FixedRank.Weighted.scale d b a) ε
+'FixedRank.Separated.prepare' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Separated.strict_transfer {s t X Y H J C M k F : ℝ} {r : ℕ} (hs : 0 < s) (ht : 0 < t) (hf : 0 < F)
+  (hc : 0 < C) (hm : 0 < M) (hh : 0 < H) (hscale : t ≤ F * s) (hsrc : X * s ^ r ≤ C * H) (htgt : M * J ≤ Y * t ^ r)
+  (hgain : k * H ≤ J) (hk : C * F ^ r < M * k) : X < Y
+'FixedRank.Separated.strict_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Separated.separated (d A : ℕ) (hd : 1 ≤ d) {δ : ℝ} (hδ : 0 < δ) :
+  ∃ L,
+    0 < L ∧
+      ∃ N,
+        ∀ (a b : ℕ),
+          N ≤ a →
+            a < b →
+              b ≤ A * a →
+                ∀ (l : FixedRank.Shape (d + 1)),
+                  FixedRank.IsShape a b l →
+                    (∀ (i : Fin (d + 1 + 1)), δ * ↑a * ↑b ≤ ↑(l i)) →
+                      (∀ (i j : Fin (d + 1 + 1)), i < j → L * ↑a * √↑b ≤ ↑(l i) - ↑(l j)) →
+                        FixedRank.coeff a b l < FixedRank.coeff b a l
+'FixedRank.Separated.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Separated.schur_separated (d A : ℕ) (hd : 1 ≤ d) {δ : ℝ} (hδ : 0 < δ) :
+  ∃ L,
+    0 < L ∧
+      ∃ N,
+        ∀ (a b : ℕ),
+          N ≤ a →
+            a < b →
+              b ≤ A * a →
+                ∀ (S T : Finset (FixedRank.Shape (d + 1))) (c e : FixedRank.Shape (d + 1) → ℤ),
+                  FixedRank.SchurExpansion a b S c →
+                    FixedRank.SchurExpansion b a T e →
+                      ∀ (l : FixedRank.Shape (d + 1)),
+                        FixedRank.IsShape a b l →
+                          (∀ (i : Fin (d + 1 + 1)), δ * ↑a * ↑b ≤ ↑(l i)) →
+                            (∀ (i j : Fin (d + 1 + 1)), i < j → L * ↑a * √↑b ≤ ↑(l i) - ↑(l j)) → c l < e l
+'FixedRank.Separated.schur_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Separated.restrict_to_remaining (d A : ℕ) (B : ℝ) {δ : ℝ} (hδ : 0 < δ) :
+  ∃ L,
+    0 < L ∧
+      (¬FixedRank.Escape (FixedRank.Failing (FixedRank.Sample.Outside A B)) FixedRank.Sample.a FixedRank.Sample.r
+            FixedRank.Sample.s ↔
+        ¬FixedRank.Escape (FixedRank.Failing (FixedRank.Separated.remaining A B δ L)) FixedRank.Sample.a
+            FixedRank.Sample.r FixedRank.Sample.s)
+'FixedRank.Separated.restrict_to_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Separated.schur_iff_no_remaining_escape (A : ℕ) {δ : ℝ} (hδ : 0 < δ) :
+  (∀ (rank : ℕ), 0 < rank → FixedRank.SchurAsymptotic rank) ↔
+    ∀ (d : ℕ) (B : ℝ),
+      0 ≤ B →
+        ∀ (L : ℝ),
+          0 < L →
+            ¬FixedRank.Escape (FixedRank.Failing (FixedRank.Separated.remaining A B δ L)) FixedRank.Sample.a
+                FixedRank.Sample.r FixedRank.Sample.s
+'FixedRank.Separated.schur_iff_no_remaining_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Separated.Weyl, 11 theorem declarations
+Audited Separated.Framework, 18 theorem declarations
+Audited Separated.Bounds, 30 theorem declarations
+Audited Separated.Preparation, 8 theorem declarations
+Audited Separated.Comparison, 8 theorem declarations
+Audited Separated.Schur, 4 theorem declarations
+Separated audit passed for 79 theorem declarations in 6 modules

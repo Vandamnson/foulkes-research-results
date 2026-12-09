@@ -1,0 +1,49 @@
+Central multiplicities in a two-row fake degree
+6 December 2026
+
+For 32<=r<=n/2 and every 1<=j<=n with j-1 congruent to r(n-r)
+modulo two, the coefficient at [j] in
+             D=G(n,r)-G(n,r-2)
+is strictly positive. In particular [2]D has positive multiplicity
+at every allowed length j<=n-1. The result holds for both parities
+of n. No assertion about the outer lengths follows from this proof.
+
+Put N=n+2, w=N-2r. The consecutive Gaussian ratios give
+        D=[w]G(N,r)/[N],
+also the centered q-hook formula for shape (N-r-1,r). Use
+phi_(n,r) and the normalized sign integral of odd-gaussian.txt,
+with s=0, replacing phi there by
+  D(exp(i theta))/binom(n,r)
+       = phi_(n,r)(theta)-b phi_(n,r-2)(theta)
+       = (1-b) phi_(N,r)(theta) sinc(w theta)/sinc(N theta),
+where b=r(r-1)/((n-r+1)(n-r+2)). Normalization is n^3 r^(3/2)/j.
+The integral is nonnegative up to n theta=pi/2, since N theta<pi
+there. Up to N theta=2/sqrt(r) the sinc quotient is at least one.
+Thus Section 2 there gives a lower bound (1-b)(n/N)^3>0.9(1-b)
+for the central contribution.
+
+Write E(n,k) for the normalized absolute tail bound starting at
+n theta=pi/2 for phi_(n,k), namely the integral of
+k^(3/2) y^2 |phi_(n,k)(y/n)| dy from pi/2 to n pi/2. Then the
+normalized tail for D is bounded by
+      E(n,r)+b(r/(r-2))^(3/2) E(n,r-2).
+Here (r/(r-2))^(3/2)<1.11. The following estimates use Sections
+2-5 of odd-gaussian.txt.
+
+* If n>=10r then b<=1/81 and each E is below 0.62.
+* If 4r<=n<10r and r>=47 then b<=1/9 and each E is below 0.02.
+  Indeed k>=45 and 4<=n/k<=25. The bounds are
+      6(Y+6/Y) exp(-Y^2/12),  Y=pi sqrt(k)/2,
+      k^2 32^3 exp(-k/2),  k^2(25 pi k/2)^3 (0.36)^k
+  on the three intervals, since exp(f(4))<0.36.
+* If 2r<=n<4r and r>=77, then 1-b>=2/r. For k>=75 and
+  2<=n/k<=25 each E is below 0.003(75/k). To check, use the
+  same three bounds with exp(-k/3) and (0.526)^k in place of
+  exp(-k/2) and (0.36)^k. After multiplication by k/75 each
+  bound is decreasing, and their sum at k=75 is below 0.003.
+
+In each case the tail is smaller than 0.9(1-b). For the bounded
+remainder run python3 -B check_odd_midpoint.py with assertions
+enabled. It compares first differences of the two exact Gaussian
+arrays at their respective centers, checking all 8,370 remaining
+pairs and 901,425 allowed lengths. See odd-midpoint-checks.txt.

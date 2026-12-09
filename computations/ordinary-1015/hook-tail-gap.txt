@@ -1,0 +1,104 @@
+Multiplicity difference at (L,r,2,1^k)
+
+Set j=k+1, L=ab-r-j-1 and 1<=j<=a-1, with 2<=a<b and L>=r>=2.
+Write [m]=(1-q^m)/(1-q) and use the associated Gaussian coefficients.
+Then the ordinary Foulkes multiplicity difference is
+
+ [q^r](1-q) G_j(q), where
+
+ G_j(q)=q^(a+binom(j,2)) [b-a] [a+b-j-1]! /
+              ( [a][b][a-j-1]![b-j-1]![j-1]! ).
+
+For j=a-1 the source multiplicity is zero by the row bound, but the
+target may be nonzero. For j>=a both multiplicities vanish. A proof
+of both boundary statements follows the recurrence below.
+
+Derivation. Use two even letters 1,q and two odd letters z,w. At w=0,
+the source and target already agree, since the coefficient of z^i
+in either character is
+ q^binom(i,2) [a+b-i]!/([a-i]![b-i]![i]!).
+Thus their Schur difference has no shapes with third part at most 1.
+The hook-Schur factorization for the full 2x2 rectangle says that a
+surviving character of partition (L,r,tau) factors into
+ s_(L,r)(1,q) s_(tau')(z,w) times
+ (1+z)(1+z/q)(1+w)(1+w/q).
+The coefficient of w in s_(tau') is zero unless tau=(2,1^(j-1)),
+in which case it is z^j. Shapes with third part greater than 2 vanish
+on this superspace. After removing the cross factors, Weyl extraction
+in the even variables gives [q^r](1-q).
+
+To compute the coefficient E_j of z^j w before dividing by the cross
+factors, define the following.
+ H_j=q^binom(j,2) [a+b-j-1]!/([a-j]![b-j]![j]!).
+In the source, the choice of a degree-one w weight in an outer slot
+gives Sym^(b-1)U or z Sym^(b-2)U. The remaining a-1 slots give the
+one-odd-letter character as above. Subtracting source from target yields
+ E_j=([a][b-j]-[b][a-j])H_j
+      +([a-1][b-j+1]-[b-1][a-j+1])H_(j-1).
+The terms involving w in the cross factors can be dropped because the
+w^0 difference vanishes. Hence
+ E_j=G_j+(1+1/q)G_(j-1)+G_(j-2)/q with G_0=G_-1=0.
+The closed form above satisfies this relation: substitute
+ G_j/H_j=q^a [b-a] [j][a-j][b-j]/([a][b])
+and use H_(j-1)/H_j=q^(1-j)[a+b-j][j]/([a-j+1][b-j+1]).
+A symbolic verification in Q(q,q^a,q^b,q^j), treating the four symbols
+as independent, is supplied in check_hook_tail_algebra.py. At j=1,
+the H_(-1) term is zero and the formal two-step ratio has factor [0].
+The argument through j=a-1 involves only factorials of nonnegative
+integers.
+
+The length of the partition is j+2. When j=a-1, the fake-degree
+partition below is the hook (b-a,1^a). Its hook formula reads
+ G_(a-1) = q^(a(a+1)/2-a+1) [a-1] Gaussian(b-1,a).
+Thus the boundary family has nonnegative gaps. To see exact vanishing
+for j>=a, consider the coefficient of w before removing cross factors.
+In the source every one of the a slots contains at most one z. In the
+target the w-free z-bearing vectors lie in the odd space
+z Sym^(a-1)U of dimension a. Distinct such vectors can appear at most
+once each. The unique w-bearing slot contributes at most one more z.
+Consequently the raw coefficient of w has z-degree at most a+1.
+Its quotient by (1+z)(1+z/q) has degree at most a-1. Every coefficient
+G_j beyond that degree vanishes. For j>=a the source is already absent,
+so the target vanishes as well.
+
+Consequences. Taking centered versions, G_j is [j][b-a] times the
+graded multiplicity of the jth exterior power of the reflection
+representation in the finite-dimensional rational Cherednik module
+L_(b/a), when gcd(a,b)=1. This follows verbatim from Gorsky, Oblomkov,
+Rasmussen and Shende, Theorem 3.6 and its hook example,
+https://doi.org/10.1215/00127094-2827126 .
+The graded multiplicity is a genuine centered sl2-character with
+degree step two, by the commuting internal sl2. If j or b-a is even,
+its corresponding interval [2h]=(1+q)[h]_(q^2) turns the character
+into a sum of ordinary centered intervals. Consequently G_j is
+unimodal and every corresponding ordinary Foulkes gap is nonnegative.
+
+Another sufficient condition follows directly from
+ G_j/q^(a+binom(j,2))=[b-a][b-j]/[a] *
+    Gaussian(a+b-j-1,a-j-1)*Gaussian(b-1,j-1).
+If a divides b or b-j, the initial fraction is [L][h]_(q^a) with
+L>=a(h-1)+1. Its translated length-L integer intervals share a
+point and therefore have a symmetric unimodal sum. Both Gaussian
+factors are symmetric unimodal, whence the result.
+
+Writing f^mu for the major-index polynomial of standard tableaux,
+the q-hook formula also gives G_j=q^(-j)[j] f^(b-j-1,a-j,1^j).
+For j=1 the Wronskian Koszul theorem proves unrestricted positivity.
+The arguments above give partial positivity results for j>1.
+
+Reproducibility. Run python3 check_hook_tail_gap.py for the direct
+weight and Weyl-alternation verification and the exhaustive (10,15)
+hook-tail calculation. The recorded output is hook-tail-checks.txt.
+Run python3 check_hook_tail_algebra.py with SymPy for the general
+rational identity.
+
+Two near-boundary families follow from conjugation of the fake-degree
+partition. Suppose j=a-2>=1. If b=a+2, its conjugate is (j+2,2,1).
+The Weyman result for (u,v,1) makes its fake degree unimodal.
+Conjugation reflects coefficients, and multiplication by [j] preserves
+symmetric unimodality. If b=a+1, its conjugate is (j+2,2), whose fake
+degree is q^2 [j+1][j+4]/[2]. For odd j, cancel [2] against [j+1],
+and for even j cancel it against [j]. The resulting step-two interval,
+multiplied by [j+4], is symmetric unimodal because the translates of
+the length-(j+4) interval have a common point. The remaining ordinary
+interval preserves unimodality. Both families have nonnegative gaps.

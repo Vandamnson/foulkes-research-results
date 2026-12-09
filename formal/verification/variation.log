@@ -1,0 +1,94 @@
+FixedRank.Variation.single {z q t : ℝ} {r : ℕ} {w : ℂ} {u : ℕ → ℂ} (hz : 0 < z)
+  (hp : ∀ (j : ℕ), 0 ≤ FixedRank.Shells.radius z q t r j ∧ FixedRank.Shells.radius z q t r j < 1) (hw : ‖w‖ ≤ 1)
+  (hu : ∀ (j : ℕ), ‖u j‖ ≤ 1) :
+  ‖FixedRank.Shells.diagonal z q t r w u - ↑(FixedRank.Shells.scalar z q t r)‖ ≤
+    FixedRank.Shells.scalar z q t r *
+      (‖w - 1‖ + ∑ j ∈ Finset.range (r + 1), FixedRank.Margin.occ (FixedRank.Shells.radius z q t r j) * ‖u j - 1‖)
+'FixedRank.Variation.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Variation.wave_bound (α : ℝ) : ‖FixedRank.Conditioned.wave α - 1‖ ≤ |α|
+'FixedRank.Variation.wave_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Variation.angle_bound (φ : Fin 3 → ℝ) (α : ℝ) {r b : ℕ} (hr : r ≤ b) (j : ℕ) :
+  ‖FixedRank.Shells.angles φ α r j - 1‖ ≤ |α| + ↑b * |φ 1| + ↑j * |φ 2|
+'FixedRank.Variation.angle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Variation.accumulate {ι : Type} (S : Finset ι) (f g : ι → ℂ) {κ E : ℝ} (hk : 0 < κ) (hE : 0 ≤ E)
+  (hf : ∀ i ∈ S, ‖f i‖ ≤ Real.exp (-κ)) (hg : ∀ i ∈ S, ‖g i‖ ≤ Real.exp (-κ))
+  (hd : ∀ i ∈ S, ‖f i - g i‖ ≤ Real.exp (-κ) * E) : ‖∏ i ∈ S, f i - ∏ i ∈ S, g i‖ ≤ E / κ
+'FixedRank.Variation.accumulate' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Variation.majorant {ρ : ℝ} (hρ : 0 ≤ ρ) (hρ1 : ρ < 1) :
+  ∃ C,
+    0 < C ∧
+      ∀ (n : ℕ) (p d : ℕ → ℝ) (X Y : ℝ),
+        0 ≤ X →
+          0 ≤ Y →
+            (∀ (j : ℕ), 0 ≤ p j ∧ p j ≤ ρ ∧ p j ≤ ρ ^ j) →
+              (∀ (j : ℕ), 0 ≤ d j ∧ d j ≤ X + ↑j * Y) → X + ∑ j ∈ Finset.range n, p j / (1 - p j) * d j ≤ C * (X + Y)
+'FixedRank.Variation.majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Variation.re_lt_of_decomp {ι : Type} (A : (ι → ℂ) → ℂ) (F G : ι → ℂ) (p : ι → ℝ) (C M B δ c : ℝ) (hB : 0 ≤ B)
+  (hδ : 0 ≤ δ) (hc : c ≤ 1 - δ) (hAF : B ≤ (A F).re) (hG : ∀ (i : ι), ‖G i - ↑c‖ ≤ C * p i)
+  (hbound : ∀ (H : ι → ℂ), (∀ (i : ι), ‖H i‖ ≤ C * p i) → ‖A fun i => F i * H i‖ ≤ C * M)
+  (hdec : (A fun i => F i * G i) = ↑c * A F + A fun i => F i * (G i - ↑c)) (hCM : C * M < δ * B) :
+  (A fun i => F i * G i).re < (A F).re
+'FixedRank.Variation.re_lt_of_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Variation.variation {ρ κ : ℝ} (hρ : 0 ≤ ρ) (hρ1 : ρ < 1) (hk : 0 < κ) :
+  ∃ K,
+    0 < K ∧
+      ∀ (a b : ℕ),
+        a < b →
+          ∀ (z : ℝ) (x : Fin 3 → ℝ),
+            0 < z →
+              z ≤ ρ →
+                0 < x 1 →
+                  x 1 ≤ 1 →
+                    0 ≤ x 2 →
+                      x 2 ≤ ρ →
+                        (∀ r ∈ Finset.Ioc a b, FixedRank.Shells.scalar z (x 1) (x 2) r ≤ Real.exp (-κ)) →
+                          0 < FixedRank.Variation.zeroValue a b z (x 1) (x 2) ∧
+                            FixedRank.Variation.zeroValue a b z (x 1) (x 2) ≤ Real.exp (-κ) ∧
+                              ∀ (ψ : Fin 3 → ℝ),
+                                ‖FixedRank.Shells.multiplier a b z x ψ -
+                                      ↑(FixedRank.Variation.zeroValue a b z (x 1) (x 2))‖ ≤
+                                  K * FixedRank.Variation.size b ψ
+'FixedRank.Variation.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Variation.transfer {b : ℕ} {F G : (Fin 3 → ℝ) → ℂ} {K M B c δ : ℝ} (hF : Continuous F)
+  (hFG : Continuous fun ψ => F ψ * G ψ) (hB : 0 ≤ B) (hδ : 0 ≤ δ) (hc : c ≤ 1 - δ)
+  (hmain : B ≤ (FixedRank.Extraction.average 3 F).re)
+  (herror : ∀ (ψ : Fin 3 → ℝ), ‖G ψ - ↑c‖ ≤ K * FixedRank.Variation.size b ψ)
+  (hbound :
+    ∀ (H : (Fin 3 → ℝ) → ℂ),
+      (∀ (ψ : Fin 3 → ℝ), ‖H ψ‖ ≤ K * FixedRank.Variation.size b ψ) →
+        ‖FixedRank.Extraction.average 3 fun ψ => F ψ * H ψ‖ ≤ K * M)
+  (hgap : K * M < δ * B) :
+  (FixedRank.Extraction.average 3 fun ψ => F ψ * G ψ).re < (FixedRank.Extraction.average 3 F).re
+'FixedRank.Variation.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Variation.sufficient {ρ κ : ℝ} (hρ : 0 ≤ ρ) (hρ1 : ρ < 1) (hk : 0 < κ) :
+  ∃ K,
+    0 < K ∧
+      ∀ (a b : ℕ),
+        a < b →
+          ∀ (z : ℝ) (x : Fin 3 → ℝ),
+            0 < z →
+              z ≤ ρ →
+                x 0 = 1 →
+                  (∀ (i : Fin 3), 0 < x i ∧ x i ≤ 1) →
+                    x 2 ≤ ρ →
+                      (∀ r ∈ Finset.Ioc a b, FixedRank.Shells.scalar z (x 1) (x 2) r ≤ Real.exp (-κ)) →
+                        ∀ (l : FixedRank.Shape 2),
+                          FixedRank.IsShape a b l →
+                            ∀ (S : Finset (Equiv.Perm (Fin 3))),
+                              S.Nonempty →
+                                (∀ π ∈ S, ∀ (i : Fin 3), x (π i) = x i) →
+                                  have F := FixedRank.Shells.corrected a b l z x S;
+                                  Continuous F →
+                                    (Continuous fun ψ => F ψ * FixedRank.Shells.multiplier a b z x ψ) →
+                                      ∀ (B M : ℝ),
+                                        0 ≤ B →
+                                          B ≤ (FixedRank.Extraction.average 3 F).re →
+                                            (∀ (H : (Fin 3 → ℝ) → ℂ),
+                                                (∀ (ψ : Fin 3 → ℝ), ‖H ψ‖ ≤ K * FixedRank.Variation.size b ψ) →
+                                                  ‖FixedRank.Extraction.average 3 fun ψ => F ψ * H ψ‖ ≤ K * M) →
+                                              K * M < (1 - Real.exp (-κ)) * B → FixedRank.Compare a b l
+'FixedRank.Variation.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Variation.Bounds, 9 theorem declarations
+Audited Variation.Multiplier, 5 theorem declarations
+Audited Variation.Comparison, 2 theorem declarations
+Variation audit passed for 16 theorem declarations in 3 modules

@@ -1,0 +1,74 @@
+FixedRank.Thin.marked_schur {d g n : ℕ} {l : FixedRank.Shape (d + 2)} {S : Finset (FixedRank.Shape (d + 2))}
+  {c : FixedRank.Shape (d + 2) → ℤ} (hc : FixedRank.SchurExpansion n g S c) (hl : FixedRank.IsShape n g l) :
+  c l = ∑ σ, ↑(Equiv.Perm.sign σ) * ∑ p, FixedRank.Thin.rectangleTerm n p
+'FixedRank.Thin.marked_schur' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Thin.partial_fractions (b a : ℕ) :
+  FixedRank.Thin.gaussian b a =
+    ∑ j ∈ Finset.range (a + 1),
+      (-1) ^ j * PowerSeries.X ^ (j * b + j * (j + 1) / 2) * FixedRank.Thin.invD j * FixedRank.Thin.invD (a - j)
+'FixedRank.Thin.partial_fractions' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Thin.schur_gap {d a b : ℕ} {l : FixedRank.Shape (d + 2)} {S U : Finset (FixedRank.Shape (d + 2))}
+  {c e : FixedRank.Shape (d + 2) → ℤ} (hc : FixedRank.SchurExpansion a b S c) (he : FixedRank.SchurExpansion b a U e)
+  (hab : a ≤ b) (hl : FixedRank.IsShape a b l) (hs : FixedRank.mass (FixedRank.tail (FixedRank.tail l)) ≤ a) :
+  e l - c l = FixedRank.Thin.signedSeries b a l - FixedRank.Thin.signedSeries a b l
+'FixedRank.Thin.schur_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Thin.principal_identity.{u_1} {d : ℕ} {R : Type u_1} [CommRing R] (q : R) (n : ℕ) (l : FixedRank.Shape d)
+  (hl : Antitone l) :
+  (∑ t ∈ FixedRank.Thin.below l,
+      if FixedRank.Thin.Vertical l t then
+        (-q) ^ (FixedRank.mass l - FixedRank.mass t) *
+          ∑ m ∈ FixedRank.Thin.below l,
+            if FixedRank.Thin.Vertical t m then
+              (-1) ^ (FixedRank.mass t - FixedRank.mass m) *
+                FixedRank.Thin.tableau (FixedRank.Thin.below l) (FixedRank.Thin.powers q (n + 2)) m
+            else 0
+      else 0) =
+    q ^ (2 * FixedRank.mass l) * FixedRank.Thin.tableau (FixedRank.Thin.below l) (FixedRank.Thin.powers q n) l
+'FixedRank.Thin.principal_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Thin.geometric_stable {d : ℕ} {S : Finset (FixedRank.Shape d)} (r n k : ℕ) (hn : r < n) (hk : r < k)
+  {l : FixedRank.Shape d} (hl : l ∈ S) :
+  (PowerSeries.coeff r) (FixedRank.Thin.geometric S n l) = (PowerSeries.coeff r) (FixedRank.Thin.geometric S k l)
+'FixedRank.Thin.geometric_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Thin.signed_strips {d : ℕ} (l : FixedRank.Shape d) (hl : Antitone l) :
+  (∑ t ∈ FixedRank.Thin.below l,
+      if FixedRank.Thin.Vertical l t then
+        (-PowerSeries.X) ^ (FixedRank.mass l - FixedRank.mass t) *
+          ∑ m ∈ FixedRank.Thin.below l,
+            if FixedRank.Thin.Vertical t m then
+              (-1) ^ (FixedRank.mass t - FixedRank.mass m) * FixedRank.Thin.infinitePrincipal (FixedRank.Thin.below l) m
+            else 0
+      else 0) =
+    PowerSeries.X ^ (2 * FixedRank.mass l) * FixedRank.Thin.infinitePrincipal (FixedRank.Thin.below l) l
+'FixedRank.Thin.signed_strips' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Sample.gain_iff_scalar {d : ℕ} {x : FixedRank.Sample d} (had : x.Admissible) (hs : x.belowTwo ≤ x.a) :
+  x.Gain ↔ FixedRank.Thin.signedSeries x.a x.b x.l ≤ FixedRank.Thin.signedSeries x.b x.a x.l
+'FixedRank.Sample.gain_iff_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.thin_scalar {d : ℕ} {x : ℕ → FixedRank.Sample d} (had : ∀ (n : ℕ), (x n).Admissible)
+  (hs : ∀ (k n : ℕ), k * (d + 1) ≤ n → k * (x n).belowTwo < (x n).a) (n : ℕ) :
+  d + 1 ≤ n →
+    ((x n).Gain ↔
+      FixedRank.Thin.signedSeries (x n).a (x n).b (x n).l ≤ FixedRank.Thin.signedSeries (x n).b (x n).a (x n).l)
+'FixedRank.thin_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Thin.Split, 23 theorem declarations
+Audited Thin.Newton, 6 theorem declarations
+Audited Thin.Rectangle, 13 theorem declarations
+Audited Thin.Product, 6 theorem declarations
+Audited Thin.Toggle, 5 theorem declarations
+Audited Thin.Bounds, 7 theorem declarations
+Audited Thin.Gaussian, 8 theorem declarations
+Audited Thin.Kernel, 8 theorem declarations
+Audited Thin.Fiber, 17 theorem declarations
+Audited Thin.Expansion, 4 theorem declarations
+Audited Thin.Alphabet, 3 theorem declarations
+Audited Thin.Residual, 20 theorem declarations
+Audited Thin.Fractions, 4 theorem declarations
+Audited Thin.Continuity, 3 theorem declarations
+Audited Thin.Principal, 3 theorem declarations
+Audited Thin.MarkedFormula, 8 theorem declarations
+Audited Thin.Ideal, 3 theorem declarations
+Audited Thin.Scalar, 5 theorem declarations
+Audited Thin.Limit, 21 theorem declarations
+Audited Thin.Comparison, 3 theorem declarations
+Audited Thin.Infinite, 4 theorem declarations
+Audited Thin.Reduction, 3 theorem declarations
+Thin audit passed for 177 theorem declarations in 22 modules

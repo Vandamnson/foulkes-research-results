@@ -1,0 +1,39 @@
+start h0-h10 at 0 of 1
+h0-h10 1/1 elapsed_s=0.000240625 shapes_per_s=4155.84
+verified h0-h10 coefficients=1 dimension_mod_p=1 crc32=920527465
+start h1-h10 at 0 of 1
+h1-h10 1/1 elapsed_s=0.00016825 shapes_per_s=5943.54
+verified h1-h10 coefficients=1 dimension_mod_p=92378 crc32=920527465
+start h2-h10 at 0 of 11
+h2-h10 11/11 elapsed_s=0.000172125 shapes_per_s=63907
+verified h2-h10 coefficients=11 dimension_mod_p=266893603 crc32=1712035669
+start h3-h10 at 0 of 91
+h3-h10 91/91 elapsed_s=0.000195166 shapes_per_s=466270
+verified h3-h10 coefficients=91 dimension_mod_p=876957523 crc32=1692260604
+start h4-h10 at 0 of 632
+h4-h10 632/632 elapsed_s=0.000477625 shapes_per_s=1.32321e+06
+verified h4-h10 coefficients=632 dimension_mod_p=303091293 crc32=3438542350
+start h5-h10 at 0 of 3765
+h5-h10 3765/3765 elapsed_s=0.00296337 shapes_per_s=1.27051e+06
+verified h5-h10 coefficients=3765 dimension_mod_p=435926788 crc32=102895418
+start h6-h10 at 0 of 19858
+h6-h10 19858/19858 elapsed_s=0.0298369 shapes_per_s=665552
+verified h6-h10 coefficients=19858 dimension_mod_p=704028988 crc32=3179403138
+start h7-h10 at 0 of 94425
+h7-h10 94425/94425 elapsed_s=0.241662 shapes_per_s=390731
+verified h7-h10 coefficients=94425 dimension_mod_p=144796016 crc32=74225676
+start h8-h10 at 0 of 411498
+h8-h10 411498/411498 elapsed_s=1.95296 shapes_per_s=210704
+verified h8-h10 coefficients=411498 dimension_mod_p=122480566 crc32=529195013
+start h9-h10 at 0 of 1662894
+h9-h10 1662894/1662894 elapsed_s=13.9055 shapes_per_s=119586
+verified h9-h10 coefficients=1662894 dimension_mod_p=54387919 crc32=995954831
+start h12-h10 at 5472256 of 23785645
+h12-h10 10829824/23785645 elapsed_s=60.128 shapes_per_s=89102.7
+h12-h10 16859136/23785645 elapsed_s=120.131 shapes_per_s=94787.2
+h12-h10 21938176/23785645 elapsed_s=180.134 shapes_per_s=91409.2
+h12-h10 23785645/23785645 elapsed_s=204.765 shapes_per_s=89436.2
+verified h12-h10 coefficients=23785645 dimension_mod_p=806949207 crc32=498980
+start h13-h10 at 0 of 43211575
+h13-h10 6373376/43211575 elapsed_s=60.0019 shapes_per_s=106220
+h13-h10 11059200/43211575 elapsed_s=120.15 shapes_per_s=92044.7

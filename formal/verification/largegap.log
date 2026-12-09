@@ -1,0 +1,138 @@
+FixedRank.Universal.support_at (d K B : ℕ)
+  (hs :
+    ∀ (a b : ℕ) (l : FixedRank.Shape (d + 1)) (m : Fin (d + 2)),
+      1 ≤ ↑m → K ≤ b → FixedRank.IsShape b a l → b * B ≤ FixedRank.Packets.columns l m → 0 < FixedRank.coeff b a l)
+  {a b : ℕ} (ha : 2 * ((d + 2) * ((d + 2) * B)) ≤ a) (hb : K + 1 ≤ b) (l : FixedRank.Shape (d + 1))
+  (hl : FixedRank.IsShape b a l) (hr : (K + 1) * ((d + 2) * B) ≤ l 1) : 0 < FixedRank.coeff b a l
+'FixedRank.Universal.support_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Universal.support (d K B : ℕ)
+  (hs :
+    ∀ (a b : ℕ) (l : FixedRank.Shape (d + 1)) (m : Fin (d + 2)),
+      1 ≤ ↑m → K ≤ b → FixedRank.IsShape b a l → b * B ≤ FixedRank.Packets.columns l m → 0 < FixedRank.coeff b a l) :
+  ∃ L N,
+    ∀ (a b : ℕ),
+      N ≤ a → N ≤ b → ∀ (l : FixedRank.Shape (d + 1)), FixedRank.IsShape b a l → L ≤ l 1 → 0 < FixedRank.coeff b a l
+'FixedRank.Universal.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Universal.positive_second (d : ℕ) :
+  ∃ L N,
+    ∀ (a b : ℕ),
+      N ≤ a → N ≤ b → ∀ (l : FixedRank.Shape (d + 1)), FixedRank.IsShape b a l → L ≤ l 1 → 0 < FixedRank.coeff b a l
+'FixedRank.Universal.positive_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Universal.schur_occurs (d : ℕ) :
+  ∃ L N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        N ≤ b →
+          ∀ (S : Finset (FixedRank.Shape (d + 1))) (c : FixedRank.Shape (d + 1) → ℤ),
+            FixedRank.SchurExpansion b a S c →
+              ∀ (l : FixedRank.Shape (d + 1)), FixedRank.IsShape b a l → L ≤ l 1 → 0 < c l
+'FixedRank.Universal.schur_occurs' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Universal.support_comparison (d : ℕ) :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        a ≤ b →
+          ∀ (l : FixedRank.Shape (d + 1)),
+            FixedRank.IsShape a b l → 0 < FixedRank.coeff a b l → 0 < FixedRank.coeff b a l
+'FixedRank.Universal.support_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Universal.equal_or_positive (d : ℕ) :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        a ≤ b →
+          ∀ (l : FixedRank.Shape (d + 1)),
+            FixedRank.IsShape a b l →
+              FixedRank.coeff a b l = FixedRank.coeff b a l ∨ 0 < FixedRank.coeff a b l ∧ 0 < FixedRank.coeff b a l
+'FixedRank.Universal.equal_or_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Universal.same_support (d : ℕ) :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        a ≤ b →
+          ∀ (l : FixedRank.Shape (d + 1)),
+            FixedRank.IsShape a b l → (0 < FixedRank.coeff a b l ↔ 0 < FixedRank.coeff b a l)
+'FixedRank.Universal.same_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Universal.many (d J P L : ℕ) (hJ : 2 * P + 4 ≤ J) (hL : 0 < L) :
+  ∃ N,
+    ∀ (a : ℕ),
+      N ≤ a →
+        ∀ (l : FixedRank.Shape d) (m : Fin (d + 1)),
+          2 ≤ ↑m →
+            FixedRank.IsShape (J * a) a l →
+              (∀ i ≤ m, a ^ 2 ≤ L * l i) →
+                (∀ (i : Fin (d + 1)), m < i → l i = 0) → ↑a ^ (P * a) < ↑(FixedRank.coeff (J * a) a l)
+'FixedRank.Universal.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Universal.many_positive (d J P L : ℕ) (hJ : 2 * P + 4 ≤ J) (hL : 0 < L) :
+  ∃ N,
+    ∀ (a : ℕ),
+      N ≤ a →
+        ∀ (l : FixedRank.Shape d),
+          FixedRank.IsShape (J * a) a l →
+            (∃ i, 2 ≤ ↑i ∧ 0 < l i) →
+              (∀ (i : Fin (d + 1)), 0 < l i → a ^ 2 ≤ L * l i) → ↑a ^ (P * a) < ↑(FixedRank.coeff (J * a) a l)
+'FixedRank.Universal.many_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Universal.split_shape {n a b J K : ℕ} (hn : 3 ≤ n) (hJ : 0 < J) (hK : 0 < K)
+  (hdiv : ∀ (i : Fin n), ↑i + 1 ∣ J) (ha : 4 * n * K * J ≤ a ^ 2) (hb : 2 * n * n * J * a ≤ b) (l : Fin n → ℕ)
+  (hl : Antitone l) (ht : ∑ i, l i = b * a) (h3 : a ^ 2 ≤ K * l ⟨2, ⋯⟩) :
+  ∃ m μ ν,
+    2 ≤ ↑m ∧
+      Antitone μ ∧
+        Antitone ν ∧
+          μ + ν = l ∧
+            ∑ i, μ i = J * a * a ∧
+              ∑ i, ν i = (b - J * a) * a ∧
+                (∀ (i : Fin n), m < i → μ i = 0) ∧ (∀ i ≤ m, a ^ 2 ≤ 4 * n * K * μ i) ∧ a ^ 2 ≤ 4 * n * K * ν ⟨1, ⋯⟩
+'FixedRank.Universal.split_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Universal.long_strict (d : ℕ) :
+  ∃ M,
+    1 ≤ M ∧
+      ∀ (K : ℕ),
+        0 < K →
+          ∃ N,
+            ∀ (a b : ℕ),
+              N ≤ a →
+                M * a ≤ b →
+                  b ≤ a ^ 2 →
+                    ∀ (l : FixedRank.Shape (d + 2)),
+                      FixedRank.IsShape a b l → a ^ 2 ≤ K * l 2 → FixedRank.coeff a b l < FixedRank.coeff b a l
+'FixedRank.Universal.long_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Universal.long_range (d : ℕ) :
+  ∃ M,
+    1 ≤ M ∧
+      ∀ (K : ℕ),
+        0 < K →
+          ∃ N,
+            ∀ (a b : ℕ),
+              N ≤ a →
+                M * a ≤ b →
+                  ∀ (l : FixedRank.Shape (d + 2)), FixedRank.IsShape a b l → a ^ 2 ≤ K * l 2 → FixedRank.Compare a b l
+'FixedRank.Universal.long_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Universal.square_last (d K : ℕ) (hK : 0 < K) :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        a ≤ b →
+          ∀ (l : FixedRank.Shape (d + 2)),
+            FixedRank.IsShape a b l → a ^ 2 ≤ K * l (Fin.last (d + 2)) → FixedRank.Compare a b l
+'FixedRank.Universal.square_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Universal.schur_square_last (d K : ℕ) (hK : 0 < K) :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        a ≤ b →
+          ∀ (S T : Finset (FixedRank.Shape (d + 2))) (c e : FixedRank.Shape (d + 2) → ℤ),
+            FixedRank.SchurExpansion a b S c →
+              FixedRank.SchurExpansion b a T e →
+                ∀ (l : FixedRank.Shape (d + 2)), FixedRank.IsShape a b l → a ^ 2 ≤ K * l (Fin.last (d + 2)) → c l ≤ e l
+'FixedRank.Universal.schur_square_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Universal.schur_iff_no_square_edge :
+  (∀ (rank : ℕ), 0 < rank → FixedRank.SchurAsymptotic rank) ↔ ∀ (d M : ℕ), ¬FixedRank.Universal.square_edge d M
+'FixedRank.Universal.schur_iff_no_square_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited LargeGap.Many, 7 theorem declarations
+Audited LargeGap.Split, 21 theorem declarations
+Audited LargeGap.Support, 15 theorem declarations
+Audited LargeGap.Positive, 7 theorem declarations
+Audited LargeGap.Coincidence, 6 theorem declarations
+Audited LargeGap.Comparison, 16 theorem declarations
+Audited LargeGap.Rectangle, 15 theorem declarations
+LargeGap audit passed for 87 theorem declarations in 7 modules

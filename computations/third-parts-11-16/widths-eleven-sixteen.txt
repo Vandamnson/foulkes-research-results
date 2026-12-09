@@ -1,0 +1,34 @@
+Three rows with third part 11 through 16
+6 December 2026 | Computer-assisted research drafts for review
+
+Claim. For 1<=a<=b and w in {11,12,13,14,15,16}, every partition
+(ab-j-w,j,w) has nonnegative coefficient in h_b[h_a]-h_a[h_b].
+There is no upper bound on a, b or j apart from the partition
+conditions. The argument leaves unbounded third parts unresolved.
+
+Use odd_width.txt for w=11,13,15, including the exact signed packing
+and finite-difference argument. For the other three widths use
+even_width.txt for even gaps, small a and the finite triangles,
+and even-width-odd.txt for the complementary odd gaps. The two
+different cutoffs for even widths are intentional. For an odd gap,
+a>=B and N=a+b>4B+3 give odd M=N-2B>=2B+5, exactly the second
+proof's range, as the following table shows.
+
+  w     even cutoff   B   last finite N    first remaining M
+ 12         16       17        71                  39
+ 14         19       19        79                  43
+ 16         22       23        95                  51
+
+The true finite triangles in the six widths contain 1,391,960
+eligible labels. They are only part of the proof. The infinite
+ranges use the strip identities of newton-tail.txt and
+newton-alt-eight.txt, positivity of the transfers, two-row-parity.txt,
+and at even w the effective multiplier interval. The terminal
+tests for each fixed width use explicit annihilating forward
+differences. No conjectural uniform asymptotic cutoff is used.
+
+Run python3 -B verify_widths.py from the extracted archive with
+assertions enabled. The runner first checks the two-row and
+odd-exterior prerequisites, then all three width-specific scripts.
+Its transcript and digest checks do not verify the written
+mathematical deductions in a proof assistant.

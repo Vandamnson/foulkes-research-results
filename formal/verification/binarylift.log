@@ -1,0 +1,172 @@
+FixedRank.BinaryLift.unit {n a : ℕ} (u : FixedRank.BinaryLift.Position n ≃ Fin a) :
+  FixedRank.BinaryLift.Lift u 0 0 fun x => 1
+'FixedRank.BinaryLift.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLift.Lift.mul {n a : ℕ} {u : FixedRank.BinaryLift.Position n ≃ Fin a} {l p : FixedRank.Shape 1}
+  {m q : FixedRank.BinaryLift.Position n → ℕ} {F G : (FixedRank.BinaryLift.Position n → ℂ) → ℂ}
+  (h : FixedRank.BinaryLift.Lift u l m F) (k : FixedRank.BinaryLift.Lift u p q G) :
+  FixedRank.BinaryLift.Lift u (l + p) (m + q) fun x => F x * G x
+'FixedRank.BinaryLift.Lift.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLift.Lift.pow {n a : ℕ} {u : FixedRank.BinaryLift.Position n ≃ Fin a} {l : FixedRank.Shape 1}
+  {m : FixedRank.BinaryLift.Position n → ℕ} {F : (FixedRank.BinaryLift.Position n → ℂ) → ℂ}
+  (h : FixedRank.BinaryLift.Lift u l m F) (b : ℕ) : FixedRank.BinaryLift.Lift u (b • l) (b • m) fun x => F x ^ b
+'FixedRank.BinaryLift.Lift.pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLift.product.{u_1} {n a : ℕ} {u : FixedRank.BinaryLift.Position n ≃ Fin a} {ι : Type u_1} (s : Finset ι)
+  (L : ι → FixedRank.Shape 1) (M : ι → FixedRank.BinaryLift.Position n → ℕ)
+  (P : ι → (FixedRank.BinaryLift.Position n → ℂ) → ℂ) (h : ∀ i ∈ s, FixedRank.BinaryLift.Lift u (L i) (M i) (P i)) :
+  FixedRank.BinaryLift.Lift u (∑ i ∈ s, L i) (∑ i ∈ s, M i) fun x => ∏ i ∈ s, P i x
+'FixedRank.BinaryLift.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLift.single {n a : ℕ} (u : FixedRank.BinaryLift.Position n ≃ Fin a)
+  (i : FixedRank.BinaryLift.Position n) :
+  FixedRank.BinaryLift.Lift u (FixedRank.Radial.Words.colShape 1 1) (FixedRank.DegreePad.hit i) fun x => 1
+'FixedRank.BinaryLift.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLift.difference {n a : ℕ} (u : FixedRank.BinaryLift.Position n ≃ Fin a)
+  (i j : FixedRank.BinaryLift.Position n) :
+  FixedRank.BinaryLift.Lift u (FixedRank.Radial.Words.colShape 1 2)
+    (FixedRank.DegreePad.hit i + FixedRank.DegreePad.hit j) fun x => x i - x j
+'FixedRank.BinaryLift.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLift.counts_cons {n : ℕ} (i : FixedRank.BinaryLift.Position n)
+  (l : List (FixedRank.BinaryLift.Position n)) :
+  FixedRank.BinaryLift.counts (i :: l) = FixedRank.DegreePad.hit i + FixedRank.BinaryLift.counts l
+'FixedRank.BinaryLift.counts_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLift.counts_sum {n : ℕ} (l : List (FixedRank.BinaryLift.Position n)) :
+  ∑ r, FixedRank.BinaryLift.counts l r = l.length
+'FixedRank.BinaryLift.counts_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLift.ends_cons {n : ℕ} (i j : FixedRank.BinaryLift.Position n)
+  (E : List (FixedRank.BinaryLift.Position n × FixedRank.BinaryLift.Position n)) :
+  FixedRank.BinaryLift.ends ((i, j) :: E) =
+    FixedRank.DegreePad.hit i + FixedRank.DegreePad.hit j + FixedRank.BinaryLift.ends E
+'FixedRank.BinaryLift.ends_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLift.ends_sum {n : ℕ} (E : List (FixedRank.BinaryLift.Position n × FixedRank.BinaryLift.Position n)) :
+  ∑ r, FixedRank.BinaryLift.ends E r = 2 * E.length
+'FixedRank.BinaryLift.ends_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLift.singles {n a : ℕ} (u : FixedRank.BinaryLift.Position n ≃ Fin a)
+  (U : List (FixedRank.BinaryLift.Position n)) :
+  FixedRank.BinaryLift.Lift u (U.length • FixedRank.Radial.Words.colShape 1 1) (FixedRank.BinaryLift.counts U) fun x =>
+    1
+'FixedRank.BinaryLift.singles' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLift.pairs {n a : ℕ} (u : FixedRank.BinaryLift.Position n ≃ Fin a)
+  (E : List (FixedRank.BinaryLift.Position n × FixedRank.BinaryLift.Position n)) :
+  FixedRank.BinaryLift.Lift u (E.length • FixedRank.Radial.Words.colShape 1 2) (FixedRank.BinaryLift.ends E)
+    (FixedRank.DegreePad.pad E)
+'FixedRank.BinaryLift.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLift.squareProduct.{u_1} {n a : ℕ} {ι : Type u_1} (u : FixedRank.BinaryLift.Position n ≃ Fin a)
+  (s : Finset ι) (N : ι → ℕ) (M : ι → FixedRank.BinaryLift.Position n → ℕ)
+  (F : ι → (FixedRank.BinaryLift.Position n → ℂ) → ℂ)
+  (h : ∀ i ∈ s, FixedRank.BinaryLift.Lift u (N i • FixedRank.Radial.Words.colShape 1 2) (M i) (F i)) :
+  FixedRank.BinaryLift.Lift u ((∑ i ∈ s, N i) • FixedRank.Radial.Words.colShape 1 2) (fun r => ∑ i ∈ s, M i r) fun x =>
+    ∏ i ∈ s, F i x
+'FixedRank.BinaryLift.squareProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLift.selector {n a : ℕ} (u : FixedRank.BinaryLift.Position n ≃ Fin a) :
+  FixedRank.BinaryLift.Lift u (FixedRank.DegreePad.maskSize n • FixedRank.Radial.Words.colShape 1 2)
+    FixedRank.DegreePad.maskDeg FixedRank.AnchorClasses.delta
+'FixedRank.BinaryLift.selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLift.window_eq {n : ℕ} (i : Fin n) :
+  FixedRank.DegreePad.window i =
+    FixedRank.DegreePad.hit (FixedRank.AnchorClasses.rep n ↑i) +
+          FixedRank.DegreePad.hit (FixedRank.AnchorClasses.rep n (↑i + 1)) +
+        FixedRank.DegreePad.hit (FixedRank.AnchorClasses.rep n (↑i + 2)) +
+      FixedRank.DegreePad.hit (FixedRank.AnchorClasses.rep n (↑i + 3))
+'FixedRank.BinaryLift.window_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLift.num_lift {n a : ℕ} (u : FixedRank.BinaryLift.Position n ≃ Fin a) (i : Fin n) :
+  FixedRank.BinaryLift.Lift u (2 • FixedRank.Radial.Words.colShape 1 2) (FixedRank.DegreePad.window i)
+    (FixedRank.BinaryLift.numerator i)
+'FixedRank.BinaryLift.num_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLift.den_lift {n a : ℕ} (u : FixedRank.BinaryLift.Position n ≃ Fin a) (i : Fin n) :
+  FixedRank.BinaryLift.Lift u (2 • FixedRank.Radial.Words.colShape 1 2) (FixedRank.DegreePad.window i)
+    (FixedRank.BinaryLift.denominator i)
+'FixedRank.BinaryLift.den_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLift.probe_lift {n a : ℕ} (u : FixedRank.BinaryLift.Position n ≃ Fin a)
+  (e : FixedRank.AnchorClasses.Tests n) :
+  FixedRank.BinaryLift.Lift u (FixedRank.DegreePad.probeSize n • FixedRank.Radial.Words.colShape 1 2)
+    FixedRank.DegreePad.probeDeg fun x => FixedRank.AnchorClasses.probe x fun i => ↑(e i)
+'FixedRank.BinaryLift.probe_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLift.label_of_lt {n k : ℕ} (hk : k < n) :
+  FixedRank.BinaryLift.label n k = FixedRank.AnchorClasses.free ⟨k, hk⟩
+'FixedRank.BinaryLift.label_of_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLift.label_count {n : ℕ} (l : List ℕ) (hl : ∀ k ∈ l, k < n) (i : FixedRank.BinaryLift.Position n) :
+  FixedRank.BinaryLift.counts (List.map (FixedRank.BinaryLift.label n) l) i =
+    if FixedRank.AnchorClasses.color i < 3 then 0 else List.count (FixedRank.AnchorClasses.color i - 3) l
+'FixedRank.BinaryLift.label_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLift.path_degrees {n d r : ℕ} {p : FixedRank.BinaryBridge.Path d n r} {E : List (ℕ × ℕ)} {U : List ℕ}
+  (h : FixedRank.BinaryBridge.Edges d 0 ↑↑p [] E U) (i : FixedRank.BinaryLift.Position n) :
+  FixedRank.BinaryLift.pathDeg n E U i = if FixedRank.AnchorClasses.color i < 3 then 0 else d
+'FixedRank.BinaryLift.path_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLift.path_size {n d r : ℕ} {p : FixedRank.BinaryBridge.Path d n r} {E : List (ℕ × ℕ)} {U : List ℕ}
+  (h : FixedRank.BinaryBridge.Edges d 0 ↑↑p [] E U) : 2 * r + U.length = n * d
+'FixedRank.BinaryLift.path_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLift.path_lift {n a : ℕ} (u : FixedRank.BinaryLift.Position n ≃ Fin a) (E : List (ℕ × ℕ)) (U : List ℕ) :
+  FixedRank.BinaryLift.Lift u
+    (E.length • FixedRank.Radial.Words.colShape 1 2 + U.length • FixedRank.Radial.Words.colShape 1 1)
+    (FixedRank.BinaryLift.pathDeg n E U) fun x => FixedRank.AnchorClasses.pathValue x E
+'FixedRank.BinaryLift.path_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLift.sym_high {a b d : ℕ} {l : FixedRank.Shape d} {f : FixedRank.Radial.Words.GridFun a b d}
+  (hf : FixedRank.Radial.Words.RawHighest l f) : ∃ H, ↑↑↑H = FixedRank.Radial.Words.symGrid f
+'FixedRank.BinaryLift.sym_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLift.uniform_grid {a b d : ℕ} {l : FixedRank.Shape d} {F : (Fin a → FixedRank.Radial.Ix d → ℂ) → ℂ}
+  (hF : FixedRank.Radial.Words.Realized l (fun x => b) F) :
+  ∃ H,
+    ∀ (y : Fin a → FixedRank.Radial.Ix d → ℂ),
+      FixedRank.Radial.Words.rowEval (↑↑↑H) y = ↑(Fintype.card (Fin a → Equiv.Perm (Fin b))) * ∑ ρ, F (y ∘ ⇑ρ)
+'FixedRank.BinaryLift.uniform_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLift.orbit {a b n : ℕ} {u : FixedRank.BinaryLift.Position n ≃ Fin a} {l : FixedRank.Shape 1}
+  {F : (FixedRank.BinaryLift.Position n → ℂ) → ℂ} (hf : FixedRank.BinaryLift.Lift u l (fun x => b) F) :
+  ∃ v, ∀ (x : FixedRank.BinaryLift.Position n → ℂ), (FixedRank.BinaryLift.evaluate u b l x) v = ∑ σ, F (x ∘ ⇑σ)
+'FixedRank.BinaryLift.orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLift.area {a n d B : ℕ} (ha : a = n + 12) (hd : d + 8 * (n + 12) = B) :
+  a * B = n * d + 2 * FixedRank.BinaryLift.twist n B
+'FixedRank.BinaryLift.area' depends on axioms: [propext]
+FixedRank.BinaryLift.assembled_degrees {n d B r : ℕ}
+  {A : List (FixedRank.BinaryLift.Position n × FixedRank.BinaryLift.Position n)} (hA : FixedRank.DegreePad.Fills B A)
+  {p : FixedRank.BinaryBridge.Path d n r} {E : List (ℕ × ℕ)} {U : List ℕ}
+  (h : FixedRank.BinaryBridge.Edges d 0 ↑↑p [] E U) (hd : d + 8 * (n + 12) = B) :
+  FixedRank.DegreePad.maskDeg + (FixedRank.BinaryLift.ends A + FixedRank.BinaryLift.pathDeg n E U) +
+      FixedRank.DegreePad.probeDeg =
+    fun x => B
+'FixedRank.BinaryLift.assembled_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLift.assembled_shape {a n d B r : ℕ} (ha : a = n + 12) (hd : d + 8 * (n + 12) = B)
+  {l : FixedRank.Shape 1} (hl : FixedRank.IsShape a B l) (hl1 : l 1 = r + FixedRank.BinaryLift.twist n B)
+  {A : List (FixedRank.BinaryLift.Position n × FixedRank.BinaryLift.Position n)} (hA : FixedRank.DegreePad.Fills B A)
+  {p : FixedRank.BinaryBridge.Path d n r} {E : List (ℕ × ℕ)} {U : List ℕ}
+  (h : FixedRank.BinaryBridge.Edges d 0 ↑↑p [] E U) :
+  FixedRank.DegreePad.maskSize n • FixedRank.Radial.Words.colShape 1 2 +
+        (A.length • FixedRank.Radial.Words.colShape 1 2 +
+          (E.length • FixedRank.Radial.Words.colShape 1 2 + U.length • FixedRank.Radial.Words.colShape 1 1)) +
+      FixedRank.DegreePad.probeSize n • FixedRank.Radial.Words.colShape 1 2 =
+    l
+'FixedRank.BinaryLift.assembled_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLift.assemble {a n d B r : ℕ} (u : FixedRank.BinaryLift.Position n ≃ Fin a) (ha : a = n + 12)
+  (hd : d + 8 * (n + 12) = B) {l : FixedRank.Shape 1} (hl : FixedRank.IsShape a B l)
+  (hl1 : l 1 = r + FixedRank.BinaryLift.twist n B)
+  {A : List (FixedRank.BinaryLift.Position n × FixedRank.BinaryLift.Position n)} (hA : FixedRank.DegreePad.Fills B A)
+  {p : FixedRank.BinaryBridge.Path d n r} {E : List (ℕ × ℕ)} {U : List ℕ}
+  (h : FixedRank.BinaryBridge.Edges d 0 ↑↑p [] E U) (e : FixedRank.AnchorClasses.Tests n) :
+  FixedRank.BinaryLift.Lift u l (fun x => B) fun x =>
+    FixedRank.AnchorClasses.delta x * (FixedRank.DegreePad.pad A x * FixedRank.AnchorClasses.pathValue x E) *
+      FixedRank.AnchorClasses.probe x fun i => ↑(e i)
+'FixedRank.BinaryLift.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLift.realized_bound {h a d B r : ℕ} (ha : a = h + 4 + 12) (hd : d + 8 * (h + 4 + 12) = B)
+  (hB : 36 * (h + 4 + 12) ≤ B) (hr : 2 * r ≤ (h + 4) * d) {l : FixedRank.Shape 1} (hl : FixedRank.IsShape a B l)
+  (hl1 : l 1 = r + FixedRank.BinaryLift.twist (h + 4) B) :
+  Nat.card (FixedRank.BinaryBridge.Word d h (min r (h * d / 2))) ≤
+    (h + 1) * ((h + 4).factorial * Module.finrank ℂ ↥(FixedRank.BinaryLift.SpaceAt a B l))
+'FixedRank.BinaryLift.realized_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLift.coefficient_bound {h a d B r : ℕ} (ha : a = h + 4 + 12) (hd : d + 8 * (h + 4 + 12) = B)
+  (hB : 36 * (h + 4 + 12) ≤ B) (hr : 2 * r ≤ (h + 4) * d) {l : FixedRank.Shape 1} (hl : FixedRank.IsShape a B l)
+  (hl1 : l 1 = r + FixedRank.BinaryLift.twist (h + 4) B) :
+  ↑(Nat.card (FixedRank.BinaryBridge.Word d h (min r (h * d / 2)))) ≤
+    ↑(h + 1) * (↑(h + 4).factorial * FixedRank.coeff a B l)
+'FixedRank.BinaryLift.coefficient_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryLift.binary_target {h a d B r : ℕ} (ha : a = h + 16) (hd : d + 8 * a = B) (hB : 36 * a ≤ B)
+  {l : FixedRank.Shape 2} (hl : FixedRank.IsShape B a l) (hz : l 2 = 0)
+  (hl1 : l 1 = r + FixedRank.BinaryLift.twist (h + 4) B) :
+  ↑(Nat.card (FixedRank.BinaryBridge.Word d h (min r (h * d / 2)))) ≤
+    ↑(h + 1) * (↑(h + 4).factorial * FixedRank.coeff B a l)
+'FixedRank.BinaryLift.binary_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited BinaryLift.Basic, 10 theorem declarations
+Audited BinaryLift.Lists, 8 theorem declarations
+Audited BinaryLift.Orbit, 6 theorem declarations
+Audited BinaryLift.Tests, 7 theorem declarations
+Audited BinaryLift.Paths, 21 theorem declarations
+Audited BinaryLift.Assemble, 11 theorem declarations
+Audited BinaryLift.Bound, 8 theorem declarations
+BinaryLift audit passed for 71 theorem declarations in 7 modules

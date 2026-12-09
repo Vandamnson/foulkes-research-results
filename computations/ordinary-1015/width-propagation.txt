@@ -1,0 +1,53 @@
+Propagation of an ordinary Foulkes coefficient beyond its second row
+5 December 2026
+
+Work in characteristic zero. For a fixed positive integer a and a tail
+partition nu of width w, let lambda(b)=(ab-|nu|,nu). Write F(b) for
+its multiplicity in Sym^a(Sym^b) and T(b) for its multiplicity in
+Sym^b(Sym^a). Consider only b for which lambda(b) is a partition.
+
+Proposition. Put b0=max(a,w). If nu has at most a-1 parts, lambda(b0)
+is a partition. For all b>=b0,
+
+    F(b)=F(b0),   T(b)>=T(b0),   T(b)-F(b)>=T(b0)-F(b0).
+
+In fact the gap is weakly increasing throughout this range. The inner
+stability ingredient below is also the width argument in section 6 of
+Sarkar, Stability of plethysm coefficients and modified polynomial
+induction, https://arxiv.org/abs/2610.07929 . The outer monotonicity is
+the ordinary highest-vector multiplication argument.
+
+Proof. The bound |nu|+w<=aw<=ab0 gives the first assertion. The empty
+tail is allowed with w=0. Use sufficiently many variables X, write
+E=product_(x in X)(1-x), and take one further variable equal to 1.
+First-row Weyl extraction gives
+
+    F(b) = [s_nu] E h_a[1+h_1(X)+...+h_b(X)].
+
+Indeed, in the Weyl numerator the omitted first exponent of the
+alternant must be the strictly largest shifted exponent, since
+ab-|nu|>=nu_1. This singles out precisely s_lambda(b) with sign +1.
+When b is replaced by b+1, every new term contains h_j[h_(b+1)] for
+some j>=1. This is a summand in h_(b+1)^j. Every Schur constituent
+has width at least b+1 by Pieri, since the very first factor already
+has that width. Further products only add boxes by Littlewood–
+Richardson, including after expanding the signed exterior series E.
+If b>=w no constituent can give s_nu. Thus F(b+1)=F(b).
+
+Realize Sym^b(Sym^a) as degree b in the polynomial algebra Sym(Sym^a).
+Multiplication by the nonzero highest vector e_1^a is injective and
+adds a boxes to the first row of a highest weight. Thus T(b+1)>=T(b).
+Together these two assertions prove the proposition.
+
+Consequences. For w<=a, take b0=a, where the gap is zero by equality
+of the two modules. This proves the inequality for all such widths
+in all ranks, even for tails much larger than a in total size. For
+w>a and b>w, the inequality for the same tail at the single pair
+(a,w) suffices. If the tail has a or more parts then the source is
+zero by Pieri. Hence the general conjecture is equivalent to the
+inequalities for b>a, length(lambda)<=a, and lambda_2>=b.
+
+The completed second-row-15 calculation at (10,15) in
+second-row-result.txt therefore proves the inequality at every
+(10,b) with b>=15 on the whole family lambda_2=15. Each strict
+inequality at the base stays strict along its first-row progression.

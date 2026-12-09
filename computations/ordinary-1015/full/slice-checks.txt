@@ -1,0 +1,2 @@
+row two 15: 490218 partitions, 111 traces agree, total 21666151326558018746910574009
+row two 16: 735375 partitions, 119 traces agree, total 459990817714652236629861930608

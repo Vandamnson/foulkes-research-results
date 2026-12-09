@@ -1,0 +1,67 @@
+FixedRank.Pieces.distribute {a q : ℕ} (ha : 0 < a) (hq : 0 < q) (u : ℕ) :
+  ∃ v,
+    ∑ k, v k = u ∧ (∀ (k : Fin q), q * v k ≤ u + 2 * q * a ∧ u ≤ q * v k + 2 * q * a) ∧ ∀ (k : Fin q), ↑k ≠ 0 → a ∣ v k
+'FixedRank.Pieces.distribute' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Pieces.rows {a q n : ℕ} (ha : 0 < a) (hq : 0 < q) {l : Fin n → ℕ} (hl : Antitone l) :
+  ∃ v,
+    (∀ (i : Fin n), ∑ k, v k i = l i) ∧
+      (∀ (k : Fin q), Antitone (v k)) ∧
+        (∀ (k : Fin q) (i : Fin n), q * v k i ≤ l i + 2 * n * q * a ∧ l i ≤ q * v k i + 2 * n * q * a) ∧
+          ∀ (k : Fin q), ↑k ≠ 0 → ∀ (i : Fin n), a ∣ v k i
+'FixedRank.Pieces.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Pieces.piece_bounds {a b n q c L p K P T : ℕ} (ha : 1 ≤ a) (hbig : 4 * n * K ≤ a) (hq : 0 < q)
+  (hT : T = 2 * P + 4 + 2 * n ^ 2) (hlo : q * T * a ≤ b) (hhi : b ≤ 2 * q * T * a) (hrow : a * b ≤ K * L)
+  (hp : L ≤ q * p + 2 * n * q * a) (hc : q * c ≤ b + 2 * n ^ 2 * q) (hc' : b ≤ q * c + 2 * n ^ 2 * q) :
+  (2 * P + 4) * a ≤ c ∧ c ≤ 3 * T * a ∧ a * c ≤ 4 * K * p
+'FixedRank.Pieces.piece_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Pieces.split {a b d P K T : ℕ} {l : FixedRank.Shape d} (ha : 1 ≤ a) (hbig : 4 * (d + 1) * K ≤ a)
+  (hT : T = 2 * P + 4 + 2 * (d + 1) ^ 2) (hb : T * a ≤ b) (hl : FixedRank.IsShape a b l)
+  (hint : ∀ (i : Fin (d + 1)), a * b ≤ K * l i) :
+  ∃ q,
+    0 < q ∧
+      ∃ c v,
+        ∑ k, c k = b ∧
+          ∑ k, v k = l ∧
+            ∀ (k : Fin q),
+              FixedRank.IsShape (c k) a (v k) ∧
+                (2 * P + 4) * a ≤ c k ∧ c k ≤ 3 * T * a ∧ ∀ (i : Fin (d + 1)), a * c k ≤ 4 * K * v k i
+'FixedRank.Pieces.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Pieces.combine {a q d : ℕ} (hq : 0 < q) (c : Fin q → ℕ) (v : Fin q → FixedRank.Shape d) {R : ℝ} (hr : 0 ≤ R)
+  (h : ∀ (k : Fin q), FixedRank.IsShape (c k) a (v k) ∧ R < ↑(FixedRank.coeff (c k) a (v k))) :
+  R < ↑(FixedRank.coeff (∑ k, c k) a (∑ k, v k))
+'FixedRank.Pieces.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Pieces.interior_all_ratios (d : ℕ) (hd : 1 ≤ d) (K : ℕ) (hK : 0 < K) :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        a ≤ b →
+          ∀ (l : FixedRank.Shape (d + 1)),
+            FixedRank.IsShape a b l →
+              (∀ (i : Fin (d + 1 + 1)), a * b ≤ K * l i) → FixedRank.coeff a b l ≤ FixedRank.coeff b a l
+'FixedRank.Pieces.interior_all_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Pieces.schur_interior_all_ratios (d : ℕ) (hd : 1 ≤ d) (K : ℕ) (hK : 0 < K) :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        a ≤ b →
+          ∀ (S T : Finset (FixedRank.Shape (d + 1))) (c e : FixedRank.Shape (d + 1) → ℤ),
+            FixedRank.SchurExpansion a b S c →
+              FixedRank.SchurExpansion b a T e →
+                ∀ (l : FixedRank.Shape (d + 1)),
+                  FixedRank.IsShape a b l → (∀ (i : Fin (d + 1 + 1)), a * b ≤ K * l i) → c l ≤ e l
+'FixedRank.Pieces.schur_interior_all_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Pieces.exact_of_no_edge {d : ℕ} (h : ¬FixedRank.Pieces.edge d) : FixedRank.ExactLength (d + 2)
+'FixedRank.Pieces.exact_of_no_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Pieces.schur_iff_no_edge :
+  (∀ (rank : ℕ), 0 < rank → FixedRank.SchurAsymptotic rank) ↔ ∀ (d : ℕ), ¬FixedRank.Pieces.edge d
+'FixedRank.Pieces.schur_iff_no_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Pieces.frontier_step {d : ℕ} (hprev : FixedRank.Asymptotic (d + 2)) (h : ¬FixedRank.Pieces.frontier_edge d) :
+  FixedRank.Asymptotic (d + 3)
+'FixedRank.Pieces.frontier_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Pieces.schur_iff_no_frontier_edge :
+  (∀ (rank : ℕ), 0 < rank → FixedRank.SchurAsymptotic rank) ↔ ∀ (d : ℕ), ¬FixedRank.Pieces.frontier_edge d
+'FixedRank.Pieces.schur_iff_no_frontier_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Pieces.Combine, 1 theorem declarations
+Audited Pieces.Divide, 13 theorem declarations
+Audited Pieces.Complete, 30 theorem declarations
+Pieces audit passed for 44 theorem declarations in 3 modules

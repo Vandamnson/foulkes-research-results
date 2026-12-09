@@ -1,0 +1,85 @@
+Ordinary Foulkes near the rectangle at parameter distance two
+
+Let m>=4, a=m-2 and b=m. Pad a partition lambda of ab to a rows.
+Let delta and rho be its positive excesses and deficits relative to m,
+both written as partitions of c. For even m>=4c, the ordinary Foulkes
+inequality holds for every such lambda. For odd m>=c+4 the source is
+zero, as shown in adjacent-rectangle-theorem.txt.
+
+Here is a character model proving the even result. Let U be the
+standard complex two-dimensional representation of the orthogonal
+group of a fixed nondegenerate binary quadratic form Q. Put
+ H_(r,s)=Sym^r X tensor Sym^s Y, and give this bidegree (r,s).
+The stable source is the (s_rho(X)s_delta(Y))-coefficient of
+ S=Sym(sum_(s>=2) H_(s,s)), as in the adjacent theorem.
+For the target define the following O(U)-representation of generators:
+
+ B=sum_(s>=0,0<=r<=s+2, (r,s) != (0,0))
+       Sym^(s+2-r)U tensor H_(r,s).
+
+Delete from B the summands U tensor H_(1,0), U tensor H_(0,1)
+and the trivial line tensor H_(1,1). These are genuine submodules:
+the first is the entire (1,0) summand, the second uses multiplication
+by Q in Sym^3 U, and the third is the line spanned by Q in Sym^2 U.
+Choose invariant complements and call the resulting module B'.
+The target coefficient is [s_rho(X)s_delta(Y)] Sym(B')^O(U).
+Each remaining (s,s) for s>=2 contains Q tensor H_(s,s). Its invariant
+polynomial algebra contains S, giving the claimed multiplicity comparison.
+
+Proof. Apply the dualization, determinant twist and rational Cauchy
+identity from adjacent-rectangle-theorem.txt. The target positive
+partition is (m,m,rho), and the common coordinate weight is 2.
+With P(X,Y)=product_(x,y)(1-xy), its multiplicity for even m is the
+coefficient of s_(m,m,rho)(X)s_delta(Y) in
+ P(X,Y) h_m[sum_(s>=0) h_(s+2)(X) h_s(Y)].
+
+Separate two variables U from X. The two-row Weyl extraction amounts
+to substituting X+U for X, multiplying by product_(x,u)(1-x/u),
+and extracting det(U)^m s_rho(X) s_delta(Y). To verify extraction,
+multiply also by the Weyl denominator within each alphabet. Their
+product with the cross factors is exactly the full Weyl denominator
+in the ordering consisting first of U and then X. Since m>=rho_1,
+the partition sought is dominant in this ordering. Its full Weyl
+coefficient is therefore its multiplicity. The rational Cauchy
+factor P(X+U,Y) is P(X,Y) times product_(u,y)(1-uy).
+Write these signed corrections together as
+
+ C=Lambda_minus(U* tensor X) Lambda_minus(U tensor Y) P(X,Y),
+
+where Lambda_minus denotes the alternating sum of exterior powers.
+Before restriction to O(U), the substituted plethystic alphabet
+is Sym^2 U + B. For its term with ell nonconstant B slots, pair
+ Sym^(m-ell)(Sym^2 U) tensor M with det(U)^m, where
+ M is a homogeneous component of C tensor Sym^ell(B) of bidegree (c,c)
+in X,Y. Every irreducible rational GL(U) term in M has scalar degree
+2ell. Indeed B contributes 2ell+y_B-x_B to its U degree, the first
+correction contributes -x_E, the second +y_E, and the P factor
+consumes equal X,Y degrees. Thus y_B+y_E=x_B+x_E.
+
+Write (p,q) for the highest weight of any such term M. Its first
+coordinate satisfies p<=2ell+x_E: the polynomial factors contribute
+at most their total U-degree, while U* has largest first coordinate 0.
+Also ell<=x_B+y_B<=2c-x_E-y_E. Therefore p<=4c, and ell<=2c.
+For m>=4c all summands occur in the expansion and p<=m.
+
+The elementary binary-quadratic identity gives
+ Sym^D(Sym^2 U)=sum_(k=0)^floor(D/2) S_(2D-2k,2k) U .
+It follows that the det^m pairing is 1 precisely when p,q are both
+even, since m is even, p<=m, and D=m-ell. Indeed the required partner
+has highest weight (m-q,m-p), whose size is 2D.
+The same criterion is the dimension of O(U)-invariants of S_(p,q)U:
+write the representation as det^q Sym^(p-q)U. The diagonal torus
+diag(z,z^-1) has a zero-weight line iff p-q is even. The reflection
+swaps the two basis vectors and acts on that line by (-1)^q.
+This also proves the criterion for negative q and virtual M.
+
+Replace the det pairing on all summands by orthogonal invariants.
+The resulting expression is C Sym(B) restricted to O(U), followed by
+taking invariants. The three alternating exterior factors cancel the
+symmetric algebras on the deleted genuine summands of B, since U*=U
+on O(U). This proves the stated model and the inequality.
+
+Run python3 check_gap_two_rectangle.py 8 2. The script compares
+the torus and reflection calculation of orthogonal invariants with
+independent ordinary wreath-product characters, including all four
+pairs of partitions of size two.

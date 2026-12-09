@@ -1,0 +1,233 @@
+Pairing the low lengths for odd M and even width
+6 December 2026 | Research draft
+
+Fix w even, w>=6, and c odd with w<c<=2w-4. Let M=N-2c be odd
+and sufficiently large. Use i=c-z and Y_i indexed by i as in
+strip-low-repair.txt. The corrected row is
+       R_i=D_(c-i)+[c-i]Y_i-[M-c+i]Y_(i-1).                      (1)
+All its brackets have odd length. For a virtual row F put
+       m_k=mu_(2k+1)(F),    p_(-1)=0,   p_k=m_k-p_(k-1).
+The p_k are the alternating prefixes. Each pair [2k+1]+[2k+3]
+equals [2][2k+2] and contributes one just to p_k. Thus if all
+multiplicities are nonnegative and p_k>=0 through k=d+1 we
+may pair every length through 2d+1, leaving nonnegative singles
+of lengths at least 2d+3.
+
+Theorem. Rows i=0,1,2,3 admit genuine transfers making every
+multiplicity nonnegative, with all lengths up to M/2+O_w(1)
+paired, for any prescribed constant in this bound. The choices
+give the stronger scalar target gamma_4>21|C_4|/5, with C_4
+unchanged from strip-four.txt. The further beta terms stop from
+max(4,w/2) onward. Bounded supplementary corrections into row 4
+have their supports above M/2+O_w(1). In particular the long
+rows of strip-wide-interior.txt retain their hypotheses.
+
+This statement concerns the low coefficients only. It leaves
+the multiplier proof, high-edge sign test and pairing of the
+later rows to separate arguments. The raw-prefix replacement
+in strip-low-repair.txt Section 6 remains available with the
+initial Y_0 prescribed below. Its only extra harm is at lengths
+(i-1)M+O_w(1) in row i+1 for i>=2, beyond the paired range.
+
+1. Row zero and row one
+
+Write D_c=A_0 as in strip-low-repair.txt Section 1. Its length
+support is at most w-1<c. Take only odd lengths <=c in Y_0.
+For 1<=j<=m=(c-1)/2 define
+              a_j=mu_(c-2j)(A_0),    b_j=a_j-b_(j+1),
+setting all out-of-range values on the right to zero. In
+descending order j=m,...,1 put
+              r_j=max(0,-b_j,r_(j+2)),
+raising r_1 to at least r_2-b_1. Set
+              q_j=r_j+r_(j+1) for j>=1,    q_0=2r_1+b_1.
+Then q is nonincreasing and nonnegative. Use q_j-q_(j+1)
+copies of [2j+1] in Y_0, j=0,...,m. By Clebsch-Gordan the
+multiplicities in [c]Y_0 at c+2j and c-2j are both q_j.
+Pair from each extreme toward the center. At c+2j use r_j
+pairs toward the center, and at c-2j use r_j+b_j. All counts
+are nonnegative and the center uses exactly q_0 copies. This
+also minimizes each upper tail q_j among such covers, since
+every cover by odd lengths <=c with paired result satisfies
+the displayed equations, r_j>=max(0,-b_j,r_(j+2)) and
+r_1>=r_2-b_1. No minimality among arbitrary lengths is needed.
+
+Row one uses exactly the descending translated cover in
+strip-low-repair.txt Section 1 with this Y_0. Every resulting
+length is M+O_w(1), above the pairing range. Put beta_0=dim Y_0
+and beta_1 equal to the number of translated brackets.
+
+For later estimates, sum |a_j|<=||A_0|| by symmetry and
+adjacent differencing, where the norm counts absolute weight
+coefficients. Hence r_j<=||A_0|| for j>=2, r_1<=2||A_0|| and
+q_0<=5||A_0||. With the norm bounds of strip-low-repair.txt,
+ beta_0<=5c||A_0||,  beta_1<=beta_0+||A_0||+||A_1||<=100w 2^w.   (2)
+
+2. Baselines and the second row
+
+Use alpha_i of strip-leading.txt, C_2,C_4 of strip-four.txt,
+and put xi=sqrt(-1), sigma=[M](xi)=(-1)^((M-1)/2), L=(M-1)/2.
+Write F_i for (1) before the later bounded repairs. Set
+         gamma_i=alpha_i+(c-i)beta_i-i beta_(i-1).
+For i=2 choose the smallest beta_2=|C_2|+4n, n>=0 integral,
+such that gamma_2>0. Use
+ Y_2^0=|C_2| G(M+2-e,2)+n [2]^2 G(M+2,2),
+where e=0 or 1 is chosen so that
+             [c-2](xi) (-1)^e |C_2|=-C_2.
+This is possible because c is odd. Indeed the coefficient of L
+in D_(c-2)(xi) is -C_2, while G(M+2-e,2)(xi) has coefficient
+-(-1)^e. The incoming charge from Y_1 is bounded at xi.
+Consequently F_2(xi)=O_w(1). Formula (4) of strip-four.txt
+gives exactly mu_H(F_2)=gamma_2/2 for K<=H<=2M-K, H odd.
+At bounded lengths all multiplicities are bounded.
+
+For the moment ignore the upper edge. In the constant range,
+p_k alternates between two bounded integers with positive sum.
+Each added bracket [y] of bounded odd length in Y_2 adds
+eventually (-1)^k [c-2](xi)[y](xi) to p_k, by its finite support.
+Either sign can be selected via y=1 or 3. Thus boundedly many
+such brackets make both eventual prefix values nonnegative,
+for example by setting the even-indexed one equal to zero.
+Only boundedly many bounded initial negative prefixes remain.
+
+For any fixed z, a negative prefix p_k can always be repaired
+without decreasing another one. Add a copy of
+                 [2][|2k+2-z|+1]                                 (3)
+to the transfer for each missing unit. The bracket [2k+2]
+occurs in [z][|2k+2-z|+1]. Every bracket in that product has
+even length, so multiplication by [2] contributes only pairs.
+This completes the central repairs in row two. The extra debits
+to row three are bounded and supported at M+O_w(1).
+
+3. The third-row oscillation at xi
+
+Put y=v^2, P(y)=product_(s>=1)(1-y^s)^(-1), T(y)=y/(1-y), and
+ U(v)=(1-y) product_(s>=1)(1-y^s)^floor((s-1)/2)
+                       product_(a>=0)(1-v^(2a+1))^(-1).
+Define the integer
+         J_w=(-1)^(w/2) [v^w]( U(v)(P(y)-1)-T(y) ).              (4)
+For any beta_3>=0 take Y_3^0=beta_3 G(M+3,3). Then
+                       F_3(xi)=sigma L J_w+O_w(1).               (5)
+
+Proof. The term [c-3]Y_3^0 vanishes at xi. Since
+[M-c+3](xi)=sigma[c-2](xi), the cancellation in row two yields
+ F_3(xi)=D_(c-3)(xi)+sigma D_(c-2)(xi)+O_w(1).
+At xi we have G(M,1)=sigma, G(M,2)=-L, G(M,3)=-sigma L.
+The triangular relation Z(l)=sum_(i=0)^l G(M,l-i)D_(c-i)
+therefore identifies the last sum of D terms with Z(3)+L Z(1),
+all evaluated at xi. This also shows that bounded changes to
+the second-row transfer cannot affect (5).
+
+For details of the slot evaluation use the virtual formula
+in newton-tail.txt. In the direct term of Z(l), l=2r+1=1 or 3,
+only even slot counts I contribute, since G(N-I,l)(xi)=0
+when N-I is even. For I even,
+ [N-I](xi)=-sigma (-1)^(I/2),
+ G(N-I,3)(xi)=-[N-I](xi) floor((N-I)/2).
+Thus after taking out sigma L the direct contributions to
+Z(3)+L Z(1) are the size-w coefficients of the slot series
+for r=1 minus that for r=0, with slot marker xi^I. Odd I
+may be included since the slot coefficients at odd I have
+odd exponent parity when w is even.
+
+Write v=xi t so y=-t^2. At size s=2a the virtual alphabet
+[l-s+1], multiplied by the marker xi, gives r-a+1 pairs of
+1,-1. At size s=2a+1 it gives r-a pairs of xi,-xi and one
+extra eigenvalue xi (-1)^(r-a). Counting these pairs with
+signed multiplicities and including the cross factor 1-y gives
+  (1-y) product_(s>=1)(1-y^s)^(-r+floor((s-1)/2))
+                 product_(a>=0)(1-(-1)^r v^(2a+1))^(-1).
+At even degree w this has the same coefficient as U(v)P(y)^r.
+Conversion from t to v gives the common sign (-1)^(w/2).
+
+In the swapped terms of both Z(1) and Z(3), slot counts zero
+and one vanish at degree w by the one-slot cancellation in
+strip-low-repair.txt. At Z(3) only I=2,3 remain. The coefficient
+growing linearly in L comes from a two-cycle. Indeed the single
+and triple Adams evaluations of a bracket at xi are bounded,
+whereas the second at size s equals
+      (-1)^(N-3-s) (N-3-s+1)t^(2s)=2L y^s+O_w(1)
+through the required degrees. With the cycle factor 1/2 this
+gives L T(y). At I=2 the residual Gaussian is [N-2](xi)=sigma.
+At I=3 the extra singleton contributes sigma T(y), since
+[N-3-s+1](xi) vanishes at odd s and is sigma(-1)^(s/2) at even s.
+The common cross factor gives the net swapped term
+        sigma L(1-y)T(y)(1+T(y))=sigma L T(y)
+before extraction. This proves (4)-(5).
+
+4. Alternating prefixes in row three
+
+Take the least nonnegative integer beta_3 giving gamma_3>3|J_w|.
+For odd H=2k+1<=M/2+O_w(1) the baseline satisfies
+    mu_H(F_3)=gamma_3 H/6+(-1)^k sigma J_w/2 + V_M(k),            (6)
+where V_M is uniformly bounded and periodic of period dividing
+three. In particular
+      p_k=(k+1)(gamma_3/6+(-1)^k sigma J_w/2)+O_w(1).
+The bounded error follows because the alternating partial sums
+of a three-periodic sequence are bounded. Thus only boundedly
+many bounded initial prefixes can be negative. Repair them by
+(3). These central corrections debit row four at M+O_w(1).
+
+To see (6), use the Gaussian numerator representation from
+strip-interior.txt in the form sum_j A_j G(M-j+3,3), allowing
+a fixed shift of the initial parameter. For p=M-j and monomial
+x^a in A_j the partition index for the empty subset is
+X=(3p-H+1+a)/2. The three singleton indices are X-p-s for
+s=1,2,3. All four indices are nonnegative throughout this range
+for large M, and the other subsets contribute nothing. Exactly
+for nonnegative X one has
+ P_3(X)=(X+5/2)/6+(-1)^X/4+V(X)
+by partial fractions, with V three-periodic. Subtraction of the
+three singleton terms yields (H-a)/6 from the linear part, and
+(-1)^X(1+(-1)^p)/4 from the alternating part. The a terms cancel
+by symmetry. For even p the latter contribution summed over a
+is (-1)^k (-1)^(p/2) A_j(xi)/2. This is exactly (-1)^k/2 times
+the leading coefficient in L at xi of A_j G(p+3,3), since
+G(p+3,3)(xi)=(-1)^(p/2)(p+2)/2 for even p and zero for odd p.
+Equating the sum to (5) proves (6).
+
+Outside the central range, all but the bounded upper edge of
+rows two and three are already positive by the estimates of
+strip-low-repair.txt. The bounded central changes do not affect
+those estimates. Add the bounded upper corrections of that note
+in order. The extra upper debits to rows three and four are
+supported above M-O_w(1) and 2M-O_w(1), respectively. They leave
+(6) and the needed prefixes of row four unchanged.
+
+5. The stronger budget
+
+At i=4 use Y_4^0=(beta_4/4)[2]^2 G(M+4,4), choosing the least
+nonnegative multiple of four making gamma_4>21|C_4|/5. The
+incoming [M-c+4] vanishes at xi, so C_4 is unchanged. For
+5<=i<=w-1 take Y_i^0=beta_i G(M+i,i) with the least nonnegative
+integer beta_i giving gamma_i>0, then extend by zeros. Every
+transfer has exponent parity iM, as required.
+
+For 6<=w<=602 the exact check below verifies beta_i=0 from
+max(4,w/2) onward. It uses the actual costs at every odd cutoff
+through w=18 and the upper bound (2) at the smallest odd cutoff
+afterward. The recurrence is monotone in the preceding cost and
+nonincreasing in c. At w=6,c=7 one has beta_3=1, beta_4=0,
+gamma_4=13 and |C_4|=3.
+
+For w>=600 use the estimates of strip-low-repair.txt Section 3.
+At |v|=1/2 the absolute coefficient sum of U is bounded by
+  (5/4) exp(1/18) P(1/2)<5,
+since sum_(s>=1) ((s-1)/2) 4^(-s)=1/18 and P(1/2)<7/2.
+Thus |J_w|<=14*2^w. The bounds from strip-four.txt give
+|C_2|<=9*2^(w/2), |C_4|<=19*2^(w/2). In the previous scalar
+estimate include the extra |C_2| at the initial step, and
+3|J_w|+21|C_4|/5 in the numerator for the targets. With the
+notation I,J,A,B of strip-low-repair.txt we obtain
+ beta_(J-1)<=100w 2^w+9*2^(w/2)+4J+
+              (15*2^w*(5/2)^I+42*2^w+80*2^(w/2))/(w-I)
+            <=2B/J.
+For the last inequality it suffices that
+              (100w+132)w <= 15(5/2)^I,
+true at 600,...,603 and preserved in steps of four. This proves
+the stopping claim by alpha_J>A/4>2B as before.
+
+Run python3 -B check_strip_odd_low.py with assertions enabled.
+See strip-odd-low-checks.txt. The independent cross-check of (5)
+uses the virtual slot arrays at M=1,3,5,7. On either odd residue
+modulo four the relevant evaluations are affine in M by the
+Gaussian representation, or directly by the cycle counts above.

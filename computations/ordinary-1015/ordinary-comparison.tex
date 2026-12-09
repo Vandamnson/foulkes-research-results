@@ -1,0 +1,138 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,microtype,xcolor}
+\usepackage[letterpaper,margin=.88in]{geometry}
+\usepackage[colorlinks=true,urlcolor=blue!45!black]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\coeff}[1]{[s_{#1}]}
+\newcommand{\gap}{d}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries An ordinary Foulkes comparison at \((10,15)\)}\\[5pt]
+{\small Research note \(\cdot\) 5 December 2026}
+\end{center}
+
+\textbf{Computational theorem.} For every partition \(\lambda\vdash150\),
+\[
+  \gap_{10,15}(\lambda)=
+  \coeff{\lambda}\bigl(h_{15}[h_{10}]-h_{10}[h_{15}]\bigr)\ge0.
+\]
+Thus, over \(\mathbb C\), every irreducible occurs in
+\(\Sym^{15}(\Sym^{10} V)\) with at least its multiplicity in
+\(\Sym^{10}(\Sym^{15} V)\), for every finite-dimensional \(V\).
+
+The source is a summand of \((\Sym^{15}V)^{\otimes10}\). Pieri's rule
+therefore gives zero source multiplicity on every partition longer than
+ten. The following counts cover all remaining partitions.
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+Multiplicity comparison & Partitions & Subtotal\\ \midrule
+Source and target both zero & 1,998 &\\
+Source and target equal and positive & 1,222 & 3,220 equal\\[2pt]
+Source zero and target positive & 28,351 &\\
+Positive source and strictly larger target & 127,973,796 & 128,002,147 strict\\ \midrule
+Target smaller than source & 0 &\\
+\textbf{Total} & \textbf{128,005,367} &\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Exact coefficients.} With ten variables \(x\), write
+\(H_j=h_j[h_g](x)\). Newton's identity computes each layer from earlier
+ones by \(jH_j=\sum_{i=1}^j h_g(x_1^i,\ldots,x_{10}^i)H_{j-i}\).
+The Weyl alternant converts each product to signed moves of shifted
+row lengths. Truncation to ten variables preserves every coefficient
+whose partition has at most ten parts.
+
+The coefficient bound used in the implementation comes from the
+permutation action on partitions of \(jg\) points into \(j\) blocks of size
+\(g\). The sum of squared multiplicities equals the number of double
+cosets. These correspond to square intersection matrices with all margins
+\(g\), up to permutation of rows and columns. Bounding the number of
+such orbits by Burnside's lemma gives \(j[s_\lambda]H_j<2^{128}\)
+for every layer used. This certifies the arithmetic of the signed
+recurrence modulo \(2^{128}\) before exact division by \(j\).
+
+\textbf{Verification.} A second implementation enumerated every partition,
+repeated every comparison and checked both GL\(_{10}\) dimension sums
+over the integers against \(\binom{\binom{g+9}{9}+j-1}{j}\).
+Evaluating the two Schur expansions at \((1,37,\ldots,37^9)\) modulo
+\(2{,}147{,}483{,}647\) also reproduced their independently computed
+characters. The source code, integer bounds, row-by-row counts and
+reproduction commands accompany this note.
+
+\href{https://hexagonmath.org/pdf/2612.00293v1}{Peng's 3 December preprint}
+lists \(15\le b\le49\) as the outstanding all-shape comparisons in order
+ten. The computation answers \(b=15\). The ordinary conjecture for all
+\(a\le b\) remains open.
+
+\newpage
+\begin{center}
+{\Large\bfseries Propagation using ordinary multiplicities}
+\end{center}
+McKay's theorem starts with injectivity of a specified map. An ordinary
+coefficient comparison permits a different propagation argument in a
+range of partitions. Fix a tail \(\nu\), set \(N=|\nu|\), and put
+\(u=\nu_2\), with a missing part equal to zero. Define
+\[
+ D(a,b;\nu)=
+ \coeff{(ab-N,\nu)}\bigl(h_b[h_a]-h_a[h_b]\bigr).
+\]
+\textbf{Theorem.} For \(a\ge6,\ b>a\), if \(N+u\le3a+2\), then
+\[
+                    D(a,b;\nu)=\sum_{n=a+1}^b D(n-1,n;\nu).
+\]
+The tail is the same in every summand. The first row in the \(n\)-th
+summand has length \(n(n-1)-N\). Since \(a(a+1)\ge2(3a+2)\), these
+are all partitions. Binary Hermite reciprocity deals with \(u=0\).
+
+\textbf{Proof.} Let \(E(X)=\prod_{x\in X}(1-x)\), and set
+\(F(n,g)=E(X)h_n[1+h_1(X)+\cdots+h_g(X)]\). Splitting off one
+variable in the Weyl alternant gives the required multiplicity as
+\([s_\nu]F(n,g)\). Write \(R(n,g)\) for the mixed backward difference
+of \(F\) in its two indices. Telescoping gives the error in the claimed
+identity as
+\[
+            \coeff{\nu}\sum_{a<g<n\le b}\bigl(R(g,n)-R(n,g)\bigr).
+\]
+The outer difference removes the zero-degree letter. Expanding in the
+letters of degree \(g\) gives
+\[
+ R(n,g)=E\sum_{p=1}^n h_p[h_g]\,
+                     h_{n-p}[h_1+\cdots+h_{g-1}].
+\]
+If \(u\ge1\), then \(N\le3a+1<n+2g-2\). Only \(p=1\) contributes in
+degree \(N\), and extending the remaining alphabet to all the \(h_i\)
+of positive degree leaves that coefficient unchanged. This applies
+also after swapping \(g,n\).
+
+Write \(t=N-(n+g-1)\). The difference is zero in this degree if
+\(t<0\). Otherwise expand by the number \(k\) of remaining letters
+of degree at least two. The two terms have common factors, times
+\[
+                 h_n h_{g-1-k}-h_g h_{n-1-k},
+                 \qquad 0\le k\le t<g-1 .
+\]
+Indeed, \(n+g-1\) is the minimum total degree, so \(k\le t\). For a
+chosen \(k\) and exterior degree \(i\), the common factor is
+\((-1)^i e_i(h_k[\sum_{j\ge2}h_j])_{k+t-i}\), where the subscript
+selects homogeneous degree. By Pieri, both products in the display
+have identical coefficients at second parts \(0,\ldots,g-1-k\).
+Multiplying by a Schur function can only increase row lengths.
+A contribution at \(\nu\) would therefore require
+\[
+    u\ \ge\ g-k\ \ge\ g-t
+      = n+2g-1-N\ \ge\ 3a+3-N,
+\]
+contrary to the hypothesis. This proves the identity.
+
+\textbf{Sharpness.} For \(b\ge a+2\) and \(N=2a+2\), the sole possible
+error in that degree is \(-s_{(a+1,a+1)}\). Indeed, only
+\((g,n)=(a+1,a+2)\) can contribute, with \(k=t=0\). This tail attains
+\(N+u=3a+3\). It shows exactly where an unconditional extension of the
+identity first fails. The general inequality still requires control of
+the remaining adjacent cases and of the corrections outside the range.
+\end{document}

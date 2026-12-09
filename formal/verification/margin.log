@@ -1,0 +1,80 @@
+FixedRank.Margin.rate_pos {q : ℝ} {a : ℕ} (ha : 0 < a) (hq : 0 < q) : 0 < FixedRank.Margin.rate q a
+'FixedRank.Margin.rate_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Margin.rate_le {q : ℝ} {a : ℕ} (ha : 0 < a) (hq : 0 < q) (hq1 : q ≤ 1) : FixedRank.Margin.rate q a ≤ 1 / ↑a
+'FixedRank.Margin.rate_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Margin.line {a : ℕ} {q u : ℝ} (ha : 0 < a) (hq : 0 < q) (hq1 : q ≤ 1) (hu : 0 ≤ u) (hu1 : u < 1) :
+  q ^ a / 2 * u ^ 2 ≤ Real.log (1 - q ^ a * u) + FixedRank.Margin.rate q a * FixedRank.Margin.total q u a
+'FixedRank.Margin.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Margin.base_line {a : ℕ} {q z : ℝ} (ha : 0 < a) (hq : 0 < q) (hq1 : q ≤ 1) (hz : 0 < z) (hz1 : z < 1) :
+  Real.log z + FixedRank.Margin.rate q a * ↑a ≤
+    Real.log (1 - q ^ a * z) + FixedRank.Margin.rate q a * FixedRank.Margin.total q z a
+'FixedRank.Margin.base_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Margin.change_length {q u r : ℝ} (hq : 0 < q) (hq1 : q ≤ 1) (hu : 0 ≤ u) (hu1 : u < 1) (hr : 0 ≤ r)
+  (a h : ℕ) :
+  Real.log (1 - q ^ a * u) + r * FixedRank.Margin.total q u a ≤
+    Real.log (1 - q ^ h * u) + r * FixedRank.Margin.total q u h + (r + (1 - q)) * (↑(a - h) * FixedRank.Margin.occ u)
+'FixedRank.Margin.change_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Margin.lines.{u_1} {ι : Type u_1} [DecidableEq ι] {a : ℕ} {q : ℝ} (ha : 0 < a) (hq : 0 < q) (hq1 : q ≤ 1)
+  (S : Finset ι) (o : ι) (ho : o ∈ S) (u : ι → ℝ) (h : ι → ℕ) (hu : ∀ j ∈ S, 0 ≤ u j ∧ u j < 1) (hz : 0 < u o)
+  (hh : a ≤ h o) :
+  q ^ a / 2 * ∑ j ∈ S.erase o, u j ^ 2 ≤
+    ∑ j ∈ S, Real.log (1 - q ^ h j * u j) - Real.log (u o) +
+        FixedRank.Margin.rate q a * (∑ j ∈ S, FixedRank.Margin.total q (u j) (h j) - ↑a) +
+      (FixedRank.Margin.rate q a + (1 - q)) * ∑ j ∈ S, ↑(a - h j) * FixedRank.Margin.occ (u j)
+'FixedRank.Margin.lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Margin.short_cost {a : ℕ} {q c : ℝ} (ha : 0 < a) (hq : 0 < q) (hq1 : q ≤ 1) (hc : 0 < c) (hcq : c ≤ q ^ a) :
+  (FixedRank.Margin.rate q a + (1 - q)) * ↑a ≤ 1 + 1 / c
+'FixedRank.Margin.short_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Margin.uniform (c L : ℝ) (hc : 0 < c) (hL : 0 ≤ L) :
+  ∃ κ,
+    0 < κ ∧
+      ∃ N,
+        ∀ (a : ℕ),
+          N ≤ a →
+            ∀ (q : ℝ),
+              0 < q →
+                q ≤ 1 →
+                  c ≤ q ^ a →
+                    ∀ (ι : Type) [inst : DecidableEq ι] (S : Finset ι) (o j : ι),
+                      o ∈ S →
+                        j ∈ S.erase o →
+                          ∀ (u : ι → ℝ) (h : ι → ℕ),
+                            (∀ i ∈ S, 0 ≤ u i ∧ u i < 1) →
+                              0 < u o →
+                                a ≤ h o →
+                                  c ≤ u j →
+                                    ∑ i ∈ S, FixedRank.Margin.total q (u i) (h i) ≤ (1 + κ) * ↑a →
+                                      ∑ i ∈ S, ↑(a - h i) * FixedRank.Margin.occ (u i) ≤ L →
+                                        ∀ T ⊆ S,
+                                          ∀ (g : ι → ℕ),
+                                            (∀ i ∈ T, h i ≤ g i) →
+                                              Real.log (u o) + κ ≤ ∑ i ∈ T, Real.log (1 - q ^ g i * u i)
+'FixedRank.Margin.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Margin.ternary {c ρ : ℝ} (hc : 0 < c) (hr : 0 ≤ ρ) (hr1 : ρ < 1) :
+  ∃ κ,
+    0 < κ ∧
+      ∃ N,
+        ∀ (A b : ℕ),
+          N ≤ A →
+            A ≤ b →
+              ∀ (z q t : ℝ),
+                0 < z →
+                  z ≤ ρ →
+                    0 < q →
+                      q ≤ 1 →
+                        0 ≤ t →
+                          t ≤ ρ →
+                            c ≤ q ^ A →
+                              c ≤ z * t →
+                                ∑ j ∈ Finset.range (b + 1), FixedRank.Margin.total q (z * t ^ j) (A - j) = ↑b →
+                                  ↑b ≤ (1 + κ) * ↑A →
+                                    ∀ (r : ℕ),
+                                      A ≤ r →
+                                        r ≤ b →
+                                          Real.log z + κ ≤
+                                            ∑ j ∈ Finset.range (r + 1), Real.log (1 - q ^ (r - j) * (z * t ^ j))
+'FixedRank.Margin.ternary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Margin.Lines, 32 theorem declarations
+Audited Margin.Uniform, 4 theorem declarations
+Audited Margin.Ternary, 6 theorem declarations
+Margin audit passed for 42 theorem declarations in 3 modules

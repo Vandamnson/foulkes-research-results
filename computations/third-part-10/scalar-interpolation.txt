@@ -1,0 +1,92 @@
+All integer shifts at an even gap by interpolation
+6 December 2026 | Research draft
+
+Write U_d for the space of binary forms of degree d over C. Set
+S=Sym(U_I^*), with S_e=0 in negative degrees. Fix I>=1, 0<=s<t,
+L=s+t. Center all Gaussians. For every integer c define
+
+  D_c = G(I+L,t) G(I+s+c,I) - G(I+L,s) G(I+t+c,I),
+
+using zero for inadmissible arguments. For even t-s,
+
+         D_0=0,    D_c>=0 if c>0,    -D_c>=0 if c<0.            (1)
+
+The order is the cone of genuine binary characters. This gives a
+short alternative to Sections 12-14 of even-columns.tex for sign
+alone, including its boundary B=-D_(-1), and replaces Section 1 of
+equal-negative.txt for -D_(-2). Retain the old exterior expansion
+for comparisons between individual graded pieces.
+
+1. A restriction isomorphism without a parity assumption
+
+Put V=U_(I+L-1), W=U_(L-1). For a variable binary form H of degree I,
+let m_H:W -> V be multiplication by H. For 0<=p<=L restriction gives
+
+ R_p : wedge^p V^* tensor S_(L-p) -> wedge^p W^* tensor S_L,
+       f(H) |-> (wedge^p m_H)^* f(H).                           (2)
+
+This is an equivariant isomorphism. Dimensions agree by choosing
+p and I disjoint indices in a set of size I+L in either order.
+For injectivity take I+L distinct points on the projective line,
+and the basis e_i of V dual to evaluation at chosen nonzero lifts.
+For each subset T of p indices, look at the scalar polynomial
+f(H)(e_i : i in T), with indices in increasing order. If R_p f=0
+it vanishes for every H_A with roots at an I-subset A disjoint
+from T, since H_A divides all these e_i. These H_A give independent
+evaluations in degree L-p. In fact for each A multiply the linear
+functions H |-> H(x_i) over the indices outside T union A. This
+product has degree L-p, is nonzero at H_A and vanishes at every
+other H_B in the list. Their number equals dim S_(L-p). Therefore
+every scalar polynomial vanishes identically, as required.
+
+2. One polynomial matrix for every shift
+
+Suppose t-s=2h. The determinant pairing on binary forms induces a
+nondegenerate alternating form on W since L-1 is odd. Let omega be
+its inverse bivector. The map C from wedge^t W^* to wedge^s W^*
+by contraction with omega^h is invertible. In a symplectic basis
+exterior multiplication by omega and contraction by the dual form
+are the raising and lowering operators on the tensor product of the
+exterior algebras of the paired planes. Each plane contributes a
+two-term string and two trivial strings, with weights equal to
+exterior degree minus one. On their tensor product raising h times
+carries weight -h isomorphically to weight h by the sl2 string
+decomposition. Dualizing gives the assertion.
+
+Contract on V instead with (wedge^(2h) m_H)(omega^h). The resulting
+matrix P has entries in S_(t-s) and maps
+
+ P_c : wedge^t V^* tensor S_(s+c) -> wedge^s V^* tensor S_(t+c).
+
+Restriction commutes with inserting vectors. Thus R_s P_0=C R_t,
+where C acts on the exterior factor. Both restrictions are isomorphisms
+by (2), so P_0 is invertible. If c>=0 the codomain is spanned by
+products of elements of S_c with the codomain at zero. Polynomial
+linearity makes P_c surjective. For c<0 a nonzero kernel vector,
+multiplied by any nonzero element of S_(-c), would be a nonzero
+kernel vector at zero since S is an integral domain. This proves
+injectivity. Characters of the two spaces give (1).
+
+3. Transfer principles and limits
+
+The proof works with fixed auxiliary representations X,Y if one
+has an equivariant tensor in wedge^(t-s) W tensor Hom(X,Y) whose
+contraction wedge^t W^* tensor X -> wedge^s W^* tensor Y is
+invertible. The conclusion then uses X in the first product and
+Y in the second. At zero shift their characters must agree.
+
+For an S-module M generated in degrees <=c, the map on M_(s+c)
+to M_(t+c) with the same exterior factors is surjective. Apply the
+free surjections in shifts c-e for each generator degree e and
+pass to the quotient. Dually for a submodule of a free graded
+module with generators in degrees >=c the restricted map is
+injective by the free cases. These claims require a compatible
+graded action and do not follow solely from numerical Hilbert
+series. In particular negative coefficients of positive shifts
+cannot be discarded.
+
+When L is odd there is no invariant symplectic form on W. At
+t=s+1 and X=Y trivial the required tensor would be a nonzero
+invariant vector in U_(2s), impossible for s>0. The sign assertion
+itself can fail for c=-1 at odd gaps, see the (8,9) boundary test.
+No statement here proves positivity for all plethysms.

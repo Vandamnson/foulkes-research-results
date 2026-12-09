@@ -1,0 +1,58 @@
+FixedRank.BoxFlux.average_deriv_eq_boundary {r : ℕ} (i : Fin r) (F G : (Fin r → ℝ) → ℂ) (hF : Continuous F)
+  (hG : Continuous G)
+  (hd : ∀ (θ : Fin r → ℝ) (t : ℝ), HasDerivAt (fun u => F (Function.update θ i u)) (G (Function.update θ i t)) t) :
+  FixedRank.Extraction.average r G = FixedRank.Extraction.average r (FixedRank.BoxFlux.boundary i F)
+'FixedRank.BoxFlux.average_deriv_eq_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BoxFlux.average_deriv_le {r : ℕ} (i : Fin r) (F G : (Fin r → ℝ) → ℂ) (hF : Continuous F) (hG : Continuous G)
+  (hd : ∀ (θ : Fin r → ℝ) (t : ℝ), HasDerivAt (fun u => F (Function.update θ i u)) (G (Function.update θ i t)) t)
+  {M : ℝ} (hM : 0 ≤ M) (hb : ∀ (θ : Fin r → ℝ), (∀ (j : Fin r), |θ j| ≤ Real.pi) → |θ i| = Real.pi → ‖F θ‖ ≤ M) :
+  ‖FixedRank.Extraction.average r G‖ ≤ M
+'FixedRank.BoxFlux.average_deriv_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BoxFlux.swap_interval {r : ℕ} (a b : ℝ) (F : ℝ → (Fin r → ℝ) → ℂ) (hF : Continuous (Function.uncurry F)) :
+  (FixedRank.Extraction.average r fun θ => ∫ (u : ℝ) in a..b, F u θ) =
+    ∫ (u : ℝ) in a..b, FixedRank.Extraction.average r (F u)
+'FixedRank.BoxFlux.swap_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BoxFlux.line {r : ℕ} {B : ℝ} (F G : ℝ → (Fin r → ℝ) → ℂ) (hF : Continuous (Function.uncurry F))
+  (hG : Continuous (Function.uncurry G)) (hd : ∀ (θ : Fin r → ℝ) (u : ℝ), HasDerivAt (fun t => F t θ) (G u θ) u)
+  (hb : ∀ u ∈ Set.Icc 0 1, ‖FixedRank.Extraction.average r (G u)‖ ≤ B) :
+  ‖FixedRank.Extraction.average r (F 1) - FixedRank.Extraction.average r (F 0)‖ ≤ B
+'FixedRank.BoxFlux.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BoxFlux.time_deriv {r : ℕ} (E K : (Fin r → ℝ) → ℝ) (κ : ℝ) (θ : Fin r → ℝ) (u : ℝ) :
+  HasDerivAt (fun t => FixedRank.BoxFlux.path E K κ t θ) (FixedRank.BoxFlux.timeDeriv E K κ u θ) u
+'FixedRank.BoxFlux.time_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BoxFlux.space_deriv {r : ℕ} (E K : (Fin r → ℝ) → ℝ) (D : Fin r → (Fin r → ℝ) → ℝ) (k : Fin r → ℝ) (κ u : ℝ)
+  (i : Fin r) (θ : Fin r → ℝ) (t : ℝ)
+  (he : HasDerivAt (fun v => E (Function.update θ i v)) (D i (Function.update θ i t)) t)
+  (hk : HasDerivAt (fun v => K (Function.update θ i v)) (k i) t) :
+  HasDerivAt (fun v => FixedRank.BoxFlux.path E K κ u (Function.update θ i v))
+    (FixedRank.BoxFlux.spaceDeriv E K D k κ u i (Function.update θ i t)) t
+'FixedRank.BoxFlux.space_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BoxFlux.path_norm {r : ℕ} (E K : (Fin r → ℝ) → ℝ) {κ u : ℝ} (hκ : 0 ≤ κ) (hu : u ∈ Set.Icc 0 1)
+  (θ : Fin r → ℝ) : ‖FixedRank.BoxFlux.path E K κ u θ‖ ≤ Real.exp (-E θ)
+'FixedRank.BoxFlux.path_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BoxFlux.flux_identity {r : ℕ} (E K : (Fin r → ℝ) → ℝ) (D : Fin r → (Fin r → ℝ) → ℝ) (k h : Fin r → ℝ)
+  (κ u : ℝ) (θ : Fin r → ℝ) (hk : ∑ i, h i * k i = κ) (hd : ∑ i, h i * D i θ = K θ) :
+  FixedRank.BoxFlux.timeDeriv E K κ u θ = ∑ i, -Complex.I * ↑(h i) * FixedRank.BoxFlux.spaceDeriv E K D k κ u i θ
+'FixedRank.BoxFlux.flux_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BoxFlux.transfer {r : ℕ} (E K : (Fin r → ℝ) → ℝ) (D : Fin r → (Fin r → ℝ) → ℝ) (k h : Fin r → ℝ) {κ M : ℝ}
+  (hκ : 0 ≤ κ) (hM : 0 ≤ M) (hE : Continuous E) (hK : Continuous K) (hD : ∀ (i : Fin r), Continuous (D i))
+  (he :
+    ∀ (i : Fin r) (θ : Fin r → ℝ) (t : ℝ),
+      HasDerivAt (fun u => E (Function.update θ i u)) (D i (Function.update θ i t)) t)
+  (hk : ∀ (i : Fin r) (θ : Fin r → ℝ) (t : ℝ), HasDerivAt (fun u => K (Function.update θ i u)) (k i) t)
+  (hκ' : ∑ i, h i * k i = κ) (hd : ∀ (θ : Fin r → ℝ), ∑ i, h i * D i θ = K θ)
+  (hb : ∀ (i : Fin r) (θ : Fin r → ℝ), (∀ (j : Fin r), |θ j| ≤ Real.pi) → |θ i| = Real.pi → Real.exp (-E θ) ≤ M) :
+  ‖FixedRank.Extraction.average r (FixedRank.BoxFlux.path E K κ 1) -
+        FixedRank.Extraction.average r (FixedRank.BoxFlux.path E K κ 0)‖ ≤
+    (∑ i, |h i|) * M
+'FixedRank.BoxFlux.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BoxFlux.endpoints {r : ℕ} (E K : (Fin r → ℝ) → ℝ) (κ : ℝ) :
+  FixedRank.Extraction.average r (FixedRank.BoxFlux.path E K κ 1) -
+      FixedRank.Extraction.average r (FixedRank.BoxFlux.path E K κ 0) =
+    (FixedRank.Extraction.average r fun θ => ↑(Real.exp (-E θ)) * FixedRank.Conditioned.wave (K θ)) -
+      ↑(Real.exp (-κ / 2)) * FixedRank.Extraction.average r fun θ => ↑(Real.exp (-E θ))
+'FixedRank.BoxFlux.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited BoxFlux.Calculus, 13 theorem declarations
+Audited BoxFlux.Path, 8 theorem declarations
+Audited BoxFlux.Estimate, 2 theorem declarations
+BoxFlux audit passed for 23 theorem declarations in 3 modules

@@ -1,0 +1,15 @@
+1 rows equal 1 strict 0 violations 0
+2 rows equal 80 strict 0 violations 0
+3 rows equal 106 strict 2027 violations 0
+4 rows equal 151 strict 28827 violations 0
+5 rows equal 205 strict 241655 violations 0
+6 rows equal 258 strict 1390041 violations 0
+7 rows equal 328 strict 5939920 violations 0
+8 rows equal 447 strict 19943604 violations 0
+9 rows equal 663 strict 54886690 violations 0
+10 rows equal 1025 strict 128004342 violations 0
+h10[h16] exact GL10 dimension 349041490851297419207140549606820662663465604663137972560 principal specialization 819813891
+h16[h10] exact GL10 dimension 1345988704024756565047861959458103875235474742702188481196229460078 principal specialization 1044796342
+Gaussian source and target checks 320
+TOTAL 210440370 strict 210437106 equal 3264 violations 0
+manifest root d30fe5d13f5eb9038c41783dd09bebc99ac15e3d69b3f2a61e212d1abc3f80b4

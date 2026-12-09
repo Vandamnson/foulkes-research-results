@@ -1,0 +1,36 @@
+FixedRank.BinaryGain.split_target {a b m k : ℕ} {l : FixedRank.Shape 2} (hl : FixedRank.IsShape a b l)
+  (hb : b = m + 2 * k) (hsmall : 3 * l 2 ≤ m * a) (hlarge : m * a ≤ l 1) :
+  ∃ ν μ, FixedRank.IsShape (2 * k) a ν ∧ ν 2 = 0 ∧ FixedRank.IsShape m a μ ∧ μ 2 = l 2 ∧ μ 0 ≤ μ 1 + 1 ∧ ν + μ = l
+'FixedRank.BinaryGain.split_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryGain.reduce (P : ℕ → ℕ → Prop) {c δ u : ℝ} {J M : ℕ} (hc : 0 < c) (hδ : 0 < δ) (hu : 0 < u)
+  (hu1 : u ≤ 1) (hJ : 3 ≤ J)
+  (hg :
+    ∀ (a m : ℕ),
+      M ≤ a →
+        J * a ≤ m →
+          m ≤ (J + 1) * a →
+            ∀ (μ : FixedRank.Shape 2),
+              FixedRank.IsShape m a μ →
+                μ 0 ≤ μ 1 + 1 →
+                  c * ↑a ≤ ↑(μ 2) → ↑(μ 2) ≤ u * ↑a ^ 2 → P a (μ 2) → FixedRank.BinarySource.Gain δ m a μ) :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        a ≤ b →
+          ∀ (l : FixedRank.Shape 2),
+            FixedRank.IsShape a b l → c * ↑a ^ 2 ≤ ↑(l 1) → c * ↑a ≤ ↑(l 2) → P a (l 2) → FixedRank.Compare a b l
+'FixedRank.BinaryGain.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryGain.moving :
+  ∃ D,
+    0 < D ∧
+      ∀ (c : ℝ),
+        0 < c →
+          ∃ N,
+            ∀ (a b : ℕ),
+              N ≤ a →
+                a ≤ b →
+                  ∀ (l : FixedRank.Shape 2),
+                    FixedRank.IsShape a b l → c * ↑a ^ 2 ≤ ↑(l 1) → D * ↑a ≤ ↑(l 2) → FixedRank.Compare a b l
+'FixedRank.BinaryGain.moving' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited BinaryGain.Dense, 12 theorem declarations
+BinaryGain audit passed for 12 theorem declarations in 1 modules

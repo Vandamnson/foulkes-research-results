@@ -1,0 +1,29 @@
+Small exterior degree 3 exact binomial coefficients 234
+Small exterior degree 4 exact binomial coefficients 2700
+Both sectors and both shifted bounds passed at r = 5
+Both sectors and both shifted bounds passed at r = 6
+Both sectors and both shifted bounds passed at r = 7
+Both sectors and both shifted bounds passed at r = 8
+Both sectors and both shifted bounds passed at r = 9
+Both sectors and both shifted bounds passed at r = 10
+Both sectors and both shifted bounds passed at r = 11
+Both sectors and both shifted bounds passed at r = 12
+Both sectors and both shifted bounds passed at r = 13
+Both sectors and both shifted bounds passed at r = 14
+Both sectors and both shifted bounds passed at r = 15
+Both sectors and both shifted bounds passed at r = 16
+Both sectors and both shifted bounds passed at r = 17
+Both sectors and both shifted bounds passed at r = 18
+Both sectors and both shifted bounds passed at r = 19
+Both sectors and both shifted bounds passed at r = 20
+Both sectors and both shifted bounds passed at r = 21
+Both sectors and both shifted bounds passed at r = 22
+Both sectors and both shifted bounds passed at r = 23
+Both sectors and both shifted bounds passed at r = 24
+Both sectors and both shifted bounds passed at r = 25
+Both sectors and both shifted bounds passed at r = 26
+Both sectors and both shifted bounds passed at r = 27
+Both sectors and both shifted bounds passed at r = 28
+Both sectors and both shifted bounds passed at r = 29
+Both sectors and both shifted bounds passed at r = 30
+Both sectors and both shifted bounds passed at r = 31

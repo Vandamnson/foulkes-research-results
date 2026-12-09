@@ -1,0 +1,86 @@
+FixedRank.EdgeNormal.centered_bound {m : ℝ} (hm : 0 ≤ m) (t : ℝ) : ‖FixedRank.EdgeNormal.centered m t‖ ≤ 1
+'FixedRank.EdgeNormal.centered_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeNormal.gaussian_bound {m : ℝ} (hm : 0 ≤ m) (t : ℝ) : ‖↑(FixedRank.EdgeNormal.gaussian m t)‖ ≤ 1
+'FixedRank.EdgeNormal.gaussian_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeNormal.denominator {m : ℝ} (hm : 0 ≤ m) (t : ℝ) :
+  1 ≤ ‖1 - FixedRank.Extraction.rareU m (FixedRank.Conditioned.wave t)‖
+'FixedRank.EdgeNormal.denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeNormal.centered_taylor (w : ℝ → ℂ)
+  (hw : ∀ (t : ℝ), ‖w t - (1 + Complex.I * ↑t - ↑t ^ 2 / 2)‖ ≤ 5 * |t| ^ 3) (hw1 : ∀ (t : ℝ), ‖w t - 1‖ ≤ |t|) (m t : ℝ)
+  (hm : 0 ≤ m) (hd : 1 ≤ ‖1 - ↑m * (w t - 1)‖) :
+  ‖w (-m * t) / (1 - ↑m * (w t - 1)) - (1 - ↑m * (1 + ↑m) * ↑t ^ 2 / 2)‖ ≤ 10 * (m + m ^ 2 + m ^ 3) * |t| ^ 3
+'FixedRank.EdgeNormal.centered_taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeNormal.exp_neg_sub_linear_bound (m t : ℝ) (hm : 0 ≤ m) :
+  |Real.exp (-(m * (1 + m) * t ^ 2 / 2)) - (1 - m * (1 + m) * t ^ 2 / 2)| ≤ 4 * (m + m ^ 2 + m ^ 3) * |t| ^ 3
+'FixedRank.EdgeNormal.exp_neg_sub_linear_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeNormal.uniform {ρ : ℝ} (hr : 0 ≤ ρ) (hr1 : ρ < 1) :
+  ∃ K,
+    0 < K ∧
+      ∀ (n : ℕ) (p : ℕ → ℝ),
+        (∀ (j : ℕ), 0 ≤ p j ∧ p j ≤ ρ ∧ p j ≤ ρ ^ j) →
+          (∑ j ∈ Finset.range n,
+              have m := p j / (1 - p j);
+              (m + m ^ 2 + m ^ 3) * (1 + ↑j) ^ 3) ≤
+            K
+'FixedRank.EdgeNormal.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeNormal.one_error {m : ℝ} (hm : 0 ≤ m) (t : ℝ) :
+  ‖FixedRank.EdgeNormal.centered m t - ↑(FixedRank.EdgeNormal.gaussian m t)‖ ≤
+    14 * FixedRank.EdgeNormal.cubic m * |t| ^ 3
+'FixedRank.EdgeNormal.one_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeNormal.product_error.{u_1} {ι : Type u_1} (S : Finset ι) (m t : ι → ℝ) (hm : ∀ i ∈ S, 0 ≤ m i) :
+  ‖∏ i ∈ S, FixedRank.EdgeNormal.centered (m i) (t i) -
+        ↑(Real.exp ((-∑ i ∈ S, FixedRank.EdgeNormal.variance (m i) * t i ^ 2) / 2))‖ ≤
+    14 * ∑ i ∈ S, FixedRank.EdgeNormal.cubic (m i) * |t i| ^ 3
+'FixedRank.EdgeNormal.product_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeNormal.angle_size {a i : ℕ} (hi : i ≤ a) (j : ℕ) (α y w : ℝ) :
+  |FixedRank.EdgeNormal.angle α y w i j| ≤ (1 + ↑j) * FixedRank.EdgeNormal.distance a α y w
+'FixedRank.EdgeNormal.angle_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeNormal.triangle_error {ρ : ℝ} (hr : 0 ≤ ρ) (hr1 : ρ < 1) :
+  ∃ K,
+    0 < K ∧
+      ∀ (a : ℕ) (z q t α y w : ℝ),
+        0 < z →
+          z ≤ ρ →
+            0 < q →
+              q ≤ 1 →
+                0 ≤ t →
+                  t ≤ ρ →
+                    (FixedRank.CompactEdge.tri a fun i j =>
+                        FixedRank.EdgeNormal.cubic (FixedRank.CompactEdge.weight z q t i j) *
+                          |FixedRank.EdgeNormal.angle α y w i j| ^ 3) ≤
+                      (↑a + 1) * K * FixedRank.EdgeNormal.distance a α y w ^ 3
+'FixedRank.EdgeNormal.triangle_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeNormal.linear_eq (a : ℕ) (z q t α y w : ℝ) :
+  FixedRank.EdgeNormal.linear a z q t α y w =
+    (α * FixedRank.CompactEdge.tri a (FixedRank.CompactEdge.weight z q t) +
+        y * FixedRank.CompactEdge.tri a fun i j => ↑i * FixedRank.CompactEdge.weight z q t i j) +
+      w * FixedRank.CompactEdge.tri a fun i j => ↑j * FixedRank.CompactEdge.weight z q t i j
+'FixedRank.EdgeNormal.linear_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeNormal.identity (a : ℕ) (z α : ℝ) (x φ : Fin 3 → ℝ) (hx0 : x 0 = 1) (hφ : φ 0 = 0) :
+  FixedRank.Conditioned.wave (-FixedRank.EdgeNormal.linear a z (x 1) (x 2) α (φ 1) (φ 2)) *
+      FixedRank.Conditioned.joint a z x φ α =
+    ∏ v,
+      FixedRank.EdgeNormal.centered (FixedRank.EdgeNormal.atLetter (FixedRank.CompactEdge.weight z (x 1) (x 2)) v)
+        (FixedRank.EdgeNormal.atLetter (FixedRank.EdgeNormal.angle α (φ 1) (φ 2)) v)
+'FixedRank.EdgeNormal.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.EdgeNormal.approximation {ρ : ℝ} (hr : 0 ≤ ρ) (hr1 : ρ < 1) :
+  ∃ C,
+    0 < C ∧
+      ∀ (a : ℕ) (z α : ℝ) (x φ : Fin 3 → ℝ),
+        0 < z →
+          z ≤ ρ →
+            x 0 = 1 →
+              (∀ (i : Fin 3), 0 < x i ∧ x i ≤ 1) →
+                x 2 ≤ ρ →
+                  φ 0 = 0 →
+                    ‖FixedRank.Conditioned.wave (-FixedRank.EdgeNormal.linear a z (x 1) (x 2) α (φ 1) (φ 2)) *
+                            FixedRank.Conditioned.joint a z x φ α -
+                          ↑(Real.exp (-FixedRank.EdgeNormal.quad a z (x 1) (x 2) α (φ 1) (φ 2) / 2))‖ ≤
+                      C * (↑a + 1) * FixedRank.EdgeNormal.distance a α (φ 1) (φ 2) ^ 3
+'FixedRank.EdgeNormal.approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited EdgeNormal.Cells, 7 theorem declarations
+Audited EdgeNormal.Taylor, 3 theorem declarations
+Audited EdgeNormal.Product, 2 theorem declarations
+Audited EdgeNormal.Uniform, 2 theorem declarations
+Audited EdgeNormal.Joint, 10 theorem declarations
+EdgeNormal audit passed for 24 theorem declarations in 5 modules

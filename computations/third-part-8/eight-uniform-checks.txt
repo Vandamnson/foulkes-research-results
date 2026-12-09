@@ -1,0 +1,5 @@
+All outer signs and bounds checked
+36 nonzero rules for poles
+Leading differences checked on 120 progressions
+410 tetrahedra, 45920 polarized signs
+34 exact identities for interpolation

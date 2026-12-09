@@ -1,0 +1,3 @@
+477 pairs at N<50 and 141 at 50<=N<=55
+86826 valid labels verified by direct multiset products
+282 extra modular comparisons of full formulas and direct multisets

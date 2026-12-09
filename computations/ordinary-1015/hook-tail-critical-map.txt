@@ -1,0 +1,94 @@
+A canonical rank problem for all hook tails
+
+Let U be the complex binary space, V=Sym^b U, and fix 1<=j<=b-1.
+In the remaining positivity problem, d=a-j-1 satisfies 0<=d<b-j-1.
+Set D=b-j. Write C_m for the centered SL2-character of Sym^(m-1)U
+and use centered Gaussian coefficients. Let
+ H_d=S_(d+1,1^j)V
+    =ker(wedge^j V tensor Sym^(d+1)V -> wedge^(j-1)V tensor Sym^(d+2)V)
+where the map is the ordinary Koszul differential. Put
+ K=Sym^(2b-j-1)U tensor wedge^(j-1) Sym^(b-2)U.
+The centered character of G_j from hook-tail-gap.txt is exactly
+ C_j ch H_d - (ch K) ch Sym^d V.                              (1)
+Indeed hook-content gives
+ ch H_d / ch Sym^d V = C_(b+d+1) Gaussian(b,j)/C_a .
+Writing ch K=C_(2b-j) Gaussian(b-1,j-1) and using
+ C_b C_(b+a-j) - C_a C_(2b-j) = C_(b-a) C_(b-j)
+proves (1). At a=b the virtual difference vanishes.
+
+Construction of the map at d=0.
+Realize wedge^(j+1) Sym^b U* as alternating binary polynomials in j+1
+points. Dividing by their Vandermonde gives a symmetric polynomial
+F in j+1 points, of degree D in each. The same construction for
+wedge^(j-1) Sym^(b-2) U* gives symmetric polynomials in j-1 points
+of degree D each. All Vandermonde factors are SL2-invariant in binary
+homogeneous coordinates. Define the dual map from
+ (Sym^(j-1)U)* tensor (wedge^(j+1)V)*
+to K* by
+ A(t) F(x_1,...,x_(j+1)) |-> A(t) F(t,t,y_1,...,y_(j-1)).
+Its t-degree is 2D+j-1=2b-j-1. At j=1 this is the Wronskian.
+For general j this map is surjective. Indeed on P^1 x P^(j+1)
+the incidence I of a marked double root is the common zero set of
+the two partial derivatives of the universal degree-(j+1) binary
+form. It is a complete intersection of bidegrees (j,1),(j,1) and
+I is isomorphic to P^1 x P^(j-1) by (t,Q) |-> (t,t^2 Q), where t
+in the factorization denotes the linear form vanishing at the point.
+Twisting the two-term Koszul resolution of the ideal by O(j-1,D)
+gives left terms O(-j-1,D-2) and O(-1,D-1)^2. Kunneth shows the
+first has no H^2, and the second has no H^1. (D>=1; when j=1 the
+second projective dimension is 2.) Thus H^0 restricts onto H^0(I).
+The restriction of O(j-1,D) to I is O(2D+j-1,D), exactly the map above.
+
+Critical injectivity problem.
+Dualize the restriction to obtain K -> Sym^(j-1)U tensor wedge^(j+1)V.
+Tensor with Sym^d V and apply the Koszul differential on the V factors.
+Its image lands in Sym^(j-1)U tensor H_d. Denote the composite by T_d.
+The unrestricted hook-tail positivity would follow if, for every b,j,
+                        T_(b-j-1) is injective.                (2)
+In lower degrees any element of the kernel could be multiplied by a
+nonzero homogeneous polynomial to obtain a nonzero element in the
+critical kernel, since K tensor Sym(V) is free. The critical domain
+and image space have the same character by (1). Condition (2) holds
+for j=1 by the Weyman theorem and for j=b-1 by degree-zero restriction.
+At present (2) for all j is an open step of this argument.
+
+Checking small b.
+Run python3 check_hook_tail_map.py. In wedge bases, restriction on a
+Schur function is computed by expanding s_mu(t,t,Y) via two
+interlacing/branching steps. Columns of the original map are formed
+by transposing these coefficients and applying the Koszul differential.
+Gaussian elimination is over F_1009. Full column rank there proves
+full column rank over Q. For every j at b=3,4,5,6 the critical map has
+full column rank. Other checked cases and dimensions appear in
+hook-tail-map-checks.txt.
+
+The associated sheaf map is surjective on all of P(V*).
+In the fiber at a nonzero form f the dual map is the restriction above
+to Sym^(j-1)U* tensor [f wedge wedge^j(V*/<f>)]. Its degeneracy locus
+is closed and SL2-invariant. Any nonempty such locus contains a pure
+power by Borel's fixed point theorem applied to the upper triangular
+subgroup. It suffices to test f=1 in affine polynomial coordinates.
+
+Represent elements of V*/<1> by polynomials g(s) with zero constant.
+For a decomposable wedge g_1 wedge ... wedge g_j, the undivided
+restriction is, up to a common nonzero Vandermonde factor, the
+determinant with first row g_i'(t) and the j-1 remaining rows
+g_i(y_h)-g_i(t). This follows by subtracting the t evaluation row
+from the y_h evaluation rows in the alternating determinant with
+additional column 1, before expanding in that column. Project onto
+terms having positive degree in every y_h. Each remaining row is
+now g_i(y_h). Consequently this projection records contraction of
+the wedge by the covector g |-> g'(t), with the remaining exterior
+power identified with alternating polynomials in the y's.
+The same conclusion holds for j=1 by ordinary differentiation.
+
+For an element of the dual fiber kernel write W(t)=sum_(l<j) t^l W_l
+in wedge^j(V*/<1>). The contraction above is zero for every t.
+Differentiation identifies V*/<1> with polynomials of degree <=b-1.
+Its evaluation kernel bundle M on P^1 splits as
+ Sym^(b-2)U* tensor O(-1), by division by the linear form of the
+evaluation point. Hence the homogenization of W(t) lies in
+ H^0(P^1, wedge^j M tensor O(j-1)) = 0.
+This proves injectivity of the dual fiber map. In consequence the
+graded cokernel of T is finite-dimensional. The uniform bound (2)
+on its vanishing degree still requires proof.

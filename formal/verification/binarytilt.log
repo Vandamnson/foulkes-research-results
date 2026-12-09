@@ -1,0 +1,148 @@
+FixedRank.BinaryTilt.ratio_bounds {q : ℝ} (hq : 0 < q) {a : ℕ} (ha : 0 < a) (d : ℕ) :
+  0 < FixedRank.BinaryTilt.ratio q a d ∧ FixedRank.BinaryTilt.ratio q a d ≤ 1
+'FixedRank.BinaryTilt.ratio_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryTilt.step {q r : ℝ} (hq : 0 < q) (d k : ℕ) :
+  FixedRank.BinaryTilt.value q r d (k + 1) * FixedRank.Tilt.br q (k + 1) =
+    FixedRank.BinaryTilt.value q r d k * (r * FixedRank.Tilt.br q (k + 1 + d))
+'FixedRank.BinaryTilt.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryTilt.cross {q : ℝ} (hq : 0 < q) {u v : ℕ} (huv : u ≤ v) (d : ℕ) :
+  FixedRank.Tilt.br q u * FixedRank.Tilt.br q (v + d) ≤ FixedRank.Tilt.br q v * FixedRank.Tilt.br q (u + d)
+'FixedRank.BinaryTilt.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryTilt.peak {q : ℝ} (hq : 0 < q) {a : ℕ} (ha : 0 < a) (d k : ℕ) :
+  FixedRank.BinaryTilt.value q (FixedRank.BinaryTilt.ratio q a d) d k ≤
+    FixedRank.BinaryTilt.value q (FixedRank.BinaryTilt.ratio q a d) d a
+'FixedRank.BinaryTilt.peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryTilt.coefficient {q : ℝ} (hq : 0 < q) {a : ℕ} (ha : 0 < a) (d k : ℕ) :
+  FixedRank.BinaryTilt.ratio q a d ^ k * FixedRank.Tilt.realG q k (a + d) ≤
+    FixedRank.BinaryTilt.ratio q a d ^ a * FixedRank.Tilt.realG q (k + d) a
+'FixedRank.BinaryTilt.coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryTilt.convolution (q z : ℝ) (n k : ℕ) :
+  ∑ i ∈ Finset.range (k + 1), z ^ i * FixedRank.Tilt.realG q i n * (z * q ^ (n + 1)) ^ (k - i) =
+    z ^ k * FixedRank.Tilt.realG q k (n + 1)
+'FixedRank.BinaryTilt.convolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryTilt.series {q z : ℝ} (hq : 0 < q) (hq1 : q ≤ 1) (hz : 0 ≤ z) (hz1 : z < 1) (n : ℕ) :
+  HasSum (fun k => z ^ k * FixedRank.Tilt.realG q k n) (FixedRank.BinaryTilt.line q z (n + 1))
+'FixedRank.BinaryTilt.series' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryTilt.line_comparison {q z : ℝ} (hq : 0 < q) (hq1 : q ≤ 1) (hz : 0 ≤ z) (hz1 : z < 1) {a : ℕ}
+  (ha : 0 < a) (d : ℕ) :
+  z ^ d * FixedRank.BinaryTilt.line q (FixedRank.BinaryTilt.ratio q a d * z) (a + d + 1) ≤
+    FixedRank.BinaryTilt.ratio q a d ^ a * FixedRank.BinaryTilt.line q z (a + 1)
+'FixedRank.BinaryTilt.line_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryTilt.moment_cross {q : ℝ} (hq : 0 < q) (hq1 : q ≤ 1) (a d k : ℕ) :
+  FixedRank.Tilt.br q a * FixedRank.Tilt.br (q ^ (k + 1)) (a + d) ≤
+    FixedRank.Tilt.br (q ^ (k + 1)) a * FixedRank.Tilt.br q (a + d)
+'FixedRank.BinaryTilt.moment_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryTilt.moment {q : ℝ} (hq : 0 < q) (hq1 : q ≤ 1) {a : ℕ} (ha : 0 < a) (d k : ℕ) :
+  FixedRank.BinaryTilt.ratio q a d ^ (k + 1) * FixedRank.Tilt.br (q ^ (k + 1)) (a + d) ≤
+    FixedRank.BinaryTilt.ratio q a d ^ k * FixedRank.Tilt.br (q ^ (k + 1)) a
+'FixedRank.BinaryTilt.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryTilt.cost_series {q u : ℝ} (hq : 0 < q) (hq1 : q ≤ 1) (hu : 0 ≤ u) (hu1 : u < 1) (n : ℕ) :
+  HasSum (fun k => u ^ (k + 1) * FixedRank.Tilt.br (q ^ (k + 1)) n / (↑k + 1)) (FixedRank.BinaryTilt.cost q u n)
+'FixedRank.BinaryTilt.cost_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryTilt.truncate (f : ℕ → ℝ) (M : ℝ) (hM : 0 ≤ M) (hf : ∀ (i : ℕ), f i ≤ M) (n j : ℕ) :
+  ∑ i ∈ Finset.range n, f i ≤ ∑ i ∈ Finset.range (n - j), f i + ↑j * M
+'FixedRank.BinaryTilt.truncate' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryTilt.budget (t : ℝ) (h0 : 0 ≤ t) (h1 : t < 1) :
+  ∃ K, 0 < K ∧ ∀ (n : ℕ), ∑ j ∈ Finset.range n, ↑j * t ^ j ≤ K
+'FixedRank.BinaryTilt.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryTilt.cost_mono {q u : ℝ} (hq : 0 < q) (hq1 : q ≤ 1) (hu : 0 ≤ u) (hu1 : u < 1) :
+  Monotone (FixedRank.BinaryTilt.cost q u)
+'FixedRank.BinaryTilt.cost_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryTilt.padding {ρ : ℝ} (hr : 0 ≤ ρ) (hr1 : ρ < 1) :
+  ∃ K,
+    0 < K ∧
+      ∀ (q : ℝ),
+        0 < q →
+          q ≤ 1 →
+            ∀ (u : ℕ → ℝ),
+              (∀ (j : ℕ), 0 ≤ u j ∧ u j ≤ ρ ∧ u j ≤ ρ ^ j) →
+                ∀ (n N : ℕ),
+                  ∑ j ∈ Finset.range N, FixedRank.BinaryTilt.cost q (u j) n ≤
+                    ∑ j ∈ Finset.range N, FixedRank.BinaryTilt.cost q (u j) (n - j) + K
+'FixedRank.BinaryTilt.padding' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryTilt.discount {q u : ℝ} (hq : 0 < q) (hq1 : q ≤ 1) (hu : 0 ≤ u) (hu1 : u < 1) {a : ℕ} (ha : 0 < a)
+  (d : ℕ) :
+  (1 - FixedRank.BinaryTilt.ratio q a d) * u ^ 2 * FixedRank.Tilt.br (q ^ 2) a / 2 ≤
+    FixedRank.BinaryTilt.cost q u a - FixedRank.BinaryTilt.cost q (FixedRank.BinaryTilt.ratio q a d * u) (a + d)
+'FixedRank.BinaryTilt.discount' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryTilt.exp_cost {q u : ℝ} (hq : 0 < q) (hq1 : q ≤ 1) (hu : 0 ≤ u) (hu1 : u < 1) (n : ℕ) :
+  Real.exp (FixedRank.BinaryTilt.cost q u n) = FixedRank.BinaryTilt.line q u n
+'FixedRank.BinaryTilt.exp_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryTilt.tail_comparison {ρ : ℝ} (hr : 0 ≤ ρ) (hr1 : ρ < 1) :
+  ∃ K,
+    0 < K ∧
+      ∀ (q : ℝ),
+        0 < q →
+          q ≤ 1 →
+            ∀ (u : ℕ → ℝ),
+              (∀ (j : ℕ), 0 ≤ u j ∧ u j ≤ ρ ∧ u j ≤ ρ ^ j) →
+                ∀ (a d N : ℕ),
+                  0 < a →
+                    0 < N →
+                      FixedRank.BinaryTilt.tailCost q (fun j => FixedRank.BinaryTilt.ratio q a d * u j) (a + d) N ≤
+                        FixedRank.BinaryTilt.tailCost q u a N + (K - FixedRank.BinaryTilt.saving q (u 0) a d)
+'FixedRank.BinaryTilt.tail_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryTilt.product_comparison {ρ : ℝ} (hr : 0 ≤ ρ) (hr1 : ρ < 1) :
+  ∃ K,
+    0 < K ∧
+      ∀ (q z : ℝ),
+        0 < q →
+          q ≤ 1 →
+            0 ≤ z →
+              z < 1 →
+                ∀ (u : ℕ → ℝ),
+                  (∀ (j : ℕ), 0 ≤ u j ∧ u j ≤ ρ ∧ u j ≤ ρ ^ j) →
+                    ∀ (a d N : ℕ),
+                      0 < a →
+                        0 < N →
+                          z ^ (a + d) *
+                              FixedRank.BinaryTilt.product q (FixedRank.BinaryTilt.ratio q a d * z)
+                                (fun j => FixedRank.BinaryTilt.ratio q a d * u j) (a + d) N ≤
+                            (FixedRank.BinaryTilt.ratio q a d * z) ^ a * FixedRank.BinaryTilt.product q z u a N *
+                              Real.exp (K - FixedRank.BinaryTilt.saving q (u 0) a d)
+'FixedRank.BinaryTilt.product_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryTilt.br_floor {q : ℝ} (hq : 0 < q) (hq1 : q ≤ 1) {n a : ℕ} (hn : n ≤ a) :
+  ↑n * q ^ a ≤ FixedRank.Tilt.br q n
+'FixedRank.BinaryTilt.br_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryTilt.separation {q ε κ : ℝ} (hq : 0 < q) (hq1 : q ≤ 1) (he : 0 < ε) (hk : 0 < κ) (hk1 : κ ≤ 1) {a d : ℕ}
+  (ha : 0 < a) (hqa : ε ≤ q ^ a) (hd : κ * ↑a ≤ ↑d) : ε ^ 2 * κ / (1 + ε ^ 2 * κ) ≤ 1 - FixedRank.BinaryTilt.ratio q a d
+'FixedRank.BinaryTilt.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryTilt.saving_lower {q v ε κ : ℝ} (hq : 0 < q) (hq1 : q ≤ 1) (he : 0 < ε) (hk : 0 < κ) (hk1 : κ ≤ 1)
+  {a d : ℕ} (ha : 0 < a) (hqa : ε ≤ q ^ a) (hd : κ * ↑a ≤ ↑d) (hv : ε ≤ v) :
+  FixedRank.BinaryTilt.rate ε κ * ↑a ≤ FixedRank.BinaryTilt.saving q v a d
+'FixedRank.BinaryTilt.saving_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.BinaryTilt.uniform {ρ ε κ : ℝ} (hr : 0 ≤ ρ) (hr1 : ρ < 1) (he : 0 < ε) (hk : 0 < κ) (hk1 : κ ≤ 1) :
+  ∃ c,
+    0 < c ∧
+      ∃ A,
+        ∀ (q z : ℝ),
+          0 < q →
+            q ≤ 1 →
+              0 ≤ z →
+                z < 1 →
+                  ∀ (u : ℕ → ℝ),
+                    (∀ (j : ℕ), 0 ≤ u j ∧ u j ≤ ρ ∧ u j ≤ ρ ^ j) →
+                      ε ≤ u 0 →
+                        ∀ (a d N : ℕ),
+                          A ≤ a →
+                            0 < N →
+                              ε ≤ q ^ a →
+                                κ * ↑a ≤ ↑d →
+                                  z ^ (a + d) *
+                                      FixedRank.BinaryTilt.product q (FixedRank.BinaryTilt.ratio q a d * z)
+                                        (fun j => FixedRank.BinaryTilt.ratio q a d * u j) (a + d) N ≤
+                                    (FixedRank.BinaryTilt.ratio q a d * z) ^ a *
+                                        FixedRank.BinaryTilt.product q z u a N *
+                                      Real.exp (-c * ↑a)
+'FixedRank.BinaryTilt.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited BinaryTilt.Budget, 4 theorem declarations
+Audited BinaryTilt.Peak, 22 theorem declarations
+Audited BinaryTilt.Moments, 6 theorem declarations
+Audited BinaryTilt.Separation, 3 theorem declarations
+Audited BinaryTilt.Series, 5 theorem declarations
+Audited BinaryTilt.Padding, 3 theorem declarations
+Audited BinaryTilt.Gap, 2 theorem declarations
+Audited BinaryTilt.Comparison, 2 theorem declarations
+Audited BinaryTilt.Product, 1 theorem declarations
+Audited BinaryTilt.Uniform, 5 theorem declarations
+BinaryTilt audit passed for 53 theorem declarations in 10 modules

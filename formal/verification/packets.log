@@ -1,0 +1,47 @@
+FixedRank.Packets.packets {n a b B K : ℕ} (m : Fin n) (D : Fin n → ℕ) (hK : 0 < K) (hdiv : ∀ (i : Fin n), ↑i + 1 ∣ K)
+  (hb : K ≤ b) (ht : ∑ i, (↑i + 1) * D i = b * a) (hgap : b * B ≤ D m) :
+  ∃ q,
+    0 < q ∧
+      ∃ k w,
+        ∑ j, k j = b ∧
+          (∀ (i : Fin n), ∑ j, w j i = D i) ∧
+            ∀ (j : Fin q), K ≤ k j ∧ k j < (n + 1) * K ∧ ∑ i, (↑i + 1) * w j i = k j * a ∧ k j * B ≤ w j m
+'FixedRank.Packets.packets' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Packets.ofColumns_anti {n : ℕ} (D : Fin n → ℕ) : Antitone (FixedRank.Packets.ofColumns D)
+'FixedRank.Packets.ofColumns_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Packets.columns_ofColumns {n : ℕ} (D : Fin n → ℕ) :
+  FixedRank.Packets.columns (FixedRank.Packets.ofColumns D) = D
+'FixedRank.Packets.columns_ofColumns' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Packets.ofColumns_columns {n : ℕ} {l : Fin n → ℕ} (hl : Antitone l) :
+  FixedRank.Packets.ofColumns (FixedRank.Packets.columns l) = l
+'FixedRank.Packets.ofColumns_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Packets.ofColumns_mass {n : ℕ} (D : Fin n → ℕ) : ∑ i, FixedRank.Packets.ofColumns D i = ∑ i, (↑i + 1) * D i
+'FixedRank.Packets.ofColumns_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Packets.columns_mass {n : ℕ} {l : Fin n → ℕ} (hl : Antitone l) :
+  ∑ i, (↑i + 1) * FixedRank.Packets.columns l i = ∑ i, l i
+'FixedRank.Packets.columns_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Packets.transfer {d a b B K : ℕ} {l : FixedRank.Shape d} (m : Fin (d + 1)) (hK : 0 < K)
+  (hdiv : ∀ (i : Fin (d + 1)), ↑i + 1 ∣ K) (hb : K ≤ b) (hl : FixedRank.IsShape b a l)
+  (hgap : b * B ≤ FixedRank.Packets.columns l m)
+  (hbase :
+    ∀ (k : ℕ),
+      K ≤ k →
+        k < (d + 2) * K →
+          ∀ (μ : FixedRank.Shape d),
+            FixedRank.IsShape k a μ → B ≤ FixedRank.Packets.columns μ m → 0 < FixedRank.coeff k a μ) :
+  0 < FixedRank.coeff b a l
+'FixedRank.Packets.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Packets.transfer_columns {d a b B K : ℕ} {l : FixedRank.Shape d} (m : Fin (d + 1)) (hK : 0 < K)
+  (hdiv : ∀ (i : Fin (d + 1)), ↑i + 1 ∣ K) (hb : K ≤ b) (hl : FixedRank.IsShape b a l)
+  (hgap : b * B ≤ FixedRank.Packets.columns l m)
+  (hbase :
+    ∀ (k : ℕ),
+      K ≤ k →
+        k < (d + 2) * K →
+          ∀ (D : Fin (d + 1) → ℕ),
+            ∑ i, (↑i + 1) * D i = k * a → B ≤ D m → 0 < FixedRank.coeff k a (FixedRank.Packets.ofColumns D)) :
+  0 < FixedRank.coeff b a l
+'FixedRank.Packets.transfer_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Packets.Divide, 16 theorem declarations
+Audited Packets.Transfer, 18 theorem declarations
+Packets audit passed for 34 theorem declarations in 2 modules

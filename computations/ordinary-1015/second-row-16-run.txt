@@ -1,0 +1,18 @@
+deficit 133 16 1 | previous 97 97 | current 98 98
+length valid deficit equality invalid equality_among_invalid
+2 1 0 1 0 0
+3 16 1 1 0 0
+4 136 0 1 0 0
+5 816 0 1 0 0
+6 3876 0 1 0 0
+7 15504 0 2 0 0
+8 54264 0 5 0 0
+9 170537 0 8 7 0
+10 488663 0 15 1555 0
+total 735375 valid 733813 invalid 1562 old surplus sufficient 733812 deficits 1 equalities 35 invalid equalities 0 ordinary violations 0
+source grew 728880 gain below source on target 0 negative old surplus 0 source formula failures 0 multiple nonzero Pieri groups 522729
+
+119 dimension-weighted source sums agree. Total 459990817714652236629861930608
+68 three-variable multiplicities agree with independent weight counts.
+3962 direct GL3 gaps agree with the major-index formula.
+1456 direct gaps also agree with the nonnegative partition count.

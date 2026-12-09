@@ -1,0 +1,252 @@
+A positive expansion of the fixed two-column bundle
+
+Use the bundle identification of slice-bundle.tex. All characters here
+are centered SL2 characters over C, and G(N,d) is the centered Gaussian,
+zero outside 0 <= d <= N. Write P_d = P(U_d), U_d = Sym^d C^2.
+For 2 <= p <= k <= j <= a-2 put
+
+    I = j+p,   l = k-p,   u = j-k+p-2,   v = p-2,   r = u+v = I-l-4.
+
+Let alpha have column lengths u,v. For m = a or b, put n=m-2 and let
+M be the direct image of O(-3) on the universal degree-n divisor.
+Then the module F_m = H^0(P_n, S_alpha M tensor O(I)) satisfies
+
+    F_m = sum_(h=0)^v G(m+c,I) Sym^h U_l S_(u-h,v-h) U_c,          (1)
+    c = l+2+h.
+
+In each summand c depends on h. The Schur functor on the right has
+the two indicated ROW lengths. Equality of characters gives a
+noncanonical equivariant decomposition by complete reducibility.
+This includes m<I by the convention on Gaussians.
+
+For I<=a write s=a-I, t=b-I. The target minus source in (1) of
+slice-bundle.tex therefore becomes the sum over h of the genuine
+factor Sym^h U_l S_(u-h,v-h) U_c times
+
+   D = G(I+s+t,t) G(I+s+c,I) - G(I+s+t,s) G(I+t+c,I).             (2)
+
+Here 2 <= c <= k <= I-2. Thus positivity of these scalar differences
+would suffice without requiring injectivity of any specified
+polarization. For I>a the source is already zero. The separate
+boundary p>k of slice-bundle.tex is unchanged.
+
+1. A single exterior power
+
+Let X_d=P_d x P_(n-d) parametrize pairs (P,F) with P dividing F
+and degrees d,n, by writing F=P times the second coordinate. Let
+rho_d send this pair to F. It is finite and flat. On any affine
+chart with F monic the coordinate ring is the ring of polynomials
+in its n roots invariant under S_d x S_(n-d), finite projective
+over the symmetric ring by averaging. For freeness before averaging,
+adjoin the first root as a root of F, then the next as a root of
+the monic quotient, and so forth. These charts cover P_n.
+
+There is a natural identification
+
+     exterior^d M = (rho_d)_* O_Xd(-d-2,0).                       (3)
+
+Indeed M^tensor d is the direct image on the d-fold fiber product
+of the universal divisor of O(-3) in each marked point. Its
+alternating part restricts to the ordered d-point subdivisor, on
+which the residual monic factor has degree n-d. On a monic chart
+the alternating polynomials on the ordered subdivisor are the
+Vandermonde times symmetric polynomials in the marked roots and
+the coefficients of the residual factor. These all lift, since
+those coefficients are polynomials in F and the marked roots by
+monic division. Alternation of a lift also gives a lift. Restriction
+is injective on the alternating part because it is so over squarefree
+F, where repeated indices vanish, and the source is locally free.
+The homogeneous Vandermonde is the product of all pairwise brackets,
+of degree d-1 in each point. After division, the original degree -3
+there becomes -d-2, descending to O(-d-2) on P_d. This argument uses
+local trivializations of O(-3), and the invariant brackets give the
+stated transition functions on overlaps. It includes d=0.
+
+2. The joint incidence and its filtration
+
+For the product of exterior powers of orders u,v use
+X = X_u x_(P_n) X_v, whose points are (P,Q,F) with P,Q dividing F.
+By finite flat base change and (3), after twisting by O(I) the
+line bundle on X has degrees (-u-2,-v-2,I) in P,Q,F respectively.
+X is reduced since it is finite flat over P_n and generically reduced.
+
+For max(0,r-n)<=h<=v, use the parameter space
+
+   Y_h = P_h x P_(u-h) x P_(v-h) x P_(n-r+h),
+   (T,A,B,C) |-> (P,Q,F) = (TA,TB,TABC).
+
+The maps are finite, since the choices of each subdivisor are finite,
+and their images cover X by considering squarefree F and taking closure.
+Let X_>=h be the reduced union of the images with index at least h,
+with X_>v empty. On adjoining the h-th image, the kernel of restriction
+
+     O_(X_>=h) -> O_(X_>h)
+
+is the direct image from Y_h of the ideal (Res(A,B)), where a
+constant factor gives resultant one. This statement includes the
+conductor at possible self-intersections. We prove it explicitly.
+
+Work on a monic chart. The kernel embeds in the parameter ring of
+Y_h by reducedness. If A and B share a root with linear factor L,
+write A=LA', B=LB'. The alternative parameters (TL,A',B',LC)
+are on Y_(h+1) and give the same point. Thus the kernel vanishes on
+Res(A,B)=0. This is a reduced divisor when both degrees are positive:
+its locus is irreducible by parametrizing a common root, and at a
+general point there is a single simple common root, where the root
+product formula has a simple zero. Hence the kernel lies in this ideal.
+
+For the converse put d=u+v-2h and write K[z]_<i for polynomials of
+degree below i. Take maximal d-row minors of the matrix of
+
+   K[z]_<(v-h) + K[z]_<(u-h) -> K[z]_<(d+h),
+                  (R,S) |-> RP+SQ,                               (4)
+
+where + on the left denotes direct sum. On all earlier images the
+gcd has degree >h, so (4) has rank <d. On Y_h it factors as the
+square Sylvester map for A,B followed by multiplication by T. The
+minors thus restrict to Res(A,B) times the maximal minors of
+multiplication by T from degree <d to degree <d+h.
+
+These latter minors give, up to signs, every Schur polynomial in
+the h roots of T in the rectangle with h rows of length at most d.
+For distinct roots, the quotient by multiples of T is evaluation
+at those roots, so the complementary minors are the evaluation
+alternants divided by the Vandermonde. The scalar is fixed by the
+minor on rows h through h+d-1, which is one for monic T. This is a
+polynomial identity and extends to all T, including the empty cases.
+
+Finally these Schur polynomials generate the parameter ring as a
+module over the image of the ambient ring. A,B,C are polynomials
+in T,P,Q,F by successive monic divisions. For any symmetric
+polynomial in the h roots of T, multiply by their Vandermonde and
+reduce each variable separately modulo the monic P of degree u.
+Reduction respects alternation and preserves values since T divides P.
+The result is a combination, over the coefficients of P, of alternants
+with distinct exponents below u. Divide by the Vandermonde on the
+dense distinct-root locus and extend polynomially. This uses only
+the smaller rectangle of width u-h <= d. Multiplying the minors of
+(4) by ambient polynomials therefore gives every multiple of the
+resultant. This proves both inclusions and the claimed kernel sheaf.
+All maps respect the binary action, and the resultant is invariant
+under SL2.
+
+3. Twists and cohomology
+
+Pull the line bundle back to Y_h. Before the resultant, the four
+degrees in T,A,B,C are
+
+   I-u-v-4,   I-u-2,   I-v-2,   I.
+
+Subtracting the bidegree (v-h,u-h) of Res(A,B) in A,B gives
+
+   l,   c,   c,   I,       c=l+2+h.
+
+All are nonnegative, so these kernels have no higher cohomology.
+Finite pushforward, the exact sequences above and the product
+formula for global sections now give the character for the product
+of the exterior powers as the sum of
+
+   Sym^h U_l Sym^(u-h) U_c Sym^(v-h) U_c Sym^(n-r+h) U_I.
+
+Here Hermite reciprocity follows by pulling back O(d) on P_i to
+the ordered roots, giving symmetric polynomials of degree d in
+each root. The last factor is G(m+c,I). Negative residual degrees
+mean the component is absent.
+
+By dual Jacobi-Trudi, subtract the exterior product for u+1,v-1
+when v>0. All parameters r,l,c and the residual degree are unchanged.
+At each h the ordinary two-row Jacobi-Trudi identity now gives (1),
+taking a negative symmetric exponent to be zero. The twists for the
+second exterior product are also nonnegative after the resultant.
+
+4. Check before centering
+
+To recover the uncentered polynomial F_p(m) of boundary-tail.txt
+use ordinary Gaussians and ordinary principal specialization at
+1,q,...,q^c in the Schur factor. Multiply each term in (1) by q^z
+where
+
+   2z = I(I-1-c)-l-hl-c(r-2h).
+
+Indeed the desired double center is mI-j-k, and the three factors
+before shifting have double centers I(m+c-I), hl, c(r-2h).
+Run python3 -B check_bundle_map.py to compare this formula with
+the two inverse expansions and residue in boundary-tail.txt.
+
+5. A specific map for the scalar comparison and its finite checks
+
+Set d=t-s. Realize the source of (2) as polynomials symmetric in
+s points X of separate degree b=I+t and independently symmetric
+in t+c points Y of degree I. Select d of the Y points. Polarize
+each X slot to one slot of degree a=I+s and d slots of degree one.
+Multiply the d linear slots into the respective selected Y points.
+These now have degree I+s=a. Symmetrize them together with the
+remaining degree-a X slots. The untouched s+c points have degree I.
+This defines an equivariant map into the target in (2).
+
+Injectivity for a given c would imply it for all larger c. Indeed,
+polarize out the extra Y points and hold them fixed. Applying the
+smaller map to the other points gives the larger map with precisely
+these extra output points held fixed, by input and output symmetry.
+One may therefore concentrate on c=2.
+
+Compile and reproduce the matrix checks by
+
+  clang++ -O3 -std=c++17 check_bundle_polarization.cpp -o /tmp/check-bp
+  /tmp/check-bp 45000
+
+The file bundle-polarization-checks.txt records the dimensions and
+ranks. The first 50 sample cases with I>=4, 2<=c<=min(5,I-2), 1<=d<=3
+all have full column rank modulo 1009, proving injectivity there
+over C. In the symmetric product monomial basis the checker uses a
+binary s-by-d mask to select the y-coordinate from each linear
+polarized slot. If x is the original monomial exponent and r the
+row sum, the coefficient for this row is binom(a,x-r)/binom(b,x).
+The denominator is an invertible column scaling and is omitted.
+Column sums are the increments to the selected points. All subsets
+of d labeled Y slots are summed, with their natural multiplicity.
+Permuting the chosen points only permutes the mask columns and
+gives the same sum. The omitted averaging constants are nonzero.
+Opposite weights have equal rank by exchanging the coordinates.
+These computations do not establish a uniform injection.
+
+6. An exact obstruction to this polarization
+
+The map of Section 5 is NOT always injective. At I=5, s=3, t=4,
+a=8, b=9 the kernels over C are U_0 for c=3 and U_5 for c=2.
+These are failures of the chosen maps, not of character positivity.
+The c=2 example occurs at j=3, k=p=2, where (1) has a single
+summand U_2 tensor G(m+2,5). In this case alpha has one box. The
+original restriction that retains the marked point and
+removes one of the unmarked points is exactly the scalar selection
+of Section 5, by (3). Thus its composite with this specific
+polarization and symmetrization has kernel U_2 tensor U_5. For
+j=k=3, p=2, alpha is empty and c=3, so the bundle map itself has
+the one-dimensional kernel below.
+
+For c=3, the source is Sym^3 U_9 tensor Sym^7 U_5 and the target
+is Sym^4 U_8 tensor Sym^6 U_5. The total binary degree is 62.
+In the weight-zero block use all pairs x,y of weakly increasing
+exponent tuples, lengths 3,7, with entries in [0,9],[0,5] and total
+sum 31, in lexicographic order. Use the averaged symmetric product
+basis scaled in each column by the product of binom(9,x_i).
+The 8,284 integer coordinates in bundle-polarization-kernel.txt
+specify a nonzero vector. Run
+
+   python3 -B check_bundle_kernel.py
+
+to verify its image is zero by direct integer addition. The vector
+was found by reconstructing modular null vectors, but the certificate
+does not depend on that search. All 11,034 target entries vanish.
+For upper bounds, using the executable of Section 5, run
+
+   /tmp/check-bp 5 3 1 3 1009
+   /tmp/check-bp 5 3 1 2 1009
+
+The c=3 rank is 174,239 of 174,240 columns, so this kernel is
+one-dimensional and hence trivial as an SL2 module. Polarizing
+out one Y slot gives a nonzero invariant in U_5 tensor ker(c=2)
+by the freezing argument. Thus U_5 embeds in ker(c=2). The c=2
+modular rank is 101,634 of 101,640 columns, giving the matching
+upper bound of six. The last seven rows of the rank log are the
+larger tests and prime cross-checks, following the initial 50.

@@ -1,0 +1,96 @@
+FixedRank.Proxy.double_gaussian_sum {n : ℕ} (l : Fin n → ℕ) (μ t : ℝ) :
+  ∑ π, ∑ σ, ↑↑(Equiv.Perm.sign π) * ↑↑(Equiv.Perm.sign σ) * FixedRank.Proxy.gauss (FixedRank.Proxy.atom l π σ) μ t =
+    ↑(Fintype.card (Equiv.Perm (Fin n))) * FixedRank.Extraction.gaussShift (fun i => ↑(l i)) μ t 1 *
+      FixedRank.Extraction.gaussianProduct (fun i => ↑(l i)) t
+'FixedRank.Proxy.double_gaussian_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Proxy.average_majorant {r : ℕ} (F : (Fin r → ℝ) → ℂ) (G : (Fin r → ℝ) → ℝ) (hG : Continuous G)
+  (h : ∀ (θ : Fin r → ℝ), (∀ (i : Fin r), θ i ∈ Set.Icc (-Real.pi) Real.pi) → ‖F θ‖ ≤ G θ) :
+  ‖FixedRank.Extraction.average r F‖ ≤ (FixedRank.Extraction.average r fun θ => ↑(G θ)).re
+'FixedRank.Proxy.average_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Proxy.wall_expansion {n : ℕ} (l : Fin n → ℕ) (φ : Fin n → ℝ) :
+  FixedRank.Proxy.wall l φ =
+    (↑(Fintype.card (Equiv.Perm (Fin n))))⁻¹ *
+      ∑ π,
+        ∑ σ,
+          ↑↑(Equiv.Perm.sign π) * ↑↑(Equiv.Perm.sign σ) * FixedRank.Extraction.shiftMode (FixedRank.Proxy.atom l π σ) φ
+'FixedRank.Proxy.wall_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Proxy.kernel_extract {r : ℕ} (S : Finset (Fin (r + 1) → ℤ)) (A : (Fin (r + 1) → ℤ) → ℂ) (k : Fin (r + 1) → ℤ)
+  (hk : k ∈ S) (hs : ∀ j ∈ S, ∑ i, j i = ∑ i, k i) :
+  (FixedRank.Extraction.average r fun θ =>
+      FixedRank.Proxy.kernel S A (Fin.cons 0 θ) * FixedRank.Extraction.shiftMode k (Fin.cons 0 θ)) =
+    A k
+'FixedRank.Proxy.kernel_extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Proxy.gaussian_transform {r : ℕ} (l : Fin (r + 1) → ℕ) (S : Finset (Fin (r + 1) → ℤ))
+  (hs : ∀ k ∈ S, ∑ i, k i = ↑(∑ i, l i)) (ha : ∀ (π σ : Equiv.Perm (Fin (r + 1))), FixedRank.Proxy.atom l π σ ∈ S)
+  (μ t : ℝ) :
+  FixedRank.Extraction.average r
+      (FixedRank.Proxy.test l (FixedRank.Proxy.kernel S fun k => ↑(FixedRank.Proxy.gauss k μ t))) =
+    ↑(FixedRank.Extraction.gaussShift (fun i => ↑(l i)) μ t 1 *
+        FixedRank.Extraction.gaussianProduct (fun i => ↑(l i)) t)
+'FixedRank.Proxy.gaussian_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Proxy.deviation_bound {r : ℕ} (l : Fin (r + 1) → ℕ) (hl : Antitone l) {F G : (Fin (r + 1) → ℝ) → ℂ}
+  (hF : Continuous F) (hG : Continuous G) :
+  ‖FixedRank.Extraction.average r (FixedRank.Proxy.test l F) -
+        FixedRank.Extraction.average r (FixedRank.Proxy.test l G)‖ ≤
+    (↑(Fintype.card (Equiv.Perm (Fin (r + 1)))))⁻¹ * FixedRank.Walls.gaps (FixedRank.Walls.wallIndex l) *
+      FixedRank.Proxy.deviation F G
+'FixedRank.Proxy.deviation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Proxy.ordinary_transform {d a g : ℕ} {l : FixedRank.Shape (d + 1)} (hl : FixedRank.IsShape a g l) :
+  FixedRank.Extraction.average (d + 1) (FixedRank.Proxy.test l (FixedRank.Extraction.tiltedCharacter a g fun x => 1)) =
+    ↑(FixedRank.coeff a g l)
+'FixedRank.Proxy.ordinary_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Proxy.floor_factor {n : ℕ} (l : Fin n → ℕ) (hl : Antitone l) (t B : ℝ) :
+  FixedRank.Extraction.gaussianFloor (fun i => ↑(l i)) t B =
+    FixedRank.Walls.gaps (FixedRank.Walls.wallIndex l) * FixedRank.Proxy.floorScale n t B
+'FixedRank.Proxy.floor_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Proxy.ordinary_error {d a g : ℕ} {l : FixedRank.Shape (d + 1)} (hl : FixedRank.IsShape a g l)
+  (S : Finset (Fin (d + 2) → ℤ)) (hs : ∀ k ∈ S, ∑ i, k i = ↑(∑ i, l i))
+  (ha : ∀ (π σ : Equiv.Perm (Fin (d + 1 + 1))), FixedRank.Proxy.atom l π σ ∈ S) (C μ t : ℝ) :
+  |↑(FixedRank.coeff a g l) - FixedRank.Proxy.mainTerm l C μ t| ≤
+    (↑(Fintype.card (Equiv.Perm (Fin (d + 2)))))⁻¹ * FixedRank.Walls.gaps (FixedRank.Walls.wallIndex l) *
+      FixedRank.Proxy.deviation (FixedRank.Extraction.tiltedCharacter a g fun x => 1) (FixedRank.Proxy.model S C μ t)
+'FixedRank.Proxy.ordinary_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Proxy.ordinary_relative {d a g : ℕ} {l : FixedRank.Shape (d + 1)} (hl : FixedRank.IsShape a g l)
+  (S : Finset (Fin (d + 2) → ℤ)) (hs : ∀ k ∈ S, ∑ i, k i = ↑(∑ i, l i))
+  (ha : ∀ (π σ : Equiv.Perm (Fin (d + 1 + 1))), FixedRank.Proxy.atom l π σ ∈ S) {C μ t B ε : ℝ} (hC : 0 < C)
+  (ht : 0 < t) (hε : 0 ≤ ε)
+  (hg : ∀ (i j : Fin (d + 1 + 1)), i < j → FixedRank.Extraction.gaussianGap (fun i => ↑(l i)) i j ≤ B * t)
+  (he :
+    (↑(Fintype.card (Equiv.Perm (Fin (d + 2)))))⁻¹ *
+        FixedRank.Proxy.deviation (FixedRank.Extraction.tiltedCharacter a g fun x => 1)
+          (FixedRank.Proxy.model S C μ t) ≤
+      ε * C * FixedRank.Extraction.gaussShift (fun i => ↑(l i)) μ t 1 * FixedRank.Proxy.floorScale (d + 2) t B) :
+  |↑(FixedRank.coeff a g l) - FixedRank.Proxy.mainTerm l C μ t| ≤ ε * FixedRank.Proxy.mainTerm l C μ t
+'FixedRank.Proxy.ordinary_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Proxy.window_relative {d a g R : ℕ} {l : FixedRank.Shape (d + 1)} (hl : FixedRank.IsShape a g l)
+  (hR : a * g + (d + 2) ≤ R) {C μ t B ε : ℝ} (hC : 0 < C) (ht : 0 < t) (hε : 0 ≤ ε)
+  (hg : ∀ (i j : Fin (d + 1 + 1)), i < j → FixedRank.Extraction.gaussianGap (fun i => ↑(l i)) i j ≤ B * t)
+  (he :
+    FixedRank.Proxy.weightedError d a g R C μ t ≤
+      ε * C * FixedRank.Extraction.gaussShift (fun i => ↑(l i)) μ t 1 * FixedRank.Proxy.floorScale (d + 2) t B) :
+  |↑(FixedRank.coeff a g l) - FixedRank.Proxy.mainTerm l C μ t| ≤ ε * FixedRank.Proxy.mainTerm l C μ t
+'FixedRank.Proxy.window_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Proxy.compare_window {d a g R : ℕ} {l : FixedRank.Shape (d + 1)} (hl : FixedRank.IsShape a g l)
+  (hR : a * g + (d + 2) ≤ R) {C D μ ν t u B ε : ℝ} (hC : 0 < C) (hD : 0 < D) (ht : 0 < t) (hu : 0 < u) (hε : 0 ≤ ε)
+  (hg : ∀ (i j : Fin (d + 1 + 1)), i < j → FixedRank.Extraction.gaussianGap (fun i => ↑(l i)) i j ≤ B * t)
+  (hh : ∀ (i j : Fin (d + 1 + 1)), i < j → FixedRank.Extraction.gaussianGap (fun i => ↑(l i)) i j ≤ B * u)
+  (hs :
+    FixedRank.Proxy.weightedError d a g R C μ t ≤
+      ε * C * FixedRank.Extraction.gaussShift (fun i => ↑(l i)) μ t 1 * FixedRank.Proxy.floorScale (d + 2) t B)
+  (hf :
+    FixedRank.Proxy.weightedError d g a R D ν u ≤
+      ε * D * FixedRank.Extraction.gaussShift (fun i => ↑(l i)) ν u 1 * FixedRank.Proxy.floorScale (d + 2) u B)
+  (hm : (1 + ε) * FixedRank.Proxy.mainTerm l C μ t ≤ (1 - ε) * FixedRank.Proxy.mainTerm l D ν u) :
+  FixedRank.Compare a g l
+'FixedRank.Proxy.compare_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Proxy.Majorant, 4 theorem declarations
+Audited Proxy.Frequency, 6 theorem declarations
+Audited Proxy.Floor, 7 theorem declarations
+Audited Proxy.Kernel, 4 theorem declarations
+Audited Proxy.Factor, 6 theorem declarations
+Audited Proxy.Support, 3 theorem declarations
+Audited Proxy.Transform, 4 theorem declarations
+Audited Proxy.Error, 5 theorem declarations
+Audited Proxy.Relative, 4 theorem declarations
+Audited Proxy.Comparison, 2 theorem declarations
+Proxy audit passed for 45 theorem declarations in 10 modules

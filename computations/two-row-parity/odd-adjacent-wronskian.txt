@@ -1,0 +1,145 @@
+Two consecutive multipliers for adjacent odd exterior powers
+6 December 2026 | Research draft for independent review
+
+Theorem. Let n=2t-1, t>=1, and 0<=k<=t-1. Put
+                   H(n,k)=G(n,k+1)-G(n,k).
+Then both [t]H(n,k) and [t+1]H(n,k) are genuine binary characters.
+In particular an odd multiplier N<=n+2 is always available. Use
+N=t for n=1 mod 4 and N=t+1 for n=3 mod 4. This holds even at
+k=0,1. No assertion for the specific multiplier [n] is required.
+
+We use U_j=Sym^j C^2 and [j]=char U_(j-1) for j>0. First,
+       [t] H(2t-1,k) = [t-k-1] G(2t,k+1),                       (1)
+by the Gaussian ratios and the centered bracket identity
+       [t]([2t-i]-[i]) = [2t][t-i],       i=k+1.
+The other multiplier follows from a linear algebra statement
+about alternating maps with no nonzero decomposable kernel.
+We give two proofs. The projective-space proof only uses the
+cohomology of line bundles.
+
+1. Alternating forms and the middle map
+
+Over C let dim V=t+1, dim W=2t-1 and T:wedge^2 V -> W be
+linear with T(x,v)=0 for x!=0 only if v belongs to Cx.
+For a basis e_0,...,e_t of V consider
+   D: wedge^(t-1) W tensor V -> wedge^t W tensor V^*,
+      sum_i F_i tensor e_i |-> (v |-> sum_i T(e_i,v) wedge F_i). (2)
+This is an isomorphism. The dimensions are equal. The case t=1
+is just a nonzero alternating form in dimension two, so below
+assume t>=2. The assertion is natural for automorphisms of the
+data (V,W,T).
+
+On P(V) of lines let Q be the universal quotient bundle. There
+is a short exact sequence
+       0 -> Q(-1) -> W tensor O -> B -> 0,
+where the first arrow sends (v mod x) tensor x to T(x,v).
+It has constant rank t by hypothesis. Then rank B=t-1 and
+       det B=det W tensor (det V)^* tensor O(t-1).
+The canonical projection
+       wedge^(t-1) W -> H^0(P(V),det B)                          (3)
+is an isomorphism. In the exterior-power resolution of det B,
+the term at position p is
+       Sym^p Q(-p) tensor wedge^(t-1-p) W
+where Sym^p Q(-p) denotes (Sym^p Q) tensor O(-p).
+For 1<=p<=t-1 the nonconstant factor has the presentation
+ 0 -> Sym^(p-1) V tensor O(-p-1) -> Sym^p V tensor O(-p)
+                                               -> Sym^p Q(-p) -> 0.
+Both line twists are between -t and -1 on P^t and have no
+cohomology. Thus all terms of positive position are acyclic in
+every degree. The resolution, exact by local splitting, proves
+(3). This is the only cohomological input in the first proof.
+
+2. A divergence computation
+
+Suppose the tuple F_i is in the kernel of (2). At a nonzero x
+write U_x=T(x,V) and B_x=W/U_x. In wedge^t W modulo terms with
+at least two factors in U_x, the kernel equation evaluated at
+v=x reads
+           sum_i T(e_i,x) tensor bar F_i(x)=0
+in U_x tensor det B_x, since wedge^t B_x=0. Here bar F_i(x)
+denotes the projection of F_i. The only relation among the
+T(e_i,x) is the line spanned by (x_0,...,x_t). Therefore the
+vector of projections is proportional to x.
+
+For complete detail fix a volume on W, and set
+         Omega(x)=T(x,e_1) wedge ... wedge T(x,e_t),
+         L_i(x)=volume(Omega(x) wedge F_i).
+On x_0!=0 the displayed t vectors form a basis of U_x, so the
+L_i(x) are proportional to x_i by the preceding argument. Hence
+x_i L_j=x_j L_i everywhere by polynomial continuation. In the
+polynomial ring this implies L_i=x_i L for a common homogeneous
+polynomial L of degree t-1. Indeed the coordinates are relatively
+prime in pairs.
+
+Differentiate. Each contribution to sum_i partial_(x_i) L_i
+differentiating the j-th factor of Omega is zero. After putting
+that factor next to F_i the inner sum is, up to a fixed sign,
+                    sum_i T(e_i,e_j) wedge F_i,
+zero by the kernel equation. On the other hand Euler's identity
+gives
+           0=sum_i partial_(x_i)(x_i L)=(t+1+t-1)L=2t L.
+Thus the L_i vanish. On x_0!=0 all projected bar F_i vanish,
+so by (3) each F_i=0. This proves the middle isomorphism.
+
+3. Alternative derivation by the Grassmannian
+
+On Gr(2,V) let S be the tautological rank-two subbundle.
+The tensor T is a nowhere-zero section of W tensor det S^*.
+Its Koszul complex is exact. Twist by the Schur bundle with
+weight (t-1,-1) on S^*, namely Sym^t S^* tensor det S.
+At exterior index j the term is wedge^j W^* times the bundle
+of weight (t-1-j,-1-j). The Borel-Weil-Bott calculation in the
+V^* convention uses the shifted list
+               (2t-1-j, t-2-j, t-2, ..., 0).
+Repetitions give zero cohomology for j=0,...,t-2 and
+j=t+1,...,2t-1. At j=t-1 and j=t the inversion count is t-1.
+The weights after sorting and removing the shift are respectively
+(0,-1,...,-1) and (-1,...,-1,-2). Thus the only surviving
+differential in the cohomology spectral sequence goes from
+  wedge^t W^* tensor det V tensor V
+to
+  wedge^(t-1) W^* tensor det V tensor V^*.
+It is an isomorphism because the complex is exact. Under exterior
+duality, removing the common det W^* tensor det V, these are
+precisely the two spaces in (2). The map is (2) up to a nonzero
+scalar. Indeed the Koszul differential contracts the W^* factor,
+and multiplication by a section of det S^* induces the canonical
+contraction wedge^2 V^* tensor V -> V^* up to scalar by
+GL(V)-equivariance and the multiplicity-one alternating summand
+of V^* tensor V^*. The scalar cannot be zero since the surviving
+map is invertible. The argument of Sections 1 and 2 avoids the
+Borel-Weil-Bott calculation entirely.
+
+4. The binary Wronskian
+
+Take V=U_t, W=U_(2t-2), and
+           T(f,g)=f_X g_Y-f_Y g_X.
+It is alternating and SL2-equivariant. In the chart Y=1 the
+Jacobian becomes t(f' g-f g'), so it vanishes for f nonzero
+only if the rational function g/f is constant. Thus (2) applies.
+
+After exterior duality the same differential is an isomorphism
+  wedge^t W^* tensor V -> wedge^(t-1) W^* tensor V^*.
+It sends alpha tensor f to the function of g given by inserting
+T(f,g) in alpha, up to an overall sign. Dropping one exterior
+degree on each side preserves surjectivity. Insertion of any
+constant w in W anticommutes with this differential and all
+such insertions span the next target. Iterating gives onto maps
+  wedge^(k+1) W^* tensor V -> wedge^k W^* tensor V^*
+for every k<=t-1. Equivalently one may wedge at higher degrees
+in (2) and use exterior duality. Since V and V^* both have
+character [t+1], their kernel character is [t+1]H(n,k).
+Together with (1) this proves the theorem.
+
+The odd length N is always the odd integer among t,t+1. In the
+notation n=2t-1 this is (n+1)/2 or (n+3)/2. For a telescoping
+difference of Gaussian exterior powers lying on the increasing
+side of the middle, use the same N on every adjacent term.
+Reflected indices may first be replaced using G(n,j)=G(n,n-j).
+This result alone does not assert positivity of [2]H or of H.
+
+For finite cross-checks run python3 -B check_odd_wronskian.py
+and compare odd-wronskian-checks.txt. The modular elimination
+uses T(e_i,e_j)=t(j-i)e_(i+j-1) on monomials indexed by their
+Y-exponent. It verifies the middle ranks through t=6. A separate
+Pascal computation checks 561 adjacent character pairs.

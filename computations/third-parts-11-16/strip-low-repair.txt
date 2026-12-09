@@ -1,0 +1,316 @@
+Repairing all nonterminal strip rows at fixed width
+6 December 2026 | Research draft
+
+Use the one-row tail (w), w>=5, w<=c<=2w-4 and M=N-2c. This
+includes c=floor(3(w-1)/2). Number rows by i=c-z. Write Y_i
+here for the transfer into this row, so the corrected coefficient is
+     R_i=D_(c-i)+[c-i]Y_i-[M-c+i]Y_(i-1),   Y_(-1)=Y_(c-1)=0.   (1)
+
+Theorem. For fixed w,c and all sufficiently large M, both parities,
+the first five rows i=0,...,4 can be repaired by genuine transfers
+apart from a possible bounded upper edge in a terminal row. For
+w>=6 or w=c=5 the conclusion extends to the entire strip.
+
+ * All rows 0<=i<=c-2 are genuine.
+ * Every compatible length through (c-1)M-K in the terminal row
+   i=c-1 has strictly positive multiplicity for some fixed K.
+   The terminal row is supported through (c-1)M+O_w(1), and each
+   possibly negative multiplicity is O_w(1).
+ * For 2<=i<=w-1 every row has strictly positive leading dimension
+   of order M^i. A transfer has exponent parity w+c+1+iM and
+   the corrected row has exponent parity w+i(M-1).
+
+The exceptional pair w=5,c=6 only uses the first five rows here.
+The extension to longer rows for w>=6 uses strip-wide-interior.txt.
+Section 6 proves that the remaining sign test can be made with
+the raw minimal upper prefixes, independently of the baselines.
+This does not settle that test for unbounded w. There is no
+uniform threshold in w. The even-width odd-gap issue for the
+Q_z multipliers is also separate.
+
+1. The constant and translated rows
+
+Define two fixed Laurent polynomials by coefficient extraction.
+  A_0=[t^w](1-tx)(1-t/x)
+              product_(j>=2) product_(a=0)^(j-2) (1-t^j x^(j-2-2a)),
+  A_1=[t^w](1-tx)
+              product_(j>=3) product_(a=0)^(j-3) (1-t^j x^(j-4-2a)).
+Then D_c=A_0 and the multiplicities of D_(c-1) at lengths M+e
+are the coefficients of x^e in
+                          x^(2c) A_1-A_0.                       (2)
+All multiplicities outside this finite translated list vanish for
+large M. A_1 itself need not be symmetric.
+
+Indeed strip inversion gives D_c=Z(0), D_(c-1)=Z(1)-[M]Z(0)
+in the notation of newton-tail.txt. The virtual inner degree zero
+gives the first product. At split one the swapped term is zero.
+The slot number must be at most one and the one-slot contribution
+vanishes by [b-w+1]-[2][b-w+2]+[b-w+3]=0, while w>=5.
+In the direct orientation the term with I slots is [M+2c-I]
+times the fixed slot character F_I(1). For any fixed symmetric
+Laurent polynomial V, a product [M+d]V has multiplicity list
+x^d V(x) in lengths M+e for sufficiently large M, by pairing
+opposite weights. The slot-number marker in the list for Z(1) is
+therefore x^(-1). In the inner degree one generating function
+this cancels the factor 1-t/x against the positive slot of size
+one, yielding A_1. This proves (2).
+
+For Y_0 process the negative multiplicities of A_0 at lengths
+l in ascending order. At a deficit of size b add b copies of
+[c-l+1]. All relevant l satisfy l<=w-1<=c, since each term
+of A_0 contains at least one factor with j>=2, reducing the
+maximum weight by at least two. The chosen bracket lengths are
+congruent to w+c modulo two. Put beta_0=dim Y_0.
+
+In this initial row the ascending order minimizes the number
+of brackets in every upper tail of Y_0. Indeed a deficit at l
+requires length at least c-l+1. Every bracket previously chosen
+also covers l, as [c][c-l'+1] covers l',l'+2,...,2c-l' for
+l'<=l of the same parity. Thus the number selected through l
+is exactly the maximum deficit through l. The usual descending
+order in newton-nine.txt gives a feasible alternative. The scalar
+checks below cover both choices.
+
+For Y_1 take the signed coefficient list
+                 x^(2c) A_1-A_0-x^(1-c)Y_0.                    (3)
+At offsets e in descending order, for each remaining deficit of
+size b add b copies of [M+e-c+2]. This covers the deficit by
+[c-1]Y_1 and adds the same b at e-2,...,e-2c+4. Stop after the
+original finite support. All resulting brackets have lengths M
+plus offsets of parity w+c since the list (3) has parity w.
+Let beta_1 be the number of brackets, with multiplicity.
+The corrected rows 0 and 1 are genuine. Zero is allowed.
+
+2. A bound on the initial cost
+
+Let ||V|| denote the sum of absolute weight coefficients. At
+t=1/2, coefficientwise absolute majorization of the products in
+Section 1 gives
+  ||A_0|| <= (9/4) exp(1) 2^w,    ||A_1|| <= (3/2) exp(1/2) 2^w.
+Here sum_(j>=2) (j-1)2^(-j)=1 and the analogous sum with j-2
+is 1/2. The total negative bracket multiplicity of A_0 is at
+most ||A_0||, since the positive and negative parts of a weight
+can each cause a deficit in at most one adjacent difference.
+All covering brackets used in row zero have length at most c.
+Thus beta_0 <= c||A_0||. The total negative weight of (3) bounds
+the number of translated brackets needed, giving
+          beta_1 <= ||A_1||+||A_0||+beta_0
+                 <= 14(w+2) 2^w,                               (4)
+since c<=2w.
+
+3. The ensuing scalar budget
+
+Use alpha_i from strip-leading.txt and C_2,C_4 from strip-four.txt.
+Starting with this beta_1, for i=2,...,w-1 choose the smallest
+nonnegative multiple beta_i of four if w is even and c is odd,
+and of two otherwise, giving
+     gamma_i=alpha_i+(c-i)beta_i-i beta_(i-1)>b_i,
+     b_2=|C_2|, b_4=3|C_4|, b_i=0 otherwise.                     (5)
+Then beta_i=0 from J=ceil(w/2) onward. For 5<=w<=603 the exact
+checker below verifies this using both covers at every cutoff
+through w=16 and the upper bound (4) thereafter. For w>16 take
+c=w in the denominator and round up strictly to a multiple of
+four. This dominates both choices since the recurrence is
+monotone in the preceding cost and decreasing in c.
+
+For w>=600 use I=floor((w+26)/4), L=w-J,
+ A=binom(2J+L-3,L),
+ B=J(2J+15*2^w*(5/2)^I/(w-I))
+as in strip-leading.txt. That note and strip-four.txt give
+alpha_i>0 for i>I, alpha_J>A/4, A>8B and
+ |alpha_i|<=9*2^w*(5/2)^i,    b_2+b_4<=70*2^(w/2).
+The last inequality follows by the absolute series estimate in
+strip-four.txt Section 3. Up to J-1 the coefficient i/(c-i) of
+the preceding cost is at most one, and the rounding cost is at
+most four per step. Only i<=I can give a positive contribution
+from b_i-alpha_i. Summing the geometric bound gives
+ beta_(J-1) <= beta_1+4J+
+                  (15*2^w*(5/2)^I+70*2^(w/2))/(w-I)
+             <= 2B/J.
+For the last inequality it suffices that
+ (14(w+2)+70)w <= 15(5/2)^I.
+This holds at w=600,...,603, and in steps of four the left side
+grows by less than 1.02 while the right side grows by 2.5.
+Consequently alpha_J>J beta_(J-1), and (5) requires no further
+positive beta_i. This proves the budget claim.
+
+4. What is left before bounded corrections
+
+For i>=2 first use Y_i^0=U_i G(M+i,i), extending beta_i by
+zero, where
+       U_i=(beta_i/2)[2]      if w+c is even,
+       U_i=(beta_i/4)[2]^2    if w is even and c odd,
+       U_i=beta_i [1]         if w is odd and c even.
+The exponent parity is w+c+1+iM. The first two choices vanish
+at x=sqrt(-1). In the last case the even-index corrected rows
+have odd exponents and hence also vanish there by symmetry.
+Call the result of (1) F_i before the additional repairs. In F_2
+keep the actual incoming translated Y_1. It still has slope
+one and the required parity. Its product with [M-c+2] has bounded
+value at x=sqrt(-1), so the correction at C_2 in strip-four.txt
+does not change. The leading dimension multiplied by i! is
+gamma_i, since dim Y_1 has leading coefficient beta_1. For all
+i>=3 the scalar and character formulas of the two cited notes
+apply directly.
+
+At i=2, strip-four.txt Section 2 gives strictly positive
+multiplicity for K<=H<=2M-K on the compatible parity. At bounded
+H the multiplicities are O_w(1), by the finite Gaussian numerator
+representation in strip-interior.txt. In fact every term of its
+first difference uses only the bounded function P_2.
+
+At i=3, the corresponding restricted partition function is
+ P_3(X)=X_+/6+O(1)
+uniformly in integer X, by the simple nontrivial poles for parts
+2 and 3. Using the Gaussian representation in strip-interior.txt,
+or pairing each term there with its shifted linear approximation,
+the multiplicity at compatible H>=1 is
+    (gamma_3/12)((3M-H)_+-3(M-H)_+) + O_w(1).                   (6)
+Indeed each monomial and subset shift changes a positive part
+by a bounded amount. Only the empty subset and the three
+singletons contribute to the displayed main term. Up to H=M
+the expression in parentheses is 2H, and from M to 3M it is
+3M-H. Thus the same conclusion holds at i=3 as at i=2, with
+3M in place of 2M.
+
+At i=4 use strip-four.txt with (5), giving strict positivity
+through 4M-K, including the center. For 5<=i<=w-1 use
+strip-interior.txt. In each row 4<=i<=w-1, on M/2<=H<=(i-1)M
+the proof there gives a uniform positive lower bound of order
+M^(i-2) on the compatible parity. On (i-1)M<H<=iM-K the
+multiplicity is bounded below by a positive constant times
+(iM-H)^(i-2) for K sufficiently large. The same two growth
+statements hold at i=3 by (6).
+
+For w<=i<=c-1 and w>=6 use strip-wide-interior.txt, with the
+exponent i-2 in these two lower bounds replaced by w-3. In
+this range both adjacent beta terms are zero.
+
+For every covered i, all lengths above iM+K vanish and the multiplicity
+at each H=iM+e, for fixed e, is eventually constant, by the
+Gaussian numerator formula. Enlarge K throughout as necessary,
+depending only on w.
+
+5. Bounded repairs and propagation
+
+Process i=2 up to c-2 in ascending order. At each remaining
+negative multiplicity at H add that many copies of [|H-z|+1]
+to the current transfer, with z=c-i, using (3) of newton-nine.txt.
+The incoming debit to row i+1 from each such copy is its tensor
+product with [M-c+i+1]. It has multiplicity at most one in
+each length by Clebsch-Gordan. We check that only O_w(1) copies
+are required at each step.
+
+At i=2 the defects are bounded and confined to bounded H and
+H=2M+O_w(1). Thus the new debit is supported only in
+[M-O_w(1),3M+O_w(1)] and uniformly bounded in multiplicity.
+By (6) it can cause defects in row 3 only at its bounded upper
+edge, leaving any existing bounded central defects unchanged.
+The same repair at i=3 then gives bounded debits supported at
+M+O_w(1) or in [2M-O_w(1),4M+O_w(1)] in row 4.
+For every i>=4 the bounds of Section 4 absorb such a bounded
+debit outside a bounded upper edge. Inductively, after repairing
+H=iM+O_w(1), the added debit to row i+1 is confined to
+[(i-1)M-O_w(1),(i+1)M+O_w(1)]. Its multiplicities are bounded
+and cannot affect the central interval. This works also when
+row 4 is itself terminal at w=c=5. At the terminal row no repair
+is claimed.
+
+The supplementary transfers are O_w(1) brackets each of length
+O_w(M) in rows i>=2. The dimensions of the adjustments in (1)
+are therefore of strictly lower order than M^min(i,w-1) at every
+affected row. The chosen lengths have the required parity by (3) of
+newton-nine.txt. At the upper edge the incoming corrections are
+from a fixed finite set of translated brackets, by induction from
+the eventually constant uncorrected profiles. The center repairs
+in rows 2 and 3 do not reach the next upper edge. This also proves
+stabilization of the remaining terminal profile.
+
+6. Passing to the raw minimal prefixes
+
+Here assume w>=6 or w=c=5. This section concerns feasibility of
+(1) with all R_i genuine, before any further parity restrictions
+needed for Q_z. Use
+ K_z=iM+c^2+z^2-w,   H_z(h)=K_z-2h+1,   i=c-z.
+For i>=1 let a_z(h) be the eventual multiplicity in D_z at
+length H_z(h). For i=1 first subtract the charge [M-c+1]Y_0,
+using the ascending cover of Section 1. These profiles, with
+integer h, are zero far enough to the left. Put b_c(h)=0 and
+for z=c-1,...,2 in descending order take
+ b_z(h)=max(b_z(h-1),b_z(h-z)+b_(z+1)(h)-a_z(h)),              (7)
+starting with zeros far to the left. Then a necessary and
+sufficient condition for all R_i genuine for every sufficiently
+large M is
+                         a_1(h)>=b_2(h)   for every h.           (8)
+Only finitely many depths matter for each fixed w,c. Descending
+row-zero coverage instead gives a sufficient test, necessary
+when that initial coverage is prescribed.
+
+At every fixed h, a new bracket of length H_z(h)-z+1 in Y_i
+covers exactly depths h,...,h+z-1 in its row, and h,...,h+M-z
+in the next row for i>=2. At i=1 only the starting point of the
+latter interval is relevant, since its length grows unboundedly
+in M. The stated starting point follows from
+K_(z-1)-K_z=M-2z+1. Thus for a cumulative number p_z of these
+brackets, coverage at fixed h is p_z(h)-p_z(h-z) and incoming
+cost is p_(z+1)(h), except where already included in a_(c-1).
+Nondecreasing prefixes satisfying the coverage inequality are
+bounded below by (7), by induction on rows and then depths.
+Section 1 already realizes (7) in row i=1.
+
+To see necessity even without a priori support restrictions,
+discard wrong-parity transfers. In order of increasing i discard
+any brackets that cover no deficit before the current transfer.
+This only helps the next row. The remaining lengths in Y_i are
+at most iM+O_w(1), by the same bound for the raw D_z and the
+preceding retained transfer. In particular all remaining lengths
+in Y_0 are bounded. Its ascending cover gives at most as much
+debit at every length in row i=1, by the upper-tail minimality
+proved in Section 1 and the nested intervals [M-c+1][y] for
+bounded y of fixed parity. We can thus use this Y_0 throughout.
+The support bound now ensures that for every fixed upper depth
+the preceding prefix argument applies to the finite-M covers,
+uniformly for all sufficiently large M. A violation of (8)
+precludes feasibility for all sufficiently large M.
+
+For sufficiency start with Sections 1-5, without assuming (8).
+Choose L fixed so that the terminal row is already positive at
+all compatible lengths of depth h>L. This can be done by the
+terminal lower bound. For each z with i>=2, z>=2, let p_z(h)
+be the original cumulative transfer counts through fixed depth
+h. They eventually stabilize, since the Gaussian baselines and
+the upper repairs have this property, and dominate b_z(h).
+At every h>L fixed this also proves a_1(h)>=b_2(h), since
+a_1(h)>=p_2(h). Thus only finitely many depths of (8) remain.
+
+Now assume (8). Simultaneously replace every p_z(h) through h<=L
+by b_z(h), retaining p_z(h) unchanged for h>L. Equivalently
+replace the finite initial list by the raw greedy list, adding
+p_z(L)-b_z(L) further copies at depth L+1. All increments are
+nonnegative. The altered covers pay for every depth through L by
+(7)-(8). At depths h>L their contribution in their own rows can
+only increase, since the earlier prefix being subtracted at h-z
+has decreased. This comparison is exact, as the altered brackets
+have length iM+O_w(1) and hence cover full z-step intervals.
+
+The only possible further harm is at the lower ends of their
+debits. Each altered bracket in row i>=2 has full debit interval
+of length M-z+1 in the next row. The upper prefix was decreased
+only in a fixed finite range, and the total count was preserved.
+The new debit can therefore exceed the old one only at depth
+M+O_w(1), by a bounded amount. These lengths are (i-1)M+O_w(1)
+in row i+1, where multiplicities tend to infinity by Section 4
+and the bounded corrections of Section 5. This absorbs the
+change. No alteration was needed in Y_1, so no second-row
+central issue arises. This proves sufficiency and the assertion
+about the finite number of relevant depths.
+
+7. Reproduction
+
+Run python3 -B check_strip_low_repair.py with assertions enabled.
+It derives the first two products and covers through w=16,
+checks the translated identities on both M parities, and verifies
+the upper-budget recurrence at every w through 603. See
+strip-low-repair-checks.txt. The estimates for the later rows
+also use the proofs and exact checks in strip-leading.txt,
+strip-interior.txt, strip-four.txt and strip-wide-interior.txt.

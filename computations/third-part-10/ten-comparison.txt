@@ -1,0 +1,108 @@
+The ordinary three-row Foulkes comparison at third part ten
+6 December 2026 | Computer-assisted research draft for independent review
+
+Theorem. For every 1<=a<=b and every partition (ab-j-10,j,10)
+the coefficient of its Schur function in h_b[h_a]-h_a[h_b] is
+nonnegative. Work over the complex numbers. There is no bound on
+the two degrees or the second part.
+
+This fixes the third part of a partition with exactly three rows.
+It does not settle the tenth symmetric power for all partitions,
+the general three-row problem, or the full Foulkes conjecture.
+The proof uses an effective interval of multipliers, with pairs
+of adjacent brackets used on both sides of that interval. No
+unspecified asymptotic threshold is needed.
+
+1. Cases
+
+For a=b the difference vanishes. For a<=2 the subtracted
+plethysm is supported on at most two rows by Pieri. Suppose
+3<=a<b, and put N=a+b. If ab<30 there is no eligible label.
+
+   a=3,...,12 and N>=36                ten-even.txt Section 2
+   a>=13, N even and N>=54             ten-even.txt Section 1
+   a>=13, N odd and N>=57              Section 2 below
+   all remaining pairs                 Section 3 below
+
+For the first two ranges the exact sign verification is in
+ten-even.txt Section 3. At small a it uses the actual ternary
+character and modifies only ineligible labels. At larger a it
+uses the strip transfer of newton-alt-eight.txt Section 1.
+
+2. Odd gap
+
+Use c=13, M=N-26>=31 odd, u=a-13 and v=b-13. Write [k] for
+the k-dimensional irreducible binary character and G(M,t) for
+the character of its M-dimensional counterpart's t-th exterior
+power, zero for t out of range. For 1<=z<=13 put
+      Q_z=G(M,u+z)-G(M,u-z),
+      T_z=[M-z+1]Q_(z-1)-[z]Q_z     for z>=2.
+By newton-tail.txt and the algebraic basis change in
+newton-alt-eight.txt the ternary slice Z(a) can be written as
+      sum_(i=0)^12 R_i Q_(13-i) + sum_(i=0)^11 Y_i T_(13-i),
+      R_i=D_(13-i)+[13-i]Y_i-[M-13+i]Y_(i-1),
+with Y_(-1)=Y_12=0. Its multiplicity at length ab-10-2j+1
+gives the required Schur coefficient for every eligible j.
+This is an identity, valid before any sign tests. The virtual
+splits l=0,...,12 determine D_(13-l) by the same triangular
+inversion as for even gaps.
+
+The transfers are precisely the five in ten-odd-low.txt and the
+remaining table in ten_high.py. The latter repeats the i=4 row
+to make the interface checkable. All are genuine. Every T_z is
+genuine by odd-strip-transfer.txt as M>2z-1. For Q_z the sign
+of the unmultiplied character is not required.
+
+Let N0 be the odd number among (M+1)/2 and (M+3)/2.
+For each R_i we partition its brackets into consecutive pairs
+[A]+[A+2] and unpaired brackets [B] with N0<=B<=2M-3.
+The exact verification of this assertion is in ten-odd-low.txt
+for 0<=i<=4 and ten-high.txt for 5<=i<=12. The latter gives a
+shorter interval for the singles. Each pair is [2][A+1], and
+[2]Q_z is genuine by two-row-parity.txt Section 3, as z<(M-1)/2.
+For the singles use strip-odd-effective.txt, whose only possible
+exception requires z=(M-3)/2>=14. Thus every product in the
+displayed decomposition is genuine. This proves the odd range.
+
+3. Finite remainder and independent comparison
+
+The program ten_finite.py uses two exact computations of the
+ternary weights. For outer degree n and inner degree m, take the
+coefficient of t^n in
+   product_(y,z>=0, y+z<=m) (1-t X^y Z^z)^(-1).
+The first variable of the ternary character is set to one by
+homogeneity. Keep Z degrees 0 through 10. This directly counts
+multisets of degree-m monomials, with repetition. Pack powers of X
+in binary blocks of bit length equal to that of
+   binom(binom(m+2,2)+nmax-1,nmax).
+Each coefficient, also during partial products for n<=nmax, is
+bounded by this total number of multisets. Thus no carry occurs.
+
+For a weight array W(z,j) at Z^z X^j the two cross factors of
+the Weyl denominator give
+       W(10,j)-W(9,j)-W(9,j+1)+W(8,j+1).
+The checker compares the whole resulting array to the independent
+occupied-slot Gaussian formula slicez in check_occupied_ternary.py.
+It subtracts the two orientations and takes the remaining first
+difference at length ab-10-2j+1, for all j from 10 through
+floor((ab-10)/2). Both methods agree through N=60. The necessary
+finite ranges have the following exact counts.
+
+                                pairs      labels
+   small a, N<36                  191       9,223
+   a>=13, even N<54                91      19,586
+   a>=13, odd N<57                120      28,000
+   total                          402      56,809
+
+Another 345 pairs overlap the infinite argument. All 123,856
+eligible labels in the full check are nonnegative.
+
+4. Reproduction and scope
+
+Run python3 -B verify_ten.py from the extracted archive with SymPy
+installed and assertions enabled. The runner checks the manifest,
+the matching fourth transfer, and the auxiliary and slice-specific
+transcripts. The examples in ten-high-audit.txt are supplementary.
+The written reductions, including the passage from finite grids
+to all degrees, still require mathematical review. This is not
+a Lean verification. No claim of priority is made.

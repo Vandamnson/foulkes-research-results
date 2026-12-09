@@ -1,0 +1,142 @@
+Three-row Foulkes multiplicities with third part four on the adjacent diagonal
+5 December 2026
+
+Theorem
+
+For b=a+1 and every partition (R,r,4) of ab, its multiplicity in
+Sym^b(Sym^a V) is at least its multiplicity in Sym^a(Sym^b V), over C.
+The proof uses Green's theorem on linear syzygies and six finite, exact
+small cases. It makes no assertion about the rank of the canonical map.
+
+1. The binary character
+
+Put U_j=Sym^j(C^2), G(u,v)=Gaussian(u+v,u), and [t]=(1-q^t)/(1-q).
+Let H_t(a,b) be the z^t coefficient of h_a[h_b] at (1,q,z), and put
+D_t=H_t(b,a)-H_t(a,b). The full Weyl denominator here is
+(1-q)(1-z)(1-z/q). The difference for (ab-r-4,r,4) is therefore
+[q^r](1-q)C, where C=D_4-(1+1/q)D_3+D_2/q.
+
+The five partitions of 4 group the inner monomials by their z-degrees.
+For a>=4, b=a+1 they give
+
+ H_4(a,b)=G(a-1,b)[b-3]
+         +G(a-2,b)([b][b-2]+G(2,b-2))
+         +G(a-3,b)G(2,b-1)[b-1]+G(a-4,b)G(4,b-1).
+ H_3(a,b)=G(a-1,b)[b-2]+G(a-2,b)[b][b-1]+G(a-3,b)G(3,b-1).
+ H_2(a,b)=G(a-1,b)[b-1]+G(a-2,b)G(2,b-1).
+
+Write n=a-2, W=U_(2n), H=exterior^n W, and B=exterior^(n-1) W.
+Identify binary principal characters after moving their common center
+to zero, as in third-part-three.txt. Then C represents the following
+virtual SL2 character:
+
+        H tensor (W - U_4 - 1) + B tensor (exterior^2 U_(n+1) - 1).  (1)
+
+Here are algebraic details of this identity. Put A=q^a, h=G(a-2,a-1)
+and j=G(a-3,a). Substituting H_2 through H_4 gives
+
+ C = q^(a-5) h P / ((1-A)(1-q)(1-q^2)),
+ P = q^4(1+q-q^2) - A(q^7+q^3+1) + A^2(q^7+q^4+1)
+       + A^3(q-q^2-q^3).
+
+This follows, for instance, by taking the ratio
+G(a-i,b)/G(a,b)=product_(k=0)^(i-1) (1-A/q^k)/(1-q^(a+b-k))
+in the three displayed H expressions. On multiplying out, P equals
+
+ (1-A)(1-q^2)(q^4-q A^2 + A(q^5+q^3-q^2-1))
+    + (1-A/q^2) q^5(1-A/q^2)(1-qA).
+
+Use j/h=(1-A/q^2)/(1-A), and
+ (1-A/q^2)(1-qA)/((1-q)(1-q^2)) = Gaussian(a,2)-q^(a-2).
+The resulting polynomial is
+
+ C = h (q^(a-1)[2a-3] - q^(2a-5)([5]+q^2))
+     + j (q^a Gaussian(a,2) - q^(2a-2)).
+
+Every term is centered at (a(a+1)-4)/2. The centered character of
+exterior^k U_(m-1) is the centered Gaussian(m,k). This proves (1).
+
+2. Absorbing the negative summands for a>=9
+
+It is enough to embed both (U_4 plus 1) tensor H and B in W tensor H
+with disjoint images. We construct the first image in the kernel of metric
+contraction W tensor H -> B. This contraction is onto for n>=1: in an
+orthonormal basis each (n-1)-fold basic wedge is obtained by contracting
+an n-fold basic wedge with one of its factors. Finite-dimensional SL2
+representations over C are semisimple, so the surjection splits.
+
+Define a graded module M over S=Sym(W) by M_0=U_4 plus 1, M_1=W and
+M_i=0 for i>=2. The action of f in W on (g,c) in M_0 is
+
+                   f (g,c) = (g,f)_2 + cf.
+
+The second transvectant is proportional to
+g_xx f_yy - 2 g_xy f_xy + g_yy f_xx. This defines an equivariant
+multiplication to homogeneous binary forms of degree 2n. All products
+of two positive-degree ring elements act as zero, so the module axioms hold.
+
+For each nonzero (g,c), the kernel of f |-> (g,f)_2 + cf has dimension
+at most two. If g=0, the map is a nonzero scalar. Otherwise write
+f=x^(2n)F(y/x) and g=x^4G(y/x). The coefficient of F'' in the affine
+operator is 12G: directly, the coefficients of F'' in f_yy,f_xy,f_xx
+are 1,-t,t^2, respectively, and
+g_xx+2t g_xy+t^2 g_yy=12G at (x,y)=(1,t) by Euler homogeneity.
+At a point with G(t) nonzero a solution is determined by its value and
+first derivative, since the equation recursively determines all higher
+derivatives. This proves the bound for polynomial solutions.
+
+The affine cone of rank-one relations is the set of decomposable
+tensors in the kernel of W tensor M_0 -> M_1, including zero. Over
+the projective parameter [(g,c)] its fiber has dimension at most two.
+The cone therefore has dimension at most 5+2=7.
+
+Green's Theorem 4 states that if the affine cone of rank-one relations
+has dimension strictly less than the number p of degree-zero generators,
+then the linear Koszul differential
+
+      exterior^k W tensor M_0 -> exterior^(k-1) W tensor M_1
+
+is injective for every k>=p. Apply it to M plus S plus S, which has eight
+degree-zero generators. A nonzero linear form cannot annihilate a
+nonzero degree-zero vector in the two free summands. Thus its rank-one
+relation cone is the same cone of dimension at most seven. For n>=7 we
+may take k=n+1 and restrict the injection to M. Since dim W=2n+1 and
+W has an invariant nondegenerate symmetric form, Hodge duality identifies
+exterior^(n+1) W with H. We get the required injection of (U_4 plus 1)
+tensor H into W tensor H.
+
+Each multiplication endomorphism in this construction is self-adjoint
+for the invariant form on W. Indeed, in W tensor W the type U_4 occurs
+once, in Sym^2 W: the alternating summands of U_(2n) tensor U_(2n)
+have highest weights 4n-2, 4n-6, ..., 2. The identity is also
+self-adjoint. For a self-adjoint A, the Koszul differential sends
+v_1 wedge ... wedge v_k to the alternating sum of
+Av_i tensor (v_1 wedge ... omit v_i ... wedge v_k). Subsequent metric
+contraction cancels the (i,j) and (j,i) terms by
+<Av_i,v_j>=<Av_j,v_i>. This proves the disjointness required above.
+Consequently (1) is an actual character for n>=7. The complete reducibility
+of SL2 now gives nonnegative first differences up to the center of C.
+
+Primary reference: Mark L. Green, The Eisenbud-Koh-Stillman Conjecture
+on Linear Syzygies, Theorem 4, https://arxiv.org/pdf/alg-geom/9602020#page=3 .
+
+3. Small parameters
+
+For a=1,2 the source has at most two rows. For 3<=a<=8 the following
+exact finite checks complete the proof. The supplied checker expands
+the torus weight series by an integral multiset recurrence, and computes
+each Schur multiplicity by six-term Weyl alternation in three variables.
+The two orientations are computed independently. Each line gives a,
+the number of partitions (ab-r-4,r,4), and the minimum and maximum
+target-minus-source multiplicities.
+
+ a    tested     min     max
+ 3       1        0       0
+ 4       5        0       1
+ 5      10        1       4
+ 6      16        0      16
+ 7      23        0      52
+ 8      31        0     179
+
+Run python3 -B check_fourth_part_adjacent.py. It also tests the
+character identity independently through a=14. No priority claim is made.

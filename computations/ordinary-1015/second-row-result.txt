@@ -1,0 +1,121 @@
+Ordinary Foulkes at (10,15) for partitions with second row 15
+
+Result
+
+Over C let F(lambda) and T(lambda) denote the coefficients of s_lambda
+in h_10[h_15] and h_15[h_10], respectively. For every partition of
+150 with second row 15, F(lambda) <= T(lambda). The following counts
+are for shapes of length at most ten. Every longer shape has F=0 by
+Pieri applied to (h_15)^10.
+
+                                      Number    Strict    Equality
+First-row predecessor exists          490218    490177          41
+First-row predecessor unavailable         96        96           0
+Total                                 490314    490273          41
+
+For lambda=(L,15,tau) with L>=25 put mu=(L-10,15,tau) and
+rho=(L-9,tau). The first-row increment identity in the companion
+note gives
+
+    F(lambda) - [s_mu] h_10[h_14] = [s_rho] h_9[h_14].
+
+Write F_old and T_old for the coefficients of s_mu in h_10[h_14]
+and h_14[h_10], respectively. The calculation establishes the
+following precise bound simultaneously for all 490218 shapes.
+
+    T_old - F_old >= [s_rho] h_9[h_14]   if tau is nonempty.
+
+Multiplication by x_1^10 injects the old target highest-weight space
+into the new one, so this bound implies the ordinary inequality for
+all 490217 nonbinary shapes with a predecessor. The source gain is
+positive on 481042 of the 490218 shapes. The exceptional binary shape
+has old coefficients (35,35) and new coefficients (36,36). A separate
+direct target calculation found that the target gain is at least the
+source gain at every valid predecessor in this slice.
+
+An explicit extra highest-weight vector
+
+Use the generators c_i=x^(10-i)y^i of Sym(Sym^10(C^2)). The raising
+operator E satisfies E(c_i)=i*c_(i-1). It kills
+
+    A=c_0*c_2-c_1^2,
+    B=c_0^2*c_3-3*c_0*c_1*c_2+2*c_1^3.
+
+Then A^6*B has outer degree 15 and weight (135,15). Its reduction
+modulo c_0 is 2*c_1^15, hence it is independent of all inherited
+vectors. It is unique up to scalar in this quotient. Indeed, an element
+of y-weight 15 and polynomial degree 15 surviving modulo c_0 can only
+contain c_1^15. A highest vector divisible by c_0 has highest quotient
+after division since the raising operator kills c_0.
+
+This construction works for the binary boundary ((a-1)b,b) for every
+a>=3, b>=2. Set c_i=x^(a-i)y^i. Use A^(b/2) for even b and
+A^((b-3)/2)*B for odd b. In each case a nonzero multiple of c_1^b
+survives modulo c_0.
+
+Coverage and exact arithmetic
+
+The eight parts below row two give a partition inside an 8-by-15
+rectangle. There are binom(23,8)=490314 possibilities, and L=135-|tau|
+is automatically at least 15. The predecessor exists exactly when
+|tau|<=110. The 96 excluded tails are complements of the partitions
+of sizes 0 through 9 inside the rectangle, with counts
+1,1,2,3,5,7,11,15,22,29. The direct comparison includes those 96.
+
+The C++ program uses Newton's identity for h_j[h_m] and a signed-strip
+rule to multiply by p_i[h_m]. It stores partitions with at most ten rows
+and second row at most 15. Subtracting nonnegative multiples of the
+stride and sorting cannot increase any sorted coordinate. Thus every
+predecessor needed by the recurrence lies in the stored region. The
+program uses signed 128-bit integers, checks additions for overflow,
+and checks exact Newton divisions and final multiplicity nonnegativity.
+It evaluates the two current multiplicities directly and also checks
+the source increment against the independently computed h_9[h_14].
+
+Two independent character checks
+
+For every first row L=25,...,135 the Python verification compares the
+weighted sum of source coefficients to a character average over S_10.
+Let U be its nine-dimensional standard representation. At inner degree
+15 the largest tail part equals 15, in the first-row stable range.
+There the coefficient is the trivial multiplicity in S_(15,tau)(U).
+This follows by restricting one character variable to 1, applying
+the first-row Weyl factor, and passing to the stable symmetric algebra
+on U tensored with the remaining variables. In detail, before the Weyl
+factor, the stable character is the S_10-invariant part of the symmetric
+algebra on the ten-dimensional permutation representation tensored
+with the remaining variables. The factor removes its trivial summand.
+Terms lost to truncation at inner degree 15 all have a part of width
+at least 16 and cannot affect the tail. Complementation in the 9-by-15
+rectangle identifies the coefficient with the sign multiplicity in
+S_pi(U), where pi=(15-tau_8,...,15-tau_1). Here |pi|=L-15.
+
+Weight each coefficient by dim S_pi(C^8). Branching the rectangle
+(15^8) across tU + C^8 shows that the generating polynomial of the
+weighted sums is the signed S_10 character average of
+s_(15^8)(t*eig_U + 1^8). Indeed the complementary skew Schur character
+on eight unit variables evaluates to dim S_pi(C^8). Jacobi-Trudi and
+the 42 cycle types of S_10 evaluate the average. All 111 trace totals
+are compared individually. The independent totals sum to
+21666151326558018746910574009 on the valid-predecessor slice.
+
+The other independent check directly counts monomial weights in three
+variables, then applies the Weyl alternant. It tests both sides at
+degrees 14 and 15 for every (L,15,r) with 0<=r<=15, giving 64
+individual coefficient comparisons.
+
+Reproduction
+
+The driver uses Xuyang Peng's verification/plethysm.hpp at revision
+351cfd82b8fb782f1cc2dcd7b5f95d450eb471bc. An existing checkout or
+the single pinned header can be used. From this note's directory run
+
+    curl -fsSLo /tmp/plethysm.hpp https://raw.githubusercontent.com/Galuisss/foulkes-verification/351cfd82b8fb782f1cc2dcd7b5f95d450eb471bc/verification/plethysm.hpp
+    clang++ -std=c++17 -O3 -pthread -I/tmp full_second_row.cpp -o /tmp/full_second_row
+    /tmp/full_second_row /tmp/second_row_audit.txt
+    python3 check_second_row.py /tmp/second_row_audit.txt
+
+The saved outputs for the full comparison and independent checks are
+in second-row-run.txt. The general odd-degree increment is proved in
+odd-first-row-increment.txt. The finite surplus calculation covers the
+specified second row at (10,15); a bound uniform in a,b remains open.

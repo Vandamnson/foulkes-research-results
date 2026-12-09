@@ -1,0 +1,26 @@
+1419 files match formal/verification/SHA256SUMS
+  64 files match verification/UPSTREAM.sha256
+ 137 files match computations/ordinary-1015/SHA256SUMS.txt
+  44 files match computations/ordinary-1016/SHA256SUMS.txt
+  74 files match computations/third-part-10/SHA256SUMS.txt
+  46 files match computations/third-part-8/SHA256SUMS.txt
+  61 files match computations/third-part-9/SHA256SUMS.txt
+  72 files match computations/third-parts-11-16/SHA256SUMS.txt
+  36 files match computations/two-row-parity/SHA256SUMS.txt
+(10,15): 128,002,147 strict, 3,220 equal, 0 violations
+Compared 210440370 strict 210437106 equal 3264 violations 0
+h10[h16] exact dimension 349041490851297419207140549606820662663465604663137972560 specialization 819813891
+h16[h10] exact dimension 1345988704024756565047861959458103875235474742702188481196229460078 specialization 1044796342
+rows both_zero equal_positive target_only both_positive_strict violations
+1 0 1 0 0 0
+2 1 79 0 0 0
+3 4 102 0 2027 0
+4 13 138 0 28827 0
+5 31 174 0 241655 0
+6 70 188 0 1390041 0
+7 146 182 0 5939920 0
+8 281 166 57 19943547 0
+9 523 140 1373 54885317 0
+10 927 98 29354 127974988 0
+manifest root d30fe5d13f5eb9038c41783dd09bebc99ac15e3d69b3f2a61e212d1abc3f80b4
+Receipt checks passed. These checks do not regenerate coefficient tables.

@@ -1,0 +1,146 @@
+Independent audit of eight-uniform.txt and eight_uniform.py
+6 December 2026 | Exact large odd-gap certificate
+
+Verdict. I found no unresolved error in the reviewed version.
+One endpoint in an earlier draft of poly excluded the value
+zero on the nonpositive side. The current code includes it.
+The outer interval argument, pole removals, bounds on the
+negative intervals, leading range and homogeneous certificate
+all support the conclusion for the stated remaining odd gaps.
+This review checks the use of the incidence threshold and does
+not independently reprove the underlying incidence theorem.
+
+1. Coverage and rational interpolation
+
+At third part eight the three-row specialization of the stated
+incidence theorem gives b>=13(a-1)+1, or d>=12a-12. Thus the
+odd interval in (1) meets the preceding fixed gaps and the
+large-b bound without a missing integer. At a=b the difference
+is zero. The a<=2 row bound is valid. The 3<=a<=54 triangle
+and a>=55 unbounded certificate use the same tables on their
+common domain of validity a>=13.
+
+Take Y=t^d over the rational function field in T,t. In one
+orientation of the raw numerator the Y factors are in the 8-k
+top falling factors and the k factors for the outer degree. In
+the swapped orientation they are in the 8-k top factors and the
+k factors for the positive slots. Each has degree 2, so the
+degree is at most 16. The normalized B_i has powers from i
+through 16-i. The tested absolute v bound handles both signs
+in every outer interval, and the central row has |v|<=4.
+Dividing the shift polynomials by the fixed D factors introduces
+no Y-poles. The 17 distinct t^d in each class modulo four thus
+prove the identity. The rounded exponent split in tables proposes
+the data only. The check at the independent interpolation points
+controls its correctness.
+
+2. Outer divisions, signs and supports
+
+The powers of q in D_2,D_3 require root orders only 1,2,3, with
+at most three moments. At fixed d mod 12 and fixed parity of
+the t shifts, every moment is polynomial of degree at most two
+in d. Exact divisions at three points per class suffice. In the
+tail of the quotient, this also follows because complete slope
+groups have zero coefficient sum, cancelling the common quadratic
+term of the partition function for 1/D_3. Beyond the largest
+numerator exponent an exact nonzero polynomial quotient would
+have to be zero there by degree.
+
+On an interval between different slopes all active groups are
+complete. On fixed residues the coefficients are affine in d
+and the shift index. The first and last points of each residue
+therefore suffice, and both remain affine in d along their own
+endpoint slopes. When consecutive breakpoints have equal slope,
+the partial group depends only on the fixed displacement from
+that slope. In the actual two tables the maximum consecutive
+same-slope distance is six, so the first and last twelve entries
+certainly cover all such intervals. The breakpoint gap between
+different slopes is at least 81-52=29. All these conditions
+persist along the residue rays. The increments in signs are
+the exact endpoint increments, including starts covered by both
+endpoint windows. Row two has zero increments as required for
+its upper bound. The shift supports quoted for the three
+negative rows follow from the lowest numerator exponent, or
+from the separately divided v=-3 group in row three. The other
+rows have no negative intervals for a>=13.
+
+3. Pole corrections and charges
+
+The numerator checked at orders 1,2,3 is R, so the extra zero
+at order 1 relative to E is necessary and present. The grid
+in poles contains enough independent a and d values in each
+joint residue class for the degree of every moment. Passing
+from R to E=R/(1-q) at the other roots is harmless. At order
+three the remaining first moment is affine jointly, because
+the constant moment vanishes. The effect of a correction at
+order six is also affine. The denominator at order three has
+two vanishing factors, one of which remains in the correction
+numerator, and its first derivative therefore has fixed residue
+on each class. The three stated points suffice for the two
+increments. The tests on their signs and sizes give the bound
+X+60. For the shortest allowed u>=9 the far positive monomial
+of the i=2 cost still has t-exponent >=n+1+2u-L>0, where n
+here denotes the pole order. This confirms applicability of
+the first-difference estimates down to a=13.
+
+For the outer charges the binary exterior powers involved are
+of degrees 3,2,1 in dimension w=2a+d-8. At row one the largest
+total weight after tensoring is at most 3w-9+d-2a-3=4X-36.
+Thus the constituent depth is <=g. The first difference of the
+Gaussian up to its middle contains no double numerator term.
+The number of solutions 2x+3y=l is at most 1+l/6. At row two
+the top weight with length 2d+3-2a-2j is 4X-2a-18-2j, giving
+depth <=g-a-9-j. The exterior square is multiplicity free.
+The triangle inequalities of Clebsch-Gordan bound both counts
+of possible constituents by min(2h+1,g+1). The row three top
+weight is at most 4d, and the copy count is at most 209.
+In particular all three charges vanish for h>2X.
+
+For h<=X an upper bound on the sum before poles is
+  (4+4X/3+18(d+2)+209)(h+1) <= 32X(h+1)
+by d+2<=X and X>=78. At h>=X within the box the first two
+rows together cost <=11(g+1)^2. The third costs at most another
+(g+1)^2, since it can only occur when g>=2a>=110. These bounds
+leave room in the inequalities used by the checker.
+
+4. Leading range, chamber bounds and polarization
+
+In the leading-range test the only i=3 groups are (3,2) and
+(3,4). All unexceptional groups have i<=2 and v<=4, so testing
+their exponent inequalities at a=55,d=23 suffices. At h=2X+1
+the possible extra term -1 is covered by one leading difference
+at z=2a-2. The remaining differences are nonnegative by the
+direct and residue checks. For the polynomial lower bounds the
+quasipolynomial interpolation applies for z>=70. D0*32 equals
+5! 120^5. The in-place basis update is the falling product for
+the interpolation grid, so taking coefficient minima is valid
+at nonnegative z. On the other side the revised code checks
+all eligible z in [-26,0]. This includes the boundary z=0,
+which matters for the group (1,-2).
+
+The breakpoints in cells include all pairwise changes of order,
+the crossing of the roof planes, and the two endpoints. The
+positive-height triangles and their three successive tetrahedra
+cover by barycentric coordinates as stated. Scaling each ray
+separately by a positive integer preserves the cone. In polval
+the five linear factors give the polarized coefficient after
+division by binom(5,k), which divides 10. The charge uses all
+twenty ordered pairs of distinct positions. The multiplier
+D0*16 equals 10 times the common scale divided by twenty, as
+required. The two valid bounds at h=X permit either neighboring
+closed cell. The nonnegative evaluations give a lower bound
+on the entire cone by multilinearity.
+
+5. Reproduction and additional checks
+
+I ran python3 -B eight_uniform.py and obtained the stored output
+byte for byte. The auxiliary script eight_uniform_audit.py
+checks the volume of each normalized tetrahedron by exact
+determinants and compares their sum with the direct integral of
+ (2+2r) min(1/55,r/23) from 0 to 12.
+Both give 1520276/499125. Volume is a cross-check of the explicit
+cover, not the argument for coverage by itself. It also verifies
+3,000 residue grids for the difference between the exact g and
+the proposed lower envelope, including the nonpositive endpoint
+checks, two extra raw identities at d=91,93 and nine additional
+outer sign tests up to d=635. See eight-uniform-audit-checks.txt.

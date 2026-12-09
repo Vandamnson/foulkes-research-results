@@ -1,0 +1,214 @@
+The third part nine for both gap parities
+6 December 2026 | Computer-assisted proof draft for independent review
+
+Theorem. For 1<=a<=b and every partition (ab-j-9,j,9), its
+Schur coefficient in h_b[h_a]-h_a[h_b] is nonnegative.
+
+One transfer rule works for both parities. The odd-gap proof
+depends on the adjacent exterior comparison of two-row-parity.txt
+and the transfer theorem of odd-strip-transfer.txt. The latter
+uses odd-gaussian.txt and small-odd-transfer.txt. The even-gap
+argument uses symplectic Lefschetz and the even transfer of
+newton-alt-eight.txt. We give the transfer rule, its sign
+certificate, and two general ways to choose transfers below.
+
+1. Common exterior space
+
+For a=b the difference is zero and for a<=2 the smaller
+plethysm h_a[h_b] has no three-row term, by Pieri. Put N=a+b
+and first suppose
+                   12<=a<b,    N>=50.
+Use the row Newton expansion of newton-tail.txt at w=9.
+Take c=12, M=N-24>=26, u=a-12, v=b-12. The change of basis
+of newton-alt-eight.txt Section 1 is algebraic in either parity.
+With Q_z=G(M,u+z)-G(M,u-z), the ternary slice is
+                 Z(a,b)=sum_(z=1)^12 D_z Q_z.                   (1)
+Specifically, the coefficient is
+ D_z=sum_(h=0)^11 B_(11-h)(e_(h+1-z)(h)-e_(h-1-z)(h)),
+where e_i(h) denotes the elementary symmetric polynomial on the
+pairs of weights x^(+/- (M+1)),...,x^(+/- (M+2h-1)) in steps
+of two. The Newton coefficients are zero at indices 9,10,11.
+In newton-nine.py, layers obtains B_0,...,B_8 by the triangular
+recurrence using the virtual values of check_newton_tail.py,
+then calls strip in newton_alt_eight.py.
+
+For z=2,...,12 both transfer theorems give
+           T_z=[M-z+1]Q_(z-1)-[z]Q_z >= 0.
+The odd exception M=2z-1 cannot arise. If M is even all Q_z
+are genuine. If M is odd, all [2]Q_z are genuine by Section 3
+of two-row-parity.txt. Its only exception requires M=2z+1,
+again excluded. For odd M, Q_z has only even exponents, so every
+even bracket times Q_z is genuine by Clebsch-Gordan after halving
+exponents, using [2][l]_(x^2)=[2l]_x.
+
+Set Y_1=Y_13=0. For genuine transfers Y_2,...,Y_12 put
+              D'_z=D_z+[z]Y_z-[M-z]Y_(z+1).                    (2)
+Then (1) equals the sum of D'_z Q_z and Y_z T_z. Thus we need
+D'_z genuine, and at odd M we additionally need only even
+brackets in each D'_z. This last property is automatic for the
+rule below. Indeed at odd N the virtual value at split i has
+weight parity i(N-i)-9, always odd. This follows from the
+Gaussian degree and the slot degrees, including the two Weyl
+cross factors. Virtual brackets have the same degree parity as
+their positive counterparts. All Newton basis Gaussians have odd
+ambient dimension and hence only even exponents. Thus B_i, then
+D_z, have only odd exponents, since the e_i(h) now also have
+even exponents. The transfers in Section 3 preserve this parity.
+
+2. Two general transfer constructions
+
+In a given row suppose the charge from the next row has already
+been deducted, leaving R. We need Y>=0 with R+[z]Y>=0.
+A single length b in Y covers all lengths in
+               |b-z|+1, |b-z|+3, ..., b+z-1.                   (3)
+At a deficient length l, the shortest possible b is |l-z|+1.
+Repeatedly cover the largest remaining deficit by that many
+copies of this shortest b. This always gives a finite solution.
+
+For deficits at lengths l>=2z-1 this rule minimizes the number
+of brackets in every upper tail of the transfer among all
+covers of these deficits. To see this, start with any cover.
+At the largest deficient l select the requisite number of
+brackets covering l. Their lengths are at least l-z+1>=z.
+Replace them by copies of l-z+1. This retains their coverage
+of every needed length below l, since the lower endpoint in
+(3) can only decrease and the parity stays fixed. Remove the
+now assigned brackets, update the remaining deficits and repeat.
+This proves the assertion by exchange, also for multiplicities.
+It does not say that the resulting transfers minimize all
+individual debits on the next row.
+
+A separate general construction controls dependence on the
+unbounded parameter m. Suppose R_m is any sequence of virtual
+characters of slope bound d as in newton-alt-eight.txt Section 4,
+so it is a rational linear combination of x^(s m) for
+s=-d,-d+2,...,d. Then
+    sum_(m>=0) R_m u^m = (sum_(j=0)^d A_j u^j)
+                          / product_s(1-u x^s),
+    R_m = sum_(j=0)^d A_j G(m-j+d,d).                            (4)
+The numerator has degree at most d by the slope representation,
+and its coefficients are integral symmetric Laurent polynomials
+by multiplication of the series. The second equality is the
+symmetric-power generating series on U_d, with zero for m<j.
+Take fixed covers Y_j of A_j by (3). Then
+                Y_m=sum_(j=0)^d Y_j G(m-j+d,d)
+is a genuine cover of the whole family, again of slope bound d.
+Consequently one can always repair an individual row by finitely
+many fixed characters, with the debit [M-z+1]Y_m increasing the
+slope bound by exactly the one allowed in the next row. The
+remaining issue for a full proof is to control the final debit
+on row one. The simpler rule below does this at w=9.
+
+3. The rule at w=9
+
+First use a single sample M=26. Start at z=12 and descend to
+z=2. With R=D_z-[M-z]Y_(z+1), take the descending cover in
+Section 2, except at z=10 where the rule is
+                        Y_10=3G(M+16,2).                         (5)
+For each other z record every chosen bracket length b by its
+offset e=b-(12-z)26. At arbitrary M>=26 use the same multiplicity
+of [(12-z)M+e]. All lengths are positive because they are
+positive at the sample and weakly increasing. The complete
+table, obtained by transfers() in newton-nine.py, is the first
+line of newton-nine-strip-checks.txt. It has 61 nonzero entries
+with a total of 319 brackets, in addition to (5). For example
+         Y_12=[9],   Y_11=[M+7]+2[M-15],
+         Y_2=[10M+121]+[10M+117].
+Every offset is odd. Thus at odd M the exponents of Y_z have
+parity 12-z, also true for (5). Both transfer terms in (2) have
+only odd exponents as required.
+
+Here is why the distinct rule (5) is helpful. The negative
+multiplicities at z=10 occupy an interval of unbounded length.
+In contrast, the prior and subsequent covers require only
+fixed lists of offsets. The following explicit calculation can
+also be reproduced by newton-nine-bulk.py. For even length l
+put delta=l-2M. The multiplicity in R=D_10-[M-10]Y_11 equals
+                      A(delta)+B(l),
+where B(l)>=0, B(l)=0 for l>24, and
+         B(2),B(4),B(6),B(8) = 10,8,6,6.
+A(delta) vanishes above 42 and for delta from 42 down to 20
+in steps of two its entries are
+         1,1,-2,-2,-5,-4,-6,-5,-6,-6,-8,-9.
+Everywhere A>=-12 and A=-12 for delta<=-28.
+Indeed use the three projected numerators p_s of Section 4
+below with m=M-26 and d=2. The s=-2 term has negative support,
+and the other first-difference denominators are 1-x^(-4) and
+1-x^(-2). Thus A sums the entries of p_2 in exponents at least
+51+delta congruent to 51+delta modulo four. B sums those of p_0
+at least l-1 on its parity. The support of p_2 is in [23,93],
+so these assertions are finite checks.
+
+For [10]G(M+16,2) the covering count at l is the number of
+lengths 2M+29,2M+25,..., ending at 1 or 3, that lie in
+[|l-10|+1,l+9]. For l<=2M+20 this is min(l,10)/2. In the
+remaining deficient range it is 1+floor((38-delta)/4).
+The displayed multiplicities show that three copies suffice.
+They are also necessary among multiples of this same exterior
+square at large M, by the interval with deficit 12 and capacity
+5. In particular using the uncorrected D_z or simply testing
+a fixed list of translated brackets at every row cannot replace
+this part of the proof with Y_11 held fixed.
+
+4. Infinite sign checks
+
+Apply the certificate of newton-alt-eight.txt Section 4 with
+m=M-26=N-50. In row z the bound is d=12-z. The same proof
+of the slope bound applies since w,c and the initial value of
+M affect only fixed numerator coefficients. In particular
+G(M+16,2) has slope bound two. The product [M-z]Y_(z+1)
+has bound 12-z, including the row which uses (5).
+For completeness, multiplication of the generating series
+by the denominator in (4) determines its numerator. The code
+project checks the next coefficient is zero. Evaluating at
+u=x^(-s) and converting all denominator factors to negative
+powers gives the projected numerators p_s. The denominator at
+s=d-2a is the product of 1-x^(-2i) over 1<=i<=a and separately
+over 1<=i<=d-a. Remove one factor 1-x^(-2) for first differences.
+The constant case d=0 is checked directly.
+
+The routine certify uses the parity-specific polynomial lower
+envelope and the finite and infinite grids of that section.
+Explicitly R is two plus the largest absolute numerator exponent.
+Beyond index 2R the expanded first differences are
+quasipolynomials of degree <=max(0,d-2) with the root orders
+computed by minper. On each parity the minimum of each power
+coefficient in the variable index minus 2R is a lower bound.
+Between successive nonnegative slope rays, split each lattice
+coordinate at R+2. On infinite progressions use step two.
+All mixed initial forward differences of the lower polynomials
+are checked nonnegative, and finite rectangles are checked
+exactly. This proves all twelve D'_z genuine, for every M>=26.
+
+5. Small parameters
+
+For 3<=a<=11 and N>=50 use the true ternary slot expression
+        slicez(b,a,9)-slicez(a,b,9)
+of check_occupied_ternary.py and add
+              1000 sum_(r=0)^8 [ab-9-2r+1].
+Only ineligible second-row lengths are affected. These families
+have slope bound a by the same slot argument, since the large
+inner degree b>=39 has no truncation through slot size nine,
+and truncation at fixed inner degree a is independent of N.
+The same grid test proves all nine modified characters genuine.
+
+At N<50 the checker uses the true ternary slices directly for
+all a>=3, b>a, ab>=27. The eligible weights extend from the
+parity of ab-9 through ab-27. All 477 pairs and 53,329 labels
+pass. The sample expansions and transfer identities at N=50,51
+also agree with the direct slices at every a>=12, a<b.
+Together with (1)-(2) these checks prove the theorem.
+
+6. Reproduction
+
+Run with assertions enabled from this directory.
+  python3 -B newton-nine.py strip
+  python3 -B newton-nine.py small
+  python3 -B newton-nine.py finite
+  python3 -B newton-nine-bulk.py
+The corresponding logs are newton-nine-strip-checks.txt,
+newton-nine-small-checks.txt, newton-nine-finite-checks.txt
+and newton-nine-bulk-checks.txt. The first two checks certify
+111,384 and 113,904 infinite grids, respectively, as well as
+the finite rectangles. The separate bulk calculation explains
+the choice in (5) and is redundant for the infinite sign check.

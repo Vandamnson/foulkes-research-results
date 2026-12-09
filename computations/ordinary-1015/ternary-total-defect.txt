@@ -1,0 +1,94 @@
+All ternary shapes with first-row deficit at most 2a+1
+
+Theorem. If 1<=a<=b, the ordinary Foulkes inequality holds for every
+partition lambda=(ab-w-s,w,s) with w+s<=2a+1 over C.
+
+It suffices to treat a>=3, a<b<=w. Length at most two is Hermite
+reciprocity. For a<=2 a three-row source is absent. Width w<=a
+follows from the diagonal as in width-propagation.txt. If a<w<b,
+apply the result at (a,w) and propagate in b with fixed tail.
+
+Write D=w+s, H=1+h_1+h_2+..., H_+=H-1, E=sum_i (-1)^i e_i,
+ A=Sym(H-1-h_1), and A_j=E h_j[H].
+First-row Weyl extraction gives the stable source coefficient
+[s_(w,s)]A_a before capping the inner degree at b, and similarly
+A_b on the target. All terms involving two excluded inner letters
+have degree at least 2a+2>D. Thus their exact difference after
+capping both sides is
+ [s_(w,s)] (A_b-A_a - sum_(j>=a+1) h_j A_(b-1)
+                        + sum_(j>=b+1) h_j A_(a-1)).
+The residual degrees D-j in the target sum are <=a<=b-1. In the
+source sum they are <=2a-b<=a-1. Hence A_(b-1),A_(a-1) may be
+replaced by A there, since E h_N[H] stabilizes through degree N.
+As A_n-A_(n-1)=E h_n[H_+], the ordinary gap is
+ sum_(n=a+1)^b [s_(w,s)] ( E h_n[H_+] - h_n A ).           (1)
+
+The following comparison establishes termwise nonnegativity.
+Fix such an n and set
+     J=D-n, l=w-n>=0, K=n+1-s, so K-l=2n+1-D>=2.
+In the two formal variables t,u let
+ G=(1-tu^(-1))^(-1) product_(j>=2,-1<=i<=j)(1-t^j u^i)^(-1),
+ P=product_(j>=2,0<=i<=j)(1-t^j u^i)^(-1).
+The n-th summand in (1) equals
+ [t^J] ([u^l]-[u^(-K)]) (G-P).                              (2)
+
+To prove (2), write H_+=h_1+H_2 with H_2=sum_(j>=2)h_j.
+A term of E h_n[H_+] of the required degree is h_(n-k)B,
+where B is the degree J+k piece of E h_k[H_2]. Here k<=J<n.
+Pieri against s_(w,s) selects the two-row shapes (J+k-j,j)
+with max(0,k-K+1)<=j<=min(s,l+k). In two variables their
+multiplicities telescope to
+      weight_B(s,l+k) - weight_B(w+1,k-K)
+(with negative weight indices zero). The possibly swapped order
+of the first pair makes no difference by symmetry. Pack B by
+E(x+z)Sym(z^(-1)H_2(x+z)), substitute x=t,z=tu and extract t^J.
+As in ternary-adjacent-width.txt this is exactly G and the two
+desired charges are l and -K. For h_n A, a horizontal n-strip
+similarly gives the weight of A of bidegree (s,l), since J<n
+makes the lower bound on the second part of the residual shape
+zero. The latter is [t^J u^l]P. P has no negative charges, giving (2).
+
+A string argument. Replace the degree-one generator of charge -1
+by its parity indicator (1+t u^(-1)) and a degree-two generator
+of charge -2. Now the whole degree-two alphabet of G is [-2,2]
+and every higher one of degree j is [-1,j], using the step-one
+binary strings of ternary-adjacent-width.txt. These full alphabets
+have centers 0 and (j-1)/2, respectively. P is exactly the
+subalgebra in the even parity sector with no negative generator.
+
+The odd parity sector has center at least -1 in every fixed
+multidegree, so its strings give nonnegative differences at charges
+l and -K, since K>=l+2. In the remaining even sector reserve the
+first negative generator present, putting degree-two charge -2
+first, then degree-two charge -1, then the degree-j charges -1
+for j>=3 in increasing j. For example, when the first is the
+degree-two -1, that letter occurs at least once and the -2 letter
+is absent. After reserving one copy, every remaining alphabet at
+a fixed degree is an interval with nonnegative center: it is full,
+or [-1,2] in degree two, or [0,j] when negatives were excluded.
+Thus each reserved sector is shifted by -1 or -2 from strings
+with nonnegative center. It contributes nonnegatively if K>=l+4.
+For K=l+2 or l+3 every sector is still nonnegative except possibly
+when the reserved charge was -2 and there are no degree-j>=3
+generators. Indeed any such generator has center at least 1 and
+moves the common center back to at least -1.
+
+The exception has J=2k and character u^(-2) Sym^(k-1) U_4,
+with U_4=[-2,2]. For K=l+2 its deficit is the sum of the
+multiplicities of U_(2l) and U_(2l+2) in Sym^(k-1) U_4; for
+K=l+3 only the second multiplicity occurs. Here U_(2i) is the
+centered interval [-i,i]. To offset it, use the distinct odd-parity
+multidegree with one degree-three generator and k-2 quadratic
+generators. In total degree J=2k its character is
+ u^(-1)[-1,3] Sym^(k-2)U_4 = U_4 tensor Sym^(k-2)U_4.
+Polarization embeds Sym^(k-1)U_4 into this module. Its charge
+difference covers both possible deficits, and its remaining
+summands have center zero. This proves (2) for k>=2.
+For k=1 a deficit could occur only at K=l+2,l=0. Then J=2, n=w
+and s=2, so K=n-1=2 forces n=3, excluded by a>=3 and n>=a+1.
+This completes the proof.
+
+The direct ordinary check in check_ternary_total_defect.py verifies
+(1)-(2) on 1,311 ternary partitions, using the original plethysm
+multiset weights and Weyl alternation. It also verifies every summand
+in (1) is nonnegative whenever a>=3 in the sample.

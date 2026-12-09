@@ -1,0 +1,87 @@
+FixedRank.Weighted.average_cauchy (r : ℕ) {s : ℝ} (hs : 0 < s) :
+  ‖FixedRank.Extraction.average r fun θ => ↑(∏ i, FixedRank.Weighted.cauchy s (θ i))‖ ≤ (1 / s) ^ r
+'FixedRank.Weighted.average_cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Weighted.angular_radius {d : ℕ} (θ : Fin (d + 1) → ℝ) :
+  FixedRank.Walls.angularProduct (Fin.cons 0 θ) ^ 2 ≤
+    (2 * FixedRank.Decay.radius θ) ^ (2 * FixedRank.Weighted.pairs (d + 2))
+'FixedRank.Weighted.angular_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Weighted.scaled_loss (d a g : ℕ) (t : ℝ) (ht : 0 ≤ t) :
+  ↑a * FixedRank.Decay.loss d g t = FixedRank.Decay.rate d * min (FixedRank.Weighted.scale d a g * t) √↑a ^ 2
+'FixedRank.Weighted.scaled_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Weighted.integrate_envelope {d : ℕ} {s C : ℝ} (hs : 0 < s) (hc : 0 ≤ C) (F : (Fin (d + 1) → ℝ) → ℂ)
+  (hf :
+    ∀ (θ : Fin (d + 1) → ℝ),
+      (∀ (i : Fin (d + 1)), |θ i| ≤ Real.pi) → ‖F θ‖ * (1 + (s * FixedRank.Decay.radius θ) ^ 2) ^ (d + 1) ≤ C) :
+  ‖FixedRank.Extraction.average (d + 1) F‖ ≤ C * (1 / s) ^ (d + 1)
+'FixedRank.Weighted.integrate_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Weighted.scaled_envelope (d A m : ℕ) :
+  ∃ C,
+    0 < C ∧
+      ∀ (a g : ℕ),
+        g ≤ A * a →
+          ∀ (t : ℝ),
+            0 ≤ t →
+              t ≤ Real.pi →
+                (FixedRank.Weighted.scale d a g * t) ^ m * FixedRank.Decay.envelope d A a g t *
+                    (1 + (FixedRank.Weighted.scale d a g * t) ^ 2) ^ (d + 1) ≤
+                  C
+'FixedRank.Weighted.scaled_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Weighted.integrate_power (d A m : ℕ) :
+  ∃ C,
+    0 < C ∧
+      ∀ (a g : ℕ),
+        1 ≤ a →
+          d + 2 ≤ g →
+            g ≤ A * a →
+              ∀ (b : ℝ),
+                0 ≤ b →
+                  ∀ (F : (Fin (d + 1) → ℝ) → ℂ),
+                    (∀ (θ : Fin (d + 1) → ℝ),
+                        (∀ (i : Fin (d + 1)), |θ i| ≤ Real.pi) →
+                          ‖F θ‖ ≤
+                            b * FixedRank.Decay.radius θ ^ m *
+                              FixedRank.Decay.envelope d A a g (FixedRank.Decay.radius θ)) →
+                      ‖FixedRank.Extraction.average (d + 1) F‖ * FixedRank.Weighted.scale d a g ^ (m + (d + 1)) ≤ b * C
+'FixedRank.Weighted.integrate_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Weighted.weighted_power (d A m : ℕ) :
+  ∃ C,
+    0 < C ∧
+      ∀ (a g : ℕ),
+        1 ≤ a →
+          d + 2 ≤ g →
+            g ≤ A * a →
+              ∀ (b : ℝ),
+                0 ≤ b →
+                  ∀ (F : (Fin (d + 1) → ℝ) → ℂ),
+                    (∀ (θ : Fin (d + 1) → ℝ),
+                        (∀ (i : Fin (d + 1)), |θ i| ≤ Real.pi) →
+                          ‖F θ‖ ≤
+                            b * FixedRank.Decay.radius θ ^ m *
+                              FixedRank.Decay.envelope d A a g (FixedRank.Decay.radius θ)) →
+                      FixedRank.Weighted.weighted d F *
+                          FixedRank.Weighted.scale d a g ^ (FixedRank.Weighted.order d + m) ≤
+                        b * C
+'FixedRank.Weighted.weighted_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Weighted.replacement (d A : ℕ) (hd : 1 ≤ d) :
+  ∃ C,
+    0 < C ∧
+      ∀ (a g : ℕ),
+        1 ≤ a →
+          FixedRank.Decay.threshold d A ≤ g →
+            a ≤ A * g →
+              g ≤ A * a →
+                (FixedRank.Weighted.weighted d fun θ =>
+                        FixedRank.Decay.actual a g θ - FixedRank.Decay.independent a g θ) *
+                      FixedRank.Weighted.scale d a g ^ FixedRank.Weighted.order d *
+                    √↑a ≤
+                  C
+'FixedRank.Weighted.replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Weighted.Angular, 2 theorem declarations
+Audited Weighted.Cauchy, 4 theorem declarations
+Audited Weighted.Polynomial, 1 theorem declarations
+Audited Weighted.Scale, 3 theorem declarations
+Audited Weighted.Integral, 2 theorem declarations
+Audited Weighted.Clipped, 1 theorem declarations
+Audited Weighted.Power, 10 theorem declarations
+Audited Weighted.Replacement, 3 theorem declarations
+Weighted audit passed for 26 theorem declarations in 8 modules

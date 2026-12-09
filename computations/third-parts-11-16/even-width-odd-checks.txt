@@ -1,0 +1,71 @@
+width 12 c 17 odd M >= 39
+offsets 136 copies 6000
+Direct slot comparisons 34
+row 0 paired
+row 1 ordinary upper lower 1767 1012 4172
+row 2 ordinary upper lower 2945 1462 3700
+row 3 ordinary upper lower 7654 6490 6326
+row 4 ordinary upper lower 16015 13824 8980
+row 5 ordinary upper lower 19545 14969 7159
+row 6 ordinary upper lower 29694 23417 6556
+row 7 ordinary upper lower 56435 46707 16669
+row 8 ordinary upper lower 80690 66945 14530
+row 9 ordinary upper lower 138105 116351 33335
+row 10 ordinary upper lower 183507 156402 28414
+row 11 ordinary upper lower 291607 249161 60830
+row 12 ordinary upper lower 330880 281374 46506
+row 13 ordinary upper lower 375780 323077 79748
+row 14 ordinary upper lower 399931 349640 47738
+row 15 ordinary upper lower 443390 390407 81483
+row 16 ordinary upper lower 465108 414530 48360
+passed 12 retained entries 5793327
+width 14 c 19 odd M >= 43
+offsets 206 copies 38284
+Direct slot comparisons 38
+row 0 paired
+row 1 ordinary upper lower 2211 1316 4816
+row 2 ordinary upper lower 3432 1755 4052
+row 3 ordinary upper lower 9180 8094 6898
+row 4 ordinary upper lower 18987 16823 9524
+row 5 ordinary upper lower 22456 17627 7972
+row 6 ordinary upper lower 33808 27002 7259
+row 7 ordinary upper lower 63401 53088 18563
+row 8 ordinary upper lower 90638 75428 15928
+row 9 ordinary upper lower 153603 130334 36778
+row 10 ordinary upper lower 203901 174690 30600
+row 11 ordinary upper lower 321477 276385 65461
+row 12 ordinary upper lower 407911 354982 53878
+row 13 ordinary upper lower 606547 528926 109239
+row 14 ordinary upper lower 680949 588181 83589
+row 15 ordinary upper lower 760253 663978 143290
+row 16 ordinary upper lower 798938 705069 85239
+row 17 ordinary upper lower 877044 779771 145614
+row 18 ordinary upper lower 911250 816972 86070
+passed 14 retained entries 12101177
+width 16 c 23 odd M >= 51
+offsets 314 copies 259341
+Direct slot comparisons 46
+row 0 paired
+row 1 ordinary upper lower 2849 1716 5734
+row 2 ordinary upper lower 4477 2352 4804
+row 3 ordinary upper lower 10584 9150 7992
+row 4 ordinary upper lower 21595 18711 10660
+row 5 ordinary upper lower 28722 23164 9686
+row 6 ordinary upper lower 41928 33795 8641
+row 7 ordinary upper lower 79611 67697 22339
+row 8 ordinary upper lower 112989 95218 18722
+row 9 ordinary upper lower 187731 162069 43722
+row 10 ordinary upper lower 249695 215576 35497
+row 11 ordinary upper lower 387549 337510 76895
+row 12 ordinary upper lower 489973 430984 61360
+row 13 ordinary upper lower 722007 635086 125350
+row 14 ordinary upper lower 886502 787396 99529
+row 15 ordinary upper lower 1247305 1109844 194814
+row 16 ordinary upper lower 1391543 1225814 147858
+row 17 ordinary upper lower 1536214 1363958 255704
+row 18 ordinary upper lower 1614012 1445678 151152
+row 19 ordinary upper lower 1758403 1584463 260876
+row 20 ordinary upper lower 1832140 1661853 153368
+row 21 ordinary upper lower 1972565 1796793 264004
+row 22 ordinary upper lower 2039448 1868616 154482
+passed 16 retained entries 33608474

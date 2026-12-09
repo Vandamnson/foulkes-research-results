@@ -1,0 +1,103 @@
+FixedRank.Errors.schur_gap {d a b : ℕ} {l : FixedRank.Shape (d + 2)} {S U : Finset (FixedRank.Shape (d + 2))}
+  {c e : FixedRank.Shape (d + 2) → ℤ} (hc : FixedRank.SchurExpansion a b S c) (he : FixedRank.SchurExpansion b a U e)
+  (ha : 1 ≤ a) (hab : a ≤ b) (hl : FixedRank.IsShape a b l) (hu : l 2 ≤ a) :
+  e l - c l =
+    FixedRank.Boundary.gainSum (FixedRank.mass (FixedRank.tail l)) a b (l 1) (FixedRank.tail (FixedRank.tail l)) +
+      (FixedRank.Errors.errorSum b a l - FixedRank.Errors.errorSum a b l)
+'FixedRank.Errors.schur_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Errors.comparison_iff {d a b : ℕ} {l : FixedRank.Shape (d + 2)} (ha : 1 ≤ a) (hab : a ≤ b) (hl : Antitone l)
+  (hu : l 2 ≤ a) :
+  FixedRank.coeff a b l ≤ FixedRank.coeff b a l ↔
+    FixedRank.Errors.errorSum a b l - FixedRank.Errors.errorSum b a l ≤
+      FixedRank.Boundary.gainSum (FixedRank.mass (FixedRank.tail l)) a b (l 1) (FixedRank.tail (FixedRank.tail l))
+'FixedRank.Errors.comparison_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Errors.support {d n g : ℕ} {l : FixedRank.Shape (d + 2)} {s : Multiset (FixedRank.Slot (d + 2))}
+  (hl : Antitone l) (h : FixedRank.Errors.remainder n g l s ≠ 0) :
+  FixedRank.Errors.occ g s = 0 ∧
+      FixedRank.Errors.crowded n (l 2) (FixedRank.mass (FixedRank.tail l)) s.card (FixedRank.mass s.sum) ∨
+    1 ≤ FixedRank.Errors.occ g s ∧ FixedRank.mass s.sum + n + 1 ≤ FixedRank.mass (FixedRank.tail l) + s.card ∨
+      2 ≤ FixedRank.Errors.occ g s ∧ FixedRank.mass s.sum = FixedRank.mass (FixedRank.tail l)
+'FixedRank.Errors.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Errors.repeated {d : ℕ} (g : ℕ) (s : Multiset (FixedRank.Slot d)) :
+  (if FixedRank.Errors.occ g s = 0 then 0 else ↑(FixedRank.Errors.over g s).card - 1) =
+    (∑ w ∈ FixedRank.Errors.over g s, if 1 ≤ FixedRank.Errors.occ g (s.erase w) then 1 else 0) -
+      if 2 ≤ FixedRank.Errors.occ g s then 1 else 0
+'FixedRank.Errors.repeated' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Errors.scalar_card_le (h k N u : ℕ) :
+  Nat.card (FixedRank.Errors.ScalarFiber h k N u) ≤ FixedRank.noOnesCount (N - u - h * k)
+'FixedRank.Errors.scalar_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Errors.many_residual {a n r v u k M Y : ℕ} {s : Multiset ℕ} {x : ℕ} (hs : ∀ i ∈ s, 2 ≤ i) (hn : a ≤ n)
+  (hk : k ≤ s.card + v) (hM : M = s.sum + x + Y) (hu : u ≤ v) (hc : M + 2 * n ≤ r + v + 2 * k + 2 * u) :
+  (FixedRank.Errors.residual 2 s).sum + FixedRank.Errors.singles 2 s + x + 2 * a + Y ≤ r + 5 * v
+'FixedRank.Errors.many_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Errors.one_residual {a n g r v k M Y D : ℕ} {s : Multiset ℕ} {x : ℕ} (hs : ∀ i ∈ s, 1 ≤ i) (hn : a ≤ n)
+  (hg : a ≤ g) (hk : k ≤ s.card + 1 + v) (hM : M = s.sum + x + D + Y) (hc : M + n + 1 ≤ r + v + k)
+  (ho : g + 1 ≤ D + Y) : (FixedRank.Errors.residual 1 s).sum + FixedRank.Errors.singles 1 s + x + 2 * a + 1 ≤ r + 2 * v
+'FixedRank.Errors.one_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Errors.two_residual {a g r v Y D : ℕ} {s : Multiset ℕ} {x : ℕ} (hg : a ≤ g) (hm : s.sum + x + D + Y = r + v)
+  (ho : 2 * (g + 1) ≤ D + Y) :
+  (FixedRank.Errors.residual 0 s).sum + FixedRank.Errors.singles 0 s + x + 2 * a + 2 ≤ r + v
+'FixedRank.Errors.two_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Errors.contribution_minor {d : ℕ} (n : ℕ) (l : FixedRank.Shape (d + 2))
+  (s : Multiset (FixedRank.Slot (d + 2))) :
+  FixedRank.Layers.contribution n l s =
+    ∑ x,
+      ∑ y,
+        if
+            FixedRank.mass (FixedRank.tail l) + s.card ≤ n + FixedRank.mass s.sum + ↑x ∧
+              s.sum 0 + 1 ≤ l 1 + ↑(x.succAbove y) then
+          (-1) ^ (↑x + ↑y) *
+            FixedRank.timesH
+              (FixedRank.mass (FixedRank.tail (FixedRank.tail l)) - FixedRank.mass (FixedRank.Errors.minorShape x y) -
+                FixedRank.mass (FixedRank.tail s.sum))
+              (FixedRank.numerator (FixedRank.Errors.minorShape x y))
+              (FixedRank.Errors.unfilled (FixedRank.tail (FixedRank.tail l)) (FixedRank.tail s.sum))
+        else 0
+'FixedRank.Errors.contribution_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Errors.weightTerm_single {d : ℕ} (μ v : FixedRank.Shape (d + 1)) :
+  FixedRank.Layers.weightTerm μ v =
+    ∑ x,
+      if v 0 = μ 0 + ↑x then
+        (-1) ^ ↑x *
+          FixedRank.numerator (FixedRank.Errors.singleShape x) fun i =>
+            FixedRank.shifted (FixedRank.tail μ) i - ↑(v i.succ)
+      else 0
+'FixedRank.Errors.weightTerm_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Errors.chargeSum_single {d : ℕ} (n : ℕ) (l : FixedRank.Shape (d + 2))
+  (s : Multiset (FixedRank.Slot (d + 2))) :
+  FixedRank.Layers.chargeSum n l s =
+    if s.sum 0 + n + 1 = l 1 + s.card then
+      ∑ x,
+        (-1) ^ ↑x *
+          FixedRank.numerator (FixedRank.Errors.singleShape x) fun i =>
+            FixedRank.shifted (FixedRank.tail (FixedRank.tail l)) i - ↑(s.sum i.succ)
+    else 0
+'FixedRank.Errors.chargeSum_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Errors.uniform_minor (d : ℕ) :
+  ∃ C,
+    ∀ (x : Fin (d + 3)) (y : Fin (d + 2)) (B : (FixedRank.Exponent d → ℤ) →+ ℤ) (U : ℤ),
+      0 ≤ U →
+        (∀ (L : List ℕ),
+            L.sum = FixedRank.mass (FixedRank.Errors.minorShape x y) → |B (FixedRank.Errors.strips d L)| ≤ U) →
+          |B (FixedRank.numerator (FixedRank.Errors.minorShape x y))| ≤ ↑C * U
+'FixedRank.Errors.uniform_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Errors.Control, 6 theorem declarations
+Audited Errors.Distinct, 35 theorem declarations
+Audited Errors.Uncapped, 26 theorem declarations
+Audited Errors.Local, 14 theorem declarations
+Audited Errors.Minor, 28 theorem declarations
+Audited Errors.Peel, 7 theorem declarations
+Audited Errors.PieriExpansion, 5 theorem declarations
+Audited Errors.Universe, 3 theorem declarations
+Audited Errors.ScalarDrop, 17 theorem declarations
+Audited Errors.Slack, 6 theorem declarations
+Audited Errors.Repeated, 18 theorem declarations
+Audited Errors.OneMinor, 15 theorem declarations
+Audited Errors.PieriInduction, 7 theorem declarations
+Audited Errors.Remainder, 10 theorem declarations
+Audited Errors.ScalarBudget, 14 theorem declarations
+Audited Errors.TwoMinor, 3 theorem declarations
+Audited Errors.Uniform, 2 theorem declarations
+Audited Errors.Gap, 6 theorem declarations
+Audited Errors.Support, 12 theorem declarations
+Errors audit passed for 234 theorem declarations in 19 modules

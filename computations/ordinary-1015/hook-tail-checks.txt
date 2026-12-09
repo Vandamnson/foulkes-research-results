@@ -1,0 +1,23 @@
+a=3 b=4 j=1: 4 direct multiplicities agree
+a=4 b=5 j=2: 7 direct multiplicities agree
+a=5 b=7 j=3: 14 direct multiplicities agree
+a=6 b=7 j=2: 18 direct multiplicities agree
+a=6 b=9 j=3: 24 direct multiplicities agree
+a=7 b=8 j=2: 24 direct multiplicities agree
+a=10 b=15 j=2: 24 direct multiplicities agree
+a=2 b=5 j=1: 3 direct multiplicities agree
+a=3 b=5 j=2: 5 direct multiplicities agree
+a=4 b=6 j=3: 9 direct multiplicities agree
+a=3 b=5 j=3: 4 direct multiplicities agree
+136 independent ordinary multiplicity comparisons
+At (10,15) each valid second row r is included.
+j  shapes  equality  strict  largest gap
+1 73 8 65 3192
+2 72 9 63 15960
+3 72 11 61 34192
+4 71 14 57 40764
+5 71 18 53 29465
+6 70 23 47 13248
+7 70 29 41 3609
+8 69 36 33 544
+9 69 44 25 37

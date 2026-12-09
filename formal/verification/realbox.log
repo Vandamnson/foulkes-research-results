@@ -1,0 +1,148 @@
+FixedRank.RealBox.tail_bound (R : ℝ) (hR : 0 < R) (f : ℝ → ℝ) (hf : MeasureTheory.Integrable f MeasureTheory.volume)
+  (hg : MeasureTheory.Integrable (fun x => x ^ 2 * |f x|) MeasureTheory.volume) :
+  |(∫ (x : ℝ), f x) - ∫ (x : ℝ) in -R..R, f x| ≤ 1 / R ^ 2 * ∫ (x : ℝ), x ^ 2 * |f x|
+'FixedRank.RealBox.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RealBox.cube_measurable : MeasurableSet FixedRank.RealBox.cube
+'FixedRank.RealBox.cube_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RealBox.full {F : FixedRank.RealBox.Space → ℝ} (hF : MeasureTheory.Integrable F MeasureTheory.volume) :
+  ∫ (p : FixedRank.RealBox.Space), F p = ∫ (y : ℝ) (w : ℝ) (u : ℝ), F (y, w, u)
+'FixedRank.RealBox.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RealBox.inside {F : FixedRank.RealBox.Space → ℝ} (hF : MeasureTheory.Integrable F MeasureTheory.volume) :
+  ∫ (p : FixedRank.RealBox.Space) in FixedRank.RealBox.cube, F p =
+    ∫ (y : ℝ) (w : ℝ) (u : ℝ) in -Real.pi..Real.pi, F (y, w, u)
+'FixedRank.RealBox.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RealBox.outside {F G : FixedRank.RealBox.Space → ℝ} (hF : MeasureTheory.Integrable F MeasureTheory.volume)
+  (hG : MeasureTheory.Integrable G MeasureTheory.volume) (hp : ∀ (p : FixedRank.RealBox.Space), 0 ≤ G p)
+  (hb : ∀ p ∉ FixedRank.RealBox.cube, |F p| ≤ G p) :
+  |(∫ (y : ℝ) (w : ℝ) (u : ℝ), F (y, w, u)) - ∫ (y : ℝ) (w : ℝ) (u : ℝ) in -Real.pi..Real.pi, F (y, w, u)| ≤
+    ∫ (p : FixedRank.RealBox.Space), G p
+'FixedRank.RealBox.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RealBox.line_integrable {c s : ℝ} (hc : 0 < c) (hs : 0 < s) :
+  MeasureTheory.Integrable (FixedRank.RealBox.line c s) MeasureTheory.volume
+'FixedRank.RealBox.line_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RealBox.line_integral (c : ℝ) {s : ℝ} (hs : 0 < s) :
+  ∫ (x : ℝ), FixedRank.RealBox.line c s x = s⁻¹ * √(Real.pi / c)
+'FixedRank.RealBox.line_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RealBox.factor {a : ℝ} (ha : 0 < a) (c : ℝ) (p : FixedRank.RealBox.Space) :
+  FixedRank.RealBox.gaussian a c p =
+    FixedRank.RealBox.line c (a * √a) p.1 * (FixedRank.RealBox.line c (√a) p.2.1 * FixedRank.RealBox.line c (√a) p.2.2)
+'FixedRank.RealBox.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RealBox.gaussian_integrable {a c : ℝ} (ha : 0 < a) (hc : 0 < c) :
+  MeasureTheory.Integrable (FixedRank.RealBox.gaussian a c) MeasureTheory.volume
+'FixedRank.RealBox.gaussian_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RealBox.gaussian_integral {a : ℝ} (ha : 0 < a) (c : ℝ) :
+  ∫ (p : FixedRank.RealBox.Space), FixedRank.RealBox.gaussian a c p = FixedRank.RealBox.constant c / (a ^ 2 * √a)
+'FixedRank.RealBox.gaussian_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RealBox.energy_nonneg {a : ℝ} (ha : 0 ≤ a) (p : FixedRank.RealBox.Space) : 0 ≤ FixedRank.RealBox.energy a p
+'FixedRank.RealBox.energy_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RealBox.middle_le {a : ℝ} (ha : 0 ≤ a) (p : FixedRank.RealBox.Space) :
+  a ^ 3 * p.1 ^ 2 ≤ FixedRank.RealBox.energy a p
+'FixedRank.RealBox.middle_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RealBox.outside_energy {a : ℝ} (ha : 1 ≤ a) {p : FixedRank.RealBox.Space} (hp : p ∉ FixedRank.RealBox.cube) :
+  a ≤ FixedRank.RealBox.energy a p
+'FixedRank.RealBox.outside_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RealBox.upper {ρ : ℝ} (hr : 0 ≤ ρ) (hr1 : ρ < 1) :
+  ∃ K,
+    0 < K ∧
+      ∀ (a : ℕ),
+        1 ≤ a →
+          ∀ (z t : ℝ),
+            0 < z →
+              z ≤ ρ →
+                0 ≤ t →
+                  t ≤ ρ →
+                    ∀ (p : FixedRank.RealBox.Space),
+                      FixedRank.EdgeNormal.quad a z 1 t p.2.2 p.1 p.2.1 / 2 ≤ K * FixedRank.RealBox.energy (↑a) p
+'FixedRank.RealBox.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RealBox.absorb {c X : ℝ} (hc : 0 < c) (hx : 0 ≤ X) :
+  (1 + X) ^ 2 * Real.exp (-(3 * c) * X) ≤ (1 + 1 / c) ^ 2 * Real.exp (-c * X)
+'FixedRank.RealBox.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RealBox.domination {a : ℕ} (ha : 2 ≤ a) {z t ε : ℝ} (hz : 0 < z) (hz1 : z < 1) (ht : 0 < t) (ht1 : t ≤ 1)
+  (hε : 0 < ε) (hzt : ε ≤ z * t) (p : FixedRank.RealBox.Space) :
+  FixedRank.RealBox.unsigned a z t p ≤ FixedRank.RealBox.gaussian (↑a) (3 * (ε ^ 2 / 3000)) p
+'FixedRank.RealBox.domination' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RealBox.signed_le {a : ℕ} (ha : 2 ≤ a) {z t ε L : ℝ} (hz : 0 < z) (hz1 : z < 1) (ht : 0 < t) (ht1 : t ≤ 1)
+  (hε : 0 < ε) (hzt : ε ≤ z * t) (hl : 0 ≤ L) (p : FixedRank.RealBox.Space) :
+  have c := ε ^ 2 / 3000;
+  |FixedRank.RealBox.signed a z t L p| * ↑a ^ 3 * (1 + FixedRank.RealBox.energy (↑a) p) ≤
+    L * (1 + 1 / c) ^ 2 * FixedRank.RealBox.gaussian (↑a) c p
+'FixedRank.RealBox.signed_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RealBox.total_lower {ε ρ : ℝ} (hε : 0 < ε) (hr : 0 ≤ ρ) (hr1 : ρ < 1) :
+  ∃ B,
+    0 < B ∧
+      ∀ (a : ℕ),
+        2 ≤ a →
+          ∀ (z t : ℝ),
+            0 < z → z ≤ ρ → 0 < t → t ≤ ρ → ε ≤ z * t → B / (↑a ^ 2 * √↑a) ≤ FixedRank.EdgeProfile.total a z t
+'FixedRank.RealBox.total_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RealBox.tail {ε : ℝ} (hε : 0 < ε) :
+  ∃ C,
+    0 < C ∧
+      ∀ (a : ℕ),
+        2 ≤ a →
+          ∀ (z t L : ℝ),
+            0 < z →
+              z < 1 →
+                0 < t →
+                  t ≤ 1 →
+                    ε ≤ z * t →
+                      0 ≤ L →
+                        |FixedRank.EdgeProfile.model a z t L - FixedRank.EdgeError.box a z t L| ≤ C * L / (↑a ^ 6 * √↑a)
+'FixedRank.RealBox.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RealBox.subtract_tail {a L δ B C M F : ℝ} (ha : 0 < a) (hL : 0 ≤ L) (hsize : C ≤ B * δ / 2 * a)
+  (hm : B / (a ^ 2 * √a) * (δ * (L / a ^ 3)) ≤ M) (he : |M - F| ≤ C * L / (a ^ 6 * √a)) : B * δ / 2 * L * √a / a ^ 6 ≤ F
+'FixedRank.RealBox.subtract_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RealBox.lower {ε ρ : ℝ} (hε : 0 < ε) (hr : 0 ≤ ρ) (hr1 : ρ < 1) (D : ℝ) :
+  ∃ A,
+    0 < A ∧
+      ∃ N,
+        ∀ (a : ℕ),
+          N ≤ a →
+            ∀ (z t L : ℝ),
+              0 < z →
+                z ≤ ρ →
+                  0 < t →
+                    t ≤ ρ →
+                      ε ≤ z * t →
+                        1 ≤ L →
+                          L ^ 2 ≤ D * ↑a ^ 3 →
+                            A * L * √↑a / ↑a ^ 6 ≤
+                              (FixedRank.Extraction.average 3 (FixedRank.EdgeError.proxy a z t L)).re
+'FixedRank.RealBox.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RealBox.grouped_compare {c C : ℝ} (hc : 0 < c) (hC : 0 < C) (D : ℝ) :
+  ∃ κ,
+    0 < κ ∧
+      ∃ N,
+        ∀ (a b : ℕ),
+          N ≤ a →
+            a ≤ b →
+              ↑b ≤ (1 + κ) * ↑a →
+                ∀ (l : FixedRank.Shape 2),
+                  FixedRank.IsShape a b l →
+                    c * ↑a ^ 2 ≤ ↑(l 1) →
+                      c * ↑a ≤ ↑(l 2) →
+                        ↑(l 2) ≤ C * ↑a → (↑(l 0) - ↑(l 1) + 1) ^ 2 ≤ D * ↑a ^ 3 → FixedRank.Compare a b l
+'FixedRank.RealBox.grouped_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RealBox.schur_grouped {c C : ℝ} (hc : 0 < c) (hC : 0 < C) (D : ℝ) :
+  ∃ κ,
+    0 < κ ∧
+      ∃ N,
+        ∀ (a b : ℕ),
+          N ≤ a →
+            a ≤ b →
+              ↑b ≤ (1 + κ) * ↑a →
+                ∀ (S T : Finset (FixedRank.Shape 2)) (m n : FixedRank.Shape 2 → ℤ),
+                  FixedRank.SchurExpansion a b S m →
+                    FixedRank.SchurExpansion b a T n →
+                      ∀ (l : FixedRank.Shape 2),
+                        FixedRank.IsShape a b l →
+                          c * ↑a ^ 2 ≤ ↑(l 1) →
+                            c * ↑a ≤ ↑(l 2) → ↑(l 2) ≤ C * ↑a → (↑(l 0) - ↑(l 1) + 1) ^ 2 ≤ D * ↑a ^ 3 → m l ≤ n l
+'FixedRank.RealBox.schur_grouped' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited RealBox.Cube, 4 theorem declarations
+Audited RealBox.Tail, 6 theorem declarations
+Audited RealBox.Gaussian, 27 theorem declarations
+Audited RealBox.Estimate, 6 theorem declarations
+Audited RealBox.Lower, 12 theorem declarations
+Audited RealBox.Comparison, 5 theorem declarations
+RealBox audit passed for 60 theorem declarations in 6 modules

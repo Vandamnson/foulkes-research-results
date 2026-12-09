@@ -1,0 +1,128 @@
+initial brackets [(10, 1), (12, 1), (16, 1)] [(-22, 2), (-20, 1), (8, 1)]
+translated offsets 111 copies 4549
+width 12 even cutoff 16 small degree cutoff 17
+finite pairs 383 labels 142562
+Direct actual comparisons 4
+Direct slot comparisons 32
+small 3 4 849
+small 4 5 2057
+small 5 6 5814
+small 6 7 9750
+small 7 8 20090
+small 8 9 29320
+small 9 10 51703
+small 10 11 69959
+small 11 12 112060
+small 12 13 144448
+small 13 14 216515
+small 14 15 269723
+small 15 16 384935
+small 16 17 467441
+strip 0 0 0
+strip 1 2 2035
+strip 2 3 2584
+strip 3 4 5762
+strip 4 5 7814
+strip 5 6 12494
+strip 6 7 18926
+strip 7 8 33212
+strip 8 9 48016
+strip 9 10 75979
+strip 10 11 100835
+strip 11 12 147102
+strip 12 13 169257
+strip 13 14 203873
+strip 14 15 207154
+strip 15 16 238275
+passed 12 tested entries 3057982
+initial brackets [(11, 1), (13, 1)] [(-27, 1), (-25, 1), (19, 2)]
+translated offsets 174 copies 30666
+width 14 even cutoff 19 small degree cutoff 19
+finite pairs 477 labels 216843
+Direct actual comparisons 4
+Direct slot comparisons 38
+small 3 4 1024
+small 4 5 2497
+small 5 6 7016
+small 6 7 11721
+small 7 8 23941
+small 8 9 34769
+small 9 10 60807
+small 10 11 81889
+small 11 12 130211
+small 12 13 167126
+small 13 14 248905
+small 14 15 308888
+small 15 16 438362
+small 16 17 530512
+small 17 18 725342
+small 18 19 860830
+strip 0 0 0
+strip 1 2 2795
+strip 2 3 3564
+strip 3 4 7644
+strip 4 5 10951
+strip 5 6 17454
+strip 6 7 26059
+strip 7 8 44774
+strip 8 9 65010
+strip 9 10 101144
+strip 10 11 133513
+strip 11 12 194892
+strip 12 13 245732
+strip 13 14 336610
+strip 14 15 385715
+strip 15 16 453889
+strip 16 17 461396
+strip 17 18 528084
+strip 18 19 529182
+passed 14 tested entries 7182248
+initial brackets [(12, 1), (14, 1), (22, 1)] [(-22, 3), (20, 2), (24, 3), (26, 1)]
+translated offsets 266 copies 211033
+width 16 even cutoff 22 small degree cutoff 23
+finite pairs 679 labels 449633
+Direct actual comparisons 4
+Direct slot comparisons 44
+small 3 4 1215
+small 4 5 2979
+small 5 6 8330
+small 6 7 13872
+small 7 8 28128
+small 8 9 40680
+small 9 10 70647
+small 10 11 94755
+small 11 12 149722
+small 12 13 191454
+small 13 14 283551
+small 14 15 350705
+small 15 16 495261
+small 16 17 597573
+small 17 18 813474
+small 18 19 962826
+small 19 20 1272873
+small 20 21 1483501
+small 21 22 1914768
+small 22 23 2203470
+strip 0 0 0
+strip 1 2 3626
+strip 2 3 4700
+strip 3 4 9845
+strip 4 5 14441
+strip 5 6 24520
+strip 6 7 35316
+strip 7 8 59150
+strip 8 9 85084
+strip 9 10 130515
+strip 10 11 172863
+strip 11 12 249350
+strip 12 13 311556
+strip 13 14 429025
+strip 14 15 522199
+strip 15 16 684501
+strip 16 17 781467
+strip 17 18 901574
+strip 18 19 919313
+strip 19 20 1036678
+strip 20 21 1049844
+strip 21 22 1158602
+passed 16 tested entries 19563953

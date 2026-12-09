@@ -1,0 +1,92 @@
+Odd shifts of primitive exterior characters
+6 December 2026 | Computer-assisted proof draft
+
+Let m be even and 2<=i<=m/2 even. Set V_i=G(m,i)-G(m,i-2)
+in centered binary characters, C_d=x^d+x^(-d). Then
+
+                  C_d V_i >= 0   for 1<=d<=m/2+2 odd.             (1)
+
+For i>=32 the same holds at all integers 1<=d<=m. This supplies
+the short shifts for the odd multiplier in odd-adjacent-wronskian.txt
+when the odd rank is n=m+1 or m-1. That multiplier is at most
+(m+4)/2. No conclusion about dividing out an arbitrary bracket is
+needed.
+
+1. Reflection and the large ranks
+
+The usual symplectic Lefschetz decomposition makes V_i genuine,
+with irreducibles [l] of odd length. Write mu_l for their
+multiplicities. Since C_d[l]=[l+d]+[l-d], with negative lengths
+interpreted by antisymmetry, the only required inequalities are
+
+                mu_l <= mu_(2d-l),     1<=l<d odd.               (2)
+
+At i=2 the exterior square has lengths 2m-3,2m-7,... down to
+1. Remove [1] to obtain V_2. For d odd the length
+2d-l is congruent to l modulo 4. It is larger than l and no
+larger than m+3<=2m-3 for m>=6. At m=4 the only length is 5
+and the assertion also holds.
+
+For i>=32 use the integral in odd-midpoint.txt for n=m,r=i.
+The required length is j=d-l and the coefficient in C_d V_i
+introduces a factor 2 cos(d theta). Divide out 2. On m theta
+between 0 and pi/2 this factor after division is nonnegative.
+On (m+2)theta<=2/sqrt(i) it is >=0.93. Thus the central lower
+bound after normalization is at least
+  (1-B)(m/(m+2))^3 (8/3) exp(-4/5) (0.97)^2 (0.93) > 0.9(1-B)
+where B=i(i-1)/((m-i+1)(m-i+2)). The bound holds from m=64.
+All absolute tail bounds in odd-midpoint.txt apply unchanged
+since the cosine has modulus at most one. They prove (2) for
+m>=10i, for m>=4i and i>=47, and for every m>=2i at i>=77.
+The other cases are checked exactly below.
+
+2. An estimate for fixed primitive degrees
+
+For i=4,6,...,30 we show the stronger comparison
+               mu_(l+4)-mu_l >= 0,   l odd, 1<=l<m,             (3)
+except at (m,i,l)=(12,6,7),(14,6,13). Iterating (3) suffices
+in (2) since 2d-l<=m+3 and the indices differ by a multiple of
+four. For m=12,14 we check (2) directly.
+
+Put l=2q+1 and m=2(q+v+1), with q,v>=0 and m>=2i. At h=i and
+h=i-2 use Q_h=product_(a=2)^h (1-z^a) and the quasipolynomial
+P_h(X) of coefficients of its reciprocal as in small-odd-transfer.txt
+Sections 2 and 4. The contribution of G(m,h) to (3) is
+
+   sum_(S subset {0,...,h-1}, r=|S|<h/2)
+                (-1)^r (P_h(X-2)-P_h(X)),                        (4)
+   X=(h-2r-1)q+(h-2r)v+(h-2r)-h^2/2+sum S.
+
+Indeed this is the first difference in the Gaussian product
+evaluated at the two lengths. For r>=h/2 all indices are strictly
+negative before continuation since sum S<=h(h-1)/2. At r<h/2,
+X>=m-q-h^2/2 and X-2>1-h(h+1)/2=-deg Q_h. Thus continuation
+at a negative argument gives zero as proved in small-odd-transfer.txt.
+At h=2 the difference vanishes for the needed i=4 by the explicit
+exterior square decomposition, since l+4<=m+3<=2m-3.
+
+For h>=4 take the wave of order 1 exactly in (4), using the
+subset counts by size and sum. At each order e>=2 let B_j(X)
+be the polynomial of residue j for this wave as in equation (6)
+of small-odd-transfer.txt. Subtract the error bound
+   2^(h-1) sum_t U_t h^t (q+v+1)^t,
+   U_t=max_(j mod e) |[X^t](B_(j-2)(X-2)-B_j(X))|.
+Indeed there are at most 2^(h-1) subsets and |X|<=h(q+v+1)
+by the displayed formula and m>=2h. This bounds either choice
+of sign, so the two waves of order 1 use the signs of V_i and
+both errors are subtracted. The resulting lower polynomial Z
+has nonnegative coefficients on each of the two expansions
+Z(q+80,v) and Z(q,v+80), checked by rational arithmetic.
+This proves (3) if q or v is at least 80.
+
+3. Finite remainder
+
+If q,v<80, then m<=318. Direct integer Gaussian Pascal recurrence
+checks (3) for 2i<=m<=318 and checks the exceptional dimensions
+against (2). It also checks (2) in every remaining large-rank
+rectangle for all shifts through m. The checker verifies the
+number of rectangles, the dimensions of the characters and
+the exact exception list. Run python3 -B check_primitive_shifts.py
+with SymPy installed. The output is primitive-shifts-checks.txt.
+The total is 4,180 rectangles and 29,019,017 direct reflected
+inequalities, in addition to the step-four and polynomial tests.

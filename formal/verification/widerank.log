@@ -1,0 +1,67 @@
+FixedRank.WideRank.margin {L a s t : ℕ} (hL : 10 ^ 12 ≤ L) (hs : s ≤ 20000 * L ^ 3) (ha : a ≤ 3 * s)
+  (ht : 10 ^ 15 * t ≤ s) :
+  ∃ D E,
+    0 < D ∧
+      0 < E ∧
+        (↑t + 1) * (↑a + 1) * Real.exp (↑t / ↑D + ↑s / ↑E + 4 * ↑D + (↑D + 1) * (4 * ↑E)) * Real.exp (↑L ^ 2 / 10) <
+          2 ^ L ^ 2
+'FixedRank.WideRank.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.WideRank.total {d n t L : ℕ} {l : FixedRank.Shape (d + 2)} (hr : l 1 = n + t) (hs : l 2 ≤ 20000 * L ^ 3)
+  (hn : n ≤ 3 * l 2) (hn' : 0 < n) (hL : 10 ^ 12 ≤ L) (ht : 10 ^ 15 * t ≤ l 2)
+  (hp :
+    (↑(n - 1) + ↑(FixedRank.mass (FixedRank.LowerCost.extra l))) ^ FixedRank.mass (FixedRank.LowerCost.extra l) ≤
+      Real.exp (↑L ^ 2 / 10)) :
+  ∑ k ∈ Finset.Ioc (n - 1) (n + t), ↑(FixedRank.CapSlice.cost (n - 1) k l) < 2 ^ L ^ 2
+'FixedRank.WideRank.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.WideRank.wins (d : ℕ) :
+  ∃ N,
+    ∀ (n t : ℕ) (l : FixedRank.Shape (d + 2)),
+      Antitone l →
+        l 1 = n + t →
+          N ≤ n →
+            l 2 ≤ n + t →
+              n ≤ 3 * l 2 →
+                3000000000000000 * t ≤ n →
+                  FixedRank.mass (FixedRank.LowerCost.extra l) ^ 2 < n →
+                    ∑ k ∈ Finset.Ioc (n - 1) (n + t), ↑(FixedRank.CapSlice.cost (n - 1) k l) <
+                      ↑(FixedRank.RankLayer.block n (n + t) (FixedRank.tail l))
+'FixedRank.WideRank.wins' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.WideRank.strict (d : ℕ) :
+  ∃ N,
+    ∀ (a b t : ℕ),
+      N ≤ a →
+        a < b →
+          3000000000000000 * t ≤ a + 1 →
+            ∀ (l : FixedRank.Shape (d + 2)),
+              Antitone l →
+                l 1 = a + 1 + t →
+                  a + 1 ≤ 3 * l 2 →
+                    FixedRank.mass (FixedRank.LowerCost.extra l) ^ 2 ≤ a → FixedRank.coeff a b l < FixedRank.coeff b a l
+'FixedRank.WideRank.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.WideRank.band (d : ℕ) :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        a ≤ b →
+          ∀ (l : FixedRank.Shape (d + 2)),
+            Antitone l →
+              3000000000000000 * (l 1 - (a + 1)) ≤ a + 1 →
+                FixedRank.mass (FixedRank.LowerCost.extra l) ^ 2 ≤ a → FixedRank.Compare a b l
+'FixedRank.WideRank.band' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.WideRank.schur_band (d : ℕ) :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        a ≤ b →
+          ∀ (S T : Finset (FixedRank.Shape (d + 2))) (m n : FixedRank.Shape (d + 2) → ℤ),
+            FixedRank.SchurExpansion a b S m →
+              FixedRank.SchurExpansion b a T n →
+                ∀ (l : FixedRank.Shape (d + 2)),
+                  FixedRank.IsShape a b l →
+                    3000000000000000 * (l 1 - (a + 1)) ≤ a + 1 →
+                      FixedRank.mass (FixedRank.LowerCost.extra l) ^ 2 ≤ a → m l ≤ n l
+'FixedRank.WideRank.schur_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited WideRank.RankMargin, 11 theorem declarations
+Audited WideRank.RankTotal, 14 theorem declarations
+Audited WideRank.RankBand, 18 theorem declarations
+WideRank audit passed for 43 theorem declarations in 3 modules

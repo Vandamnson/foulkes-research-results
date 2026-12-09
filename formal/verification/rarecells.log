@@ -1,0 +1,92 @@
+FixedRank.RareCells.composite_coordinate {d g : ℕ} (R : Finset (Fin (d + 1))) {z : ℝ} {x : Fin (d + 1) → ℝ} (hz : 0 < z)
+  (hz' : z < 1) (hx : ∀ (i : Fin (d + 1)), 0 ≤ x i ∧ x i ≤ 1) (j : Fin (d + 1)) (hj : j ∈ R) :
+  ∑ v with 2 ≤ FixedRank.RareCells.rareDegree R v, ↑(FixedRank.RareCells.occ v j) * FixedRank.RareCells.geomMean z x v ≤
+    2 * x j * ∑ v, ↑(FixedRank.RareCells.rareDegree R v) * FixedRank.RareCells.geomMean z x v
+'FixedRank.RareCells.composite_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RareCells.composite_mass_le {d : ℕ} (g : ℕ) (R : Finset (Fin (d + 1))) {z : ℝ} {x : Fin (d + 1) → ℝ}
+  (hz : 0 < z) (hz' : z < 1) (hx : ∀ (i : Fin (d + 1)), 0 ≤ x i ∧ x i ≤ 1) :
+  ∑ v with 2 ≤ FixedRank.RareCells.rareDegree R v,
+      ↑(FixedRank.RareCells.rareDegree R v) * FixedRank.RareCells.geomMean z x v ≤
+    (2 * ∑ j ∈ R, x j) * ∑ v, ↑(FixedRank.RareCells.rareDegree R v) * FixedRank.RareCells.geomMean z x v
+'FixedRank.RareCells.composite_mass_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RareCells.rateDiscrepancy_units.{u_1} {ι : Type u_1} {n : ℕ} [Fintype ι] (j₀ : Fin n) (b : ι → Fin n → ℕ)
+  (m : ι → ℝ) (ω : Fin n → ℕ) (hm : ∀ (i : ι), 0 ≤ m i) (hω : ∀ (j : Fin n), ∑ i, ↑(b i j) * m i = ↑(ω j)) :
+  FixedRank.Extraction.rateDiscrepancy (FixedRank.RareCells.unitCells b) m (fun i => FixedRank.RareCells.pick j₀ (b i))
+      ω =
+    FixedRank.RareCells.compositeMoment b m
+'FixedRank.RareCells.rateDiscrepancy_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RareCells.positive_calibrated_marginal.{u} {n : ℕ} (j₀ : Fin n) (ω : Fin n → ℕ) (hmono : Antitone ω)
+  (hp : ∀ (j : Fin n), 0 < ω j) :
+  ∃ δ,
+    0 < δ ∧
+      δ ≤ 1 / 2 ∧
+        ∀ {ι : Type u} [inst : Fintype ι] [DecidableEq ι] (b : ι → Fin n → ℕ) (m : ι → ℝ),
+          (∀ (i : ι), 0 ≤ m i) →
+            (∀ i ∈ FixedRank.RareCells.unitCells b, m i ≤ δ) →
+              (∀ (j : Fin n), ∑ i, ↑(b i j) * m i = ↑(ω j)) →
+                FixedRank.RareCells.compositeMoment b m ≤ δ →
+                  FixedRank.Extraction.poissonMargin ω / 4 ≤
+                    FixedRank.Extraction.mixedSigned Finset.univ m (fun i θ => FixedRank.Extraction.phase θ (b i)) ω
+'FixedRank.RareCells.positive_calibrated_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RareCells.monomial_marginal_long {n : ℕ} (j₀ : Fin n) (ω : Fin n → ℕ) (hmono : Antitone ω)
+  (hp : ∀ (j : Fin n), 0 < ω j) {v z₀ : ℝ} (hv : 0 < v) (hz₀ : 0 < z₀) :
+  ∃ N,
+    ∀ {a g d : ℕ},
+      N ≤ a →
+        a ≤ g →
+          ∀ (e : Fin n ↪ Fin (d + 1)) (k : Fin (d + 1)) {z : ℝ} {x : Fin (d + 1) → ℝ},
+            z₀ ≤ z →
+              z < 1 →
+                (∀ (i : Fin (d + 1)), 0 ≤ x i ∧ x i ≤ 1) →
+                  0 < x k →
+                    v ≤ x k ^ a →
+                      (∀ (j : Fin n),
+                          ∑ w, ↑(FixedRank.RareCells.monomialLabels e w j) * FixedRank.RareCells.geomMean z x w =
+                            ↑(ω j)) →
+                        FixedRank.Extraction.poissonMargin ω / 4 ≤ FixedRank.RareCells.monomialMarginal e z x ω
+'FixedRank.RareCells.monomial_marginal_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RareCells.single_mass {d : ℕ} (g : ℕ) (z : ℝ) (x : Fin (d + 1) → ℝ) (R : Finset (Fin (d + 1)))
+  {j : Fin (d + 1)} (hj : j ∈ R) :
+  ∑ v with FixedRank.RareCells.rareDegree R v = 1 ∧ 0 < FixedRank.RareCells.occ v j, FixedRank.RareCells.param z x v =
+    x j *
+      ∑ b with FixedRank.RareCells.rareDegree R b = 0 ∧ ∑ i, FixedRank.RareCells.occ b i < g,
+        FixedRank.RareCells.param z x b
+'FixedRank.RareCells.single_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RareCells.radius_approx {d g n : ℕ} (e : Fin n ↪ Fin (d + 1)) {z : ℝ} {x : Fin (d + 1) → ℝ} (hz : 0 < z)
+  (hz' : z < 1) (hx : ∀ (i : Fin (d + 1)), 0 ≤ x i ∧ x i ≤ 1) (ω : Fin n → ℕ)
+  (hω : ∀ (j : Fin n), ∑ v, ↑(FixedRank.RareCells.monomialLabels e v j) * FixedRank.RareCells.geomMean z x v = ↑(ω j))
+  (j : Fin n) :
+  |FixedRank.RareCells.baseMass g z x (Finset.map e Finset.univ) * x (e j) - ↑(ω j)| ≤ (3 * ∑ i, x (e i)) * ∑ i, ↑(ω i)
+'FixedRank.RareCells.radius_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RareCells.true_marginal_long {n : ℕ} (j₀ : Fin n) (ω : Fin n → ℕ) (hmono : Antitone ω)
+  (hp : ∀ (j : Fin n), 0 < ω j) {v z₀ : ℝ} (hv : 0 < v) (hz₀ : 0 < z₀) :
+  ∃ N,
+    ∀ {a g d : ℕ},
+      N ≤ a →
+        a ≤ g →
+          ∀ (e : Fin n ↪ Fin (d + 1)) (k : Fin (d + 1)) {z : ℝ} {x : Fin (d + 1) → ℝ},
+            z₀ ≤ z →
+              z < 1 →
+                (∀ (i : Fin (d + 1)), 0 ≤ x i ∧ x i ≤ 1) →
+                  0 < x k →
+                    v ≤ x k ^ a →
+                      (∀ (j : Fin n),
+                          ∑ w, ↑(FixedRank.RareCells.monomialLabels e w j) * FixedRank.RareCells.geomMean z x w =
+                            ↑(ω j)) →
+                        FixedRank.Extraction.poissonMargin ω / 8 ≤ FixedRank.RareCells.trueMarginal e z x ω
+'FixedRank.RareCells.true_marginal_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited RareCells.Deletion, 15 theorem declarations
+Audited RareCells.Labels, 11 theorem declarations
+Audited RareCells.Reweight, 16 theorem declarations
+Audited RareCells.Composite, 4 theorem declarations
+Audited RareCells.Restore, 28 theorem declarations
+Audited RareCells.Witness, 14 theorem declarations
+Audited RareCells.Moments, 22 theorem declarations
+Audited RareCells.SingleMass, 3 theorem declarations
+Audited RareCells.Geometry, 6 theorem declarations
+Audited RareCells.Marginal, 6 theorem declarations
+Audited RareCells.RateApprox, 14 theorem declarations
+Audited RareCells.Calibrated, 1 theorem declarations
+Audited RareCells.LongLine, 3 theorem declarations
+Audited RareCells.TrueMarginal, 5 theorem declarations
+RareCells audit passed for 148 theorem declarations in 14 modules

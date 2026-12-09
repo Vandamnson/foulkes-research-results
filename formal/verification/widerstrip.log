@@ -1,0 +1,85 @@
+FixedRank.WiderStrip.fill {n s t : ℕ} (hs : s ≤ n + t) (hn : n ≤ 3 * s) (hs0 : 10000 ≤ s) (ht : 1000000 * t ^ 2 ≤ n) :
+  ∃ D m u g i j k,
+    10 ≤ D ∧
+      s ≤ 100 * D ^ 2 ∧
+        6 * D ≤ m ∧
+          m ≤ 8 * D ∧
+            16 * t ≤ D ∧
+              m * D ≥ 3 * u + 2 * g ∧
+                m * D < 3 * u + 2 * g + D ∧
+                  m + i * 3 + j * 3 + k * 2 = n ∧
+                    u + g + i * 2 + j * 4 + k * 2 = n + t ∧ u + i * 2 + j * 4 = s ∧ 6 * u ≥ m * D ∧ D ≤ n
+'FixedRank.WiderStrip.fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.WiderStrip.cost_word {a k : ℕ} {l : FixedRank.Shape 2} (hk : k ≤ l 1) :
+  FixedRank.CapSlice.cost a k l ≤
+    FixedRank.binaryCount a k (l 2) * Nat.card (FixedRank.BinaryBridge.Word (l 1 - k) a (l 1 - k))
+'FixedRank.WiderStrip.cost_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.WiderStrip.cost_le {a k t : ℕ} {l : FixedRank.Shape 2} (ha : 1 ≤ a) (hk : k ≤ l 1) (ht : l 1 ≤ k + t) :
+  FixedRank.CapSlice.cost a k l ≤ FixedRank.binaryCount a k (l 2) * (a + t) ^ t
+'FixedRank.WiderStrip.cost_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.WiderStrip.partition_exp {D a b s : ℕ} (hD : 0 < D) (hb : D ≤ b) (hs : s ≤ 100 * D ^ 2) :
+  ↑(FixedRank.binaryCount a b s) ≤ Real.exp 104 ^ D
+'FixedRank.WiderStrip.partition_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.WiderStrip.margin {n D t : ℕ} (hD : 302 ≤ D) (hR : Real.exp 104 ^ 2 ≤ ↑D) (hn : n ≤ 300 * D ^ 2)
+  (ht : 16 * t ≤ D) : (↑t + 1) * (Real.exp 104 ^ D * (↑n + ↑t) ^ t) ≤ ↑D ^ D
+'FixedRank.WiderStrip.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.WiderStrip.large :
+  ∃ S,
+    ∀ (n s t : ℕ),
+      S ≤ s →
+        s ≤ n + t →
+          n ≤ 3 * s →
+            1000000 * t ^ 2 ≤ n →
+              ∃ D,
+                302 ≤ D ∧
+                  D ≤ n ∧
+                    s ≤ 100 * D ^ 2 ∧
+                      16 * t ≤ D ∧ Real.exp 104 ^ 2 ≤ ↑D ∧ ↑D ^ D < ↑(FixedRank.FreeLayer.block n (n + t) (n + t) s)
+'FixedRank.WiderStrip.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.WiderStrip.total {n D t : ℕ} {l : FixedRank.Shape 2} (hr : l 1 = n + t) (hs : l 2 ≤ 100 * D ^ 2)
+  (hn : n ≤ 3 * l 2) (hD : 302 ≤ D) (hDn : D ≤ n) (ht : 16 * t ≤ D) (hR : Real.exp 104 ^ 2 ≤ ↑D) :
+  ∑ k ∈ Finset.Ioc (n - 1) (n + t), ↑(FixedRank.CapSlice.cost (n - 1) k l) ≤ ↑D ^ D
+'FixedRank.WiderStrip.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.WiderStrip.wins :
+  ∃ S,
+    ∀ (n t : ℕ) (l : FixedRank.Shape 2),
+      l 1 = n + t →
+        S ≤ l 2 →
+          l 2 ≤ n + t →
+            n ≤ 3 * l 2 →
+              1000000 * t ^ 2 ≤ n →
+                ∑ k ∈ Finset.Ioc (n - 1) (n + t), ↑(FixedRank.CapSlice.cost (n - 1) k l) <
+                  ↑(FixedRank.FreeLayer.block n (n + t) (n + t) (l 2))
+'FixedRank.WiderStrip.wins' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.WiderStrip.strict :
+  ∃ N,
+    ∀ (a b t : ℕ),
+      N ≤ a →
+        a < b →
+          1000000 * t ^ 2 ≤ a + 1 →
+            ∀ (l : FixedRank.Shape 2),
+              Antitone l → l 1 = a + 1 + t → a + 1 ≤ 3 * l 2 → FixedRank.coeff a b l < FixedRank.coeff b a l
+'FixedRank.WiderStrip.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.WiderStrip.band :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        a ≤ b → ∀ (l : FixedRank.Shape 2), Antitone l → 1000000 * (l 1 - (a + 1)) ^ 2 ≤ a + 1 → FixedRank.Compare a b l
+'FixedRank.WiderStrip.band' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.WiderStrip.schur_band :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        a ≤ b →
+          ∀ (S T : Finset (FixedRank.Shape 2)) (m n : FixedRank.Shape 2 → ℤ),
+            FixedRank.SchurExpansion a b S m →
+              FixedRank.SchurExpansion b a T n →
+                ∀ (l : FixedRank.Shape 2), FixedRank.IsShape a b l → 1000000 * (l 1 - (a + 1)) ^ 2 ≤ a + 1 → m l ≤ n l
+'FixedRank.WiderStrip.schur_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited WiderStrip.Power, 6 theorem declarations
+Audited WiderStrip.WideCost, 5 theorem declarations
+Audited WiderStrip.WideFill, 21 theorem declarations
+Audited WiderStrip.WideSeed, 7 theorem declarations
+Audited WiderStrip.Total, 10 theorem declarations
+Audited WiderStrip.Band, 14 theorem declarations
+WiderStrip audit passed for 63 theorem declarations in 6 modules

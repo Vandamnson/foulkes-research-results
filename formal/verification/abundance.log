@@ -1,0 +1,68 @@
+FixedRank.Abundance.source_cap {a b d : ℕ} {l : FixedRank.Shape (d + 1)} (hl : FixedRank.IsShape a b l) (ha : 2 ≤ a)
+  (hb : b ≤ a ^ 2) : ↑(FixedRank.coeff a b l) ≤ ↑a ^ (3 * (d + 2) * a)
+'FixedRank.Abundance.source_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Abundance.growth (P r : ℕ) (C k : ℝ) (hk : 0 < k) :
+  ∃ N, ∀ (a b : ℕ), N ≤ a → (2 * P + 4) * a ≤ b → C * ↑a ^ r * ↑a ^ (P * a) < (k * ↑a) ^ (b - a)
+'FixedRank.Abundance.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Abundance.H_ge_one {d : ℕ} (a g : ℕ) (x : Fin (d + 2) → ℝ) (hx : ∀ (i : Fin (d + 2)), 0 < x i)
+  (hx0 : x 0 = 1) : 1 ≤ FixedRank.Extraction.H a g x
+'FixedRank.Abundance.H_ge_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Abundance.mon_le_one {d : ℕ} {x : Fin (d + 2) → ℝ} (l : FixedRank.Shape (d + 1))
+  (hx : ∀ (i : Fin (d + 2)), 0 < x i ∧ x i ≤ 1) : FixedRank.Extraction.mon x l ≤ 1
+'FixedRank.Abundance.mon_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Abundance.crossBase_lower {d : ℕ} {x : Fin (d + 2) → ℝ} {s ε : ℝ} (hx : ∀ (i : Fin (d + 2)), 0 < x i)
+  (ho : Antitone x) (hs : 1 ≤ s) (he : 0 ≤ ε) (he1 : ε ≤ 1) (hg : FixedRank.Cluster.Gap x s ε) :
+  1 ≤ FixedRank.Blocks.crossBase x * s ^ FixedRank.Weighted.pairs (d + 2)
+'FixedRank.Abundance.crossBase_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Abundance.size_lower {d a b : ℕ} {x : Fin (d + 2) → ℝ} {l : FixedRank.Shape (d + 1)} {M ε s : ℝ}
+  (hl : FixedRank.IsShape b a l) (hx : ∀ (i : Fin (d + 2)), 0 < x i ∧ x i ≤ 1) (ho : Antitone x) (hM : 0 < M)
+  (hs : 1 ≤ s) (he : 0 ≤ ε) (he1 : ε ≤ 1) (hg : FixedRank.Cluster.Gap x s ε)
+  (ht :
+    M * FixedRank.Cluster.weight x l s * FixedRank.Extraction.H b a x ≤ FixedRank.Cluster.value b a l x * s ^ (d + 1)) :
+  M * FixedRank.Extraction.H b a x ≤ ↑(FixedRank.coeff b a l) * s ^ FixedRank.Abundance.cost d
+'FixedRank.Abundance.size_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Abundance.large_gain (d A P : ℕ) {M k : ℝ} (hM : 0 < M) (hk : 0 < k) :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        1 ≤ a →
+          (2 * P + 4) * a ≤ b →
+            b ≤ A * a →
+              ∀ (Y : ℝ),
+                0 ≤ Y →
+                  M * (k * ↑a) ^ (b - a) ≤ Y * FixedRank.Weighted.scale d b a ^ FixedRank.Abundance.cost d →
+                    ↑a ^ (P * a) < Y
+'FixedRank.Abundance.large_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Abundance.calibrated_large (d A P : ℕ) (hd : 1 ≤ d) {c D : ℝ} (hc : 0 < c) (hD : 0 ≤ D) :
+  ∃ ε,
+    0 < ε ∧
+      ∃ N,
+        ∀ (a b : ℕ),
+          N ≤ a →
+            (2 * P + 4) * a ≤ b →
+              b ≤ A * a →
+                ∀ (l : FixedRank.Shape (d + 1)) (x w : Fin (d + 2) → ℝ),
+                  FixedRank.IsShape a b l →
+                    (∀ (i : Fin (d + 2)), 0 < x i ∧ x i ≤ 1) →
+                      Antitone x →
+                        x 0 = 1 →
+                          (∀ (i : Fin (d + 2)), c ≤ x i ^ a) →
+                            FixedRank.TiltIntegral.Calibrated a x w →
+                              (FixedRank.Contrast.Balanced x fun i => ↑b * w i - ↑(l i)) →
+                                (∀ (i : Fin (d + 2)), |↑b * w i - ↑(l i)| ≤ D * FixedRank.Weighted.scale d b a) →
+                                  FixedRank.Cluster.Gap x (FixedRank.Weighted.scale d b a) ε →
+                                    ↑a ^ (P * a) < ↑(FixedRank.coeff b a l)
+'FixedRank.Abundance.calibrated_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Abundance.many (d A P : ℕ) (hd : 1 ≤ d) {δ : ℝ} (hδ : 0 < δ) :
+  ∃ N,
+    ∀ (a b : ℕ),
+      N ≤ a →
+        (2 * P + 4) * a ≤ b →
+          b ≤ A * a →
+            ∀ (l : FixedRank.Shape (d + 1)),
+              FixedRank.IsShape a b l →
+                (∀ (i : Fin (d + 1 + 1)), δ * ↑a * ↑b ≤ ↑(l i)) → ↑a ^ (P * a) < ↑(FixedRank.coeff b a l)
+'FixedRank.Abundance.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Abundance.Magnitude, 13 theorem declarations
+Audited Abundance.Target, 16 theorem declarations
+Abundance audit passed for 29 theorem declarations in 2 modules

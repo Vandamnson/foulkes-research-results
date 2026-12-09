@@ -1,0 +1,322 @@
+Open Investigation map.pdf and RESTART.txt first. The ledger records dependencies and SHA-256 digests.
+
+For the adjacent comparison with last part at least two, read proofs/bottom-comparison.txt. Three-row results now cover third parts through 16. Read proofs/widths-eleven-sixteen.txt and run verify_widths.py inside the corresponding extracted package.
+
+See proofs/bottom-transfer.txt for the adjacent determinant lift. For three rows at third part ten read proofs/ten-comparison.txt and run verify_ten.py inside the extracted package in computations/. See proofs/odd_width.txt for the drafts at widths 11, 13 and 15.
+
+For two-row parity unimodality and three-row Foulkes with third part nine, read proofs/two-row-parity.txt and proofs/newton-nine.txt. The two reproduction packages are in computations/. The general transfer bounds start in proofs/strip-leading.txt.
+
+For exactly three rows with third part 8, start with proofs/eight-uniform.txt. The separate package in computations/foulkes-third-part-eight-reproduction.zip includes a runner for all nine transcripts. The general conjecture remains open.
+
+Read papers/foulkes-even-columns.pdf for the integrated even-gap
+proof and proofs/even-columns-checks.txt for its checks. For adjacent
+degrees and opposite-parity heights see proofs/parity-adjacent.txt.
+The note proofs/orthogonal.txt treats odd scalar comparisons. For
+the support filtration with arbitrary diagrams see proofs/many-conductor.txt.
+These are research drafts. The general conjecture is unresolved.
+
+Current research drafts, subject to independent review
+
+The ordinary Foulkes conjecture remains unresolved in this work.
+Earlier descriptions of outstanding ranges below are historical.
+For lambda=(L,r,2^k,1^h) the marked interpolation argument gives
+b>=a+k-1, including every k=1. See papers/foulkes-marked-hooks.pdf.
+The even-gap argument for k>=2 uses papers/foulkes-slice-bundle.pdf,
+proofs/bundle-map.txt and proofs/scalar-even.txt. An unrelated
+polarization has a kernel at (8,9), documented in proofs/bundle-map.txt.
+For all b>a with a sufficiently large, the candidate asymptotic proof
+for third part two is papers/foulkes-third-part-two-asymptotic.pdf.
+It gives no numerical cutoff. For more columns see proofs/odd-many.txt.
+Run check_bundle_map.py, check_bundle_kernel.py, check_odd_many.py
+and check_boundary_sign.py with python3 -B from proofs.
+
+Start with papers/foulkes-tall-columns.pdf for both new drafts and
+the earlier two-column and incidence inputs. For tails (2^k,1^(j-k))
+with 2<=k<=j<=a-2, the asymptotic arguments give a candidate proof
+for all b>a and r if k>=ca for a fixed c>0 and a sufficiently large.
+The first draft also treats 0<=r-s=o(k^2) as k grows, where
+s=a-j+binom(j-k+2,2). These are unreviewed arguments, with no
+effective threshold. Remaining ranges include k=o(a), r-s at least
+of order k^2 and o(a^2). In proofs run python3 -B check_column_slices.py
+and compare with column-slices-checks.txt. The separate first draft
+is papers/foulkes-column-slices.pdf.
+
+The 15-page draft papers/foulkes-column-bulk.pdf treats all heights
+2<=k<=j<=a-2 at once for a<b<=Ca and r-s>=epsilon*a^2, where
+s=a-j+binom(j-k+2,2), for sufficiently large a. It includes both
+walls. This unreviewed argument has no effective threshold. For the
+algebra run python3 -B check_column_bulk.py in proofs and compare
+with column-bulk-checks.txt. The next collection supplies its inputs.
+Some ranges r-s=o(a^2) and the full conjecture remain open here.
+
+Three new drafts are in papers/foulkes-two-growing-columns.pdf,
+followed by their 12-page Gaussian input. For the tail (2^k,1^(j-k))
+with 2<=k<=j<=a-2 and b>a, see the exact initial range in Sections
+1--3c of the first draft. The subsequent asymptotic arguments remain
+unreviewed, with no effective cutoff. Run in proofs with assertions on
+
+  python3 -B check_two_heights.py
+  python3 -B check_column_edge.py
+  python3 -B check_reverse_columns.py
+
+Compare with two-heights-checks.txt, column-edge-checks.txt and
+reverse-columns-checks.txt. The 42 pages come from two-heights.tex,
+column-edge.tex, reverse-columns.tex and long-columns.tex. The third
+draft covers b-k=o(sqrt(a/log a)) through the midpoint as a grows.
+The interior identity used with fixed heights is
+in tail-size-and-third-row.txt. This leaves unresolved cases for
+two comparable columns and the full ordinary conjecture.
+
+Read papers/foulkes-two-long-families.pdf for both long-column drafts.
+The second paper treats (L,r,2,2,1^(j-2)) with unbounded j. In addition
+to the unreviewed eventual claim, the finite comparison and incidence
+bound cover a<=64 and all b>=a. To reproduce this second family in
+proofs with assertions enabled use the following commands.
+
+  c++ -O3 -std=c++17 check_double_prefix.cpp -lgmpxx -lgmp -o check-double
+  ./check-double
+  python3 -B check_double_column.py
+
+See double-prefix-checks.txt and double-column-checks.txt. Compiler
+paths are in Section 13 of the first paper. The second paper has its
+own numbering. The general conjecture remains open in this work.
+
+For hook tails (L,r,2,1^(j-1)), read papers/foulkes-long-columns.pdf.
+The asymptotic argument is unreviewed and the constants are ineffective.
+An exact computation and the incidence bound cover all a<=64 in this
+family, for every b>=a. Reproduce in proofs with assertions enabled.
+
+  c++ -O3 -std=c++17 check_long_columns.cpp -lgmpxx -lgmp -o check-long
+  ./check-long
+  python3 -B check_long_columns.py
+  python3 -B check_hook_tail_algebra.py
+
+See Section 13 for compiler paths. The recorded outputs are in
+long-columns-checks.txt and long-columns-audit.txt. The computation
+does not cover other two-column tails or the full conjecture.
+
+The latest proof draft is papers/foulkes-growing-rank.pdf. It argues
+the ordinary Foulkes inequality for sufficiently large a whenever
+the number of boxes below the third row is <= c a^(2/3), for an
+unspecified absolute c>0, in arbitrary rank. This argument is
+unreviewed, with no numerical threshold. It does not prove the
+general conjecture. The new sections are also available separately
+as papers/foulkes-fourth-tail.pdf and papers/foulkes-schur-block.pdf.
+
+From proofs, with LaTeX, Poppler and Python with assertions enabled, run
+
+  sh assemble_unbounded.sh
+  python3 -B check_schur_block.py
+  python3 -B check_fourth_tail.py
+
+The combined PDF has 112 pages. Compare against schur-block-checks.txt
+and fourth-tail-checks.txt. These are finite tests of algebraic steps.
+The remaining notes below describe the earlier components.
+
+Start with papers/foulkes-fixed-rank-asymptotic.pdf. This unreviewed
+draft argues for eventual ordinary positivity at each fixed rank.
+Page 12 combines the cases. The cutoff is ineffective and may depend
+on rank. The general conjecture and the exact three-row problem remain
+unresolved. The separate Bernstein calculation on page 13 is optional.
+
+Rebuild the 83-page document and run the latest finite tests from
+proofs with LaTeX, Poppler and Python with assertions enabled.
+
+  sh assemble_fixed.sh
+  python3 -B check_fixed_comparable.py
+  python3 -B check_fixed_bulk.py
+  python3 -B check_fixed_unequal.py
+
+Compare fixed-comparable-checks.txt, fixed-bulk-checks.txt and
+fixed-unequal-checks.txt. The tests do not verify the analytic proof.
+
+Two further research drafts cover parts of the fixed-rank problem.
+Read papers/foulkes-fixed-bulk.pdf and papers/foulkes-fixed-unequal.pdf.
+With the rank-transition draft and Peng's theorem they argue eventual
+nonnegativity at fixed rank when lambda_2 >= c a^2 for fixed c>0 or
+lambda_3=o(lambda_2). They do not give a numerical threshold.
+Reproduce their finite checks from proofs with assertions enabled.
+
+  python3 -B check_fixed_bulk.py
+  python3 -B check_fixed_unequal.py
+
+Compare fixed-bulk-checks.txt and fixed-unequal-checks.txt. The checks
+do not certify asymptotic arguments. The drafts are unreviewed.
+
+Three-row proof draft, 6 December 2026
+
+Read papers/foulkes-three-row-asymptotic.pdf first. Page 2 gives
+the case split. The draft argues for all sufficiently large a,
+every b>=a and every shape with at most three rows. It does not
+give an effective cutoff or resolve unrestricted rank. It has
+not been independently peer reviewed.
+
+To rebuild from the proofs directory with LaTeX and Poppler, run
+
+  sh assemble_ternary.sh
+
+To check the three newest ingredients run
+
+  python3 -B check_ternary_high.py
+  python3 -B check_ternary_unequal.py
+  python3 -B check_ternary_small.py
+
+Use NumPy and leave assertions enabled. Compare the output with
+ternary-high-checks.txt, ternary-unequal-checks.txt and
+ternary-small-checks.txt. These are finite tests of proof ingredients.
+
+Ordinary Foulkes investigation, 5 December 2026
+
+The general conjecture remains open in this investigation. The papers and
+proofs directories describe uniform ranges. The computations directory
+includes the two complete ordinary multiplicity comparisons at (10,15)
+and (10,16), with their original archives preserved byte for byte.
+
+Start with papers/foulkes-bounded-third-part.pdf. Its argument applies
+to all partitions with third part at most s when a,s >= 2 and
+b >= max(2s(a-1),(s-1)(3a-2)). To check the sample incidence ranks
+run python3 -B check_higher_incidence.py from proofs with NumPy installed.
+
+Read papers/foulkes-incidence-threshold.pdf next. Its improved bound
+uses s=lambda_3>=2 and T=sum of all rows below row two. It suffices
+that b>=T+max(s(a-2),(2s-3)(a-1)+1-s), with b>=a for s=T=2.
+For all shapes with third part two, every a<=18 and b>=a is covered
+by this and proofs/two-odd-recurrence.txt. The unrestricted weighted
+sum in that note does not settle every individual multiplicity.
+
+The first negative reflected binary label is explained in
+proofs/ternary-low-width-support.txt. It does not give an ordinary
+counterexample. The files proofs/hook-incidence-lowering.txt and
+proofs/hook-incidence-quadratic.txt give the equivalent hook-tail
+rank test and the quadratic case. From proofs run
+
+  python3 -B check_incidence_threshold.py
+  python3 -B check_odd_pair_recurrence.py 63 18
+  python3 -B check_ternary_low_width.py 30
+  python3 -B check_hook_quadratic.py
+  python3 -B check_hook_lowering.py 7 --extra
+
+The full third-part-six result for three rows is in
+papers/foulkes-third-part-six.pdf. Its inputs are the two incidence
+papers, proofs/sixth-part-band.txt and the first two gap proofs.
+For reproduction in proofs run the following with assertions enabled.
+
+  python3 -B check_sixth_part_adjacent.py
+  python3 -B check_sixth_part_gap_two.py
+  python3 -B check_sixth_fixed.py
+  c++ -O3 -std=c++17 check_sixth_prefix.cpp -lgmpxx -lgmp -o /tmp/f6-prefix
+  /tmp/f6-prefix
+  /tmp/f6-prefix small
+  python3 -B audit_sixth_fixed.py
+  python3 -B check_sixth_general.py
+
+On Apple Silicon with Homebrew add -I/opt/homebrew/opt/gmp/include
+and -L/opt/homebrew/opt/gmp/lib for GMP. The small-gap scripts use
+SymPy. Compare the two C++ outputs with sixth-prefix-checks.txt
+and sixth-small-checks.txt, and the last script with sixth-general-checks.txt.
+
+For three rows with third part seven and all a<=b, read
+papers/foulkes-third-part-seven.pdf. It uses the incidence and
+adjacent results. Run these from proofs with assertions enabled.
+
+  python3 -B check_seventh_part_adjacent.py
+  c++ -O3 -std=c++17 check_seventh_prefix.cpp -lgmpxx -lgmp -o /tmp/f7-prefix
+  /tmp/f7-prefix
+  python3 -B check_seventh_general.py
+
+Compare against seventh-prefix-checks.txt and seventh-general-checks.txt.
+Use the same Homebrew flags as above if needed. The general checker
+builds check_seventh_cones.cpp with a compiler supporting __int128.
+
+For unequal lower rows read papers/foulkes-ternary-unequal.pdf.
+It gives eventual strict positivity for s=o(r), r=o(a^2), s>=c*a,
+and every b>a. Here lambda=(a*b-r-s,r,s). Together with Note F
+this gives eventual nonnegativity for s=o(r), r=o(a^2). Run
+python3 -B check_ternary_unequal.py with NumPy in proofs and
+compare to ternary-unequal-checks.txt.
+
+For all three-row shapes with both lower rows between fixed
+positive multiples of a^(3/2), read papers/foulkes-ternary-critical.pdf.
+The proof uses estimates in the next two papers. It covers every b>a
+for sufficiently large a, including the threshold density. From proofs
+run python3 -B check_ternary_critical.py with NumPy installed and
+compare to ternary-critical-checks.txt. Finite checks test identities
+and estimates on examples. The asymptotic arguments have not been
+independently peer reviewed and supply no explicit cutoff.
+
+See papers/foulkes-ternary-lower.pdf for the low-density argument
+when both lower rows have order a^(3/2). Run python3 -B
+check_ternary_lower.py in proofs and compare with ternary-lower-checks.txt.
+
+See papers/foulkes-ternary-bulk.pdf for a second three-row range.
+For a<b<=B*a with fixed B this includes liminf r*s/b^3 greater than
+zeta(3)^2/zeta(2)^3 and also r>=c*a^2, s>=c*a for fixed c>0.
+Here lambda=(a*b-r-s,r,s). With Note F this covers every third part
+asymptotically for r>=c*a^2 and bounded b/a. There is no effective
+cutoff. Run python3 -B check_ternary_bulk.py in proofs with SymPy
+and compare with ternary-bulk-checks.txt.
+
+For fixed rank the comparison extends to s=o(a) as a tends to
+infinity, with s the total size below row two. Read Notes F and G
+on pages 30-41 of papers/foulkes-growing-tail-bound.pdf. Note G
+includes a slowly growing rank range. No effective cutoff is given.
+For finite algebraic checks in proofs run
+
+  python3 -B check_ternary_transition.py
+  python3 -B check_rank_transition.py
+
+Compare with ternary-transition-checks.txt and rank-transition-checks.txt.
+Negative individual groups can occur. The proof estimates their sum.
+
+For the strongest unrestricted rank bound in this archive read
+papers/foulkes-growing-tail-bound.pdf, especially pages 20-29.
+The ordinary inequality holds eventually as a tends to infinity
+if the total number of boxes below row two is o(a/log a), in every
+rank. The argument has no explicit cutoff. Notes D and E use
+the earlier three, the small-deficit proof and the incidence theorem.
+
+  python3 -B check_central_tails.py
+  python3 -B check_short_rows.py
+
+Compare with central-tail-checks.txt and short-row-checks.txt. These
+finite checks concern the identities and do not prove uniformity.
+
+The earlier growing-tail bound in Note C is s=o(sqrt(a)), where s
+counts all boxes below the first two rows. See the combined file
+papers/foulkes-growing-tail-bound.pdf, in particular pages 15-19.
+The proof is asymptotic with no numerical threshold. Two further
+finite identity checks in proofs are
+
+  python3 -B check_schur_tails.py
+  python3 -B check_square_root_terms.py
+
+Compare with schur-tails-checks.txt and square-root-term-checks.txt.
+
+The growing-tail theorem is in papers/foulkes-growing-tails.pdf.
+It treats arbitrary ranks when the number of boxes below the second
+row is o(a^(1/4)), eventually as a tends to infinity. It has no
+explicit cutoff. Its two inputs are proofs/tail-size-and-third-row.txt
+and papers/foulkes-incidence-threshold.pdf. From proofs run
+python3 -B check_growing_tails.py for a separate finite check of
+the character identity. Compare with growing-tails-checks.txt.
+
+Additional ternary results and replay instructions appear in
+proofs/fifth-part-general.txt, proofs/sixth-part-adjacent.txt,
+proofs/sixth-part-gap-two.txt, proofs/seventh-part-adjacent.txt and
+proofs/ternary-orders-eleven-twelve.txt. Most symbolic verifiers use
+SymPy, and some also compile C++17. For the a=10 ternary interval
+15 <= b <= 49 compile computations/check_three_rows.cpp with C++17
+and assertions enabled. Compare its output with computations/three_rows.txt.
+
+The proofs/README.txt index also references full/ and ../ordinary-1016/.
+Those large computations are packaged in the two nested archives under
+computations. From that directory extract them into sibling folders with
+
+  unzip -q foulkes-ordinary-10-15-reproduction.zip -d ordinary-1015
+  unzip -q foulkes-ordinary-10-16-reproduction.zip -d ordinary-1016
+
+Follow ordinary-1016/REPRODUCE.txt for the complete arithmetic replay
+and the quick manifest check. The binary coefficient tables are regenerated
+from the supplied sources. The two existing archives retain their own
+internal checksums. To verify this outer snapshot, run
+shasum -a 256 -c SHA256SUMS.txt from the unpacked root.

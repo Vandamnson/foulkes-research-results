@@ -1,0 +1,185 @@
+Primitive transfers and the third part eight at every positive even gap
+6 December 2026 | Computer-assisted research draft for independent review
+
+Theorem. For positive a<b with b-a even, the coefficient of
+s_(ab-j-8,j,8) in h_b[h_a]-h_a[h_b] is nonnegative for every
+valid partition of that form. There is no bound on a,b or j.
+
+Section 1 gives a general change of basis and a transfer inequality
+for the signed Newton coefficients of newton-tail.txt. The proof at
+third part eight uses it with a fixed list of genuine transfers.
+The individual Newton coefficients need not have either sign.
+
+1. Changing the common exterior space
+
+Keep the notation of newton-tail.txt, including N=a+b even and
+a<b. For any cutoff c with w<=c<=a, put M=N-2c, u=a-c, v=b-c,
+so u+v=M and v-u is positive even. Define
+       Q_z=G(M,u+z)-G(M,u-z).
+Thus Q_0=0 and Q_(-z)=-Q_z. For z>=1 the Q_z are genuine by
+symplectic Lefschetz for U_(M-1), since the first exterior degree
+is closer to the middle and the two have the same parity. This
+includes the case where an index is outside its natural range.
+
+Extend the Newton coefficients by B_k=0 for w<=k<c. For h>=0
+write e_i(h) for the elementary symmetric polynomial in the 2h
+weights x^(+/- (M+1)), x^(+/- (M+3)), ..., x^(+/- (M+2h-1)),
+taking e_i=0 outside 0<=i<=2h. Then
+     sum_k B_k P_k = sum_(z=1)^c D_z Q_z,                        (1)
+ D_z=sum_(h=0)^(c-1) B_(c-h-1) (e_(h+1-z)(h)-e_(h-1-z)(h)).
+Indeed at k=c-h-1 the two exterior degrees in P_k are u+h+1
+and u+h-1 in dimension M+2h. Separate the extreme 2h weights
+from the M middle ones. In the second term replace i by 2h-i,
+using e_i=e_(2h-i). This gives sum_i e_i(h) Q_(h+1-i), as claimed.
+
+For 2<=z<=M there is a uniform transfer
+      T_z=[M-z+1]Q_(z-1)-[z]Q_z >= 0.                            (2)
+By Gaussian factorial cancellation the left side equals
+      [u]G(M+1,v-z+1)-[v]G(M+1,u-z+1).                           (3)
+Indeed [M-z+1]G(M,u+z-1)-[z]G(M,u+z) equals
+[u]G(M+1,u+z) by the identity
+ [M-z+1][u+z]-[z][M-u-z+1]=[M+1][u].
+Subtract the corresponding formula with u and v interchanged.
+The identity includes out-of-range indices by direct vanishing
+or by the equality at the last nonzero index.
+
+If u<z-1, the subtracted term in (3) vanishes. Otherwise take
+p=v-1, q=u-1, I=1 in the proof of low-twist.txt Section 3,
+formula (7). Its ambient dimension is I+p+q+2=M+1, so W=U_M.
+The two-node deletion argument there also works for I=1, since
+the interpolation is then ordinary interpolation in one variable.
+With S_i=Sym^i U_1^* it gives a surjection
+       wedge^(v-1) W^* S_(u-1) -> wedge^(u-1) W^* S_(v-1).
+Insert z-2 more constant vectors in both exterior factors.
+These insertions commute with the even contraction, and their
+images span the new target. Thus
+   wedge^(v-z+1) W^* S_(u-1) -> wedge^(u-z+1) W^* S_(v-1)
+is onto, with kernel character (3). This proves (2).
+
+Consequently genuine characters Y_2,...,Y_c may be used to change
+the coefficients D_z, provided c<=M. For each z perform
+  D'_z     += [z]Y_z,
+  D'_(z-1) -= [M-z+1]Y_z,                                        (4)
+starting with D'=D. The old sum equals the new one plus the
+genuine sum of Y_z T_z. It suffices that all D'_z be genuine.
+If c>M, Q_z=0 at z>M and one may simply drop those terms first.
+
+2. The fixed transfers for w=8
+
+Take a>=10, N>=40, c=10, M=N-20. Use B_k from newton-tail.txt
+at tau=(8) and k=0,...,7. The code recovers them from its virtual
+values at 0,...,7 using the triangular rule, without dividing.
+The table tab in newton_alt_eight.py defines Y_z. A record e:t
+in row z contributes t copies of [(10-z)M+e]. Additionally Y_8
+contains 4[2]G(M-9,2). All these characters are genuine for
+M>=20. The table is simply a certificate, with no interpolation
+or conjecture about a choice of transfers needed for its use.
+
+For example the last two rows have Y_10=[10] and
+Y_9=[M-12]+[M+6]. The transfer into row one uses
+Y_2=[8M+78]+[8M+82]. Applying (4) for all rows gives ten
+characters of M alone. The verification in Section 4 proves
+all ten genuine for every M>=20, finishing this range by (1).
+
+3. The finite ranks and the remaining finite triangle
+
+When a<=2 the subtracted plethysm has no three-row constituent
+by Pieri. For 3<=a<=9 and N>=40 use the actual ternary slice
+  Z(a,b)=slicez(b,a,8)-slicez(a,b,8)
+of check_occupied_ternary.py. Explicitly, let R_i(n,m) count the
+binary character in third-letter degree i of h_n[h_m], using
+all the true binary slots of nonnegative degree. Then
+ slicez(n,m,8)=R_8(n,m)-[2]R_7(n,m)+R_6(n,m).
+Multiplying by the two cross factors of the Weyl alternant gives
+this formula. Taking the binary first difference at weight
+ab-8-2j gives the required multiplicity for j>=8. The checker
+proves genuineness after adding
+            20 sum_(r=0)^7 [ab-8-2r+1].
+These extra irreducibles affect no eligible j. The use of the
+actual slice here avoids extending virtual alphabets beyond their
+range of validity. For N<40 the code checks all 134 pairs with
+a>=3 and ab>=24 directly, using every nonnegative weight <=ab-24.
+When ab<24 there is no such partition.
+
+4. Infinite sign verification
+
+Here are the degree bounds needed by the checker. Put m=M-20=N-40.
+A sequence has slope bound d if as a rational expression in x it
+is a linear combination of x^(tm) for t=-d,-d+2,...,d, with
+coefficients independent of m. Products add the bounds. For every
+fixed k the Gaussian G(N-i,k) has bound k by the factorial ratio.
+The virtual F_i(N-k) of newton-tail.txt has bound i by the cycle
+index. Thus at split k, the virtual Newton value has bound k.
+In the swapped orientation use G(N-i,N-k)=G(N-i,k-i).
+The triangular recursion preserves bound k for B_k because
+P_j(N,k) has bound k-j by the Gaussian formula. Each elementary
+factor in D_z has bound at most h+1-z, with matching parity, so
+D_z has bound d=10-z. Terms in (4) preserve this bound, including
+the extra Gaussian in Y_8. The fixed-a family has d=a by the same
+argument. At inner degree a the truncation is constant in m, and
+at inner degree b>=31 all relevant slots are genuine. The added
+brackets at ineligible weights also have bound a.
+
+For completeness we describe the finite verification algorithm
+used in newton_alt_eight.py. It uses project in check_third_hook.py
+and envelope in check_diagonal_layers.py. The following variables
+are local to the explanation. Write F_m for a sequence of bound d.
+At d=0 it is constant. Otherwise the generating function in t
+has denominator product_s(1-t x^s), s=-d,-d+2,...,d. Its numerator
+is computed by this product applied to F_0,...,F_(d+1). The last
+coefficient is checked to vanish. Partial fractions give F_m as
+the sum over s=d-2a of
+  x^(sm) p_s(x) / ( product_(j=1)^a (1-x^(-2j))
+                         product_(j=1)^(d-a) (1-x^(-2j)) ).
+Here p_s is the numerator evaluated at t=x^(-s), multiplied by
+(-1)^a x^(-a(a+1)), accounting for the positive powers in the
+other factors. Remove one factor 1-x^(-2) to obtain the binary
+first differences.
+
+Take R=2+max |i| over all exponents i in the nonzero p_s. Expand
+the remaining ratios at infinity, calling their coefficients at
+x^(R-i) the sequences V_s(i), zero for i<0. The multiplicity of
+weight h>=0 in F_m is therefore
+               sum_s V_s(R+sm-h).                              (5)
+For i>=2R the V_s are quasipolynomials of degree at most
+D=max(0,d-2). Indeed their denominators have d-1 factors and
+all poles are roots of unity. The numerator stops before 2R.
+The period used by minper is twice the least common multiple
+of the remaining cyclotomic orders in x^2 after cancellation.
+An extra factor 2 is harmless and keeps parity classes separate.
+For each residue class the code interpolates the polynomial
+in i-2R from D+1 values and takes the minimum of each coefficient
+among residue classes of the same parity. This gives a lower bound
+for i>=2R since the argument is nonnegative. Multiplication by
+D! times the common period to power D clears all denominators.
+
+Finally use consecutive distinct nonnegative slopes l<h together
+with 0. Lattice points between their rays have the form
+   (m,weight)=(X+Y,lX+hY+r),    X,Y>=0, 0<=r<h-l,
+by division with remainder. The last sector is (X,dX+Y).
+For each s the two linear coefficients in the argument of V_s
+in (5) have the same weak sign. Split each coordinate into
+values below R+2 and the two progressions of step two above
+that cutoff, including the cutoff. If an infinite coordinate
+has nonzero coefficient then the argument is either negative
+throughout or at least 2R throughout. In the latter case use
+the lower polynomial for the fixed parity. Constant arguments
+are evaluated exactly. On each infinite grid the resulting
+polynomial has degree at most D in each variable. The code
+checks that all initial mixed forward differences through those
+degrees are nonnegative, proving the bound everywhere by the
+binomial expansion. The fully finite rectangles are checked
+pointwise. This proves (5) nonnegative for all m and weights.
+
+5. Reproduction and scope
+
+Run python3 -B newton_alt_eight.py with assertions enabled. The
+expected output is newton-alt-eight-checks.txt. Positive row
+indices are z, negative indices denote the fixed a=-z families.
+The output triples give R, the common period and the number
+of infinite grids. The independent checks at N=40,42 compare
+the full strip identities against the actual ternary slices.
+
+The transfer argument of Section 1 works for general Newton tails.
+The present sign certificate applies to the single-row tail (8)
+and positive even gaps. It makes no claim for all tail sizes.

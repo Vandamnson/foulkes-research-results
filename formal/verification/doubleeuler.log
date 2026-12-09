@@ -1,0 +1,51 @@
+FixedRank.DoubleEuler.weight {D E t s : ℕ} (hd : 0 < D) (he : 0 < E) (a b : ℕ) (l : FixedRank.Shape 2) (ht : l 1 ≤ t)
+  (hs : l 2 ≤ s) :
+  ↑(FixedRank.weightCount a b fun i => ↑(l i)) ≤ (↑a + 1) * Real.exp (↑t / ↑D + ↑s / ↑E + 4 * ↑D + (↑D + 1) * (4 * ↑E))
+'FixedRank.DoubleEuler.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.DoubleEuler.cap {D E t a k : ℕ} (hd : 0 < D) (he : 0 < E) {l : FixedRank.Shape 2} (hk : k ≤ l 1)
+  (ht : l 1 ≤ k + t) :
+  ↑(FixedRank.CapSlice.cost a k l) ≤ (↑a + 1) * Real.exp (↑t / ↑D + ↑(l 2) / ↑E + 4 * ↑D + (↑D + 1) * (4 * ↑E))
+'FixedRank.DoubleEuler.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.DoubleEuler.recover {b : ℕ} {v : FixedRank.Shape 2} (hv : FixedRank.mass v = b) :
+  FixedRank.DoubleEuler.undo b (FixedRank.DoubleEuler.pair b v) = v
+'FixedRank.DoubleEuler.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.DoubleEuler.record_injective {a b : ℕ} {l : FixedRank.Shape 2} :
+  Function.Injective FixedRank.DoubleEuler.record
+'FixedRank.DoubleEuler.record_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.DoubleEuler.recorded {a b : ℕ} {l : FixedRank.Shape 2} (s : FixedRank.BinarySource.Config3 a b l) (q v : ℝ) :
+  ∏ z, FixedRank.DoubleEuler.value q v z ^ ↑(FixedRank.DoubleEuler.record s z) = q ^ l 1 * v ^ l 2
+'FixedRank.DoubleEuler.recorded' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.DoubleEuler.generating (a b : ℕ) (l : FixedRank.Shape 2) {q v : ℝ} (hq : 0 < q) (hv : 0 < v) :
+  ↑(FixedRank.weightCount a b fun i => ↑(l i)) * (q ^ l 1 * v ^ l 2) ≤ ∏ z, ∑ j, FixedRank.DoubleEuler.value q v z ^ ↑j
+'FixedRank.DoubleEuler.generating' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.DoubleEuler.geom_le {x : ℝ} (hx : 0 ≤ x) (hu : x < 1) (a : ℕ) : FixedRank.DoubleEuler.geom a x ≤ (1 - x)⁻¹
+'FixedRank.DoubleEuler.geom_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.DoubleEuler.geom_nonneg {x : ℝ} (hx : 0 ≤ x) (a : ℕ) : 0 ≤ FixedRank.DoubleEuler.geom a x
+'FixedRank.DoubleEuler.geom_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.DoubleEuler.powers {D : ℕ} {q : ℝ} (hd : 0 < ↑D) (he : q = Real.exp (-1 / ↑D)) (k : ℕ) : ∑ i, q ^ ↑i ≤ ↑D + 1
+'FixedRank.DoubleEuler.powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.DoubleEuler.geom_row {v x : ℝ} (hv : 0 < v) (hu : v < 1) (hx : 0 ≤ x) (hx' : x ≤ 1) (a k : ℕ) :
+  ∏ j, FixedRank.DoubleEuler.geom a (x * v ^ ↑j) ≤ FixedRank.DoubleEuler.geom a x * FixedRank.DoubleEuler.row v x k
+'FixedRank.DoubleEuler.geom_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.DoubleEuler.rectangular {D E : ℕ} {q v : ℝ} (hd : 0 < ↑D) (he : 0 < ↑E) (hq : q = Real.exp (-1 / ↑D))
+  (hv : v = Real.exp (-1 / ↑E)) (a k : ℕ) :
+  ∏ z, FixedRank.DoubleEuler.geom a (FixedRank.DoubleEuler.value q v z) ≤
+    (↑a + 1) * Real.exp (4 * ↑D + (↑D + 1) * (4 * ↑E))
+'FixedRank.DoubleEuler.rectangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.DoubleEuler.split_log {x y : ℝ} (hx : 0 ≤ x) (hx' : x ≤ 1) (hy : 0 ≤ y) (hy' : y < 1) :
+  Real.log (1 - x * y)⁻¹ ≤ x * Real.log (1 - y)⁻¹
+'FixedRank.DoubleEuler.split_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.DoubleEuler.row_pos {q : ℝ} (hq : 0 < q) (hu : q < 1) {x : ℝ} (hx : x ≤ 1) (k : ℕ) :
+  0 < FixedRank.DoubleEuler.row q x k
+'FixedRank.DoubleEuler.row_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.DoubleEuler.full {D : ℕ} {q : ℝ} (hD : 0 < ↑D) (he : q = Real.exp (-1 / ↑D)) (hu : q < 1) (k : ℕ) :
+  FixedRank.DoubleEuler.row q 1 k ≤ Real.exp (4 * ↑D)
+'FixedRank.DoubleEuler.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.DoubleEuler.row_le {D : ℕ} {q : ℝ} (hD : 0 < ↑D) (he : q = Real.exp (-1 / ↑D)) (hu : q < 1) {x : ℝ}
+  (hx : 0 ≤ x) (hx' : x ≤ 1) (k : ℕ) : FixedRank.DoubleEuler.row q x k ≤ Real.exp (x * (4 * ↑D))
+'FixedRank.DoubleEuler.row_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited DoubleEuler.Record, 16 theorem declarations
+Audited DoubleEuler.Rows, 5 theorem declarations
+Audited DoubleEuler.Rectangle, 6 theorem declarations
+Audited DoubleEuler.Cap, 4 theorem declarations
+DoubleEuler audit passed for 31 theorem declarations in 4 modules

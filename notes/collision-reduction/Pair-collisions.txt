@@ -1,0 +1,154 @@
+Pair collisions and the two-mark obstruction
+8 December 2026 | Research note, not a Lean formalization
+
+Fable 5.2 suggested extracting the last letter exactly and pointed out
+the obstruction to matching each profile with its transpose. Its raw
+answer is in fable65-insight.txt. The relative size calculation, direct
+rank tests, and the following collision criterion are a follow-up.
+There is no priority claim. The related binary double-root map occurs
+already in ../ordinary-1015/super-hook-canonical-jets.txt, equations (1)
+and (2). The three-row q-formula is already in three-row-gap.txt in
+that directory, with an argument for general positivity in
+weyman-three-row.tex.
+
+1. How much information must cross between the two profiles?
+
+Work over C with 2 <= a < b. In the coefficient of v^2 using the three
+letters x,y,v, write A,B for the source profiles (2),(1,1) and C,D
+for those target profiles. Letters A,B,C,D denote either spaces or
+their binary characters on diag(1,q), as appropriate. The transpose
+sends A into D since the two marks in a row occupy distinct columns.
+The map on A+B has the block form (0,P ; T,U), with P from B to C.
+For injectivity, T must be injective and U must induce an injection
+
+                 ker P  -->  D / T(A).
+
+Conversely these conditions suffice, by projecting any relation first
+to C and then to D/T(A). This is a criterion, not a proof of either
+condition.
+
+Write [k]=1+...+q^(k-1), [0]=0, [n,k] for a Gaussian binomial and
+N=a+b-2. The profile characters are
+
+ A = [N+1,a-1][b-1]              B = [N,a-2][b+1,2]
+ C = [N+1,b-1][a-1]              D = [N,b-2][a+1,2].
+
+The total excess S=C+D-A-B has the previously computed formula
+ q^a [b-a][a-1][b-1][N]! / ([a]![b]!).
+Subtracting C from B and using
+ [a][b+1]-[2][a+b-1] = q^2 [a-2][b-1]
+gives
+ B-C = q^2 [N]! [a-2][b-1] / ([a-2]! [b-1]! [2][a]).
+Consequently
+
+              q^(a-2) [2][b-a](B-C) = [a-2][b] S.
+
+At q=1 the unavoidable dimension of ker P is at least
+         dim B - dim C = b(a-2)/(2(b-a)) times S(1).
+At adjacent degrees this factor is (a+1)(a-2)/2. This quantifies
+the failure of profile-by-profile matching. It is not a lower bound
+on the kernel of the full map. At (3,4) the dimensions are 45,50,40,60.
+P has rank 40, T has rank 45 and the whole map has rank 95.
+Thus all ten lost dimensions survive in a quotient of dimension 15.
+The orbit matrix tests are modulo 1009. The indicated ranks reach
+the relevant dimension upper bounds, so the same ranks hold over Q.
+
+2. An exact criterion in arbitrary transverse dimension
+
+Fix two binary variables X,Y and d further variables Z. Write each of
+b input linear forms as l_i(X,Y) + z_i(Z). Put
+
+  f = product l_i,        g = sum_i z_i product_(j != i) l_j.
+
+These are precisely the coefficients of transverse degrees zero and one
+of the product. Let Q be invariant under simultaneous slot permutations,
+homogeneous of degree a in each pair (l_i,z_i), of total z-degree s.
+Assume b>=2. Then Q is a polynomial in the coefficients of f and g
+if and only if it passes the following tests. In slots 1 and 2 put
+
+     l_1 = l + t m,    l_2 = l - t m,
+     z_1 = p + u,      z_2 = p - u,
+
+where l,m are arbitrary binary linear forms and p,u arbitrary transverse
+linear forms. For each k the homogeneous part in u of degree k must be
+divisible by t^k as a polynomial in all the variables. By symmetry one
+pair suffices. Equivalently take the coefficients of t^j u^alpha for
+j < |alpha|. Only j and |alpha| of equal parity need to be checked.
+
+Proof. Necessity follows because f is independent of u, and g contains
+u only in the combination -2t m u product_(i>=3) l_i. For sufficiency
+first work over the open set of binary f with simple roots. There the
+b forms f/l_i are a basis in degree b-1, by evaluation at the b roots.
+Thus every g has a unique tuple of z_i for each factorization of f.
+Changing the factorization permutes slots and rescales the pairs by
+constants of product one. Q is unchanged. In a monic root chart with
+a leading constant, interpolation expresses Q as a symmetric rational
+function of roots and hence as a rational function R(f,g). The only
+denominators on that chart are the leading constant and differences
+of roots. Varying the binary coordinate chart rules out any pole at
+a simple-root form. The zero form is of codimension b+1. Therefore the
+only possible divisorial pole is the discriminant, irreducible since
+its generic element is l^2 times a squarefree form of degree b-2.
+
+Test the generic double-root divisor on the displayed family, taking
+l,m independent and the other factors simple and away from l. For
+a fixed generic g the interpolation coordinates p, t u, and z_i for
+i>=3 are regular at t=0. Indeed their binary coefficient vectors there,
+up to nonzero constants, are
+
+    l F,    m F,    l^2 F/l_i  (i>=3),     F=product_(i>=3) l_i.
+
+These are a basis by evaluation at the roots of F and independence
+of l,m. The divisibility conditions now make Q regular on substituting
+u=(t u)/t. A pole of R along the discriminant would remain a pole on
+this family, whose specialization dominates that divisor with g free
+and whose discriminant vanishes to order two. Thus R has no divisorial
+pole and is a polynomial in the affine coefficient ring, a UFD.
+Scaling one whole pair and then scaling all z_i shows that R has
+degree a-s in f and s in g. In particular the kernel of the tests is
+zero for s>a. This also proves that the pullback from the f,g part
+of the source is injective, by the open-set interpolation. QED.
+
+3. The exact quotient and the limitation
+
+For s=2 the only test is the degree-two part in u at t=0. With p=0
+and all remaining z_i=0 this is evaluation at coincident binary factors
+with opposite transverse marks. Its image is the entire space of
+polynomials homogeneous of degree 2a-2 in l, quadratic in u, symmetric
+and of degree a separately in the other b-2 binary slots. Indeed the
+profile D allows arbitrary symmetric products of the two marked
+slots of bidegree (a-1,1) and an arbitrary symmetric residual factor.
+Restriction to the diagonal spans every monomial of bidegree (2a-2,2)
+by splitting it into two monomials of bidegree (a-1,1), symmetrizing
+and adjusting a nonzero scalar. The kernel is precisely the image of
+the f,g sector by section 2. On the remaining source sector, linear
+in the transverse quadratic coefficient h, the test is exactly
+
+                   A(f;h) |--> A(l^2 F; -u^2 F).
+
+In this formula u^2 is the quadratic form in the transverse variables.
+This recovers the binary double-root map, now directly as a quotient.
+In particular, for d=1 the map from B to C+D accounts for the entire
+kernel of the collision test. The other profile must be tested in the
+quotient, which explains why P alone can lose rank.
+
+For general s, quotienting out the f,g part gives an exact test of the
+remaining source on the collection of low-order collision coefficients.
+The tests need not be independent or jointly surjective onto the
+ambient coefficient spaces. No argument here controls all the higher
+source terms, proves their injectivity, or compares all Schur
+multiplicities. A kernel of the canonical map need not contradict
+ordinary Foulkes. The fixed-rank asymptotic assertion remains open in
+this investigation.
+
+Reproduction with Python 3 (standard library), from this directory:
+  python3 check_fable65.py
+  python3 check_fable65_map.py
+  python3 check_fable65_jets.py
+
+The first checks extraction by an independent full Weyl expansion on
+339 partitions at ranks 3 and 4, and the polynomial identity for 60
+degree pairs. The second builds the actual two-mark orbit matrix.
+The third computes the ranks of collision constraints modulo 1009 in
+34 cases with d from 1 through 3. These finite tests are separate from
+the argument above. Raw output is saved alongside each script.

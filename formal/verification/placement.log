@@ -1,0 +1,121 @@
+FixedRank.Placement.regroup {d g : ℕ} {l : FixedRank.Shape (d + 2)} (n : ℕ) (hg : 1 ≤ g) (hl : Antitone l)
+  (hu : l 2 ≤ g) : FixedRank.Errors.errorSum n g l = ∑ s, FixedRank.Placement.grouped n g l ↑s
+'FixedRank.Placement.regroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Placement.fiber_sum.{u_1} {T d : ℕ} {u : Multiset (ℕ × ℕ)} {R : Type u_1} [AddCommMonoid R]
+  (p : FixedRank.Layers.Core T T (d + 2)) (hp : FixedRank.Placement.tags ↑p = u)
+  [Fintype (FixedRank.Radial.Words.ProdLabel (FixedRank.Placement.tagMult u) (FixedRank.Placement.tagDegree u) d)]
+  (F : FixedRank.Shape d → R) :
+  ∑ s with FixedRank.Placement.tags ↑s = u, F (FixedRank.tail (↑s).sum) =
+    ∑ y, F (FixedRank.Radial.Words.prodWt (FixedRank.Placement.tagMult u) (FixedRank.Placement.tagDegree u) y)
+'FixedRank.Placement.fiber_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Placement.saving {d a b n g C H : ℕ} {l : FixedRank.Shape (d + 2)} {s : Multiset (FixedRank.Shape (d + 1))}
+  (ha : a ≤ n) (hg : a ≤ g) (hab : a < b) (hl : Antitone l) (hs : ∀ w ∈ s, 2 ≤ FixedRank.mass w)
+  (he : FixedRank.Errors.remainder n g l s ≠ 0)
+  (hsep : 5 * FixedRank.mass (FixedRank.tail (FixedRank.tail l)) + H + FixedRank.Placement.buffer a (l 1) C ≤ a) :
+  ∃ m t u,
+    m ≤ 2 ∧
+      FixedRank.Placement.Erasure g m s t u ∧
+        ∀ z ≤ (FixedRank.Placement.positives t).sum 0 + H,
+          ∃ N,
+            N + z + a = l 1 ∧
+              FixedRank.Layers.active a b (l 1) (N + z) 1 ∧
+                (a + 2) ^ C *
+                    Nat.card
+                      (FixedRank.Errors.ScalarFiber (2 - m) (FixedRank.Placement.scalars t).card
+                        (FixedRank.Placement.scalars t).sum
+                        (FixedRank.Errors.singles (2 - m) (FixedRank.Placement.scalars t))) ≤
+                  FixedRank.noOnesCount N
+'FixedRank.Placement.saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Placement.packet_saving {d a b n g T C H : ℕ} {l : FixedRank.Shape (d + 2)}
+  (p : FixedRank.Placement.CoreSet T d) (ha : a ≤ n) (hg : a ≤ g) (hab : a < b) (hl : Antitone l)
+  (hne : ∑ s ∈ FixedRank.Placement.packet p, FixedRank.Placement.grouped n g l ↑s ≠ 0)
+  (hsep : 5 * FixedRank.mass (FixedRank.tail (FixedRank.tail l)) + H + FixedRank.Placement.buffer a (l 1) C ≤ a) :
+  ∃ m t u,
+    m ≤ 2 ∧
+      FixedRank.Placement.Erasure g m (↑p) t u ∧
+        ∀ z ≤ (FixedRank.Placement.positives t).sum 0 + H,
+          ∃ N,
+            N + z + a = l 1 ∧
+              FixedRank.Layers.active a b (l 1) (N + z) 1 ∧
+                (a + 2) ^ C *
+                    Nat.card
+                      (FixedRank.Errors.ScalarFiber (2 - m) (FixedRank.Placement.scalars t).card
+                        (FixedRank.Placement.scalars t).sum
+                        (FixedRank.Errors.singles (2 - m) (FixedRank.Placement.scalars t))) ≤
+                  FixedRank.noOnesCount N
+'FixedRank.Placement.packet_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Placement.uniform_packet_bound (d : ℕ) :
+  ∃ K,
+    0 ≤ K ∧
+      ∀ (T : ℕ) (p : FixedRank.Placement.CoreSet T d) (l : FixedRank.Shape (d + 2)) (n g : ℕ) (U : ℤ),
+        0 ≤ U →
+          FixedRank.Placement.tests p l U →
+            |∑ s ∈ FixedRank.Placement.packet p, FixedRank.Placement.grouped n g l ↑s| ≤ K * U
+'FixedRank.Placement.uniform_packet_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Placement.peak_bound (d : ℕ) :
+  ∃ K,
+    0 ≤ K ∧
+      ∀ (n g : ℕ) (l : FixedRank.Shape (d + 2)),
+        1 ≤ g →
+          Antitone l →
+            l 2 ≤ g →
+              |FixedRank.Errors.errorSum n g l| ≤
+                K *
+                  ∑ p ∈ FixedRank.Placement.relevant (2 * FixedRank.mass (FixedRank.tail l)) n g l,
+                    FixedRank.Placement.peak p l
+'FixedRank.Placement.peak_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Placement.comparison (d : ℕ) :
+  ∃ K,
+    0 ≤ K ∧
+      ∀ (a b : ℕ) (l : FixedRank.Shape (d + 2)),
+        1 ≤ a →
+          a ≤ b →
+            Antitone l →
+              l 2 ≤ a →
+                K * (FixedRank.Placement.peakSum a b l + FixedRank.Placement.peakSum b a l) ≤
+                    FixedRank.Boundary.gainSum (FixedRank.mass (FixedRank.tail l)) a b (l 1)
+                      (FixedRank.tail (FixedRank.tail l)) →
+                  FixedRank.coeff a b l ≤ FixedRank.coeff b a l
+'FixedRank.Placement.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Placement.relevant_saving {d T a b n g C H : ℕ} {l : FixedRank.Shape (d + 2)}
+  {p : FixedRank.Placement.CoreSet T d} (hp : p ∈ FixedRank.Placement.relevant T n g l) (ha : a ≤ n) (hg : a ≤ g)
+  (hab : a < b) (hl : Antitone l)
+  (hsep : 5 * FixedRank.mass (FixedRank.tail (FixedRank.tail l)) + H + FixedRank.Placement.buffer a (l 1) C ≤ a) :
+  ∃ m t u,
+    m ≤ 2 ∧
+      FixedRank.Placement.Erasure g m (↑p) t u ∧
+        ∀ z ≤ (FixedRank.Placement.positives t).sum 0 + H,
+          ∃ N,
+            N + z + a = l 1 ∧
+              FixedRank.Layers.active a b (l 1) (N + z) 1 ∧
+                (a + 2) ^ C *
+                    Nat.card
+                      (FixedRank.Errors.ScalarFiber (2 - m) (FixedRank.Placement.scalars t).card
+                        (FixedRank.Placement.scalars t).sum
+                        (FixedRank.Errors.singles (2 - m) (FixedRank.Placement.scalars t))) ≤
+                  FixedRank.noOnesCount N
+'FixedRank.Placement.relevant_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Placement.Absorb, 3 theorem declarations
+Audited Placement.Transverse, 7 theorem declarations
+Audited Placement.StripLists, 14 theorem declarations
+Audited Placement.Decompose, 22 theorem declarations
+Audited Placement.Erase, 24 theorem declarations
+Audited Placement.Functional, 15 theorem declarations
+Audited Placement.Marked, 19 theorem declarations
+Audited Placement.Base, 8 theorem declarations
+Audited Placement.Tags, 22 theorem declarations
+Audited Placement.Budget, 13 theorem declarations
+Audited Placement.Collapse, 5 theorem declarations
+Audited Placement.Fiber, 3 theorem declarations
+Audited Placement.Group, 4 theorem declarations
+Audited Placement.Saving, 6 theorem declarations
+Audited Placement.Regroup, 8 theorem declarations
+Audited Placement.Classes, 5 theorem declarations
+Audited Placement.PacketBound, 6 theorem declarations
+Audited Placement.Test, 5 theorem declarations
+Audited Placement.PacketSaving, 2 theorem declarations
+Audited Placement.PacketTotal, 5 theorem declarations
+Audited Placement.Estimate, 5 theorem declarations
+Audited Placement.Best, 5 theorem declarations
+Audited Placement.Comparison, 3 theorem declarations
+Placement audit passed for 209 theorem declarations in 23 modules

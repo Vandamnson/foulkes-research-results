@@ -1,0 +1,52 @@
+Independent check of ten_high.py
+6 December 2026
+
+I checked the projected numerators, the envelope construction,
+the grid boundaries and their match with ten_odd_low.py. The
+Y_4 offset tables agree exactly, with a further direct character
+comparison at M=27,31,55. I found no error in the proof method.
+I did not rerun the full high-row grid calculation.
+
+For i=5,...,12 the signed extension to M=0,...,i+1 is legitimate.
+The virtual Z(l) is defined there, G(M,l-j) is zero for l-j>M,
+and [M-z] uses the signed bracket. Each e in a translated
+transfer is odd. Its exponent parity is iM, as required for
+the corrected row of parity i(M-1). At odd M the test only
+needs even weight indices.
+
+At weight E=H-1 the projection, after deleting a denominator
+factor 1-x^(-2), gives mu_H. Multiplying the projected numerator
+by x^(-2)-1 gives mu_(H+2)-mu_H, also valid at signed H=-1.
+The upper test divides instead by 1+x^(-2), giving the exact
+alternating sum starting at H and proceeding upward. Each
+uncancelled denominator factor of order d in q=x^(-2) contributes
+period dividing 2d in the weight index. minper cancels factors
+Phi_d(x^2) by exact division. Even if all factors of order two
+in q cancel before the upper test, taking the lcm with 4
+restores its possible period. The pole order is at most i-1
+at q=1 and floor(i/2)+1<=i-1 elsewhere, so D=i-2 suffices.
+The numerator degree in the table variable is at most 2T-5.
+
+The lower sector has M=x+y+3 and H=y-1, giving all odd
+-1<=H<=M-4. Since mu_(-1)=-mu_1, the first comparison proves
+mu_1>=0. The last comparison reaches length M-2. The upper
+sectors cover E>=M-3. Between slopes l<h, write E+3-lM
+as (h-l)y+r' with 0<=r'<h-l, and take x=M-y. The final
+ray handles E+3>=iM directly. Thus the upper prefixes start
+at H=M-2. One may pair down to this endpoint from above and
+pair up to the odd N near M/2 from below. The endpoints are
+distinct for M>=31 and all remaining singles are in [N,M-2].
+
+In the upper forms the constant lies between T+2 and T+3.
+In the lower forms it is T+2+3u, with slopes u,u-1. Negative
+active directions occur only at u<=0 there, and positive ones
+only at u>=1. Thus at cut=T+5 every active term either vanishes
+or stays in the tail t>=2T, including u=0,1. The two-step grid
+increments preserve both M and E parity, and keep each index
+parity fixed. The scaled coefficientwise minimum at fixed parity
+is a lower bound since t-2T>=0. Its degree in each varying
+coordinate is at most D. Inactive terms are constant. Mixed
+forward differences of this lower polynomial therefore suffice.
+The unbounded y direction in the last upper sector may include
+M<31, but there every active index is negative and the extra
+checks are harmless.

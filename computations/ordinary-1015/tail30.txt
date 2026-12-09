@@ -1,0 +1,10 @@
+1 rows: equal=1 residue_above=0 failures=0
+2 rows: equal=75 residue_above=0 failures=0
+3 rows: equal=101 residue_above=1474 failures=0
+4 rows: equal=146 residue_above=11219 failures=0
+5 rows: equal=200 residue_above=39710 failures=0
+6 rows: equal=253 residue_above=86499 failures=0
+7 rows: equal=323 residue_above=135600 failures=0
+8 rows: equal=442 residue_above=169782 failures=0
+9 rows: equal=658 residue_above=181690 failures=0
+10 rows: equal=1019 residue_above=174502 failures=0

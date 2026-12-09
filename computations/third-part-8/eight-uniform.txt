@@ -1,0 +1,239 @@
+Three-row Foulkes with third part eight
+6 December 2026 | Computer-assisted proof draft in characteristic zero
+
+Theorem. Let 1<=a<=b and let (ab-j-8,j,8) be a partition. Its
+Schur coefficient in h_b[h_a]-h_a[h_b] is nonnegative.
+
+Here is the division of the proof. At a=b the assertion is equality.
+For a<=2 use Pieri. For positive even d=b-a use newton-alt-eight.txt
+and its audit. For odd d<=21 use eight-fixed.txt and its audit.
+The three-row incidence theorem in incidence-threshold.tex with
+s=T=8 applies for b>=13(a-1)+1. The note incidence-eight-audit.txt
+gives a direct three-variable proof of this step. It remains to handle
+                    23<=d<=12a-13, d odd.                         (1)
+The calculation at the end covers 3<=a<=54. Sections 1 to 3 below
+give a common reduction for a>=13. Sections 4 and 5 prove the
+result throughout (1) for a>=55 by a finite check of polynomial
+coefficients. This proof does not require the speculative odd
+exterior comparisons or a new rank statement for the canonical map.
+
+1. Tables depending on the gap
+
+Use exactly Z, H_i, B_i, P, q=t^2, T=t^a and D_i from eight-fixed.txt
+Section 1. Set Y=t^d, X=a+d, w=2a+d-8. The same decomposition
+holds with the following tables, one per odd residue of d modulo 4.
+      Z=H_4 R/((1-q)D_6) + sum_(i!=4) H_i sum_j c_ij [2a+j].    (2)
+For i!=4 write sum_j c_ij t^j=C_i(Y,t)/D_(m_i), where m_i is
+2 at i=2,6 and 3 at i=3,5 and zero elsewhere.
+
+The Python file eight_uniform.py specifies the tables completely.
+Use extract(8,d,4) at d=181,183 for the two residues. Multiply
+the row shift polynomials by D_(m_i) and the central numerator E
+by 1-q to get C_i and R. Split each t-exponent into vd+k by
+rounding its quotient by d to the nearest integer v, replacing
+t^(vd+k) by Y^v t^k. The first index in an outer table records
+the interval slope 2. In R it is the actual T-exponent. The
+construction is only a way to propose coefficients.
+
+The checker verifies the normalized identity in eight-fixed.txt,
+with (1-q)E replaced by R, for each odd d from 23 through 89.
+These are 17 distinct Y-values for each class. Both sides have
+Y-degrees between 0 and 16 over the rational function field
+in T,t. In P there are at most eight factors involving Y^2 in
+each summand, even after swapping, by the slot count. The B_i
+range from i to 16-i. Each outer numerator has |v|<=i, which
+also handles the reciprocal term in an interval. The bound for R
+is |v|<=4. This proves (2) identically. The checker also verifies
+the antisymmetry R(T,Y,t)=-t^44 R(1/T,1/Y,1/t) and the appropriate
+parities, giving a reciprocal central quotient with even exponents.
+
+For clarity the outer divisions are exact for all d in question.
+At each fixed v the sum of the numerator coefficients is zero
+when m_i>0. All shifts at that v have the same parity. Thus the
+factor 1-q cancels separately at each v. The remaining factors
+are distinct simple cyclotomic factors except possibly q=1, at
+which two may remain. Alternatively for the full D_(m_i), use
+moments of order 0 through floor(m_i/n)-1 at primitive q-roots
+of order n, as in eight-fixed.txt. On each class d modulo 12
+these are polynomial in d of degree at most the moment order.
+Three exact divisions per class in 23..103 suffice, as checked.
+
+Every c_ij is nonnegative, and at i=2 each is at most 9. For
+m_i=0 the claim is immediate from the tables. Otherwise group
+the numerator by v. Between complete groups of breakpoints vd+k,
+the sum is affine in (d,j) at fixed residues modulo 12.
+Indeed the coefficients of 1/D_(m_i) are quasipolynomial on
+nonnegative indices, of degree at most two, with the quadratic
+part independent of the class at m_i=3. In using this argument
+one must also allow individual terms from a fixed v to start at
+different breakpoints. For any v with only part of its terms
+active, j-vd is confined to a fixed finite interval. At either
+endpoint of a residue progression in a moving interval it is
+constant for such a v. More precisely, between consecutive
+breakpoints with the same v every tested j-vd is constant as d
+increases by 12, while all other groups are entirely active or
+entirely absent. Between groups of different slopes all groups
+are complete, so the quadratic part cancels by the zero sums.
+This is the affine property needed at the endpoints.
+
+For d>=81 breakpoints are ordered by v then k since |k|<=26.
+Intervals between different v have length at least 12. In these
+intervals the first and last j of each residue suffice by affinity.
+For equal v the code needs to check every j whenever a quadratic
+could remain. At fixed v the consecutive breakpoint distances
+in the tables are at most 24, so the first and last twelve
+positions cover the interval. The test uses each odd d in 81..91
+and the increments at d+12, shifting each endpoint with its own
+slope. Increments are nonnegative and are zero at i=2. Outside
+the breakpoints the polynomial is zero by exact divisibility.
+The smaller d are checked directly. The first and last terms of
+the disjoint v=-3 group in row 3 are obtained by exact division
+of that group alone.
+
+2. Regularity at roots of unity
+
+Put E=R/(1-q). Use the costs (2) in eight-fixed.txt, the same
+directions, and at most one rule per n=3,4,5,6 with a nonnegative
+integer multiplicity. The bonus is genuine by the argument there.
+Here a>=13, so u>=9 and v>=10 in that notation, which is sufficient
+even for the largest L<=10 at i=2. The possible last positive
+term in the cost formula then still has positive exponent.
+
+The function poles checks the following. On R the required orders
+at n=1 and 2 are 7 and 3, and the order at n=3 is initially at
+least one. Moments of order j are polynomials of degree at most
+j in each variable once a mod n and d mod lcm(4,2n) are fixed.
+The indicated rectangular grids have at least j+1 values along
+each axis. At n=4,5 a single representative per class suffices
+for the constant residue of E, since 1-q is invertible there.
+At n=6 choose its correction on a mod 6 and d mod 12. It has
+multiplicity one if present. For n=3 the remaining first moment
+is affine jointly in a and d on these same classes. At a root
+of order three division by 1-q preserves this affine test since
+the numerator already vanishes. The matching order-three cost
+numerator has constant first moment on the class, due to its
+vanishing factor 1-q^6. Three points with displacements (0,0),
+(6,0),(0,12) certify the affine multiplier, with nonnegative
+increments bounded by 6 and 12 respectively. No order-four
+or order-five rule affects the order-three test. As before
+all costs are regular at q=1,-1.
+
+This proves regularity and integrality after the costs. The upper
+bound on their total first difference at t^(-2h) is X+60, and
+zero at h>X+6. The order-four and order-six rules each cost at
+most one and the order-five rule at most ten. The order-three
+count plus twelve is at most X+60 by the three-point test.
+The support and single-rule estimates follow from eight-fixed.txt
+Section 3, with u>=9 as above.
+
+3. Paying for negative lengths
+
+For i=1,2,3 a negative length -r in row i is absorbed by
+subtracting [r]G(w,4-i) from the central quotient. Indeed H_i
+embeds in H_4 tensor wedge^(4-i) U_(w-1) by the exterior
+coproduct, since multiplication back is a nonzero scalar.
+All other rows have nonnegative lengths. The row support checks
+give these complete bounds.
+  i=1. Two possible lengths with r<=d-2a-2.
+  i=2. Each odd r<=2d+3-2a occurs at most nine times.
+  i=3. At most eleven lengths, each at most nineteen times,
+       with r<=3d+10-2a. Only the v=-3 group can be negative.
+These charges are genuine characters. We bound their combined
+multiplicity at weight 2h for a>=55. Put g=2X-h.
+
+For row one the top weight in G(w,3) is 3w-9. To contribute after
+tensoring with [r], a constituent of highest weight z must satisfy
+|2h-r+1|<=z<=2h+r-1. There are at most 2h+1 choices on the
+parity lattice. Its depth l=(3w-9-z)/2 is at most g, giving
+also at most g+1 choices. Its multiplicity is at most 1+l/6.
+Indeed for l up to the midpoint of the rectangle, multiplying the
+Gaussian by 1-q leaves the partitions with parts 2 and 3 minus
+three translates. The products of two numerator powers start above
+the midpoint. Solutions of 2x+3y=l have y in one class modulo two.
+
+For row two the top weight is 2w-4. Writing r=2d+3-2a-2j, j>=0,
+a contributing constituent has depth at most g-a-9-j. There are
+at most min(d+2,g+1) lengths and at most min(2h+1,g+1) possible
+constituents per length, each with multiplicity one by the exterior
+square formula. Row three costs at most 209, and only for h<=2d
+by the top weight w+r-2. All costs from negative lengths vanish
+at h>2X. For h<=X, use g<=2X, d+2<=X and X>=78. For h>=X the
+row-three contribution requires g>=2a. Summing the preceding
+bounds gives the following convenient total, including pole costs,
+             32 X(h+1) + X+60         for 0<=h<=X,
+             32 (g+1)^2 + X+60        for X<=h<=2X.               (3)
+Either bound at the common boundary is valid.
+
+4. The central first difference and the leading range
+
+Group the monomials of R as c T^(-2i) Y^(-v) t^k. For each (i,v)
+let g_iv(z)=sum c p((z-k)/2), where p is the ordinary partition
+count with parts 1 through 6, zero at negative or nonintegral
+arguments. The raw first difference at t^(-2h) is exactly
+                   sum_(i,v) g_iv(2ia+vd-2h).                   (4)
+The coefficient tables give -26<=k<=70. Each g_iv is polynomial
+of degree at most five on each class mod 120 for z>=70,
+by the factorization of D_6.
+
+At h>2X only groups (3,4),(3,2),(2,4) can contribute by the
+minimum exponents and the bounds a>=55,d>=23. The first two
+give f(z)-f(z-2d), z=6a+4d-2h, f=g_(3,4). This f vanishes
+below 18, and at every even z>=18 one has f(z)-f(z-2)>=1.
+The test is direct below 72 and then checks the initial forward
+differences through degree five on each class of step 120.
+The remaining group contributes -1 only at h=2X+1, where
+z=2a-2>=108, and otherwise zero. This settles the leading range.
+
+5. A homogeneous sign certificate for the unbounded region
+
+To minorize each g_iv for z>=0 interpolate each parity-eligible
+residue polynomial in powers of z from six values starting in
+[120,239], with step 120. Take the minimum of each coefficient
+over these classes. Lower the constant further if necessary by
+the largest deficit on 0<=z<=71 of the required parity. At z<=0
+use a constant lower bound by testing -26 through zero and taking
+the minimum with zero. In both bounds use integer scale
+                       S=5! 120^5.
+Thus the only cuts needed are the signs of 2ia+vd-2h. This
+avoids subdividing a three-dimensional lattice by all periods.
+
+Introduce a homogenizing coordinate u. In the section a=1 the
+region to be checked is
+ 0<=d<=12,   0<=h<=2+2d,   0<=u<=min(1/55,d/23).
+The original points give (1,d/a,h/a,1/a). Cut the base (d,h)
+at all lines h=i+vd/2, also h=0,1+d,2+2d. Split the d-axis at
+all intersections and at 23/55. Between cuts the lines are in
+fixed order, and the roof is affine. Split consecutive strips
+into two triangles, discarding degeneracies. Over a triangle
+with ordered vertices A,B,C write 0 and 1 for floor and roof.
+The tetrahedra are
+   A0 A1 B1 C1,    A0 B0 B1 C1,    A0 B0 C0 C1.
+These cover by splitting a vertical fiber successively by
+the three barycentric contributions to its height. Zero-height
+steps can be dropped. All vertices are scaled to integer rays.
+The code checks weak sign consistency of every required form.
+
+On each tetrahedron subtract the appropriate bound (3) from
+the polynomial lower bound for (4), homogenizing to degree five
+in a,d,h,u. Check its symmetric five-linear polarization on every
+multiset of five vertex rays. For a term z^j u^(5-j) the value
+is the coefficient of y^j in product_(rays)(u+y z) divided by
+binom(5,j). For a product of two linear forms times u^3 use
+the average over the twenty ordered distinct positions. The
+checker multiplies by 10S, so all operations are integral.
+The 410 tetrahedra give 45,920 nonnegative evaluations in the
+two classes of d. Multilinearity and nonnegative ray coefficients
+then prove the bound everywhere. Thus after paying both kinds
+of costs the central character is genuine. This proves (2)
+has nonnegative multiplicities throughout the claimed region.
+
+6. Finite part and reproduction
+
+Run python3 -B eight_uniform.py and compare eight-uniform-checks.txt.
+The odd gaps in (1) below a=55 comprise 8,008 pairs. The direct
+calculation in eight_middle_prefix.cpp treats 3<=a<=12. The
+remaining 7,728 pairs are checked with the same tables and exact
+negative-length charges in eight_middle.cpp. See eight-middle.txt
+for the checks and the bounds on finite arithmetic. For the other
+ranges use the proof notes in the opening paragraph. No Lean
+formalization of the three-row theorem is asserted here.

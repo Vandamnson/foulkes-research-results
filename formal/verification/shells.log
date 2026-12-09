@@ -1,0 +1,74 @@
+FixedRank.Shells.radius_bounds {z q t : ℝ} (hz : 0 < z) (hz1 : z < 1) (hq : 0 < q) (hq1 : q ≤ 1) (ht : 0 ≤ t)
+  (ht1 : t ≤ 1) (r j : ℕ) : 0 ≤ FixedRank.Shells.radius z q t r j ∧ FixedRank.Shells.radius z q t r j < 1
+'FixedRank.Shells.radius_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Shells.diagonal_le {z q t : ℝ} {r : ℕ} {w : ℂ} {u : ℕ → ℂ} (hz : 0 < z)
+  (hp : ∀ (j : ℕ), 0 ≤ FixedRank.Shells.radius z q t r j ∧ FixedRank.Shells.radius z q t r j < 1) (hw : ‖w‖ ≤ 1)
+  (hu : ∀ (j : ℕ), ‖u j‖ ≤ 1) : ‖FixedRank.Shells.diagonal z q t r w u‖ ≤ FixedRank.Shells.scalar z q t r
+'FixedRank.Shells.diagonal_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Shells.scalar_le {z q t κ : ℝ} {r : ℕ} (hz : 0 < z) (hp : ∀ (j : ℕ), FixedRank.Shells.radius z q t r j < 1)
+  (h : Real.log z + κ ≤ ∑ j ∈ Finset.range (r + 1), Real.log (1 - FixedRank.Shells.radius z q t r j)) :
+  FixedRank.Shells.scalar z q t r ≤ Real.exp (-κ)
+'FixedRank.Shells.scalar_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Shells.gain {c ρ : ℝ} (hc : 0 < c) (hr : 0 ≤ ρ) (hr1 : ρ < 1) :
+  ∃ κ,
+    0 < κ ∧
+      ∃ N,
+        ∀ (a b : ℕ),
+          N ≤ a →
+            a < b →
+              ∀ (z q t : ℝ),
+                0 < z →
+                  z ≤ ρ →
+                    0 < q →
+                      q ≤ 1 →
+                        0 ≤ t →
+                          t ≤ ρ →
+                            c ≤ q ^ (a + 1) →
+                              c ≤ z * t →
+                                ∑ j ∈ Finset.range (b + 1), FixedRank.Margin.total q (z * t ^ j) (a + 1 - j) = ↑b →
+                                  ↑b ≤ (1 + κ) * ↑(a + 1) →
+                                    ∀ (w : ℂ) (u : ℕ → ℕ → ℂ),
+                                      ‖w‖ ≤ 1 →
+                                        (∀ (r j : ℕ), ‖u r j‖ ≤ 1) →
+                                          ‖FixedRank.Shells.extra a b z q t w u‖ ≤ Real.exp (-κ * ↑(b - a))
+'FixedRank.Shells.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Shells.prod_letters (g : ℕ) (F : ℕ → ℕ → ℂ) :
+  ∏ v, F ↑(↑v 0) ↑(↑v 1) = ∏ r ∈ Finset.range (g + 1), ∏ j ∈ Finset.range (r + 1), F (r - j) j
+'FixedRank.Shells.prod_letters' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Shells.angles_norm (φ : Fin 3 → ℝ) (α : ℝ) (r j : ℕ) : ‖FixedRank.Shells.angles φ α r j‖ = 1
+'FixedRank.Shells.angles_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Shells.raw (g : ℕ) (z : ℝ) (x φ : Fin 3 → ℝ) (α : ℝ) (hx0 : x 0 = 1) (hφ0 : φ 0 = 0) :
+  ∏ v, (1 - FixedRank.Conditioned.tiltedWeight z x φ v * FixedRank.Conditioned.wave α)⁻¹ =
+    ∏ r ∈ Finset.range (g + 1), FixedRank.Shells.block z (x 1) (x 2) r (FixedRank.Shells.angles φ α r)
+'FixedRank.Shells.raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Shells.extend {a b : ℕ} (hab : a ≤ b) (z q t α : ℝ) (u : ℕ → ℕ → ℂ) :
+  (∏ r ∈ Finset.range (a + 1), FixedRank.Shells.block z q t r (u r)) * FixedRank.Conditioned.countWave b α *
+      FixedRank.Shells.extra a b z q t (FixedRank.Conditioned.wave α) u =
+    (↑z ^ (b - a) * ∏ r ∈ Finset.range (b + 1), FixedRank.Shells.block z q t r (u r)) *
+      FixedRank.Conditioned.countWave a α
+'FixedRank.Shells.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Shells.pointwise {a b : ℕ} {z : ℝ} {x : Fin 3 → ℝ} (hab : a ≤ b) (hz : 0 < z) (hz1 : z < 1)
+  (hx : ∀ (i : Fin 3), 0 < x i ∧ x i ≤ 1) (hx0 : x 0 = 1) (l : FixedRank.Shape 2) (ψ : Fin 3 → ℝ) :
+  ↑(FixedRank.Conditioned.prefactor b z x) *
+      (FixedRank.Conditioned.integrand b a l z x ψ * FixedRank.Shells.multiplier a b z x ψ) =
+    ↑(FixedRank.Conditioned.prefactor a z x) * ↑z ^ (b - a) * FixedRank.Conditioned.integrand a b l z x ψ
+'FixedRank.Shells.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Shells.common_source {a b : ℕ} {z : ℝ} {x : Fin 3 → ℝ} {l : FixedRank.Shape 2} (hl : FixedRank.IsShape a b l)
+  (hab : a ≤ b) (hz : 0 < z) (hz1 : z < 1) (hx : ∀ (i : Fin 3), 0 < x i ∧ x i ≤ 1) (hx0 : x 0 = 1)
+  (S : Finset (Equiv.Perm (Fin 3))) (hne : S.Nonempty) (hs : ∀ π ∈ S, ∀ (i : Fin 3), x (π i) = x i) :
+  (FixedRank.Extraction.average 3 fun ψ =>
+      FixedRank.Shells.corrected a b l z x S ψ * FixedRank.Shells.multiplier a b z x ψ) =
+    ↑(FixedRank.Conditioned.prefactor a z x * z ^ b) * (↑(FixedRank.Extraction.mon x l) * ↑(FixedRank.coeff a b l))
+'FixedRank.Shells.common_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Shells.common_compare {a b : ℕ} {z : ℝ} {x : Fin 3 → ℝ} {l : FixedRank.Shape 2} (hl : FixedRank.IsShape a b l)
+  (hab : a ≤ b) (hz : 0 < z) (hz1 : z < 1) (hx : ∀ (i : Fin 3), 0 < x i ∧ x i ≤ 1) (hx0 : x 0 = 1)
+  (S : Finset (Equiv.Perm (Fin 3))) (hne : S.Nonempty) (hs : ∀ π ∈ S, ∀ (i : Fin 3), x (π i) = x i) :
+  FixedRank.Compare a b l ↔
+    (FixedRank.Extraction.average 3 fun ψ =>
+          FixedRank.Shells.corrected a b l z x S ψ * FixedRank.Shells.multiplier a b z x ψ).re ≤
+      (FixedRank.Extraction.average 3 (FixedRank.Shells.corrected a b l z x S)).re
+'FixedRank.Shells.common_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Shells.Product, 5 theorem declarations
+Audited Shells.Gain, 3 theorem declarations
+Audited Shells.Common, 38 theorem declarations
+Shells audit passed for 46 theorem declarations in 3 modules

@@ -1,0 +1,86 @@
+FixedRank.Conditioned.exists_shape_radii {a d g : ℕ} (hg : 0 < g) {l : FixedRank.Shape (d + 1)}
+  (hl : FixedRank.IsShape a g l) (hp : ∀ (i : Fin (d + 1 + 1)), 0 < l i) :
+  ∃ z x,
+    0 < z ∧
+      z < 1 ∧
+        Antitone x ∧
+          (∀ (j : Fin (d + 1)), 0 < x j ∧ x j ≤ 1) ∧
+            (∀ (v : FixedRank.Concentration.Letters d g),
+                0 < FixedRank.RareCells.param z x v ∧ FixedRank.RareCells.param z x v < 1) ∧
+              ∑ v, FixedRank.RareCells.geomMean z x v = ↑a ∧
+                (∀ (i : Fin (d + 1 + 1)),
+                    ∑ v, ↑(FixedRank.Extraction.expandLetter v i) * FixedRank.RareCells.geomMean z x v = ↑(l i)) ∧
+                  ∀ (j : Fin (d + 1)),
+                    ∑ v, ↑(FixedRank.RareCells.occ v j) * FixedRank.RareCells.geomMean z x v = ↑(l j.succ)
+'FixedRank.Conditioned.exists_shape_radii' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Conditioned.mean_product.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] [Nonempty ι] (w : ι → ℂ)
+  (hw : ∀ (i : ι), ‖w i‖ < 1) (a : ℕ) :
+  (FixedRank.Extraction.mean fun t =>
+      (∏ i, (1 - w i * FixedRank.Conditioned.wave t)⁻¹) * Complex.exp (-↑a * Complex.I * ↑t)) =
+    FixedRank.Conditioned.cChar w a
+'FixedRank.Conditioned.mean_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Conditioned.count_slice_eq {d : ℕ} (a g : ℕ) (φ : Fin (d + 2) → ℝ) {z : ℝ} {x : Fin (d + 2) → ℝ} (hz : 0 < z)
+  (hz' : z < 1) (hx : ∀ (i : Fin (d + 2)), 0 < x i ∧ x i ≤ 1) :
+  FixedRank.Conditioned.countSlice a g z x φ =
+    ↑(FixedRank.Conditioned.prefactor g z x * z ^ a) * FixedRank.Extraction.tiltedCharacter a g x φ
+'FixedRank.Conditioned.count_slice_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Conditioned.count_mass_pos {d : ℕ} (a g : ℕ) {z : ℝ} {x : Fin (d + 2) → ℝ} (hz : 0 < z) (hz' : z < 1)
+  (hx : ∀ (i : Fin (d + 2)), 0 < x i ∧ x i ≤ 1) : 0 < FixedRank.Conditioned.countMass a g z x
+'FixedRank.Conditioned.count_mass_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Conditioned.joint_integral {d a g : ℕ} {l : FixedRank.Shape (d + 1)} (hl : FixedRank.IsShape a g l) {z : ℝ}
+  {x : Fin (d + 2) → ℝ} (hz : 0 < z) (hz' : z < 1) (hx : ∀ (i : Fin (d + 2)), 0 < x i ∧ x i ≤ 1) :
+  FixedRank.Conditioned.integral a g l z x =
+    ↑(FixedRank.Conditioned.prefactor g z x * z ^ a) * (↑(FixedRank.Extraction.mon x l) * ↑(FixedRank.coeff a g l))
+'FixedRank.Conditioned.joint_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Conditioned.normalized_joint {d a g : ℕ} {l : FixedRank.Shape (d + 1)} (hl : FixedRank.IsShape a g l) {z : ℝ}
+  {x : Fin (d + 2) → ℝ} (hz : 0 < z) (hz' : z < 1) (hx : ∀ (i : Fin (d + 2)), 0 < x i ∧ x i ≤ 1) :
+  (FixedRank.Conditioned.integral a g l z x).re / FixedRank.Conditioned.countMass a g z x =
+    FixedRank.Extraction.density a g l x
+'FixedRank.Conditioned.normalized_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Conditioned.joint_compare {d a g : ℕ} {l : FixedRank.Shape (d + 1)} (hl : FixedRank.IsShape a g l) {z w : ℝ}
+  {x : Fin (d + 2) → ℝ} (hz : 0 < z) (hz' : z < 1) (hw : 0 < w) (hw' : w < 1)
+  (hx : ∀ (i : Fin (d + 2)), 0 < x i ∧ x i ≤ 1) :
+  FixedRank.Compare a g l ↔
+    (FixedRank.Conditioned.integral a g l z x).re / FixedRank.Conditioned.countMass a g z x *
+        FixedRank.Extraction.H a g x ≤
+      (FixedRank.Conditioned.integral g a l w x).re / FixedRank.Conditioned.countMass g a w x *
+        FixedRank.Extraction.H g a x
+'FixedRank.Conditioned.joint_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Conditioned.shifted_signed {d a g : ℕ} {l : FixedRank.Shape (d + 1)} (hl : FixedRank.IsShape a g l)
+  (x : Fin (d + 2) → ℝ) (hx : ∀ (i : Fin (d + 2)), 0 < x i) (π : Equiv.Perm (Fin (d + 2)))
+  (hπ : ∀ (i : Fin (d + 2)), x (π i) = x i) :
+  (FixedRank.Extraction.average (d + 1) fun θ =>
+      FixedRank.Extraction.signedFunction a g l x θ *
+        FixedRank.Extraction.shiftMode (FixedRank.Conditioned.shift l π) (Fin.cons 0 θ)) =
+    ↑↑(Equiv.Perm.sign π) * FixedRank.Extraction.average (d + 1) (FixedRank.Extraction.signedFunction a g l x)
+'FixedRank.Conditioned.shifted_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Conditioned.signed_correction {d a g : ℕ} {l : FixedRank.Shape (d + 1)} (hl : FixedRank.IsShape a g l)
+  (x : Fin (d + 2) → ℝ) (hx : ∀ (i : Fin (d + 2)), 0 < x i) (S : Finset (Equiv.Perm (Fin (d + 2)))) (hne : S.Nonempty)
+  (hs : ∀ π ∈ S, ∀ (i : Fin (d + 2)), x (π i) = x i) :
+  (FixedRank.Extraction.average (d + 1) fun θ =>
+      FixedRank.Extraction.signedFunction a g l x θ * FixedRank.Conditioned.correction S l (Fin.cons 0 θ)) =
+    FixedRank.Extraction.average (d + 1) (FixedRank.Extraction.signedFunction a g l x)
+'FixedRank.Conditioned.signed_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Conditioned.joint_correction {d a g : ℕ} {l : FixedRank.Shape (d + 1)} (hl : FixedRank.IsShape a g l) {z : ℝ}
+  {x : Fin (d + 2) → ℝ} (hz : 0 < z) (hz' : z < 1) (hx : ∀ (i : Fin (d + 2)), 0 < x i ∧ x i ≤ 1)
+  (S : Finset (Equiv.Perm (Fin (d + 2)))) (hne : S.Nonempty) (hs : ∀ π ∈ S, ∀ (i : Fin (d + 2)), x (π i) = x i) :
+  (FixedRank.Extraction.average (d + 2) fun ψ =>
+      FixedRank.Conditioned.integrand a g l z x ψ * FixedRank.Conditioned.correction S l (Fin.cons 0 (Fin.tail ψ))) =
+    FixedRank.Conditioned.integral a g l z x
+'FixedRank.Conditioned.joint_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Conditioned.Cells, 10 theorem declarations
+Audited Conditioned.ComplexChar, 7 theorem declarations
+Audited Conditioned.Contract, 2 theorem declarations
+Audited Conditioned.Recurrence, 13 theorem declarations
+Audited Conditioned.Normalize, 4 theorem declarations
+Audited Conditioned.SignRatio, 2 theorem declarations
+Audited Conditioned.Shift, 10 theorem declarations
+Audited Conditioned.Calibration, 2 theorem declarations
+Audited Conditioned.Relabel, 4 theorem declarations
+Audited Conditioned.Tilted, 5 theorem declarations
+Audited Conditioned.Count, 7 theorem declarations
+Audited Conditioned.Reindex, 8 theorem declarations
+Audited Conditioned.Joint, 14 theorem declarations
+Audited Conditioned.Integral, 6 theorem declarations
+Audited Conditioned.Symmetry, 5 theorem declarations
+Conditioned audit passed for 99 theorem declarations in 15 modules

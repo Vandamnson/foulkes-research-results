@@ -1,0 +1,80 @@
+FixedRank.DegreePad.stubs.{u_1} {α : Type u_1} [BEq α] [LawfulBEq α] [DecidableEq α] (κ d : α → ℕ) (s : Finset α) :
+  ∃ l,
+    l.length = ∑ i ∈ s, d i ∧
+      (∀ (i : α), List.count i l = if i ∈ s then d i else 0) ∧
+        ∀ (c : ℕ), List.count c (List.map κ l) = ∑ i ∈ s, if c = κ i then d i else 0
+'FixedRank.DegreePad.stubs' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.DegreePad.spread.{u_1} {α : Type u_1} [BEq α] [LawfulBEq α] [Fintype α] (κ d : α → ℕ) {t : ℕ}
+  (ht : ∑ i, d i = 2 * t) (hc : ∀ (c : ℕ), (∑ i, if c = κ i then d i else 0) ≤ t) :
+  ∃ l,
+    List.Pairwise (fun x y => κ x ≤ κ y) l ∧
+      l.length = 2 * t ∧ (∀ (i : α), List.count i l = d i) ∧ ∀ (c : ℕ), List.count c (List.map κ l) ≤ t
+'FixedRank.DegreePad.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.DegreePad.apart.{u_1} {α : Type u_1} {κ : α → ℕ} {t : ℕ} {l : List α}
+  (hs : List.Pairwise (fun x y => κ x ≤ κ y) l) (hl : l.length = 2 * t)
+  (hc : ∀ (c : ℕ), List.count c (List.map κ l) ≤ t) (i : ℕ) (hi : i < t) : κ l[i] ≠ κ l[t + i]
+'FixedRank.DegreePad.apart' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.DegreePad.pairing.{u_1} {α : Type u_1} [BEq α] [LawfulBEq α] [Fintype α] (κ d : α → ℕ) {t : ℕ}
+  (ht : ∑ i, d i = 2 * t) (hc : ∀ (c : ℕ), (∑ i, if c = κ i then d i else 0) ≤ t) :
+  ∃ E,
+    E.length = t ∧
+      (∀ e ∈ E, κ e.1 ≠ κ e.2) ∧
+        ∀ (i : α), List.count i (List.map Prod.fst E) + List.count i (List.map Prod.snd E) = d i
+'FixedRank.DegreePad.pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.DegreePad.base_sum (n B : ℕ) : ∑ i, FixedRank.DegreePad.base B i = 2 * (6 * B + 4 * n * (n + 12))
+'FixedRank.DegreePad.base_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.DegreePad.total_large {n B : ℕ} (D : FixedRank.AnchorClasses.Slot n → ℕ)
+  (hD : ∀ (i : FixedRank.AnchorClasses.Slot n), D i ≤ 6 * (n + 12)) (hB : 36 * (n + 12) ≤ B) :
+  2 * (5 * B) ≤ ∑ i, (FixedRank.DegreePad.base B i - D i)
+'FixedRank.DegreePad.total_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.DegreePad.color_small {n B : ℕ} (D : FixedRank.AnchorClasses.Slot n → ℕ) (hB : 36 * (n + 12) ≤ B) (c : ℕ) :
+  (∑ i, if c = FixedRank.AnchorClasses.color i then FixedRank.DegreePad.base B i - D i else 0) ≤ 5 * B
+'FixedRank.DegreePad.color_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.DegreePad.pad_exists {n B : ℕ} (D : FixedRank.AnchorClasses.Slot n → ℕ) {T : ℕ} (hT : ∑ i, D i = 2 * T)
+  (hD : ∀ (i : FixedRank.AnchorClasses.Slot n), D i ≤ 6 * (n + 12)) (hB : 36 * (n + 12) ≤ B) :
+  ∃ E,
+    E.length + T = 6 * B + 4 * n * (n + 12) ∧
+      (∀ e ∈ E, FixedRank.AnchorClasses.color e.1 ≠ FixedRank.AnchorClasses.color e.2) ∧
+        ∀ (i : FixedRank.AnchorClasses.Slot n),
+          List.count i (List.map Prod.fst E) + List.count i (List.map Prod.snd E) + D i = FixedRank.DegreePad.base B i
+'FixedRank.DegreePad.pad_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.DegreePad.hit_sum {n : ℕ} (i : FixedRank.AnchorClasses.Slot n) : ∑ r, FixedRank.DegreePad.hit i r = 1
+'FixedRank.DegreePad.hit_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.DegreePad.sum_mask (n : ℕ) : ∑ r, FixedRank.DegreePad.maskDeg r = 2 * FixedRank.DegreePad.maskSize n
+'FixedRank.DegreePad.sum_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.DegreePad.mask_le {n : ℕ} (r : FixedRank.AnchorClasses.Slot n) : FixedRank.DegreePad.maskDeg r ≤ 2 * (n + 12)
+'FixedRank.DegreePad.mask_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.DegreePad.sum_probe (n : ℕ) : ∑ r, FixedRank.DegreePad.probeDeg r = 2 * FixedRank.DegreePad.probeSize n
+'FixedRank.DegreePad.sum_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.DegreePad.column_le {n : ℕ} (r : FixedRank.AnchorClasses.Slot n) (j : Fin 4) :
+  ∑ i, (n - 1 - ↑i) * FixedRank.DegreePad.hit (FixedRank.AnchorClasses.rep n (↑i + ↑j)) r ≤ n
+'FixedRank.DegreePad.column_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.DegreePad.probe_le {n : ℕ} (r : FixedRank.AnchorClasses.Slot n) : FixedRank.DegreePad.probeDeg r ≤ 4 * n
+'FixedRank.DegreePad.probe_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.DegreePad.pad_ne.{u_1} {n : ℕ} {K : Type u_1} [Field K]
+  (E : List (FixedRank.AnchorClasses.Slot n × FixedRank.AnchorClasses.Slot n))
+  (hE : ∀ e ∈ E, FixedRank.AnchorClasses.color e.1 ≠ FixedRank.AnchorClasses.color e.2) (z : ℕ → K)
+  (hz : Function.Injective z) : FixedRank.DegreePad.pad E (FixedRank.AnchorClasses.evalAt z 1) ≠ 0
+'FixedRank.DegreePad.pad_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.DegreePad.fill {n B : ℕ} (hB : 36 * (n + 12) ≤ B) : ∃ E, FixedRank.DegreePad.Fills B E
+'FixedRank.DegreePad.fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.DegreePad.filled_bound.{u_1, u_2} {B : ℕ} {K : Type u_1} [Field K] {V : Type u_2} [CharZero K]
+  [AddCommGroup V] [Module K V] [Module.Finite K V] {h d r : ℕ} (hd : 0 < d) (hr : 2 * r ≤ (h + 4) * d)
+  (hB : 36 * (h + 4 + 12) ≤ B) (L : (FixedRank.AnchorClasses.Slot (h + 4) → K) → V →ₗ[K] K)
+  (hV :
+    ∀ (A : List (FixedRank.AnchorClasses.Slot (h + 4) × FixedRank.AnchorClasses.Slot (h + 4))),
+      FixedRank.DegreePad.Fills B A →
+        ∀ (p : FixedRank.BinaryBridge.Path d (h + 4) r) (E : List (ℕ × ℕ)) (U : List ℕ),
+          FixedRank.BinaryBridge.Edges d 0 ↑↑p [] E U →
+            ∀ (e : FixedRank.AnchorClasses.Tests (h + 4)),
+              ∃ v,
+                ∀ (x : FixedRank.AnchorClasses.Slot (h + 4) → K),
+                  (L x) v = FixedRank.AnchorClasses.joint (FixedRank.DegreePad.pad A) E (fun i => ↑(e i)) x) :
+  Nat.card (FixedRank.BinaryBridge.Word d h (min r (h * d / 2))) ≤ (h + 1) * ((h + 4).factorial * Module.finrank K V)
+'FixedRank.DegreePad.filled_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited DegreePad.Spread, 2 theorem declarations
+Audited DegreePad.Match, 11 theorem declarations
+Audited DegreePad.Balance, 26 theorem declarations
+Audited DegreePad.Degrees, 13 theorem declarations
+Audited DegreePad.Fill, 8 theorem declarations
+DegreePad audit passed for 60 theorem declarations in 5 modules

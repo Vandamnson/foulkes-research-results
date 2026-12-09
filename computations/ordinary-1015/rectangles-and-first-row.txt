@@ -1,0 +1,69 @@
+Ordinary Foulkes for every first row at most b+1
+5 December 2026
+
+For all a<=b, over C, the ordinary Foulkes inequality holds at every
+partition lambda of ab with lambda_1<=b+1. The following proof also
+gives a second direction in which ordinary inequalities propagate.
+
+1. Rectangular invariants. Let v(k,B) be the multiplicity of (B^k) in
+Sym^B(Sym^k C^k). Then v(k,B)>0 for every even B>=k.
+
+For even k this follows from the even-partition theorem of Bürgisser,
+Christandl and Ikenmeyer, applied to the even partition (B^k) of kB,
+whose length is at most the outer degree B. One may first work in
+dimension B and then specialize to dimension k.
+
+For k odd proceed by induction on k, starting with k=1. For k<B<2k,
+rectangular complementation gives v(k,B)=v(B-k,B); now B-k<k. To
+verify the equality, Cauchy decomposition of the tensor product of B
+slots identifies v(k,B) with the S_B-invariant subspace in the weight
+(k^B) of S_(B^k)(C^B). Dualizing and twisting by det^B replaces this
+partition by (B^(B-k)) and its weight by ((B-k)^B). The determinant
+twist restricts trivially to S_B because B is even.
+
+At B=2k, Proposition 3.24(2) of Bürgisser and Ikenmeyer supplies a
+nonzero degree-2k SL_k-invariant on degree-k forms: its hypotheses
+hold with D=k odd, m=k and 2k<=binomial(2k,k). Invariants on the dual
+give the same multiplicity, and by total degree this is v(k,2k)>0.
+For even B>2k, write B=(k+1)+(B-k-1). The second summand is even and
+at least k+1. Both degrees have a nonzero invariant by induction on B
+(the first is already covered for k>=3). Multiply in the polynomial
+ring; the result is nonzero. This completes the induction.
+
+2. Classifying the possible sources. Assume a>=2 and length(lambda)<=a;
+with more rows the source vanishes by Pieri. If lambda_1<=b, the
+partition must be (b^a). Its source coefficient is one for b even
+and zero for b odd. This follows in the a-slot model from the
+permutation action by sign^b on det^b. Part 1 proves the inequality.
+
+Suppose lambda_1=w=b+1. Complement lambda in (w^a) to form rho. Its
+size is a and its last row is zero. By Cauchy and the same duality,
+the source multiplicity is the multiplicity of sign^w in the weight
+(1^a) of S_rho(C^a). This weight in a Schur functor affords the Specht
+module of shape rho under permutation of the basis. Thus for w odd,
+only rho=(1^a) could occur, incompatible with its last row being zero.
+For w even, only rho=(a) occurs, with multiplicity one. Its complement
+is lambda=(w^(a-1),w-a).
+
+Take the copy of det^w in Sym^w(Sym^a C^a) from Part 1. Polarizing off
+one factor injects this line into Sym^(w-1)(Sym^a C^a) tensor Sym^a C^a.
+Pieri leaves just one way to remove a horizontal strip of a boxes from
+(w^a), yielding (w^(a-1),w-a). Hence the target contains lambda.
+The case a=1 is equality. No conclusion on any canonical map is needed.
+
+3. Propagation by full columns. For any partition lambda of ab padded
+to exactly a entries and any even t>=a, the multiplicity gap at
+(a,b+t; lambda+(t^a)) is at least the gap at (a,b;lambda). In the
+source-slot model the two weight spaces differ by det^t, trivial on
+permutations. The source multiplicity is identical. In the target
+ring Sym(Sym^a C^a), multiplication by the nonzero det^t vector from
+Part 1 injects the old highest vectors into the new ones. In particular
+a counterexample minimal in b cannot have both b>=a+t and lambda_a>=t,
+where t is the smallest even integer at least a.
+
+References
+
+P. Bürgisser, M. Christandl, C. Ikenmeyer, Even partitions in plethysms,
+https://arxiv.org/abs/1003.4474 .
+P. Bürgisser, C. Ikenmeyer, Fundamental invariants of orbit closures,
+Proposition 3.24, https://arxiv.org/pdf/1511.02927#page=15 .

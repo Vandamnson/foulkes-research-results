@@ -1,0 +1,81 @@
+Central multiplicities and a coprime adjacent exterior comparison
+6 December 2026 | Research draft
+
+Let n=2t-1, 32<=r<=t-1 and
+       H=G(n,r)-G(n,r-1).
+We use the centered notation of odd-reflection.txt. The following
+hold in the ordinary binary character order.
+
+  1. The multiplicity in H at every odd length 1<=j<=2n+5 is
+     strictly positive, with no coprimality assumption.
+  2. If gcd(2t,r)=1, then [2]H is genuine at every length.
+     In particular so is [2b]H for every positive integer b.
+
+1. Central interval
+
+Use the notation and normalization of odd-midpoint.txt and
+odd-gaussian.txt with phi the normalized Gaussian. The ratio is
+        H=[t-r]G(n+1,r)/[t].
+Indeed [n-r+1]-[r]=C_t[t-r], with C_t=x^t+x^(-t). Set
+       B=r/(n-r+1),    N=n+1.
+Then
+ H(exp(i theta))/binom(n,r)
+   = phi_(n,r)(theta)-B phi_(n,r-1)(theta)
+   = (1-B) phi_(N,r)(theta) sinc((t-r)theta)/sinc(t theta).
+The coefficient of [j] has the sign of the integral on [0,pi/2]
+against sin(theta) sin(j theta). Normalize by n^3 r^(3/2)/j.
+For n theta<=1.5, both N theta and j theta are below pi since
+n>=65. The sinc quotient is at least one since sinc decreases on
+[0,pi]. The integrand is nonnegative there.
+On N theta<=2/sqrt(r) the lower estimate of Section 2 of
+odd-gaussian.txt gives at least
+      (1-B)(n/N)^3 (8/3) (0.97)(0.90) exp(-4/5)>0.9(1-B).
+Here sinc(j theta)>=1-(j theta)^2/6>=0.90 because j/N<=2+3/66
+and r>=32. The other sine contributes a factor at least 0.97.
+
+Use the absolute normalized bounds E(n,k) from odd-midpoint.txt
+with cutoff n theta>=1.5. Only the bound below pi changes,
+becoming 6(Y+6/Y)exp(-Y^2/12) with Y=1.5 sqrt(k). The tail is
+bounded by
+        E(n,r) + B (r/(r-1))^(3/2) E(n,r-1).
+The power in this expression is below 1.05. The three ranges are
+as follows.
+
+* For n>=10r we have B<=1/9. Both E are below 0.70, giving
+  a total below 0.79, compared with the central bound 0.8.
+* For 4r<=n<10r and r>=47 we have B<=1/3. Both E are below
+  0.03 by the moderate-ratio bounds for k>=46 and 4<=n/k<=25.
+* For 2r<n<4r and r>=77 we have 1-B>=2/(r+2)>1/r. Both E
+  are below 0.003(75/k) at k=r,r-1 by the k>=75 bounds in
+  odd-midpoint.txt. Their combined contribution is <0.47/r.
+
+The bounded remainder is all odd n with 2r<n<10r for 32<=r<=46
+and 2r<n<4r for 47<=r<=76. The arrays in check_adjacent_midpoint.py
+are ordinary Gaussian polynomials with nonnegative exponents. At
+length j put h=r(n-r) and l=(h+1-j)/2. Compare first differences
+of the two arrays at l and l-(t-r), respectively. These are the
+correct positions by symmetry and the difference of the two
+degrees. The program uses the exact Gaussian Pascal recurrence
+and tests all 4,185 pairs and 913,980 lengths. Run python3 -B
+check_adjacent_midpoint.py and compare adjacent-midpoint-checks.txt.
+
+2. All lengths in the coprime case
+
+For gcd(2t,r)=1 the centered rational Catalan
+           R=G(2t,r)/[2t]
+satisfies [2]R>=0 by newton-top.txt Sections 1 to 3, applied
+with w=r and m=2t-r. The Gaussian ratio gives
+      G(2t-1,r-1)/[r]=G(2t,r)/[2t].
+Now put X=[t-r][2]R. This is a genuine character, and
+             [2]H=C_t X.
+For every bracket [l], C_t[l]=[l+t]+[l-t]. Thus the only
+possible negative contributions are at lengths strictly below t.
+At those lengths Clebsch-Gordan with [2] expresses the multiplicity
+as the sum of the two adjacent multiplicities of H, with length
+zero omitted. The allowed lengths in H are odd and the needed
+ones are at most t<=n. Part 1 proves the claim. The implication
+for all [2b] follows as in moment-doublet.txt by regrading.
+
+This proof supplies a central estimate for the adjacent comparisons
+and an unbounded coprime family. It does not settle the remaining
+noncoprime cases. The exceptional endpoint r=1 is outside its range.

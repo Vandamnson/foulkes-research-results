@@ -1,0 +1,54 @@
+FixedRank.LowerCost.mass_foldLast {d : ℕ} (v : FixedRank.Shape (d + 1)) :
+  FixedRank.mass (FixedRank.LowerCost.foldLast v) = FixedRank.mass v
+'FixedRank.LowerCost.mass_foldLast' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LowerCost.collapse_word {d : ℕ} (a b : ℕ) (l : FixedRank.Shape (d + 1)) :
+  (FixedRank.weightCount a b fun i => ↑(l i)) ≤
+    (FixedRank.weightCount a b fun i => ↑(FixedRank.LowerCost.foldLast l i)) *
+      Nat.card (FixedRank.BinaryBridge.Word (l (Fin.last (d + 1))) a (l (Fin.last (d + 1))))
+'FixedRank.LowerCost.collapse_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LowerCost.collapse {d : ℕ} (a b : ℕ) (l : FixedRank.Shape (d + 1)) :
+  (FixedRank.weightCount a b fun i => ↑(l i)) ≤
+    (FixedRank.weightCount a b fun i => ↑(FixedRank.LowerCost.foldLast l i)) *
+      (a + l (Fin.last (d + 1))) ^ l (Fin.last (d + 1))
+'FixedRank.LowerCost.collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LowerCost.extra_power :
+  ∃ N, ∀ (L a w : ℕ), N ≤ L → a ≤ 60000 * L ^ 3 → w ^ 2 ≤ a → (↑a + ↑w) ^ w ≤ Real.exp (↑L ^ 2 / 10)
+'FixedRank.LowerCost.extra_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LowerCost.one_index (d : ℕ) : Fin.succ 0 = 1
+'FixedRank.LowerCost.one_index' depends on axioms: [propext]
+FixedRank.LowerCost.two_index (d : ℕ) : (Fin.succ 0).succ = 2
+'FixedRank.LowerCost.two_index' depends on axioms: [propext, Quot.sound]
+FixedRank.LowerCost.restore {d : ℕ} (l : FixedRank.Shape (d + 2)) :
+  FixedRank.tail l = FixedRank.RankLayer.rows (l 1) (l 2) (FixedRank.LowerCost.extra l)
+'FixedRank.LowerCost.restore' depends on axioms: [propext, Quot.sound]
+FixedRank.LowerCost.tail_size {d : ℕ} (l : FixedRank.Shape (d + 2)) :
+  FixedRank.mass (FixedRank.tail l) = l 1 + (l 2 + FixedRank.mass (FixedRank.LowerCost.extra l))
+'FixedRank.LowerCost.tail_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LowerCost.extra_anti {d : ℕ} {l : FixedRank.Shape (d + 2)} (hl : Antitone l) :
+  Antitone (FixedRank.LowerCost.extra l)
+'FixedRank.LowerCost.extra_anti' depends on axioms: [propext]
+FixedRank.LowerCost.fold_mass {d : ℕ} (l : FixedRank.Shape (d + 3)) :
+  FixedRank.mass (FixedRank.LowerCost.extra l) =
+    FixedRank.mass (FixedRank.LowerCost.extra (FixedRank.LowerCost.foldLast l)) + l (Fin.last (d + 3))
+'FixedRank.LowerCost.fold_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LowerCost.fold_one {d : ℕ} (l : FixedRank.Shape (d + 3)) : FixedRank.LowerCost.foldLast l 1 = l 1
+'FixedRank.LowerCost.fold_one' depends on axioms: [propext, Quot.sound]
+FixedRank.LowerCost.fold_two {d : ℕ} (l : FixedRank.Shape (d + 3)) : FixedRank.LowerCost.foldLast l 2 = l 2
+'FixedRank.LowerCost.fold_two' depends on axioms: [propext, Quot.sound]
+FixedRank.LowerCost.weight_bound {d D E t s : ℕ} (hd : 0 < D) (he : 0 < E) (a b : ℕ) (l : FixedRank.Shape (d + 2))
+  (ht : l 1 ≤ t) (hs : l 2 ≤ s) :
+  ↑(FixedRank.weightCount a b fun i => ↑(l i)) ≤
+    (↑a + 1) * Real.exp (↑t / ↑D + ↑s / ↑E + 4 * ↑D + (↑D + 1) * (4 * ↑E)) *
+      (↑a + ↑(FixedRank.mass (FixedRank.LowerCost.extra l))) ^ FixedRank.mass (FixedRank.LowerCost.extra l)
+'FixedRank.LowerCost.weight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.LowerCost.cap {d D E t a k : ℕ} (hd : 0 < D) (he : 0 < E) {l : FixedRank.Shape (d + 2)} (hk : k ≤ l 1)
+  (ht : l 1 ≤ k + t) :
+  ↑(FixedRank.CapSlice.cost a k l) ≤
+    (↑a + 1) * Real.exp (↑t / ↑D + ↑(l 2) / ↑E + 4 * ↑D + (↑D + 1) * (4 * ↑E)) *
+      (↑a + ↑(FixedRank.mass (FixedRank.LowerCost.extra l))) ^ FixedRank.mass (FixedRank.LowerCost.extra l)
+'FixedRank.LowerCost.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited LowerCost.Collapse, 15 theorem declarations
+Audited LowerCost.ExtraPower, 3 theorem declarations
+Audited LowerCost.Fold, 12 theorem declarations
+Audited LowerCost.Residual, 3 theorem declarations
+LowerCost audit passed for 33 theorem declarations in 4 modules

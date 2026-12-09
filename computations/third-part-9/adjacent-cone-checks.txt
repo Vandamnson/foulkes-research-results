@@ -1,0 +1,3 @@
+path assignments 2459
+regraded convolution identities 290
+shifted Pascal bounds 47750

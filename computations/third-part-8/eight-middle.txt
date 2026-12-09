@@ -1,0 +1,109 @@
+The finite triangle for third part eight at large odd gaps
+6 December 2026 | Exact certificate
+
+This covers 3<=a<=54 and every odd d in 23<=d<=12a-13 with b=a+d.
+There are 8,008 pairs. Ranks 3 through 12 use direct ternary
+counts. For 13 through 54 use the uniform row identity, positive
+outer shift multiplicities and pole corrections of eight_uniform.py.
+The only required upper bound for pole costs at weight 2h is
+a+d+60 when 0<=h<=a+d+6 and zero at higher h.
+
+1. Exact cost of an outer interval
+
+Write w=2a+d-8, W=U_(w-1), H_i=G(w,a-i). In row i!=4 an
+interval of negative length -r contributes -[r]H_i. This can
+be paid from the central row at cost [r]G(w,e), e=|i-4|.
+Indeed H_i embeds in H_4 tensor wedge^e W. When i<4 apply
+exterior comultiplication to wedge^(a-i) W, split into degrees
+a-4 and e. Composition with exterior multiplication is a nonzero
+scalar. For i>4 apply the same argument after exterior duality.
+Thus the difference between the charged central product and the
+negative interval's magnitude is genuine. This argument charges
+every copy at its full cost.
+
+The two residue tables are exported by eight_middle_tables.py
+from eight_uniform.tables(1) and tables(3). For i!=4 a tuple
+(j,v,k,c) in the stream following the residue and row indices
+represents c copies of the shift with length j*a+v*d+k in
+the numerator of the shift polynomial. The denominator is D_2
+for i=2,6 and D_3 for i=3,5, otherwise 1. Dividing at zero
+recovers the actual multiplicity list. Since the lengths are
+odd, index b0>=0 represents length -(2b0+1). Positive lengths
+in the numerator never affect the negative part of the quotient.
+The code checks nonnegative multiplicities there and that only
+rows 1,2,3 require payment. Positivity of the other lengths
+uses the uniform outer sign result.
+
+Write q=t^2. For r=2b0+1 and p=e(w-e)/2, the first difference
+of the charge at weight -2h is the coefficient of q^(-h) in
+  q^(-p-b0) (1-q^(2b0+1)) product_(j=0)^(e-1)(1-q^(w-j))/D_e.
+Here p is integral since w is odd. Accordingly charge begins
+with one copy at p+b0 and a subtraction at p-b0-1, each repeated
+by the recovered multiplicity. Multiplication by a numerator
+factor 1-q^j subtracts the entry at h+j from that at h in
+increasing h order. Division by it adds the entry at h+j in
+decreasing order. No entry with h<0 can influence any h>=0.
+
+2. Central sign check
+
+In row 4 the stream instead gives the numerator of the raw
+central first difference over D_6. A tuple contributes c at
+h=-(j*a+v*d+k)/2 before division. The program recovers every
+raw difference with six divisions, subtracts each exact charge,
+then subtracts the stated upper bound on pole costs. The corrected
+central coefficient is a symmetric Laurent polynomial with only
+even exponents by the uniform pole argument. All the tested
+first differences being nonnegative therefore gives a genuine
+character. Tensoring with H_4 and adding the genuine outer
+remainders proves the desired sign.
+
+The arrays cover 0<=h<=H=3a+2d+40. The raw and outer numerator
+support, every nonzero p+b0 and the parity conditions are
+checked explicitly. Every binomial multiplication or division
+moves from a higher index to a lower one, so higher h need no
+separate test. In particular the certificate includes h>2a+2d.
+There are 7,728 pairs and 4,832,793 first-difference indices,
+with no failures. The minimum margin at h<=a+d+6 is 200.
+
+The C++ code uses signed 128-bit integers. Each input row has
+absolute coefficient sum <=10000, checked on reading the data.
+Each running-sum division increases the absolute coefficient
+sum by at most H+1<=1500. Each multiplication by a binomial
+increases it by at most two. There are at most six divisions
+and four doublings in each individual computation, including
+the two initial endpoints of a charge. Summing the raw row
+and all three charge rows therefore costs at most
+4*10000*16*1500^6 < 2^84 in magnitude, well below capacity.
+The separate integer indices and multiplicity counters also
+fit their declared types.
+
+3. Direct low ranks
+
+The program eight_middle_prefix.cpp is the positive-slot and
+Gaussian rectangle recurrence from check_eight_prefix.cpp
+with the triangle bounds and a 256-bit radix digit. At a<=12,
+b<=143, the number of positive slot types through z degree
+eight is <2^11. Each coefficient of the marked polynomial at
+fixed slot count k is bounded before Weyl subtraction by 2^(11k).
+The total empty-slot dimension is <=2^(a+b)<=2^155. Both
+orientations, eight possible k and eight signed Weyl terms cost
+at most 2^7. Thus every signed coefficient fits in magnitude
+below 2^251. Adding half a radix to each tested digit, including
+all earlier digits, records its sign exactly. The program checks
+digits j+1 after clearing the negative power in the two cross
+factors. It finds 280 pairs, 92,605 dominant labels and 55 ties.
+
+4. Reproduction
+
+Use a compiler supporting signed __int128 and GMP. Run with
+assertions enabled in this directory.
+
+  c++ -O3 -std=c++17 eight_middle.cpp -o /tmp/eightmiddle
+  python3 -B eight_middle_tables.py | /tmp/eightmiddle
+  c++ -O3 -std=c++17 eight_middle_prefix.cpp -lgmpxx -lgmp -o /tmp/eightmiddlesmall
+  /tmp/eightmiddlesmall
+
+On Apple Silicon the GMP compile may additionally need
+-I/opt/homebrew/include -L/opt/homebrew/lib. The outputs are
+eight-middle-checks.txt and eight-middle-prefix-checks.txt.
+In the recorded run the peak child RSS was under 48 MB.

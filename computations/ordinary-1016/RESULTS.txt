@@ -1,0 +1,50 @@
+Ordinary Foulkes inequality at (10,16)
+
+For every partition lambda of 160 over the complex numbers, its Schur
+coefficient in h16[h10] is at least its coefficient in h10[h16].
+The exhaustive calculation gave 210,437,106 strict inequalities, 3,264
+equalities and zero violations on all 210,440,370 partitions with at most
+ten rows. Above ten rows the source multiplicity vanishes by the Pieri
+rule, and target multiplicities are nonnegative.
+
+Both multiplicities are zero in 1,996 equalities and positive in
+1,268 equalities. The strict cases comprise 30,784 positive targets
+with zero source and 210,406,322 positive pairs.
+
+  rows      compared          strict      equal   violations
+     1             1               0          1            0
+     2            80               0         80            0
+     3         2,133           2,027        106            0
+     4        28,978          28,827        151            0
+     5       241,860         241,655        205            0
+     6     1,390,299       1,390,041        258            0
+     7     5,940,248       5,939,920        328            0
+     8    19,944,051      19,943,604        447            0
+     9    54,887,353      54,886,690        663            0
+    10   128,005,367     128,004,342      1,025            0
+
+The exact GL(10) representation dimensions recovered from every coefficient
+agree with both nested binomial dimensions.
+
+  h10[h16]  349041490851297419207140549606820662663465604663137972560
+  h16[h10]  1345988704024756565047861959458103875235474742702188481196229460078
+
+The GL(10) principal-specialization checks at q=37 modulo 2,147,483,647
+also agree. The respective residues are 819813891 and 1044796342.
+The unbatched reference recurrence checked 3,212 deterministic
+sampled coefficients on each side using each of two coprime moduli.
+Their product exceeds the proved maximum multiplicity. Independently
+recomputed blocks reproduced both full SHA-256 digests across
+315,570 coefficient pairs.
+
+Twisting the balanced Schur weight spaces by the even determinant
+power six independently identified 6,292,069 final source coefficients
+and 2,193,175 precursor coefficients with entries from the older h_j[h10]
+tables. Every coefficient in the identified rank intervals agreed.
+
+The 12,845 committed blocks retain all counts,
+checksums and sampled multiplicities. Reproduction instructions and the
+precursor bounds are in README.txt.
+
+  Manifest chain root  d30fe5d13f5eb9038c41783dd09bebc99ac15e3d69b3f2a61e212d1abc3f80b4
+  Manifest SHA-256     3accee8a935f3da21c00903fd8b5e77815f7c9e7dd3c561841d3eadd60787bf6

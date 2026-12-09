@@ -1,0 +1,165 @@
+Odd brackets as multipliers of the odd exterior differences
+6 December 2026 | Research draft for independent review
+
+Let M=2p+1 and Q_z=G(M,u+z)-G(M,u-z), 0<=u<=p, z>=1.
+Use centered binary characters as in two-row-parity.txt. Let N be
+the odd number among p+1,p+2. For each fixed C>1 and all
+sufficiently large odd M, uniformly in u and z,
+                  [A] Q_z >= 0 for every N<=A<=CM.              (1)
+There is exactly one exception in this range. It requires
+     u=p, z=p-1, M congruent to 1 modulo 4, and A=M.
+In particular (1) holds without exception for z bounded as M grows.
+No lower bound on u is required.
+
+Here is a consequence for the even-width, odd-gap problem. Let V
+be a genuine binary character with even exponents, with z fixed
+and M sufficiently large in this application. Suppose it is supported at
+bracket lengths <=CM. Write v_j for its multiplicities. Suppose
+        v_1 <= v_3 <= ... <= v_N.                                 (2)
+Then V Q_z is genuine. More generally it suffices that
+        b_j=v_j-v_(j-2)+v_(j-4)-... >=0 for 1<=j<=N odd.          (3)
+Indeed (2) implies (3) by pairing. Remove b_j copies of
+[j]+[j+2]=[2][j+1] successively for odd j<N. The residual starts
+at length N with multiplicity b_N. Apply (1) and [2]Q_z>=0.
+No division by a bracket is involved.
+
+1. Central signs on every fixed linear scale
+
+For each fixed D>1, there is r_0(D) such that all odd lengths
+1<=j<=DM have strictly positive multiplicity in
+            H=G(M,r)-G(M,r-1)     for r_0(D)<=r<=p.              (4)
+The special range j<=2M+5 has explicit cutoffs in
+adjacent-midpoint.txt. We give the argument here for arbitrary D.
+
+Set t=p+1, B=r/(M-r+1), and phi_(m,k)=G(m,k)/binom(m,k)
+evaluated at x=exp(i theta). As in adjacent-midpoint.txt,
+       H/binom(M,r)=phi_(M,r)-B phi_(M,r-1)
+          =(1-B) phi_(M+1,r) sinc((t-r)theta)/sinc(t theta).
+The sign is the sign of the integral of this expression times
+sin(theta)sin(j theta) on [0,pi/2]. Normalize by M^3 r^(3/2)/j.
+Put eta=1/(D+1). On 0<=M theta<=eta the integrand is nonnegative.
+On 0<=(M+1)theta<=1/sqrt(r), for r sufficiently large, the sinc
+quotient is >=1, each sine divided by its argument is >=1/2,
+and phi_(M+1,r)>=exp(-1/5) by odd-gaussian.txt Section 2.
+Integration gives a lower bound c(1-B) for an absolute c>0.
+
+For k=r,r-1 the remaining absolute error, up to a bounded factor,
+is at most
+     k^(3/2) integral_(eta)^(M pi/2) y^2 |phi_(M,k)(y/M)| dy.
+On [eta,pi] the bound exp(-k y^2/12) of odd-gaussian.txt makes
+this exponentially small in k for fixed D. On [pi,M pi/2] the
+bounds of its Sections 3 to 5 are exponentially small uniformly
+in M/k>=2. Explicitly for M/k<=25 they are at most
+       32^3 k^2 exp(-k/3)+k^2(25 pi k/2)^3 (0.526)^k.
+For M/k>=25 they are bounded by a constant times
+       k^2 (1.72/3)^k + k^5 (1.72/5)^k
+for k>=30, using that v^(3-k/2) is decreasing on v>=25.
+Since 1-B>=2/(r+2), the error is smaller than the central
+contribution for all sufficiently large r. This proves (4).
+
+2. Large and intermediate multipliers
+
+Write L=u-z and R=min(u+z,M-u-z). For L<0 there is only one
+Gaussian, already genuine. Otherwise 0<=L<R<=p. We first show
+that, apart from R<=2, the multiplicities in Q_z at odd lengths
+                  N-2<=H<=CM                                   (5)
+are nonnegative. If R>=r_0(C+2) and L>=r_0(C+2)-1, telescope
+from L to R using (4). If L is smaller, first treat the fixed
+endpoint R'=min(R,r_0(C+2)) and then telescope any remaining
+steps by (4). Enlarge r_0 to at least 5 throughout.
+
+For each fixed 3<=R'<=r_0 and 0<=L<R', the Gaussian G(M,L)
+is supported through length (R'-1)M+1, in fact through
+(R'-1)M for large M. At lengths N-2<=H<=(R'-1)M the first
+difference of G(M,R') is bounded below by a positive constant
+times M^(R'-2). Indeed on this scale the first-difference
+formula of strip-interior.txt has leading term
+       M^(R'-2) f_(R')(H/M)/(2^(R'-2) R'! (R'-2)!),
+using the function in strip-wide-interior.txt. Its profile is
+strictly positive on [0.4,R'-1]. The one-term estimate only
+requires R'>=3, since all nontrivial poles of P_(R') have order
+at most floor(R'/2)<=R'-2. The lower-degree Gaussian contributes
+O(1+M^(R'-3)), and outside its support no subtraction is needed.
+There are finitely many such endpoints. This proves (5).
+
+For R>=3, [N]Q_z is genuine by odd-adjacent-wronskian.txt, and
+[2]Q_z by two-row-parity.txt. Let A be odd in the range (1).
+For odd j>=N the desired multiplicity in [A]Q_z is the difference
+of the weights at |j-A| and j+A. The distance is 2 min(j,A),
+which is 2N plus a nonnegative multiple of four. At nonnegative
+even exponents the weights decrease weakly at these two steps
+by the [N] and [2] signs. For odd j<N the multiplicity is the
+sum of the j consecutive odd-length multiplicities in Q_z from
+A-j+1 to A+j-1. Every consecutive pair has nonnegative sum by
+[2]Q_z. Leave the middle term A unpaired if j=1 mod 4 and the
+term A-2 if j=3 mod 4. The numbers of terms on both sides are
+even. The unpaired term is nonnegative by (5). Even j vanish,
+and even A are covered by two-row-parity.txt.
+
+For R=1 the difference is [M]-[1], so 2A>=M+1 suffices. For
+R=2,L=0 the difference is G(M,2)-[1], and [3] occurs in G(M,2).
+Thus multiplication by any [A] with A>=2 suffices. For R=2,L=1
+one has u=p,z=p-1, and G(M,2) consists of the brackets of lengths
+3,7,...,2M-3, once each. This decomposition follows by splitting
+[M] tensor [M] into its alternating and symmetric parts. If M is
+3 modulo 4 it already contains [M]. If M is 1 modulo 4 it contains
+both [M-2] and [M+2]. In [A][M] a length j occurs exactly when
+M belongs to the step-two interval [|A-j|+1,A+j-1]. If j>=2, this
+interval has at least two entries since A>=N>=2, and one of the
+two neighbors therefore occurs. If j=1 the required comparison
+fails exactly at A=M, with multiplicity -1. This proves (1)
+including the exception.
+
+3. Automatic monotonicity in the longer strip rows
+
+Now take any fixed even w>=6, w<=c<=2w-4, and M odd. For all
+5<=i<=c-1, the characters of strip-wide-interior.txt satisfy
+strict (2) for all sufficiently large M. This applies also to
+any change in the i<q=w-1 baseline allowed in that note and to
+bounded-multiplicity perturbations. The assertion concerns (2)
+alone. Genuineness at the high edge is still required in order
+to conclude that each such product is genuine.
+
+For i<=q with full leading degree use the two-term expansion (4)
+of that note, with q replaced by i and positive leading constant.
+For i>q use the full two-term expansion before the error estimate
+in (5), retaining the odd C^1 term of order M^(q-3).
+In either case, with k=min(i,q), we have uniformly on 1<=H<=N
+    v_H = M^(k-2) F(H/M)+ M^(k-3) J(H/M) +O(M^(k-4))
+with J continuously differentiable. The derivative of F is
+bounded below by a positive constant on [0,0.6]. Indeed F is a
+positive sum of profiles p(v-l)-p(v+l) from Section 2 there,
+where p is the density of k-1 uniforms on [-1,1]. In the
+full-degree case use l=1. In every case 1<=l<=k-2, so
+0<l-v<=l+v<k-1. Hence -p'(l-v)-p'(l+v)>0 on this interval.
+It follows by differences over 2/M that v_(H+2)-v_H is bounded
+below by a positive constant times M^(k-3) throughout the
+required range. The remainders are smaller even after taking
+two absolute values. This proves the assertion.
+
+4. The fourth row
+
+The conclusion also holds for i=4 if the leading dimension A
+and the signed fourth-root coefficient C_4 of strip-four.txt
+satisfy A>(21/5)|C_4| and the Gaussian numerator has the form there.
+For clarity the fourth-root coefficient in this assertion is
+the one after any leading transfers. Uniformly at 1<=H<=N,
+the polynomial part of v_H is
+    sum_j A_j(1) L_j^2 f_4(H/L_j)/192 + O(1),
+where L_j=M-j+5/2 and f_4(y)=8y-3y^2 for 0<=y<=2. Its increase
+over two lengths is M A(16-12H/M)/192+O(1).
+In the alternating term of strip-four.txt only the empty subset
+survives to order M. The four singletons have cancelling signs
+and arguments differing by bounded constants. All larger subsets
+have bounded positive part. With X=2(M-j)-(H-1-a)/2 the empty
+term is therefore
+      (-1)^((H-1)/2) C_4 (2M-H/2)/16+O(1).
+Its change is bounded by |C_4| M(4-H/M)/16+O(1). On the
+interval 0<=v<=1/2 the ratio 12(4-v)/(16-12v) is increasing
+and ends at 21/5. Since H/M<=1/2+O(1/M), the strict inequality
+on A suffices.
+Bounded multiplicity perturbations do not affect the conclusion.
+
+The results give no universal threshold in w. They neither handle
+all low rows nor remove the requirement of a genuine terminal
+coefficient. The multiplier result itself includes bounded u-z.

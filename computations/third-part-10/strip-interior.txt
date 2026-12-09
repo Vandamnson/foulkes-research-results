@@ -1,0 +1,102 @@
+From a positive leading dimension to the interior multiplicities
+6 December 2026 | Research draft
+
+Let F_m be symmetric integral Laurent polynomials of slope bound
+i, meaning a sum over s=-i,-i+2,...,i of x^(sm) times fixed
+rational functions of x. Suppose the exponents at each m have one
+parity delta+im modulo 2, and that
+                    lim_(m->infinity) i! F_m(1)/m^i = A > 0.
+For fixed i>=5 there are constants K and m0 such that F_m has
+strictly positive bracket multiplicity at every compatible length
+1<=H<=im-K when m>=m0. It vanishes at H>im+K. For each fixed
+integer e the multiplicity at H=im+e is eventually constant.
+The constants can depend on the entire sequence.
+
+1. Reduction to finitely many Gaussians
+
+Shift m by an initial integer if the sequence starts late. Its
+generating function has denominator
+              product_(s=-i,-i+2,...,i) (1-u x^s).
+Multiplication by this denominator gives a polynomial of degree
+at most i in u. Its coefficients A_j(x) are integral symmetric
+Laurent polynomials with exponents of parity delta+ij, since this
+is true in the multiplication. Consequently
+                F_m=sum_(j=0)^i A_j G(m-j+i,i)
+for m>=i, as in newton-nine.txt. Here sum_j A_j(1)=A. This proves
+the support bound at once. At a fixed distance from the top of a
+Gaussian rectangle the coefficient eventually counts partitions
+with at most i parts, without a width restriction. Thus the
+stabilization statement holds as well.
+
+2. Main term in the interior
+
+At length H of compatible parity write A_j=sum_a b_(j,a) x^a.
+With p=m-j, a term b_(j,a) contributes, after first differencing,
+   sum_(S subset {1,...,i}) (-1)^s P_i(X),
+   X=((i-2s)p-H+1+a)/2-sum S,   s=|S|,
+times its coefficient. Here P_i(X) is zero at negative integers,
+otherwise the coefficient of z^X in product_(k=2)^i(1-z^k)^(-1).
+This is the exact expansion at the upper end of the character.
+
+Write d=i-2 and B=sum_(k=2)^i k. Uniformly for integer X,
+   P_i(X)=(X+B/2)_+^d/(i! d!) + O_i((1+|X|)^(d-2)),             (1)
+where v_+=max(v,0). At z=1 expand each 1/(1-z^k) as
+ (1+(k-1)(1-z)/2+O((1-z)^2))/(k(1-z)).
+This gives exactly the top two powers shown. Every other pole
+has order at most floor(i/2), and floor(i/2)-1<=d-2 for i>=5.
+This proves (1) by partial fractions, also for negative X.
+
+Define
+     f(y)=sum_(s=0)^i (-1)^s binom(i,s) (i-2s-y)_+^d.
+Substitute (1) and average first over subsets of size s, then
+over a and -a with identical b_(j,a). The means of sum S and a
+are s(i+1)/2 and zero respectively. Hence, with
+                      L_j=m-j+(i+1)/2,
+the multiplicity for 1<=H<=(i-1)m is
+   sum_j A_j(1) L_j^d f(H/L_j)/(2^d i! d!) + O_F(m^(d-2)).       (2)
+Indeed 2X+B has mean (i-2s)L_j-H. The deviations are bounded
+independently of m. The first-order term cancels and the second
+derivative of v_+^d is bounded on this range by O_F(m^(d-2)).
+These paired expansions remain valid for signed b_(j,a).
+
+The function f is a positive multiple of the negative derivative
+of the density of a sum of i independent uniforms on [-1,1].
+This follows by inclusion-exclusion in the cube, or by repeated
+integration of the uniform density. Write f_k for the density at
+k summands. The triangular f_2 strictly decreases on (0,2).
+The identity 2 f_k'(y)=f_(k-1)(y+1)-f_(k-1)(y-1) proves strict
+negative derivative throughout (0,k) for k>=3 by symmetry and
+induction, taking the density to be zero outside the support.
+Also f_i''(0)=f_(i-1)'(1)<0. Thus f(y)/y extends to a positive
+continuous function on [0,i-1/2]. In (2), divide by H m^(d-1).
+The main term converges uniformly to A times f(H/m)/(H/m)
+divided by 2^d i! d!, by uniform continuity and L_j/m->1.
+The error tends to zero since H>=1. This proves strict positivity
+in the stated interior.
+
+3. Outer interval and application
+
+For H>(i-1)m and large m all nonempty subsets have X<0.
+Writing g=im-H, the sum over the empty subsets is
+              A g^d/(2^d i! d!) + O_F((1+g)^(d-1))
+for g>=0. This proves strict positivity for g sufficiently large.
+Together with the stabilization at every fixed g this proves
+the theorem.
+
+Apply it to (1) in strip-leading.txt for c=w, i=5,...,w-1.
+The slope bound i follows from the strip inversion formula
+D_(w-i)=sum_(j=0)^i (-1)^j G(M+j-1,j) Z(i-j)
+and the virtual slot expansion. At fixed split l, the first
+orientation of Z(l) has slope l from G(N-I,l). In the other
+orientation the bound is l-I from the Gaussian and I from
+the occupied slots, by the cycle index. The parity in Z(l)
+is l(N-l)-w. Each Gaussian of the inversion has parity j(M-1),
+so the resulting parity is w+i(M-1) modulo 2. The terms [w-i]Y
+and [M-w+i]Y in (1) have this same parity by construction.
+All dimensions have the strict leading signs already proved.
+
+This result bounds the possible locations of negative terms
+for fixed w. It gives neither an effective threshold in w nor
+the missing extreme signs or the signs for i<5. Even if these
+were settled, the even-width odd-gap multiplier problem would
+still need an argument.

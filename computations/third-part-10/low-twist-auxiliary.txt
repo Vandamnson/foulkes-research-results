@@ -1,0 +1,74 @@
+Additional multipliers and a criterion for lower twists
+6 December 2026 | Research draft
+
+1. A Gaussian multiplier for the individual q-hook product
+
+For r>=1, A>=x>=r+1 and N=A+x, set
+    u=x-r-1, v=A-r, d=v-u=A-x+1.
+Then
+                G(v,d) Z_r(A,x) >= 0.                          (1)
+In particular [x-r] Z_r(x,x) is genuine even at the equal-row
+endpoint. This argument does not require a parity assumption.
+
+Let L=u+v, W0=U_(L-1), X=wedge^d U_(v-1). We construct an
+equivariant map wedge^d W0^* -> X^* tensor X^*. On a wedge of
+evaluations at d binary vectors z_i the value is
+   (ev_(z_1) wedge ... wedge ev_(z_d))^(tensor 2)
+           / product_(i<j) det(z_i,z_j),
+where the evaluations on the right are in degree v-1. Each
+coordinate of that wedge vanishes when a pair is proportional,
+so is divisible by each determinant, hence by their product.
+The quotient is alternating, homogeneous of degree
+2(v-1)-(d-1)=L-1 in each vector, and equivariant. Polarization
+gives precisely the stated map.
+
+This tensor gives an isomorphism by exterior contraction
+          wedge^v W0^* X -> wedge^u W0^* X^*.
+Indeed take L distinct projective points and use their evaluations
+as a basis of W0^*. For a fixed u-subset S the coefficient of the
+output is a sum over disjoint d-subsets T. Its terms are the
+evaluation wedges on T in degree v-1, each with scalar coefficient
+given by evaluating the input component at S union T on that
+same wedge, up to a nonzero signed determinant factor. These
+wedges form a basis of X^*, since the v points outside S give a
+basis of U_(v-1)^*. Vanishing of the output forces every scalar
+to vanish. For each input v-subset the wedges over its d-subsets
+again form a basis. Thus the input is zero, proving the isomorphism
+by equality of dimensions.
+
+Push the exterior tensor forward by multiplication by the variable
+binary form of degree r, as in scalar-interpolation.txt Section 3.
+The two restriction isomorphisms there prove the same isomorphism
+at polynomial degrees u and v on W=U_(r+L-1), with the auxiliary
+factors X and X^*. Drop one exterior factor on both sides. The
+result is surjective because insertion commutes up to a sign and
+the insertions span the next target. If u=0 the target is zero.
+Its kernel has character (1), by the usual computation for P_1
+and self-duality of X. In contrast to an ordinary divided inequality,
+(1) follows from an actual kernel with the multiplier retained.
+
+2. How a rank bound would improve the paired twist
+
+Use p=v-2, q=u-2, I=r+1 as in low-twist.txt Section 3, with
+u>=2 and v=A+1-r (one larger than v in Section 1 here).
+Let P(c) be (4) of low-twist.txt and K_c its kernel.
+For 1<=t<=u-1 it suffices for (3) there at h=u-t to prove that
+P(-t) is onto. This is proved there for t=1 only.
+
+Indeed, if P(-t) is onto then all higher shifts are onto by
+polynomial multiplication. The same Koszul lift as in that note
+gives S_1 K_c = K_(c+1) for c>=1-t. Thus K_1=S_t K_(1-t).
+Now the natural equivariant map
+          U_(I+t-1)^* K_0 -> U_(t-1)^* K_1
+uses the dual of binary multiplication, followed by multiplication
+of S_1 into K_0. It is onto. To see this, first use the free map
+   U_(I+t-1)^* S_(t-1) -> U_(t-1)^* S_t,
+which is the restriction isomorphism R_1 in scalar-interpolation.txt
+with L=t. Tensor by K_(1-t) and multiply into the kernels. The
+right-hand multiplication is onto, so the displayed map on the
+kernels is also onto. Its kernel has character
+             [I+t] K_0 - [t] K_1,
+which is exactly (3) at h=u-t by formula (6). In general this
+criterion cannot be used without a rank hypothesis. For instance
+at I=3, p=5, q=3 the character of source minus target of P(-2)
+has coefficient -1 at the trivial character.

@@ -1,0 +1,123 @@
+Strict leading coefficients for all row sizes
+6 December 2026 | Research draft
+
+Use the common exterior expansion of newton-alt-eight.txt, now
+for every one-row tail (w), w>=5, with the smallest allowed
+cutoff c=w. Write N=M+2w and index the rows by i=w-z, so
+0<=i<=w-1. There are nonnegative even integers beta_i, zero
+from i=ceil(w/2) on, for which the genuine transfers
+        Y_(w-i)=(beta_i/2) [2] G(M+i,i)
+give corrected coefficients
+        F_i(M)=D_(w-i)+[w-i]Y_(w-i)-[M-w+i]Y_(w-i+1),           (1)
+with Y_(w+1)=0 and Y_1=0. Their dimensions have degree exactly
+i in M and positive leading coefficient. This statement uses
+the formal character expansion for M large. It is independent
+of the parity of the gap.
+
+A stronger consequence, proved in strip-interior.txt, is that
+for fixed w and i>=5 every negative bracket multiplicity of
+F_i(M), for all sufficiently large M, has length iM+O_w(1).
+This leaves the first five rows, a bounded strip of extreme
+lengths in the others, and all questions of uniformity as w
+grows. In particular this is not a Foulkes proof.
+
+1. Leading dimensions
+
+Use P=product_(j>=1)(1-t^j)^(-1), X=(1-t)^2, T=t/(1-t),
+E=X product_(j>=2)(1-t^j)^(j-1). Set
+              alpha_i=[t^w](E(P-1)^i-X T^i).                     (2)
+Then alpha_i is i! times the coefficient of M^i in dim D_(w-i).
+
+To see this, let Z(l) be the virtual split value of newton-tail.txt
+equation (3) at fixed l. At x=1 the leading term of G(N-I,l)
+is M^l/l!. Summing the virtual slot terms in this orientation
+gives [t^w] E P^l by the generating series for symmetric powers
+of the alphabet with dimension l-j+1 in degree j. In the other
+orientation G(N-I,N-l)=G(N-I,l-I) has leading coefficient
+1/(l-I)! for I<=l and otherwise vanishes. The slot factor of
+degree I has leading coefficient [t^w] X T^I/I!, because only
+the identity permutation in the cycle index has I cycles.
+Thus l! times the leading coefficient of Z(l) is
+                [t^w](E P^l-X(1+T)^l).
+The formal strip identity at l<=w-1 is triangular,
+            Z(l)=sum_(i=0)^l G(M,l-i) D_(w-i).
+Indeed the other exterior index is negative. It follows by
+induction that dim D_(w-i) has degree at most i. Binomial
+inversion gives (2). This calculation uses virtual small splits,
+without any assertion about actual partitions at those splits.
+
+The same triangular identity holds with cutoff c>=w replacing
+w in both row indices, by padding the Newton list with zeros.
+So (2) also proves the leading-dimension interpretation at the
+larger cutoff used in newton-nine-dimensions.txt.
+
+2. Construction
+
+Put J=ceil(w/2), beta_(-1)=0. At i=0,...,w-1 let beta_i be
+the smallest nonnegative even integer making
+        gamma_i=alpha_i+(w-i)beta_i-i beta_(i-1)>0.             (3)
+Since dim Y_(w-i)=beta_i binom(M+i,i), this is the desired
+strict sign after multiplying the leading coefficient by i!.
+We must prove that the construction uses no transfers for i>=J.
+
+The script check_strip_leading.py verifies this directly at all
+5<=w<=603 by simultaneous integer series multiplication. It
+also checks six base inequalities used below. The transcript
+is strip-leading-checks.txt. All subsequent arguments use w>=600.
+
+3. Lower bounds late in the list
+
+Write l=w-i and C=(1-t)^2(P-1)/t. Then C_0=1 and C has
+nonnegative coefficients. Its linear term is zero. Each term at
+degree j>=2 counts the increase from j to j+1 in the number of
+partitions without ones. Increasing a largest part is an injection.
+
+For i>=(w+27)/4 and l=w-i>=1, cancel all factors
+1-t^j for j=2,...,6 against fifteen copies of 1-t. Then
+ alpha_i=[t^l](F R-(1-t)^(-(i-2))),
+ F=(1-t)^(-(2i-17)) C^i product_(j=2)^6 (1+t+...+t^(j-1))^(j-1),
+ R=product_(j>=7)(1-t^j)^(j-1).
+If F_l=[t^l]F, then F_(l-d)<=rho^d F_l for 0<=d<=l, with
+rho=l/(l+2i-18)<=3/5 since l<=3i-27. This follows termwise
+from the ratios for the reciprocal power and the nonnegative
+remaining factor. The loss caused by R-1 is bounded by F_l times
+    exp(rho^7(6-5rho)/(1-rho)^2)-1 < 0.70.
+For l>=7 the ratio of the subtracted binomial coefficient to F_l
+is at most ((i+l-3)/(2i+l-18))^l <= (0.81)^7 < 0.23, using
+i>=157 and l<=3i-27. For 1<=l<=6 there is no loss from R and
+the reciprocal power alone strictly dominates the subtracted
+coefficient. This proves alpha_i>0 on this entire range.
+
+At i=J use the same estimate without cancelling any factors.
+Here L=w-J and rho=L/(L+2J-3)<=0.34. The loss factor is at most
+exp(rho^2/(1-rho)^2)-1<0.31. The subtracted coefficient ratio
+is at most ((J+L-3)/(2J+L-3))^L <= (2/3)^L. Hence
+              alpha_J > A/4,   A=binom(2J+L-3,L).               (4)
+The numerical exponential bounds above follow, for example, by
+summing the Taylor series through degree five and bounding the
+remaining terms geometrically with ratio x/7 at argument x.
+
+4. The accumulated cost
+
+Let I=floor((w+26)/4). At t=1/2 the Euler product reciprocal
+P is less than 7/2. The checker multiplies the first eight
+factors of 1/P and bounds the rest below by 1-2^(-8).
+Taking absolute coefficients in (2) now gives
+              |alpha_i| <= 9 * 2^w * (5/2)^i.
+Indeed the absolute series for E is bounded above by
+(3/2)^2 exp(sum_(j>=2)(j-1)/2^j)=(9/4)e and that for X by
+9/4, with T(1/2)=1. The sum of these constants is below 9.
+For i<J the multiplier i/(w-i) is at most one. The rounding
+loss in (3) is at most two. Section 3 gives alpha_i>0 past I.
+Summing the geometric bound through I therefore proves
+   J beta_(J-1) <= J (2J + (15 * 2^w/(w-I)) (5/2)^I) = B.       (5)
+
+The exact check gives A>4B at w=600,...,603. Increasing w by 4
+increases J,L by 2 and I by 1. Then B grows by a factor at most
+40(1+2/J)^2 < 41, whereas A grows by a factor at least
+      (3L-3)^6 / ((2L+3)^4 (L+2)^2) >= 897^6/(603^4 302^2)>43.
+The first bound follows by expanding the ratio of factorials,
+using L<=J<=L+1. The second follows by dividing through by L^6
+and taking L>=300. Thus (4)-(5) give alpha_J>J beta_(J-1).
+The greedy construction stops at J, and later alpha_i are strictly
+positive by Section 3. This proves the assertion.

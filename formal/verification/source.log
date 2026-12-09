@@ -1,0 +1,36 @@
+FixedRank.SourceMode.coeffs_lc {xs : List ℝ} (hg : FixedRank.SourceMode.Good xs) :
+  FixedRank.SourceMode.LC (FixedRank.SourceMode.coeffs xs)
+'FixedRank.SourceMode.coeffs_lc' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.SourceMode.coeffs_bounds {xs : List ℝ} (hg : FixedRank.SourceMode.Good xs) (n : ℕ) :
+  FixedRank.SourceMode.total xs * FixedRank.SourceMode.coeffs xs n ≤ (↑n + 1) * FixedRank.SourceMode.coeffs xs (n + 1) ∧
+    (↑n + 1) * FixedRank.SourceMode.coeffs xs (n + 1) ≤
+      (FixedRank.SourceMode.total xs + ↑n) * FixedRank.SourceMode.coeffs xs n
+'FixedRank.SourceMode.coeffs_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.SourceMode.radius_spec {xs : List ℝ} {a : ℕ} (hg : FixedRank.SourceMode.Good xs) (ha : 0 < a) :
+  0 < FixedRank.SourceMode.radius xs a ∧
+    FixedRank.SourceMode.radius xs a ≤ 1 ∧
+      FixedRank.SourceMode.radius xs a * FixedRank.SourceMode.total xs ≤ ↑a ∧
+        ↑a ≤ FixedRank.SourceMode.radius xs a * (FixedRank.SourceMode.total xs + (↑a - 1))
+'FixedRank.SourceMode.radius_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.SourceMode.conditioning {xs : List ℝ} {a : ℕ} (hg : FixedRank.SourceMode.Good xs) (ha : 0 < a) :
+  FixedRank.SourceMode.partition a (FixedRank.SourceMode.radius xs a) xs ≤
+    (↑((xs.length + 1) * a) + 1) * (FixedRank.SourceMode.radius xs a ^ a * FixedRank.SourceMode.coeffs xs a)
+'FixedRank.SourceMode.conditioning' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.SourceMode.coefficient_upper {z : ℝ} {xs : List ℝ} (hz : 0 < z) (hg : FixedRank.SourceMode.Good xs) (a : ℕ) :
+  z ^ a * FixedRank.SourceMode.coeffs xs a ≤ FixedRank.SourceMode.partition a z xs
+'FixedRank.SourceMode.coefficient_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.SourceMode.extra_bound {a : ℕ} {xs ys : List ℝ} (hg : FixedRank.SourceMode.Good xs)
+  (hy : FixedRank.SourceMode.Good ys) (ha : 0 < a) (hs : ∀ y ∈ ys, FixedRank.SourceMode.radius xs a * y ≤ 1 / 2) :
+  FixedRank.SourceMode.coeffs (xs ++ ys) a ≤
+    (↑((xs.length + 1) * a) + 1) * Real.exp (2 * FixedRank.SourceMode.radius xs a * ys.sum) *
+      FixedRank.SourceMode.coeffs xs a
+'FixedRank.SourceMode.extra_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited SourceMode.Basic, 7 theorem declarations
+Audited SourceMode.Concavity, 7 theorem declarations
+Audited SourceMode.Mode, 5 theorem declarations
+Audited SourceMode.Size, 10 theorem declarations
+Audited SourceMode.Truncated, 13 theorem declarations
+Audited SourceMode.Conditioning, 3 theorem declarations
+Audited SourceMode.Prefix, 3 theorem declarations
+Audited SourceMode.Extra, 5 theorem declarations
+Source audit passed for 53 theorem declarations in 8 modules

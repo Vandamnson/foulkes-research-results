@@ -1,0 +1,7 @@
+t 1 full middle rank modulo 1009 2
+t 2 full middle rank modulo 1009 9
+t 3 full middle rank modulo 1009 40
+t 4 full middle rank modulo 1009 175
+t 5 full middle rank modulo 1009 756
+t 6 full middle rank modulo 1009 3234
+561 adjacent identities and second multipliers verified

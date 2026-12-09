@@ -1,0 +1,183 @@
+First row b+2 on the adjacent diagonal: an exact hook formula and finite tests
+5 December 2026
+
+Let b=a+1, w=b+2, and let |lambda|=ab with at most a rows and first
+row w. Put rho=lambda^c in (w^a), so |rho|=2a. The coefficient in
+h_a[h_b] is the coefficient of rho in h_a[h_2] (b even) or e_a[h_2]
+(b odd), by the rectangular slot complement. Complementing in (w^b)
+likewise identifies the target with the coefficient of (b+2,rho) in
+h_b[h_3] (b even) or e_b[h_3] (b odd).
+
+Theorem. For either parity of b the ordinary inequality holds for every
+such adjacent shape with rho_1<=8. If a is odd and the same complement is taken in
+((b+2)^a) for any even b>=2a+2, the inequality still holds. This last
+claim follows by multiplying the adjacent target highest vector by the
+rectangular invariant of even degree b-a-1>=a, as in
+rectangles-and-first-row.txt. For a even and b even the whole first-row
+slice already follows from the even-partition theorem. The same
+propagation from the odd adjacent degree handles a even and odd
+b>=2a+1 whenever the original complement fits at the adjacent degree,
+which it does because rho_1<=a+1. The diagonal handles a odd and odd
+b>=2a+1, as below. When propagating from even adjacent degree to a
+larger even b, rho_1<=8 fits all a>=5; a<=4 is covered classically.
+
+For any even width bound W, the whole even-adjacent assertion at
+rho_1<=W admits a finite exact test independent of a. The present
+certificate has been run through W=8.
+
+Derivation for even b. Put H(A)=sum h_k[A], Lambda(A)=sum e_k[A],
+and E(A)=sum (-1)^k e_k[A]. In alphabet X let Theta=H(h_2(X)).
+Use a first letter z and the first-row Weyl denominator E(X/z).
+Splitting h_3(z,X) and rescaling each cubic slot by z^{-1}, its
+possible z exponents become 2,1,0,-1 with residual X degrees
+0,1,2,3. Consequently extracting z^2 s_rho forces the number of
+cubic slots to equal b, since 2+|rho|=2b. The target equals
+
+ [s_rho] Theta CT_z z^(-2) (1-z^2)^(-1) H(zX) E(X/z) H(h_3(X)/z).
+
+The scalar geometric series is expanded in nonnegative z-powers.
+The Pieri product for a symmetric and an exterior power gives
+ H(zX) E(X/z)
+   =1+(z-z^(-1)) sum_(p>=1,q>=0) (-1)^q z^(p-q-1) s_(p,1^q)(X).
+Since (z-z^(-1))/(1-z^2)=-z^(-1), the constant term becomes
+
+ [s_rho] Theta ( sum_(j even>=0) h_j[h_3]
+       - sum_(j,q>=0) (-1)^q s_(j+q+4,1^q) h_j[h_3] ).              (1)
+
+For example if the nonzero source rho=2mu has width four, mu has
+width two. Only j=q=0 can contribute in the subtraction, and
+[s_rho]Theta h_4=1: halve an even Pieri remainder, leaving the
+unique partition obtained by deleting the whole first row of mu.
+Since mu contains (2,1) for a>=3, there is some nu with positive
+c^mu_((2,1),nu); this follows by decomposing the nonempty skew
+Schur function. Doubling via the LR semigroup shows that
+c^(2mu)_((4,2),2nu)>0. The summand s_(4,2) in h_2[h_3] therefore
+restores the desired copy. This gives width four without computation.
+
+Finite test. Apply omega, then work in W variables with W=rho_1.
+The factor Theta becomes A=Sym(exterior^2 C^W), the sum of Schur
+characters whose parts occur in adjacent equal pairs. Each h_j[h_3]
+becomes exterior^j(exterior^3 C^W). All j>binomial(W,3) vanish,
+and the negative sum can be limited to j+q<=W-4 by the height of
+the transposed hook. Thus the parenthesis becomes a finite virtual
+character G depending only on W. In the certificate use the still
+valid lower bound obtained by retaining only j=0,2,4 from the
+positive sum. For W=8 also retain a copy of det^3 from j=8. This
+copy is equivalent by transposition to (8,8,8) in h_8[h_3], supplied
+by the rectangular invariant theorem in rectangles-and-first-row.txt.
+
+Here is the finite reduction for an arbitrary such G. Put W=2k;
+only even widths have nonzero source. Write the target after the
+transpose as gamma=(h_1,h_1,...,h_k,h_k), with n_i=h_i-h_(i+1)
+and h_(k+1)=0. Thus the n_i are the numbers of rows of length i in
+mu, and n_k>0. If the largest single coordinate of a weight of G is
+M, each n_i can be capped at M+1 without affecting [s_gamma]AG.
+Indeed, for every weight alpha of G, subtract alpha from
+gamma+(W-1,W-2,...,0). A repeated or negative coordinate gives
+no contribution. Otherwise sort into descending order. The sign is
+the sorting sign and the contribution is nonzero exactly when each
+consecutive pair of sorted coordinates differs by one, by the Schur
+expansion of A and the Weyl alternant. Across an n_i gap of at
+least M+1 the coordinates on the two sides remain separated by at
+least two after subtraction, so internal order and pair tests on
+both sides are unchanged by capping. The blocks have even lengths.
+At the lowest block, subtracting the cap excess leaves every entry
+nonnegative. This proves the assertion. For the extra det^3 line its
+contribution is one exactly when n_k>=3. The cap used here preserves
+that condition.
+
+Run the independent finite check using
+
+  clang++ -O3 -std=c++17 check_adjacent_quadratic_complements.cpp -o /tmp/qcomp
+  /tmp/qcomp
+
+  width 4, 9 weights, cap 4, 19 states, 0 rescued, minimum 1
+  width 6, 1214 weights, cap 5, 180 states, 0 rescued, minimum 1
+  width 8, 77483 weights, cap 6, 2057 states, 686 rescued, minimum 1
+
+The program builds exterior powers of the exterior cube by the elementary
+generating product. The conjugate hook (q+1,1^(j+q+3)) is expanded by
+Pieri. The test includes both parities of the clamped total whenever
+the shape fits and a>=3. No excluded small clamped case could represent
+a larger actual shape, since in each eliminated case all coordinates
+are strictly less than the cap. The value at width two requires no
+test because (2^a) has a rows, whereas the complement has at most a-1.
+
+Odd-adjacent identity. If b is odd then a is even. Replace symmetric
+by exterior powers in the cubic-slot expression; the resulting scalar
+factor is z^(-2)(1+z^2). Set z=it and X=-iY. This change has factor
+one in degree |rho|=2a. The constant term now becomes
+
+ [s_rho] E(h_2(Y)) CT_t (1-t^(-2))
+          Lambda((t+t^(-1))Y) Lambda(h_3(Y)/t).
+
+The symbol t+t^(-1) is the character of the defining SL_2-module.
+By skew Cauchy and the SL_2 Weyl formula, the exact target is
+
+ [s_rho] E(h_2(Y)) sum_(j,k>=0) s_(2^k,1^j)(Y) e_j[h_3](Y).           (2)
+
+For the finite odd-adjacent test set r=length(rho). Its Frobenius
+coordinates are (p_i|p_i-1) for a strictly decreasing set of positive
+integers P with sum a. Thus r=max P=rho_1-1. Set delta=(-1,-2,...,-r).
+The coordinates of rho+delta, in decreasing order, are +i for i in P
+and -i for i not in P, for 1<=i<=r. This follows from the Frobenius
+coordinates: the nonnegative beta numbers are the arms, and the
+omitted negative beta numbers are minus one minus the leg lengths.
+The GL Weyl numerator times E(h_2(Y)) is the type-C Weyl numerator
+for chamber -epsilon_r>...>-epsilon_1>0; its exponent shift is delta.
+If F denotes the positive sum in (2), the target is consequently
+
+ sum_(v signed permutation of delta) sign(v) wt_F(rho+delta-v).
+
+Here sign is the signed permutation sign relative to delta. In rank r
+one only needs j+k<=r. The finite checker uses the dual Jacobi-Trudi
+identity s_(2^k,1^j)=e_(k+j)e_k-e_(k+j+1)e_(k-1) and Newton's
+recurrence for exterior powers of cubics. The source conditions leave
+exactly P with a even, a>=r+1, and r<=7. There are 60 such P; every
+one gave target at least one. Direct type-A Weyl extraction from the
+original castled exterior plethysm also agreed through width five.
+
+  python3 check_odd_quadratic_complements.py
+
+  width 4, 2 shapes, multiplicities 1..1
+  width 5, 3 shapes, multiplicities 1..3
+  width 6, 8 shapes, multiplicities 2..13
+  width 7, 15 shapes, multiplicities 6..140
+  width 8, 32 shapes, multiplicities 2..2419
+
+The odd formula has a further signed LR expansion. For every j=0,...,r
+let D be {1,...,r+1} minus {j+1}. Take subsets S of D with
+2j+sum_(p in S)p=a. Sort the entries +p for p in S and -p otherwise
+into decreasing order v_1,...,v_r, and put tau_i=v_i+i+1. Then
+
+ T=sum_(j,S) (-1)^(number of p in S above j+1) [s_rho] s_tau e_j[h_3].
+
+Indeed multiply (2) before the t extraction by the GL_r Weyl
+numerator. The factors E(h_2(Y)) Lambda((t+t^(-1))Y), together
+with the Levi GL_r and SL_2 Weyl numerators, are the full Sp_(2r+2)
+Weyl numerator after Y is negated. One may choose delta of this
+large group to have first coordinate +1 (the t coordinate) and
+remaining coordinates -2,...,-r-1. Isolating t^j moves a coordinate
+of absolute value j+1 into the first position with positive sign.
+The remaining GL_r alternant yields the indicated Schur function.
+Equivalently invert t and use all-negative shifts, preserving signed
+permutation signs. Moving the omitted coordinate costs sign (-1)^j;
+the remaining flips and sorting cost
+(-1)^(sum_{p in S}(p-1_(p>j+1))). Finally negating Y costs
+(-1)^|tau|, where |tau|=j+2 sum S. Total degrees force
+|tau|+3j=2a, so sum S=a-2j is even. This gives the sign above.
+
+Negative terms can genuinely survive. Take a=8, P={1,2,5}, j=2
+and S={4}. Here rho=(6,4,4,1,1), tau=(6,2,2). The skew character
+s_(rho/tau)=s_(2,2)s_(1,1) contains s_(3,3), and that constituent
+occurs in e_2[h_3]. Its contribution carries a minus sign. Thus an
+all-width proof through this formula must account for cancellations.
+
+The identity does not by itself imply positivity against every source.
+For odd b and odd a, the entire first-row b+2 slice does hold once
+b>=2a+1. In fact rho from e_a[h_2] has first part at most a+1,
+by its classical strict-partition decomposition (the Frobenius
+coordinates are (p_i|p_i-1) with p_i distinct positive and sum a).
+Thus rho fits the base rectangle ((a+2)^a) at the diagonal, with
+the same source sign and multiplicity. The difference in b is even
+and at least a, so rectangular propagation applies.

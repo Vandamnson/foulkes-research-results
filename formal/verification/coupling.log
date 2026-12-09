@@ -1,0 +1,100 @@
+FixedRank.RareCells.transverse_effective {d : ℕ} (g : ℕ) (R : Finset (Fin (d + 1))) {l : Fin (d + 1)} (hl : l ∉ R)
+  {z : ℝ} {x : Fin (d + 1) → ℝ} (hz : 0 < z) (hz' : z < 1) (hx : ∀ (i : Fin (d + 1)), 0 ≤ x i ∧ x i ≤ 1) :
+  FixedRank.RareCells.transverseMoment g z x R l ≤
+    FixedRank.RareCells.transverseScale g (x l) * FixedRank.RareCells.markedMass g z x R
+'FixedRank.RareCells.transverse_effective' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Coupling.external_product_error.{u_1} {ι : Type u_1} [DecidableEq ι] {n : ℕ} (S : Finset ι) (m : ι → ℝ)
+  (c : ι → Fin n → ℕ) (t : ℝ) (φ : Fin n → ℝ) (b : ι → ℂ) (hm : ∀ i ∈ S, 0 ≤ m i) (hb : ∀ i ∈ S, ‖b i‖ ≤ 1) :
+  ‖∏ i ∈ S,
+          FixedRank.Extraction.rarePhi (m i) (Complex.exp (Complex.I * ↑t) * FixedRank.Extraction.phase φ (c i) * b i) -
+        ∏ i ∈ S, FixedRank.Extraction.rarePhi (m i) (b i)‖ ≤
+    (∑ i ∈ S, m i) * |t| + ∑ j, (∑ i ∈ S, ↑(c i j) * m i) * |φ j|
+'FixedRank.Coupling.external_product_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Coupling.mixedGeom_split {a b d n : ℕ} (hab : a ≤ b) (z : ℝ) (x : Fin (d + 1) → ℝ)
+  (f : FixedRank.Concentration.Letters d b → (Fin n → ℝ) → ℂ) (θ : Fin n → ℝ) :
+  FixedRank.Extraction.mixedGeom Finset.univ (FixedRank.RareCells.geomMean z x) f θ =
+    FixedRank.Extraction.mixedGeom Finset.univ (FixedRank.RareCells.geomMean z x)
+        (fun u => f ((FixedRank.Coupling.capEmbedding hab) u)) θ *
+      FixedRank.Extraction.mixedGeom {v | a < FixedRank.Coupling.total v} (FixedRank.RareCells.geomMean z x) f θ
+'FixedRank.Coupling.mixedGeom_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Coupling.actualSigned_average.{u_1} {ι : Type u_1} {n : ℕ} (S : Finset ι) (m : ι → ℝ)
+  (f : ι → (Fin n → ℝ) → ℂ) (ω : Fin n → ℕ) (r : Fin n → ℝ) (hr : ∀ (i : Fin n), 0 < r i) (hm : ∀ i ∈ S, 0 ≤ m i)
+  (hf : ∀ i ∈ S, Continuous (f i)) (hd : ∀ i ∈ S, ∀ (θ : Fin n → ℝ), ‖f i θ‖ ≤ 1) :
+  FixedRank.Extraction.actualSigned S m f ω r =
+    (FixedRank.Extraction.average n fun θ =>
+        FixedRank.Extraction.mixedGeom S m f θ * FixedRank.Coupling.weylFactor r θ *
+          (FixedRank.Extraction.phase θ ω)⁻¹).re
+'FixedRank.Coupling.actualSigned_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RareCells.true_poisson_limit {n : ℕ} (j₀ : Fin n) (ω : Fin n → ℕ) (hp : ∀ (j : Fin n), 0 < ω j) {ε : ℝ}
+  (hε : 0 < ε) :
+  ∃ δ,
+    0 < δ ∧
+      ∀ {d g : ℕ} (e : Fin n ↪ Fin (d + 1)) {z : ℝ} {x : Fin (d + 1) → ℝ},
+        0 < z →
+          z < 1 →
+            (∀ (i : Fin (d + 1)), 0 ≤ x i ∧ x i ≤ 1) →
+              ∑ j, x (e j) ≤ δ →
+                (∀ (j : Fin n),
+                    ∑ w, ↑(FixedRank.RareCells.monomialLabels e w j) * FixedRank.RareCells.geomMean z x w = ↑(ω j)) →
+                  |FixedRank.RareCells.trueMarginal e z x ω - FixedRank.Extraction.poissonMargin ω| ≤ ε
+'FixedRank.RareCells.true_poisson_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.RareCells.rare_relative {n : ℕ} (j₀ : Fin n) (ω : Fin n → ℕ) (hmono : Antitone ω)
+  (hp : ∀ (j : Fin n), 0 < ω j) {v z₀ R : ℝ} (hv : 0 < v) (hz₀ : 0 < z₀) (hR : 1 < R) :
+  ∃ N,
+    ∀ {a₁ g₁ d₁ a₂ g₂ d₂ : ℕ},
+      N ≤ a₁ →
+        N ≤ a₂ →
+          ∀ (e₁ : Fin n ↪ Fin (d₁ + 1)) (k₁ : Fin (d₁ + 1)) (z₁ : ℝ) (x₁ : Fin (d₁ + 1) → ℝ),
+            FixedRank.RareCells.LongData ω a₁ g₁ e₁ k₁ z₀ v z₁ x₁ →
+              ∀ (e₂ : Fin n ↪ Fin (d₂ + 1)) (k₂ : Fin (d₂ + 1)) (z₂ : ℝ) (x₂ : Fin (d₂ + 1) → ℝ),
+                FixedRank.RareCells.LongData ω a₂ g₂ e₂ k₂ z₀ v z₂ x₂ →
+                  FixedRank.RareCells.trueMarginal e₁ z₁ x₁ ω ≤ R * FixedRank.RareCells.trueMarginal e₂ z₂ x₂ ω
+'FixedRank.RareCells.rare_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Coupling.central_marked_error {n d g r : ℕ} (e : Fin n ↪ Fin (d + 1)) (l : Fin r → Fin (d + 1))
+  (hl : ∀ (j : Fin r), l j ∉ Finset.map e Finset.univ) {z : ℝ} {x : Fin (d + 1) → ℝ} (hz : 0 < z) (hz' : z < 1)
+  (hx : ∀ (i : Fin (d + 1)), 0 ≤ x i ∧ x i ≤ 1) (ω : Fin n → ℕ)
+  (hω : ∀ (j : Fin n), ∑ v, ↑(FixedRank.RareCells.monomialLabels e v j) * FixedRank.RareCells.geomMean z x v = ↑(ω j))
+  (t : ℝ) (φ : Fin r → ℝ) (b : FixedRank.Concentration.Letters d g → ℂ)
+  (hb : ∀ v ∈ FixedRank.RareCells.markedLetters g (Finset.map e Finset.univ), ‖b v‖ ≤ 1) :
+  ‖∏ v ∈ FixedRank.RareCells.markedLetters g (Finset.map e Finset.univ),
+          FixedRank.Extraction.rarePhi (FixedRank.RareCells.geomMean z x v)
+            ((Complex.exp (Complex.I * ↑t) * FixedRank.Extraction.phase φ fun j => FixedRank.RareCells.occ v (l j)) *
+              b v) -
+        ∏ v ∈ FixedRank.RareCells.markedLetters g (Finset.map e Finset.univ),
+          FixedRank.Extraction.rarePhi (FixedRank.RareCells.geomMean z x v) (b v)‖ ≤
+    (∑ j, ↑(ω j)) * (|t| + ∑ j, FixedRank.RareCells.transverseScale g (x (l j)) * |φ j|)
+'FixedRank.Coupling.central_marked_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Coupling.actualSigned_phase_complex.{u_1} {ι : Type u_1} {n : ℕ} (S : Finset ι) (m : ι → ℝ)
+  (b : ι → Fin n → ℕ) (ω : Fin n → ℕ) (r : Fin n → ℝ) :
+  ∑ σ,
+      ↑(FixedRank.Extraction.weylRadius r σ) *
+        FixedRank.Extraction.mixedAtom S m (fun i φ => FixedRank.Extraction.phase φ (b i))
+          (FixedRank.Extraction.shiftedIndex ω σ) =
+    ↑(FixedRank.Extraction.actualSigned S m (fun i φ => FixedRank.Extraction.phase φ (b i)) ω r)
+'FixedRank.Coupling.actualSigned_phase_complex' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Coupling.signed_central {n d g r : ℕ} (e : Fin n ↪ Fin (d + 1)) (l : Fin r → Fin (d + 1))
+  (hl : ∀ (j : Fin r), l j ∉ Finset.map e Finset.univ) {z : ℝ} {x : Fin (d + 1) → ℝ} (hz : 0 < z) (hz' : z < 1)
+  (hx : ∀ (i : Fin (d + 1)), 0 ≤ x i ∧ x i ≤ 1) (ω : Fin n → ℕ)
+  (hω : ∀ (j : Fin n), ∑ v, ↑(FixedRank.RareCells.monomialLabels e v j) * FixedRank.RareCells.geomMean z x v = ↑(ω j))
+  (t : ℝ) (φ : Fin r → ℝ) (y : Fin n → ℝ) :
+  have S := FixedRank.RareCells.markedLetters g (Finset.map e Finset.univ);
+  ‖∑ σ,
+          ↑(FixedRank.Extraction.weylRadius y σ) *
+            FixedRank.Extraction.mixedAtom S (FixedRank.RareCells.geomMean z x) (FixedRank.Coupling.markedExt l t φ e)
+              (FixedRank.Extraction.shiftedIndex ω σ) -
+        ↑(FixedRank.Extraction.actualSigned S (FixedRank.RareCells.geomMean z x)
+            (fun v θ => FixedRank.Extraction.phase θ (FixedRank.RareCells.monomialLabels e v)) ω y)‖ ≤
+    (∑ σ, |FixedRank.Extraction.weylRadius y σ|) *
+      ((∑ j, ↑(ω j)) * (|t| + ∑ j, FixedRank.RareCells.transverseScale g (x (l j)) * |φ j|))
+'FixedRank.Coupling.signed_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Coupling.External, 12 theorem declarations
+Audited Coupling.Transverse, 8 theorem declarations
+Audited Coupling.Reality, 23 theorem declarations
+Audited Coupling.Converge, 4 theorem declarations
+Audited Coupling.Nested, 21 theorem declarations
+Audited Coupling.WeylIntegral, 15 theorem declarations
+Audited Coupling.Central, 3 theorem declarations
+Audited Coupling.TargetLimit, 4 theorem declarations
+Audited Coupling.ComplexError, 3 theorem declarations
+Audited Coupling.AdjacentMarginal, 2 theorem declarations
+Coupling audit passed for 95 theorem declarations in 10 modules

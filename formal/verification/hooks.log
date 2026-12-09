@@ -1,0 +1,47 @@
+FixedRank.Hooks.trinaryEquiv_weight {m n j : ℕ} (hm : j ≤ m) (hn : j ≤ n) (x : FixedRank.Hooks.Trinary m n j) :
+  FixedRank.Hooks.markedWeight ((FixedRank.Hooks.trinaryEquiv hm hn) x) = FixedRank.Hooks.markedWeight x
+'FixedRank.Hooks.trinaryEquiv_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Hooks.column_continuation {F : FixedRank.Hooks.Family} (hr : FixedRank.Hooks.Regular F) (k : ℕ) :
+  ↑(FixedRank.Hooks.col F k) = (-1) ^ k * Polynomial.eval (-1) (FixedRank.Hooks.palettePoly F k)
+'FixedRank.Hooks.column_continuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Hooks.column_survivors (a b : ℕ) (x y : ℤ) (k : ℕ) :
+  FixedRank.Hooks.column a b k x y = ↑(Nat.card (FixedRank.Hooks.Survivors a b x y k))
+'FixedRank.Hooks.column_survivors' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Hooks.column_swap (a b k : ℕ) (x y : ℤ) : FixedRank.Hooks.column a b k x y = FixedRank.Hooks.column b a k x y
+'FixedRank.Hooks.column_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.third_le_one {a b d : ℕ} {l : FixedRank.Shape (d + 2)} (hl : FixedRank.IsShape a b l) (hu : l 2 ≤ 1) :
+  FixedRank.coeff a b l = FixedRank.coeff b a l
+'FixedRank.third_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.schur_third_le_one {a b d : ℕ} {l : FixedRank.Shape (d + 2)} {S T : Finset (FixedRank.Shape (d + 2))}
+  {c e : FixedRank.Shape (d + 2) → ℤ} (hc : FixedRank.SchurExpansion a b S c) (he : FixedRank.SchurExpansion b a T e)
+  (hl : FixedRank.IsShape a b l) (hu : l 2 ≤ 1) : c l = e l
+'FixedRank.schur_third_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.failing_restriction {d : ℕ} {P : FixedRank.Sample d → Prop}
+  (hp : ∀ (x : FixedRank.Sample d), P x → x.Admissible) :
+  FixedRank.Failing P = FixedRank.Failing (FixedRank.Sample.InteriorRemoved P)
+'FixedRank.failing_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Hooks.Trinary, 20 theorem declarations
+Audited Hooks.Alternating, 13 theorem declarations
+Audited Hooks.MultiPoly, 22 theorem declarations
+Audited Hooks.Extrapolate, 4 theorem declarations
+Audited Hooks.Rotate, 10 theorem declarations
+Audited Hooks.BinaryTail, 4 theorem declarations
+Audited Hooks.LabelCard, 18 theorem declarations
+Audited Hooks.ChoosePoly, 10 theorem declarations
+Audited Hooks.Peel, 10 theorem declarations
+Audited Hooks.ColumnRec, 16 theorem declarations
+Audited Hooks.Formula, 9 theorem declarations
+Audited Hooks.ColumnSum, 10 theorem declarations
+Audited Hooks.HookZeros, 8 theorem declarations
+Audited Hooks.Palette, 12 theorem declarations
+Audited Hooks.Newton, 8 theorem declarations
+Audited Hooks.PaletteWeight, 14 theorem declarations
+Audited Hooks.Continue, 9 theorem declarations
+Audited Hooks.ProfileSign, 8 theorem declarations
+Audited Hooks.Profile, 27 theorem declarations
+Audited Hooks.Extract, 2 theorem declarations
+Audited Hooks.CleanConfig, 52 theorem declarations
+Audited Hooks.Match, 4 theorem declarations
+Audited Hooks.Finish, 5 theorem declarations
+Audited Hooks.Tighten, 2 theorem declarations
+Column audit passed for 297 theorem declarations in 24 modules

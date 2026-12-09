@@ -1,0 +1,51 @@
+FixedRank.Radial.Words.rowEval_sym {a b d : ℕ} (f : FixedRank.Radial.Words.GridFun a b d)
+  (x : Fin a → FixedRank.Radial.Ix d → ℂ) :
+  FixedRank.Radial.Words.rowEval (FixedRank.Radial.Words.symGrid f) x =
+    ↑(Fintype.card (Fin a → Equiv.Perm (Fin b))) * ∑ ρ, FixedRank.Radial.Words.rowEval f (x ∘ ⇑ρ)
+'FixedRank.Radial.Words.rowEval_sym' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.positive_of_raw {a b d : ℕ} {l : FixedRank.Shape d} (hl : FixedRank.IsShape a b l)
+  {f : FixedRank.Radial.Words.GridFun a b d} (hf : FixedRank.Radial.Words.RawHighest l f)
+  (hn : FixedRank.Radial.Words.symGrid f ≠ 0) : 0 < FixedRank.coeff a b l
+'FixedRank.Radial.Words.positive_of_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.positive_of_orbit {a b d : ℕ} {l : FixedRank.Shape d} (hl : FixedRank.IsShape a b l)
+  {f : FixedRank.Radial.Words.GridFun a b d} (hf : FixedRank.Radial.Words.RawHighest l f)
+  (x : Fin a → FixedRank.Radial.Ix d → ℂ) (hn : ∑ ρ, FixedRank.Radial.Words.rowEval f (x ∘ ⇑ρ) ≠ 0) :
+  0 < FixedRank.coeff a b l
+'FixedRank.Radial.Words.positive_of_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.match_sites {a : ℕ} {α β : Type} [Fintype α] [Fintype β] {s : α → Fin a} {t : β → Fin a}
+  (h : FixedRank.Radial.Words.degreeAt s = FixedRank.Radial.Words.degreeAt t) : ∃ e, ∀ (i : α), t (e i) = s i
+'FixedRank.Radial.Words.match_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.contract_relabel {d : ℕ} {α β : Type} [Fintype α] [Fintype β] [DecidableEq α] [DecidableEq β]
+  (e : α ≃ β) (f : FixedRank.Radial.Words.Space α d) (y : β → FixedRank.Radial.Ix d → ℂ) :
+  FixedRank.Radial.Words.contract (FixedRank.Radial.Words.relabel e f) y = FixedRank.Radial.Words.contract f (y ∘ ⇑e)
+'FixedRank.Radial.Words.contract_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.Realized.positive {a b d : ℕ} {l : FixedRank.Shape d} (hl : FixedRank.IsShape a b l)
+  {F : (Fin a → FixedRank.Radial.Ix d → ℂ) → ℂ} (hF : FixedRank.Radial.Words.Realized l (fun x => b) F)
+  (x : Fin a → FixedRank.Radial.Ix d → ℂ) (hn : ∑ ρ, F (x ∘ ⇑ρ) ≠ 0) : 0 < FixedRank.coeff a b l
+'FixedRank.Radial.Words.Realized.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.Realized.linear {a d : ℕ} {l : FixedRank.Shape d} {m : Fin a → ℕ}
+  {F G : (Fin a → FixedRank.Radial.Ix d → ℂ) → ℂ} (hf : FixedRank.Radial.Words.Realized l m F)
+  (hg : FixedRank.Radial.Words.Realized l m G) (u v : ℂ) :
+  FixedRank.Radial.Words.Realized l m fun x => u * F x + v * G x
+'FixedRank.Radial.Words.Realized.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.Realized.mul {a d : ℕ} {l p : FixedRank.Shape d} {m n : Fin a → ℕ}
+  {F G : (Fin a → FixedRank.Radial.Ix d → ℂ) → ℂ} (hf : FixedRank.Radial.Words.Realized l m F)
+  (hg : FixedRank.Radial.Words.Realized p n G) : FixedRank.Radial.Words.Realized (l + p) (m + n) fun x => F x * G x
+'FixedRank.Radial.Words.Realized.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.realized_product.{u_1} {a d : ℕ} {ι : Type u_1} (S : Finset ι) (l : ι → FixedRank.Shape d)
+  (m : ι → Fin a → ℕ) (F : ι → (Fin a → FixedRank.Radial.Ix d → ℂ) → ℂ)
+  (h : ∀ i ∈ S, FixedRank.Radial.Words.Realized (l i) (m i) (F i)) :
+  FixedRank.Radial.Words.Realized (∑ i ∈ S, l i) (∑ i ∈ S, m i) fun x => ∏ i ∈ S, F i x
+'FixedRank.Radial.Words.realized_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.wedge_high {h d : ℕ} (hh : h ≤ d + 1) :
+  FixedRank.Radial.Words.RawHighest (FixedRank.Radial.Words.colShape d h) (FixedRank.Radial.Words.wedge (Fin.castLE hh))
+'FixedRank.Radial.Words.wedge_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+FixedRank.Radial.Words.realized_bracket {h d a : ℕ} (hh : h ≤ d + 1) (s : Fin h → Fin a) :
+  FixedRank.Radial.Words.Realized (FixedRank.Radial.Words.colShape d h) (FixedRank.Radial.Words.degreeAt s)
+    (FixedRank.Radial.Words.bracket hh s)
+'FixedRank.Radial.Words.realized_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited Support.Evaluate, 6 theorem declarations
+Audited Support.Realize, 8 theorem declarations
+Audited Support.Bracket, 12 theorem declarations
+Audited Support.Operations, 7 theorem declarations
+Support audit passed for 33 theorem declarations in 4 modules

@@ -1,0 +1,120 @@
+Ordinary Foulkes at (10,15) for second row 16
+
+At every partition lambda of 150 with second row 16, the multiplicity
+in Sym^15(Sym^10 V) is at least that in Sym^10(Sym^15 V) over C.
+For partitions of length at most ten, 735340 comparisons are strict
+and 35 are equalities. The source for a longer partition vanishes.
+
+Writing lambda=(L,16,tau), a degree-14 predecessor exists for L>=26.
+The old target surplus covers the source increase on 733812 of the
+733813 such shapes. Only (133,16,1) needs a fresh target copy. Both
+coefficients increase from 97 to 98 there. All 1562 shapes with
+16<=L<=25 have strict inequality by direct evaluation.
+
+The last eight rows form a partition inside an 8-by-16 rectangle.
+Its complement pi=(16-tau_8,...,16-tau_1) has size L-6. There are
+binom(24,8) rectangle shapes. The sum of the coefficients of the
+Gaussian binomial Gaussian(24,8) in degrees 10 through 128 is 735375.
+Degrees 20 through 128 contribute 733813, and degrees 10 through 19
+contribute 1562. This counts the domain independently of the verifier.
+
+Source increment for arbitrary odd b
+
+Let F(a,b;lambda)=[s_lambda]h_a[h_b]. Put w=b+1 and assume b>a>=2,
+b odd, lambda=(L,w,tau), and L-a>=w. Write nu=(w,tau) and
+kappa_j=(w^(j-1),w-j), 1<=j<=a, omitting a trailing zero. Then
+
+    F(a,b;lambda) - F(a,b-1;(L-a,nu))
+      = sum_j sum_sigma F(a-j,b-1;(L-a+j,sigma)).
+
+Only j with kappa_j contained in nu contribute. Set eta_j equal to
+nu with its first j-1 rows removed. Sum over sigma for which eta_j/sigma
+is a horizontal strip of w-j boxes. Each term is an ordinary
+multiplicity. In particular, when lambda_3<=b-2 the sum amounts to
+adding one box to tau in every legal way of width at most w and
+looking up each resulting lower source coefficient (j=1).
+
+Proof. With X the remaining letters put E=prod(1-x), x in X, and
+A=sum_{i=0}^{b-1}h_i(X). The first-row Weyl formula in the companion
+note odd-first-row-increment.txt expresses the increment as [s_nu] of
+
+    E sum_{j>=1} h_j[h_b(X)] h_(a-j)[A].
+
+Any contributing constituent s_delta of h_j[h_b] must have width
+at most w, size jb and length at most j. In the j-slot tensor model,
+its multiplicity is the S_j-invariant dimension of the (b^j) weight
+space in S_delta(C^j). Complementing in the j-by-w rectangle dualizes
+and twists by det^w, taking that weight to (1^j). On permutations
+the twist is trivial because w is even, so its multiplicity equals
+that of the complement in h_j[h_1(X)]=s_(j). This leaves precisely
+delta=kappa_j with coefficient one. After removal of its full rows
+the skew Schur function s_(nu/kappa_j) is s_(eta_j/(w-j)). Pieri
+gives the indicated horizontal strips. For each sigma the first row
+of the lower shape is L-a+j>=w>=sigma_1, so Weyl extraction gives the
+ordinary lower coefficient. In the full row-16 computation the direct
+source difference agreed with this positive formula at every valid
+predecessor. There were 522729 shapes with multiple nonzero j terms.
+
+A vector for the sole deficit
+
+Write p_(i,j)=x^(10-i-j)y^i z^j for generators of the target
+symmetric algebra, and p_i=p_(i,0). Set B=p_0*p_2-p_1^2 and
+
+          | p_0     p_1     p_2     |
+    H=det | p_1     p_2     p_3     |.
+          | p_(0,1) p_(1,1) p_(2,1) |
+
+B^6 H is a degree-15 highest vector of weight (133,16,1). The entries
+of the determinant are the generators represented by the products
+x^7 (x,y,z)^t (x^2,xy,y^2). Upper unitriangular substitutions act
+by determinant-one row and column operations, and fix x^7. Direct
+substitution also shows B is highest. Modulo p_0 the monomial
+-p_1^14 p_(2,1) occurs with coefficient one in magnitude. Thus the
+vector is independent of the image of multiplication by p_0. The
+one-dimensional deficit follows directly from the measured 97 and 98.
+
+Independent check on the whole source
+
+Let U_n be the standard (n-1)-dimensional representation of S_n.
+For every legal L, including those without a predecessor, one has
+
+    F(10,15;lambda) = dim S_pi(U_10)^(S_10) - dim S_pi(U_9)^(S_9).
+
+To see this, pass again to first-row extraction. Before truncation
+the remaining alphabet is A_infinity=sum_{i>=0}h_i. After multiplication
+by E, the Schur coefficient of a tail theta in h_n[A_infinity] is
+dim S_theta(U_n)^(S_n). This follows by removing the trivial summand
+from the n-letter permutation module in the Cauchy formula. Subtracting
+all h_i of degrees i>=16 from A_infinity gives the finite alphabet.
+The subtracted alphabet contributes the signs (-1)^j and factors e_j
+by the identity for complete functions of a difference of alphabets.
+Any term containing an h_i with i>16 has width too large. In
+e_j[h_16], the only possible constituent within width 16 is (16^j).
+Its determinant line in the tensor product is trivial on S_j since
+16 is even, hence it survives the alternating projection only for j=1.
+Removing 16 boxes from (16,tau) by Pieri leaves tau. The two stable
+terms are consequently the invariant dimensions for shapes (16,tau)
+and tau with group sizes 10 and 9. Complementing them inside rectangles
+of height 9 and 8 gives the same pi up to a final zero. The even
+determinant twists preserve the invariant dimensions. This proves
+the difference formula.
+
+Multiplying by dim S_pi(C^8) and summing at each L independently
+checks all 119 first-row totals using the cycle types of S_10 and S_9.
+The two calculations agreed in every degree. A further 68 individual
+old and new coefficients agreed with direct GL3 monomial counts.
+
+Reproduction
+
+Use the pinned verification/plethysm.hpp and compilation prerequisites
+in second-row-result.txt. Keep the local slice_plethysm.hpp and
+check_second_row.py in the same directory as these files. With the
+upstream header in /tmp the commands are
+
+    clang++ -std=c++17 -O3 -pthread -I/tmp second_row_16.cpp -o /tmp/row16
+    /tmp/row16 /tmp/row16-audit.txt
+    python3 check_second_row_16.py /tmp/row16-audit.txt
+    python3 check_three_row_gap.py
+
+The recorded output is in second-row-16-run.txt. The separate
+three-row-gap.txt gives a uniform bound for (ab-r-2,r,2).

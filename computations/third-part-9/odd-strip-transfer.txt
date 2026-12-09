@@ -1,0 +1,86 @@
+Odd gaps in the strip transfer
+6 December 2026 | Complete transfer theorem with one sharp exception
+
+Use the notation of newton-alt-eight.txt (2)-(3), now with M odd,
+0<=u<v, u+v=M, and 2<=z<=M. The same algebra gives
+       T_z=[u] G(M+1,v-z+1)-[v] G(M+1,u-z+1).
+Set m=M+1, t=z-1, r=u-t, s=v-t, so m=r+s+2t+1 is even.
+The negative term is absent for r<0. For r>=0 we have
+       T_z=[r+t] G(m,s)-[s+t] G(m,r),       s-r positive odd.
+
+Theorem. This is genuine except at r=0, s=1. Sections 1 and 2
+handle the boundary and r=1. For the interior F_t of Section 2
+use small-odd-transfer.txt for 2<=r<30 and odd-gaussian.txt for
+r>=30, where r+t<m/2 and 1<=d-t<=m. The direct coprime arguments
+in Sections 3 and 4 give some of the ingredients for small ranks.
+In the exception
+M=2z-1,u=z-1 the negative coefficient at [t+1] is exactly -1.
+This is a failure of an auxiliary comparison only.
+
+1. The boundary r=0
+
+When s=1 the expression is [t][2t+2]-[t+1]. Its positive tensor
+product has shortest bracket t+3, proving the exception.
+If s>=3 then 3<=s<=m-3, s odd. The symplectic form on U_(m-1)
+and Lefschetz imply G(m,s)>=G(m,3). The latter contains [m-2].
+To check this, its highest exponent is 3(m-3). The first difference
+at m-3 is the number of partitions into twos and threes of m-3,
+since the rectangle width is m-3. This is positive for odd m-3>=3.
+The product [t][m-2] contains [m-t-1]=[s+t] as its shortest bracket.
+Thus T_z is genuine in this case.
+
+2. Reduction for r>=1
+
+Here r+1<=s and r+1<=m-s with r+1 and s of the same parity.
+Again symplectic Lefschetz gives G(m,s)>=G(m,r+1). It suffices
+that the following smaller expression be genuine, writing d=m-r,
+       F_t=[r+t] G(m,r+1)-[d-t-1] G(m,r).
+For r=1 the second product is [m-t-2][m], with lengths t+3
+through 2m-t-3 in steps of two. The exterior square G(m,2)
+contains the strings [1],[5],...,[2m-3] by Clebsch-Gordan.
+Multiplying by [t+1], the intervals from lengths l>=t+1 start
+at l-t and end at l+t. The first such starting point is at
+most 4, and neighboring intervals have no gap on the parity
+lattice since t>=1. The last reaches 2m-3+t. This covers all
+the required brackets with multiplicity at least one.
+
+3. The coprime case
+
+The consecutive Gaussian ratios and the bracket identity
+ [r+t][d]-[d-t+1][r+1]=[t-1][m+1]
+give the exact formula
+       F_t=[t-1]G(m+1,r+1)+(x^(d-t)+x^(-d+t))G(m,r).             (1)
+Suppose gcd(m,r)=1. Then d and r are odd. The centered rational
+Catalan C=G(m,r)/[m] satisfies [2b] C>=0 for every integer b>=1
+by newton-top.txt Sections 1-3 with parameters w=r and m there
+equal to d. For r=1 this is simply C=1. See also Stucky,
+https://arxiv.org/abs/1812.04578, Theorem 1.2 at k=0.
+For t odd the second term of (1) is
+             ([m+d-t]+[m-d+t]) C,
+a sum with two positive even lengths. This proves the claim.
+For t even, both lengths are odd. Multiplying by [2b] turns them
+into sums of positive even lengths by Clebsch-Gordan, so the
+multiplied version is genuine. The correction from F_t back to T_z
+remains genuine as well. This suffices for every transfer whose
+multiplier has only odd highest weights.
+No general conclusion follows by dividing a character inequality
+by a bracket. The two companion arguments cover even t and noncoprime ranks.
+
+4. A second coprime criterion at t=1
+
+A Pascal identity from the parallel transfer investigation gives
+a further case, including r=2 at all allowed m. Put C_j=x^j+x^(-j).
+Then
+        F_1=C_(m-1)G(m-1,r)+[2]G(m-1,r-1).
+Indeed multiply the desired equality by [m]/G(m,r). It becomes
+C_(d-1)[m]=C_(m-1)[d]+[2][r] by the Gaussian ratios, and both
+sides expand to [m+d-1]+[r+1]. If gcd(m-1,r)=1 the first term
+is [2m-2] times a coprime rational Catalan. This proves the sign
+when r is coprime to either m or m-1 and t=1.
+
+Run python3 -B check_odd_strip.py with assertions enabled. The
+calculation samples both coprime and noncoprime cases. Also run
+check_odd_gaussian.py and check_small_odd_transfer.py with python3
+-B and SymPy. Compare with odd-gaussian-checks.txt and
+small-odd-transfer-checks.txt respectively.
+It does not address the separate signs of the Q_z themselves.

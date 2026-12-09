@@ -1,0 +1,91 @@
+Small exterior degrees and the initial dimensions
+6 December 2026 | Computer-assisted proof draft
+
+Write M=2p+1, 2<=r<=p. This note proves, in binary character
+order, the following parts of [2](G(M,r)-G(M,r-1))>=0.
+
+  * All lengths for M<=349.
+  * All lengths for r<=4, without a bound on M.
+  * Lengths 2L for 1<=L<=M-1 when 5<=r<=31, without a bound on M.
+
+The length L after regrading corresponds to 2L here. Odd lengths
+in the original product vanish by parity. These are the low-rank
+inputs for the induction in adjacent-cone.txt.
+
+1. Direct part
+
+For a Gaussian G(M,h), put D_h=h(M-h)/2. Write a_h(u) for the
+ordinary Gaussian coefficient at index u, zero outside its
+support. Direct expansion shows that the multiplicity of [2L]
+in [2]G(M,h) is
+             a_h(D_h+1-L)-a_h(D_h-1-L).                         (1)
+The checker check_adjacent_base.py generates exact Gaussian
+arrays by Pascal recurrence through M=349, checks their degrees
+and dimensions and subtracts (1) for h=r-1 from (1) for h=r.
+It suffices to use 1<=L<=D_r+1 as D_r-D_(r-1)=p+1-r>0.
+All 78,154,826 values at 15,051 pairs are nonnegative.
+
+For r=2 use the exterior square G(M,2)=[3]+[7]+...+[2M-3].
+After multiplying by [2] it contains every even bracket from 2
+through 2M-2. In particular it contains [2][M]=[M-1]+[M+1].
+
+2. Exact sectors for the remaining cases
+
+Take a fixed integer c>=0 and write
+          L=cp+q+1,      p=q+v+1,      q,v>=0,     p>=r.
+These are exactly the lengths cp<L<=(c+1)p. For h=r,r-1
+use Q_h(z)=product_(a=2)^h(1-z^a) and let P_h be the
+quasipolynomial continuation of the coefficients of 1/Q_h,
+as in small-odd-transfer.txt Sections 2 and 4. The value (1)
+equals
+   sum_(S subset {0,...,h-1}, h-2s>c) (-1)^s
+                      (P_h(X)+P_h(X+1)),                         (2)
+   s=|S|,   X=(h-2s-c)p-h(h-1)/2-s+sum S-q-1.
+
+In fact cancelling 1-z from the ordinary Gaussian denominator
+against 1-z^2 leaves 1+z. Expanding the numerator factors
+1-z^(M-i) gives (2). If h-2s<=c the two indices are negative
+before continuation, since sum S<=h(h-1)/2 and either s>0
+or h>=2 with S empty. In retained terms X>=-h(h-1)/2-1
+using p-q-1>=0 and sum S>=s(s-1)/2. For h>=3 this is strictly
+above -deg Q_h. For h=2 only s=0 can be retained, so X>=-1.
+This justifies the continuation wherever needed, since it is
+zero at all negative integers strictly greater than -deg Q_h.
+
+For r=3,4 take c=0,...,r-2. Beyond these sectors the subtracted
+Gaussian has no support, since D_(r-1)+1<=(r-1)p. On each
+residue pair of q,v modulo R=lcm(2,...,r), the multiplicity
+difference is a polynomial of total degree at most r-2 by (2).
+Start at each pair (a,b) of least nonnegative residues if
+a+b+1>=r. Otherwise use both (a+R,b) and (a,b+R), which cover
+all admissible points since R>=r. The checker computes mixed
+forward differences of steps R through total order r-2 using
+the ordinary Gaussian arrays. All are nonnegative, so the
+product binomial expansion proves the assertion on each grid.
+
+3. Uniform lower bounds for r=5 through 31
+
+Use c=0,1, covering L<=2p=M-1. For h=r,r-1 split P_h into
+waves as in small-odd-transfer.txt equation (6). At the pole 1
+use its polynomial exactly, counted by subset size s and sum.
+In the checker, data(h,s) computes the polynomial in
+          Y=(h-2s-c)p-q,
+where X=Y-h(h-1)/2-s-1+sum S. The routine poly inserts
+Y=(b-1)q+bv+b, b=h-2s-c, and subtracts the h=r-1 contribution.
+
+For each root order d>=2 let B_j(X) denote the wave polynomial
+at residue j modulo d. The absolute error for this order and h
+is bounded by
+    2^(h-1) sum_t U_t h^t (q+v+1)^t,
+    U_t=max_(j mod d) |[X^t](B_j(X)+B_(j+1)(X+1))|.
+There are at most 2^(h-1) subsets retained and |X|<=hp, by
+the formula for X and p>=h. The routine cost implements this
+bound. Subtract the error of both Gaussians, regardless of sign.
+For the resulting lower polynomial Z the program checks that
+all monomial coefficients of Z(q+87,v) and Z(q,v+87) are
+nonnegative in exact rational arithmetic. If neither variable
+is at least 87, then p<=173 and M<=347, covered by Section 1.
+
+Run python3 -B check_adjacent_base.py and python3 -B
+check_adjacent_low.py with SymPy installed. The transcripts
+are adjacent-base-checks.txt and adjacent-low-checks.txt.

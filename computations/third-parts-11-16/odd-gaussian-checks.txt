@@ -1,0 +1,1 @@
+10680 Gaussian rectangles, 2954100 shifts, 483731720 reflected length comparisons
