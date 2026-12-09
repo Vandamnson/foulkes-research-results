@@ -36,3 +36,11 @@ This verifies the archived file manifests, hashes all vendored sources, sums the
 - The original checkpoint contains 1,122 Lean files, including generated audit and reference modules. Its [verification records](../formal/verification/) and [SHA-256 manifest](../formal/verification/SHA256SUMS) are preserved. The original verification used a fresh core build and incremental extension builds. The last stage was SitePad at checkpoint 97.
 - The theorem guide covers only the ranges in the formal statements. The definition of the full conjecture, and reductions taking unproved estimates as hypotheses, are distinguished from unconditional conclusions.
 - Manifest verification checks file identity. Lean checks formal statements. Translating those statements to ordinary Schur multiplicities uses the project's [character model](../formal/FixedRank/Coefficients.lean) and [Schur expansion](../formal/FixedRank/Expansion.lean).
+
+## Checks run while preparing this repository
+
+A clean local Git clone reproduced [the package check output](../verification/package-checks.txt) and the [827-module dependency list](../verification/headline-modules.txt). Both the regular Lake build and the serial builder compiled `FixedRank.Exhaustion` from source.
+
+Using Lean 4.34.1 with warnings treated as errors, we also recompiled `BoundedGain.Bulk`, `LargeGap.Coincidence`, and `CubicTail.CubicBand` from the deposited source. Their imports used the previously built dependency artifacts from the audited project. This check did not rebuild all 1,122 Lean files or regenerate the large coefficient tables.
+
+Finally, `ResearchResults.lean` passed with warnings treated as errors using those three fresh module builds and the earlier audited imports. The [Lean transcript](../verification/ResearchResults.log) prints the statements. For each of the five selected theorems the axiom list is exactly `propext`, `Classical.choice`, and `Quot.sound`. None of the five depends on `sorryAx` or a project-specific axiom.
