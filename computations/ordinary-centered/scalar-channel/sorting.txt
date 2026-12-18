@@ -1,0 +1,21 @@
+rank planes nonidentity-permutations centered-traces
+2 1 5 3
+3 2 46 6
+4 3 357 9
+5 4 2876 12
+6 5 25195 15
+7 6 241914 18
+rank width skew-fillings strips possible-sizes
+2 10 1716 18018 10296
+3 6 2520 20592 11592
+4 5 5292 42042 22932
+5 3 1176 5096 3696
+rank insertions-first interior last
+2 473 0 527
+3 393 371 236
+4 401 436 163
+5 322 548 130
+8 289 635 76
+12 235 723 42
+24 201 772 27
+64 119 870 11

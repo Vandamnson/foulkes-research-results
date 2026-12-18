@@ -1,0 +1,11 @@
+log2(a) ranks-tested largest-rank
+4600 15 16
+5000 26 32
+6000 27 64
+9000 27 512
+12000 27 4096
+18000 27 262144
+24000 27 16777216
+joint inequalities 352
+first-drop parameter pairs 561
+small-row endpoint checks 7

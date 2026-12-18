@@ -2,6 +2,12 @@
 
 This repository collects Lean proofs and exact computations comparing the multiplicity of a partition $\lambda$ in $h_a[h_b]$ with its multiplicity in $h_b[h_a]$, for $a\le b$ in characteristic zero. **The unrestricted conjecture and the full fixed-rank asymptotic conjecture remain unresolved in this work.** The checked results cover specific families, including families at $b=a+1$.
 
+## New research draft on several intermediate rows
+
+The [17-page manuscript](computations/ordinary-centered/scalar-channel/output/pdf/Scalar-projection.pdf) proposes a comparison with no additional bound on the number of rows. For example, for each fixed integer $K\ge2$ it covers sequences with $\lambda_2=a+o(a)$ and $\lambda_{K+2}=o(a)$ for sufficiently large $a$, uniformly over $b\ge a$. The paper also gives explicit thresholds, a growing-row criterion and a strict family at height $a$. The unrestricted conjecture remains unresolved here.
+
+See the [review record](computations/ordinary-centered/scalar-channel/REVIEW.md), [reproducible checks](computations/ordinary-centered/scalar-channel/README.md) and [earlier degree-cap results](computations/ordinary-centered/README.md). These are research drafts awaiting independent review, separate from the Lean theorems below.
+
 ## A theorem near the diagonal
 
 Fix a rank $R\ge3$ and an integer $K\ge0$. There exist integers $A\ge600$ and $N$ such that the following holds for **every** $b\ge a\ge N$. Let $\lambda$ be a partition of $ab$ with at most $R$ parts. Write $r=\lambda_2$, $s=\lambda_3$, and $w=\sum_{i\ge4}\lambda_i$, taking missing parts to be zero. If
