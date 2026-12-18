@@ -1,0 +1,2 @@
+Exact logarithmic moments through rank: 840 oversize zeros: 198
+Nonzero oversize higher moments: 66 quadratic moment checks: 131

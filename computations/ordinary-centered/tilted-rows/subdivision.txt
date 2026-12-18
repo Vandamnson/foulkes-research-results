@@ -1,0 +1,1 @@
+Subdivisions: 3000 labels, 46724 pieces, 2572 with ties, 885 single pieces

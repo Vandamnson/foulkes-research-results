@@ -1,0 +1,15 @@
+equality criterion 27430
+full mixed comparisons 40
+groups 145
+last step coefficients 3087
+leading products 269
+nonzero lower groups 545
+odd above one strict 519
+positive sources 7691
+ratios 170
+short exact interval 603
+strict 10657
+stronger support checks 545
+support loss at least va 42
+ties of first two rows 80
+weights 64874

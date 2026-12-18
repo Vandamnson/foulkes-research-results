@@ -1,0 +1,2 @@
+Exact source restrictions: 74 positive sources: 37 tied: 42
+Negative stabilizer trace terms encountered: 42

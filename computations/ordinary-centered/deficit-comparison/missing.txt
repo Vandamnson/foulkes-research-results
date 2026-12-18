@@ -1,0 +1,5 @@
+contraction, scalar bound and character comparisons 100
+including even k and even deletions 30
+a b r beta 9 10 4 (1,) dimensions 796752 2420082 2498490 9697896 J scalars and adjoints 0 0
+a b r beta 10 11 4 (1, 1) dimensions 7197795 24230184 24716670 125517555 J scalars and adjoints 66 168
+a b r beta 11 12 4 (1, 1, 1) dimensions 46254780 168436620 170622804 1143021132 J scalars and adjoints 0 0

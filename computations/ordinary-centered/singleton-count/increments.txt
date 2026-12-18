@@ -1,0 +1,9 @@
+a 7 lower parts (8, 3, 1) K [2, 1] cap increments [0, 0]
+a 8 lower parts (10, 4, 1) K [17, 8, 3] cap increments [4, 1, 0]
+a 8 lower parts (10, 5, 2) K [99, 52, 23] cap increments [13, 4, 0]
+a 9 lower parts (10, 6, 1, 1) K [33, 12] cap increments [0, 0]
+a 9 lower parts (10, 10, 1) K [120, 76] cap increments [15, 0]
+a 11 lower parts (13, 12, 2) K [4724, 3036, 1735] cap increments [321, 79, 0]
+a 12 lower parts (15, 9, 3, 1) K [34713, 19022, 9278, 4024] cap increments [1089, 298, 49, 0]
+increments 19 strip lower summands 565 upper bounds 19
+independent singleton expansions 3 negative summands 0

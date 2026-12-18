@@ -1,0 +1,9 @@
+cutoff changes the answer 615
+increment pairs 3193
+negative differences 377
+nonzero contributions from each of r=0,1,2 4607
+positive sharp bounds 1790
+scalar site choices 11797
+strict bounds requiring correction terms 2050
+strict lower certificates with nonzero cap increment 4965
+Example (a,n,m,nu,H,K,C,Z,components) (13, 15, 21, (4, 3, 1), 4, 3368, 695, 695, (510, 1018, 433))

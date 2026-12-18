@@ -1,0 +1,1 @@
+Two-coordinate strings and root multiplicities: 957 labels, 3831 shifts

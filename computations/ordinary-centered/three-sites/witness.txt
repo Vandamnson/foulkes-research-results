@@ -1,0 +1,6 @@
+a,b,S,T,D,Z,positive copies of different shapes,max,sum,sum-Z
+25 26 25360084 25437057 77450 477 22 109 467 -10
+a,b,S,T,D,Z,positive copies of different shapes,max,sum,sum-Z
+27 28 92638685 92813825 175847 707 30 190 1017 310
+a,b,S,T,D,Z,positive copies of different shapes,max,sum,sum-Z
+29 30 330460237 330850327 391128 1038 40 308 2027 989

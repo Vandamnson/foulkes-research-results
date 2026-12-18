@@ -1,0 +1,2 @@
+Allocation moments, minimizers and derivatives: 28 laws
+Finer integer mesh improves mass and moment error: 21 cases

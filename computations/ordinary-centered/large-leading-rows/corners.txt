@@ -1,0 +1,12 @@
+Summed hook bounds 12996
+h 12, j 18, q 1, early relative gain 6.288692e-04, late numerator cost/gain 1.061814e-01
+h 12, j 18, q 3, early relative gain 1.255565e-03, late numerator cost/gain 1.061717e-01
+h 32, j 38, q 1, early relative gain 5.352063e-05, late numerator cost/gain 1.832107e-02
+h 32, j 38, q 5, early relative gain 1.609582e-04, late numerator cost/gain 1.817985e-02
+h 80, j 75, q 1, early relative gain 3.501455e-06, late numerator cost/gain 1.356203e-03
+h 80, j 75, q 8, early relative gain 1.589140e-05, late numerator cost/gain 1.338507e-03
+h 160, j 127, q 1, early relative gain 2.459342e-07, late numerator cost/gain 7.307875e-05
+h 160, j 127, q 12, early relative gain 1.578235e-06, late numerator cost/gain 7.188316e-05
+h 320, j 213, q 1, early relative gain 1.229042e-08, late numerator cost/gain 1.154062e-06
+h 320, j 213, q 17, early relative gain 1.098789e-07, late numerator cost/gain 1.133493e-06
+Coefficient indices 11558

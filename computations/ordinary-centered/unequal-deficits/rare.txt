@@ -1,0 +1,5 @@
+Exact leading terms of small deficit coefficients: 60 with ties: 24
+Sign +1. Normalized coefficient at N = 50, 500, 5000, 50000: 0.847863 0.982305 0.998203 0.999820
+Sign -1. Normalized coefficient at N = 50, 500, 5000, 50000: 0.873844 0.986147 0.998601 0.999860
+Three upper rows, two deficits: 72 positive sources: 53 strict gains: 67
+Unshifted checks: 12

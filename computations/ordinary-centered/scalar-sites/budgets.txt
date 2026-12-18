@@ -1,0 +1,4 @@
+First family value a, m, w, H, spare sites 100000000000 200000000000 40000000000 679633257 13203667410
+boundary indices 13845
+parameter triples 923
+strict family degree budgets 112

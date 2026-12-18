@@ -1,0 +1,2 @@
+shapes 420 full below internal 295 full below external 412 full below partly imposed 262
+length and geometric bounds 95

@@ -1,0 +1,3 @@
+Finite labels 3519 independent mixed checks 1189 site equalities predicted 1934
+Loss at site bound 1512 of which at first possible level 295 loss at mode bound 1572
+Prepending even rows 864 checks, 633 strict

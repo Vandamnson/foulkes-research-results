@@ -1,0 +1,12 @@
+6 7 (2,) zero at B [19] hook minimum 6
+6 7 (4,) zero at B [19] hook minimum None
+6 7 (2, 1, 1, 1) zero at B [10, 11] hook minimum 12
+7 10 (2, 1, 1, 1) zero at B [11, 12] hook minimum 13
+8 9 (2,) zero at B [35] hook minimum 8
+8 9 (2, 1, 1, 1) zero at B [13] hook minimum 14
+8 9 (2, 1, 1, 1, 1) zero at B [13, 14, 15, 16, 17] hook minimum 18
+9 13 (2, 1, 1, 1) zero at B [14] hook minimum 15
+9 13 (2, 1, 1, 1, 1) zero at B [14, 15, 16, 17, 18] hook minimum 19
+12 14 (2, 1, 1, 1, 1) zero at B [19, 20, 21] hook minimum 22
+15 21 (2, 1, 1, 1, 1) zero at B [23, 24] hook minimum 25
+total 24 below hook minimum 21

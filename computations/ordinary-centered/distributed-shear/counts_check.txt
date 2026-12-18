@@ -1,0 +1,13 @@
+coefficients checked with the alternant 22040
+nonzero alternant coefficients 8033
+odd blocks using a triple 2836
+paired block bounds 7836
+single marked block bounds 11802
+centered gains 5562
+individual lower bounds 11166
+positive bounds beyond half width 2455
+positive bounds with both kinds of pivots 2019
+positive bounds with only free pivots 1418
+positive individual bounds 5850
+strict improvements at a single count 809
+Example a,m,nu,H,D,best previous single count,best new single count (10, 19, (5, 2, 1), 2, 10007, 28, 154)

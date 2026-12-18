@@ -1,0 +1,12 @@
+sampled uniform sufficient thresholds 60
+sampled propagation thresholds 96
+q d M 65 1 65 a 2129920 e s z 15 50 10649 max diff 1384320 limit 31946637 sum 211903950 required 142700415 dimension advantage in bits at least 108
+q d M 65 2 65 a 199680 e s z 31 98 1331 max diff 260016 limit 6183645 sum 38800239 required 13574015 dimension advantage in bits at least 17
+q d M 101 1 202 a 10166992896 e s z 23 179 33889976 max diff 10268663330 limit 233840828902 sum 3627650608966 required 3100932792476 dimension advantage in bits at least 23
+q d M 101 3 101 a 206848 e s z 73 228 1551 max diff 627048 limit 15069575 sum 93224172 required 21708839 dimension advantage in bits at least 10
+q d M 3 25 0 a 76800 e s z 17 31 768 max diff 57792 limit 1304594 sum 4707108 required 1766400 dimension advantage in bits at least 75
+q d M 129 5 128 a 395776 e s z 159 481 3302 max diff 2554310 limit 62804032 sum 375895668 required 52621824 dimension advantage in bits at least 1243
+all gaps at a=6389760 q=65 M=65
+all gaps at a=66560 q=65 M=0
+all gaps at a=9928704 q=101 M=101
+all gaps at a=26977763328 q=201 M=402

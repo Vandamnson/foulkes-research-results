@@ -1,0 +1,6 @@
+correction steps 347
+largest expanded polynomial 3935
+leading spaces 216
+maximum successive corrections 3
+rational lifts 287
+rational two-row lifts 212

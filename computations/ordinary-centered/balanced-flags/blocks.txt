@@ -1,0 +1,3 @@
+Positive association lattice tests: 19999
+Local enlargement: 3453 labels, 7664 types of subset, 48864 subgroup labels
+Disjoint traces: 999 labels, 987 nonzero first moments, 975 nonzero pair products

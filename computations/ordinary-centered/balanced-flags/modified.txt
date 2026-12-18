@@ -1,0 +1,2 @@
+Modified flow Jacobians: 36 and fixed-coordinate quadratic terms: 18
+Diameter flow integrated at small and large angles: 12

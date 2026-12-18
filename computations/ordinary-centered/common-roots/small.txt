@@ -1,0 +1,2 @@
+complete binary characters vs direct monomial enumeration 60
+with both positive additions and deletions 21

@@ -1,0 +1,12 @@
+Ordinary cross-checks of the involution 1051
+a m h H S T D L U V
+11 12 8 1 60 129 70 1 2 5
+11 12 9 1 12 60 49 1 2 5
+15 16 8 1 1375 1496 122 1 2 5
+15 16 9 1 1197 1391 195 1 2 10
+15 16 10 1 917 1205 289 1 2 15
+15 16 11 1 558 920 363 1 2 15
+15 16 12 1 217 559 343 1 2 10
+15 16 13 1 34 217 184 1 2 5
+Appendix C contributions for d=10 through 14 [3, 9, 3, 0, 0]
+Strict certificates with positive source and cap loss 20

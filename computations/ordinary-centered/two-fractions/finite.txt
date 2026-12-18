@@ -1,0 +1,8 @@
+Example (568,148,16,1^24) at the endpoint 15 24
+full exterior groups 18
+groups with negative Weyl contributions 12
+groups with nonzero lattice deviations 1
+lattice-only inequalities 1520
+strict 22
+ties among lower rows 30
+weights 45

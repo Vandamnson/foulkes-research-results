@@ -1,0 +1,13 @@
+# The ground invariant used in the injection
+
+Local proof note, 15 December 2026. We include the rectangular specialization needed in [Injection](Injection.md) to isolate it from all large-parameter estimates. The case $m=2q$ below is the power-sum construction of [Bürgisser and Ikenmeyer, Proposition 3.24(2)](https://arxiv.org/pdf/1511.02927#page=15). The induction is also given in [Rectangles, Section 3](../rectangular-labels/Rectangles.md).
+
+**Lemma.** For $q\ge1$ and even $m\ge q$ there is a nonzero vector of weight $\det^m$ for $GL_q$ in $\operatorname{Sym}^m(\operatorname{Sym}^q\mathbb C^q)$.
+
+Regard this space as symmetric polynomials on $m$ columns of $q$ letters, homogeneous of degree $q$ in each column, with the positive letter convention of the symmetric algebra. The case $q=1$ is immediate. For even $q$, arrange the $m$ columns in $m/2$ pairs on a circle. For each starting pair take the determinant on the $q/2$ consecutive pairs, square it and multiply these squares over all starting pairs. Every column occurs in $q/2$ determinants before squaring, and the product has determinant weight $m$. Symmetrizing is nonzero by evaluation at generic real columns since all terms are nonnegative and one is positive.
+
+For odd $q>1$ use induction on $q$ and then on even $m$. If $q<m<2q$, the multiplicity equals the one for $m-q$ in place of $q$. Indeed by ordinary Cauchy it is the dimension of permutation invariants on the balanced weight $(q^m)$ in the rank-$m$ module of rectangular label $(m^q)$. Dualizing and multiplying by $\det^m$ gives the label $(m^{m-q})$ and weight $((m-q)^m)$. This preserves the dimension of invariants since $m$ is even. Now $m-q<q$.
+
+At $m=2q$, form $q$ different unordered pairs of complementary $q$-subsets of $[2q]$, possible since $\binom{2q}q\ge2q$. Assign one such pair to each pair of columns, one subset per column. For each index $i\in[2q]$ take the determinant on the $q$ columns whose subsets contain $i$, ordered by their column pair. Multiply all $2q$ determinants and symmetrize. Each column has degree $q$. Evaluate on the $q$ standard basis vectors each repeated twice. For a nonzero term, two columns carrying the same vector must have disjoint subsets, hence complementary subsets, hence must form one assigned pair. All determinants then have the same sign, and there is at least one such term. This proves nonvanishing.
+
+At even $m>2q$ multiply the invariants of degrees $q+1$ and $m-q-1$ in the symmetric algebra on $\operatorname{Sym}^q\mathbb C^q$. Both are even degrees at least $q+1$ and smaller than $m$. The product is nonzero since this algebra is a domain. This proves the lemma.

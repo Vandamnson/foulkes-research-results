@@ -1,0 +1,8 @@
+all shear terms on free sites, nonzero input 131
+both shear terms used, nonzero input 285
+independent ordered permutation evaluations 57
+nonzero inputs 624
+nonzero two-row inputs 357
+polynomial recoveries 690
+projection removed terms 292
+Retaining a lone transverse singleton fails in the example N=2, w=f=1.

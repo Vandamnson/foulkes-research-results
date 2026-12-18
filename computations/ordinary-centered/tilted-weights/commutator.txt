@@ -1,0 +1,4 @@
+Basis words: 2110 nonzero second commutator: 1928
+Full transposition sum fails to commute on 1076 words
+Reduced sum active on 912 words, all commute
+Cyclic identities: 48 nonzero: 48

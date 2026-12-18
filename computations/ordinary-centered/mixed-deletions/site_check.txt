@@ -1,0 +1,5 @@
+97 checks of the content product and three repeated inverse roots
+M U p s p^2/M log(site scalar) joint/(site*cross)
+256 64 96 11 36.0000 3.56441 1.5840716
+4096 512 672 19 110.2500 17.37974 1.3340827
+65536 4096 5184 35 410.0625 71.18433 1.1638531

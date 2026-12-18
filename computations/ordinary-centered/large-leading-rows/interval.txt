@@ -1,0 +1,3 @@
+Exact optimizer inequalities 360
+Integral comparisons 80 strict 64 minimum strict gap 0.000000718
+Square derivatives 20 strict 16 largest strictly negative -0.000072080

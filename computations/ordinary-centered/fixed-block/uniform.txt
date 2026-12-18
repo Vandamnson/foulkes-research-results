@@ -1,0 +1,4 @@
+rank 3, L and number of digits of a_0 531441000000000000000000000 8108
+integer boundary checks 18
+row gap checks 72
+uniform cutoff ranks 48

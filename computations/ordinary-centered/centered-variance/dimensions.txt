@@ -1,0 +1,13 @@
+Exact tableaux, centered Casimir and rank increments: 243
+Scalar weights: 15 more than 100-fold centered increase on padding: 30
+Normalized log dimension gain over q increments, R=4
+        a     q   flat, q=1    flat, q     two levels, q
+       16     2    0.9256438    0.8238283      0.8036037
+       64     2    1.2145616    1.1537041      1.1491321
+      256     4    1.3185813    1.2470654      1.2448497
+     1024     5    1.3578008    1.3194818      1.3188448
+     4096     8    1.3735789    1.3476414      1.3473959
+    65536    16    1.3834474    1.3742473      1.3742179
+  1048576    32    1.3856074    1.3822844      1.3822808
+ 16777216    64    1.3861244    1.3849141      1.3849137
+log(4) = 1.3862944

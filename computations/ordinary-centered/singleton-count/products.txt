@@ -1,0 +1,10 @@
+Exact singleton product cancellations 32
+Greedy strip inequalities 20997
+Exact rectangular distribution identities 325
+Limiting constants C+ 2.21307215 C0 1.66666667
+R    16 ratio 2.10430837 layer 1.77958528 shifted CDF 0.11374396 model 0.10397222
+R    64 ratio 2.18838955 layer 1.69367210 shifted CDF 0.11170909 model 0.10872788
+R   256 ratio 2.20704039 layer 1.67334782 shifted CDF 0.11101841 model 0.10977543
+R  1024 ratio 2.21156337 layer 1.66833415 shifted CDF 0.10973474 model 0.10940501
+R  4096 ratio 2.21269519 layer 1.66708332 shifted CDF 0.10943292 model 0.10938955
+R 16384 ratio 2.21297790 layer 1.66677082 shifted CDF 0.10937550 model 0.10935931

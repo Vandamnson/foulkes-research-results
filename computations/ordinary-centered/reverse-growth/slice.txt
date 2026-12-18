@@ -1,0 +1,3 @@
+j,d: (1, 2) pairs: 30 positive: 9 strict: 21 positive empty delta: 2
+j,d: (1, 3) pairs: 35 positive: 13 strict: 35 positive empty delta: 4
+j,d: (2, 3) pairs: 134 positive: 97 strict: 133 positive empty delta: 0

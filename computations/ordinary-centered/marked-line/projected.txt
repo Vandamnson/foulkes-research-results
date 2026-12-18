@@ -1,0 +1,2 @@
+z exponents (1, 2, 4, 5, 1, 2, 4, 5) coefficient up to common factors 2025
+a=8 q=7 s=2 degree 12 reduced seed space rank 15

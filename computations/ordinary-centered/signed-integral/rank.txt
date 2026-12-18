@@ -1,0 +1,2 @@
+Weight-space moment identities through power four: 4305
+Nontrivial scalar shifts: 295 negative first traces: 80 absent weights: 380

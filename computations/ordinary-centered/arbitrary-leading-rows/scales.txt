@@ -1,0 +1,6 @@
+Strip cuts and prefix formulas 44330 first capacity exhausted 36388 ties 33605
+xi 0.100000, V 2.42930691, returned strip 1.20712229, pressure cost 0.30778549
+xi 0.010000, V 3.70745388, returned strip 1.46884293, pressure cost 0.04222488
+xi 0.001000, V 4.86291999, returned strip 1.63957902, pressure cost 0.00533591
+xi 0.000100, V 5.92478800, returned strip 1.77165554, pressure cost 0.00063746
+xi 0.000010, V 6.91554985, returned strip 1.88062451, pressure cost 0.00007348

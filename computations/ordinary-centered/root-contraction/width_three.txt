@@ -1,0 +1,12 @@
+requested weight a minus 1 summands 70 threshold 5
+a=4..12 [2, 4, 7, 12, 19, 29, 41, 57, 76]
+minimum for a>=5 in sample 4
+minimum forward differences [4, 16125, 85950, 81000, 0, 0, 0, 0]
+requested weight a minus 2 summands 298 threshold 6
+a=4..12 [1, 5, 16, 40, 89, 173, 321, 547, 898]
+minimum for a>=5 in sample 5
+minimum forward differences [16, 7689410, 191385850, 882651000, 1343250000, 648000000, 0, 0]
+requested weight a minus 0 summands 298 threshold 7
+a=4..12 [1, 5, 17, 44, 95, 191, 345, 596, 965]
+minimum for a>=5 in sample 5
+minimum forward differences [44, 8456110, 200389725, 903985500, 1356750000, 648000000, 0, 0]

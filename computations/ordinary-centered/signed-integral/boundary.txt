@@ -1,0 +1,9 @@
+One macroscopic letter, two scales n^(3/4), before upper extraction.
+Error = log10(abs(integral/actual - 1)). Ratio = actual / leading trace.
+  n    empty error    empty ratio    column error    column ratio
+  8      -2.127720       1.614773        0.316403      -0.268517
+ 12      -4.373964       1.502336       -2.027065       0.425757
+ 24     -12.850698       1.313014      -12.117226       0.637054
+ 48     -33.564719       1.187485      -34.296777       0.787651
+ 96     -81.348142       1.114573      -83.587378       0.879252
+192    -187.725511       1.073109     -192.580872       0.930911

@@ -1,0 +1,2 @@
+Sign +1. 22 cases, 1072 weight checks, 7740 words, 2819 harmonic dimensions.
+Sign -1. 22 cases, 526 weight checks, 2769 words, 1350 harmonic dimensions.

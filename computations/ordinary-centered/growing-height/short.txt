@@ -1,0 +1,2 @@
+Exact short coefficient tests 120 nonzero 120
+Pure linear tests of the sign of the normalizing exponent 10

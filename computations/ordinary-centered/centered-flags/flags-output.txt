@@ -1,0 +1,6 @@
+Exact flag polynomial identities 322
+Rank and column inequalities 8742
+Endpoint a=131072, b=131073
+Target column sum versus threshold 8589934592 1544488183.25
+Target squared distance versus threshold 1073741824 494236218.64
+Source and interval endpoint tests passed

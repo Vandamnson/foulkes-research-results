@@ -1,0 +1,8 @@
+195 shapes through size 11, 1365 equalities of determinants, 1917 inverse coefficient bounds
+4 additional shapes through height 47 passed both checks
+determinant / leading product at four repeated centers U
+U 64 rows 15 ratio 1.061591922
+U 256 rows 30 ratio 1.006876346
+U 1024 rows 66 ratio 1.004179236
+U 4096 rows 150 ratio 1.002237170
+U 16384 rows 340 ratio 1.000942695

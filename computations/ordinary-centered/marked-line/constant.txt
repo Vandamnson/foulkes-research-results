@@ -1,0 +1,14 @@
+a q orderings nonzero-determinants sum 3 1 6 6 12
+a q orderings nonzero-determinants sum 3 3 30 4 -2
+a q orderings nonzero-determinants sum 4 1 24 24 288
+a q orderings nonzero-determinants sum 4 3 180 8 4
+a q orderings nonzero-determinants sum 4 5 2520 576 6912
+a q orderings nonzero-determinants sum 5 1 120 120 34560
+a q orderings nonzero-determinants sum 5 3 1260 24 -24
+a q orderings nonzero-determinants sum 5 5 22680 576 14976
+a q orderings nonzero-determinants sum 6 1 720 720 24883200
+a q orderings nonzero-determinants sum 6 3 10080 96 576
+a q orderings nonzero-determinants sum 7 1 5040 5040 125411328000
+a q orderings nonzero-determinants sum 7 3 90720 480 -69120
+source formulas and ordinary comparisons 74
+a=6 b=8 tail (6, 6, 5, 5) source {4: 1, 0: 1} target {14: 5, 12: 36, 10: 76, 8: 148, 6: 181, 4: 209, 2: 140, 0: 69}

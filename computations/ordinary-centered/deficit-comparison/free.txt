@@ -1,0 +1,7 @@
+ordinary tail comparisons 372 free target comparisons 336
+generation comparisons 120 including even a, odd gap, even excess 30
+mixed additions and deletions in the sample 12
+even determinant twist vs ordinary 57
+even third part generation comparisons 831
+test beyond generation range, third part 3 at (a,b)=(5,7)
+diagonal zero, source one scalar

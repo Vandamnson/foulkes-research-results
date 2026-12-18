@@ -1,0 +1,3 @@
+dual vs ordinary complete tail characters 976
+nonzero multiplicities 6394 direct monomial tail checks 73
+source dimension and highest weight bounds 1474

@@ -1,0 +1,21 @@
+T relative to finite space at the three examples of ordinary.txt
+6 [(1, 2), (1, 2), (1, 3)]
+8 [(2, 2), (1, 2), (2, 3)]
+10 [(2, 2), (2, 2), (2, 3)]
+12 [(2, 2), (2, 2), (3, 3)]
+14 [(2, 2), (2, 2), (3, 3)]
+16 [(2, 2), (3, 2), (4, 3)]
+18 [(2, 2), (3, 2), (4, 3)]
+20 [(2, 2), (3, 2), (5, 3)]
+22 [(2, 2), (4, 2), (5, 3)]
+24 [(2, 2), (4, 2), (6, 3)]
+Polynomial growth inequalities: 12240
+Free generator dimension inequalities: 37323
+Low-degree images avoid all removed generators: 209
+h,d: (3, 3) normal: 1 permutation kernel: 6 diagonal kernel: 9
+h,d: (4, 3) normal: 4 permutation kernel: 1 diagonal kernel: 3
+h,d: (5, 3) normal: 10 permutation kernel: 1 diagonal kernel: 3
+h,d: (6, 3) normal: 20 permutation kernel: 1 diagonal kernel: 3
+h,d: (4, 4) normal: 19 permutation kernel: 1 diagonal kernel: 4
+h,d: (5, 4) normal: 45 permutation kernel: 1 diagonal kernel: 4
+h,d: (5, 5) normal: 101 permutation kernel: 1 diagonal kernel: 5

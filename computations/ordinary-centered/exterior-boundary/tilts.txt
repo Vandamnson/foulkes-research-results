@@ -1,0 +1,20 @@
+d=2 m=  16 delta=1.0 t=-0.18425 6delta*m*w^2/pi^2=0.83441 G/asymptotic=1.59485
+d=2 m=  64 delta=1.0 t=-0.08337 6delta*m*w^2/pi^2=0.95468 G/asymptotic=1.22260
+d=2 m= 256 delta=1.0 t=-0.04048 6delta*m*w^2/pi^2=0.98850 G/asymptotic=1.09498
+d=2 m=1024 delta=1.0 t=-0.02009 6delta*m*w^2/pi^2=0.99711 G/asymptotic=1.04371
+d=2 m=4096 delta=1.0 t=-0.01003 6delta*m*w^2/pi^2=0.99928 G/asymptotic=1.02094
+d=3 m=  16 delta=0.5 t=-0.22864 6delta*m*w^2/pi^2=0.85381 G/asymptotic=2.32484
+d=3 m=  64 delta=0.5 t=-0.11394 6delta*m*w^2/pi^2=0.95805 G/asymptotic=1.47847
+d=3 m= 256 delta=0.5 t=-0.05676 6delta*m*w^2/pi^2=0.98913 G/asymptotic=1.20192
+d=3 m=1024 delta=0.5 t=-0.02835 6delta*m*w^2/pi^2=0.99726 G/asymptotic=1.09267
+d=3 m=4096 delta=0.5 t=-0.01417 6delta*m*w^2/pi^2=0.99931 G/asymptotic=1.04438
+d=4 m=  16 delta=2.0 t=-1.20957 6delta*m*w^2/pi^2=0.79298 G/asymptotic=2.36530
+d=4 m=  64 delta=2.0 t=-0.61877 6delta*m*w^2/pi^2=0.93903 G/asymptotic=1.40988
+d=4 m= 256 delta=2.0 t=-0.31122 6delta*m*w^2/pi^2=0.98373 G/asymptotic=1.15571
+d=4 m=1024 delta=2.0 t=-0.15581 6delta*m*w^2/pi^2=0.99585 G/asymptotic=1.06689
+d=4 m=4096 delta=2.0 t=-0.07793 6delta*m*w^2/pi^2=0.99896 G/asymptotic=1.03085
+skew m=4 a=645 tau=19.288 w1=0.07442 w2=4.964 tau/sqrt(N)=3.335 spectrum=[0.540,9.497]
+skew m=6 a=4543 tau=44.321 w1=0.03406 w2=7.454 tau/sqrt(N)=4.378 spectrum=[0.490,8.700]
+skew m=8 a=18441 tau=79.570 w1=0.01939 w2=9.986 tau/sqrt(N)=5.227 spectrum=[0.465,8.369]
+skew m=10 a=55011 tau=125.080 w1=0.01250 w2=12.534 tau/sqrt(N)=5.964 spectrum=[0.451,8.189]
+skew m=12 a=134797 tau=180.855 w1=0.00872 w2=15.089 tau/sqrt(N)=6.625 spectrum=[0.441,8.076]

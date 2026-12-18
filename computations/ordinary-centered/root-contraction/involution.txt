@@ -1,0 +1,4 @@
+ordinary cycle oracle cross-checks 18
+a 11 tail (4, 3, 3, 3, 3, 3, 2, 2, 1) dimensions 929016 3714282 186126732
+a 11 tail (4, 3, 3, 3, 3, 3, 3, 2, 1) dimensions 90783 446292 34920732
+a 12 tail (4, 3, 3, 3, 3, 3, 3, 3, 2, 1) dimensions 171680 896480 105670160

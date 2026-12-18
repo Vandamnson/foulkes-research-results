@@ -1,0 +1,3 @@
+Expected residues: 2393 parents and 21035 balanced steps
+Localized inequalities: 15961 cuts and 141692 partial trace tests
+Moving tangent checks: 21035 steps, 21017 with active terms

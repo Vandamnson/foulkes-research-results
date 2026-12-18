@@ -1,0 +1,2 @@
+Exact marked profile checks: 177 nonzero: 118
+Nonzero with moved points: 59 with multiple marks: 16

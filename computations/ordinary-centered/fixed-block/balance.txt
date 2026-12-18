@@ -1,0 +1,10 @@
+rank, exact maximum in finite range, degree 3 273/400 8
+rank, exact maximum in finite range, degree 4 199/330 10
+rank, exact maximum in finite range, degree 5 5083/8800 11
+rank, exact maximum in finite range, degree 6 2793/5000 14
+Fourier orthogonality checks 65
+balanced shell sizes 50317
+feasible integer cutoff choices 10
+integer trials for equation (6) 21945
+positive rectangular constituents 573
+rectangular character checks 41

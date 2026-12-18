@@ -1,0 +1,2 @@
+First three centered moments: 3324 labels
+Convex order search: 32064 integer cuts, 0 violating labels

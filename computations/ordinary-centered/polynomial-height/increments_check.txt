@@ -1,0 +1,10 @@
+Exact pure Gaussian recurrence tests 12792
+a 7 m 12 nu (2,) base 42 steps [(10, 8), (6, 4), (4, 3)] T-S 5
+a 8 m 15 nu (4, 1) base 745 steps [(243, 122), (169, 74)] T-S 216
+a 9 m 15 nu (2, 2) base 315 steps [(42, 20), (28, 13), (16, 6)] T-S 47
+a 9 m 17 nu (3, 1, 1) base 701 steps [(128, 60), (81, 34)] T-S 115
+a 12 m 22 nu (4, 3) base 54054 steps [(5142, 1912), (3426, 1171)] T-S 5485
+a 15 m 32 nu (5,) base 140668 steps [(8277, 5437), (6202, 3974)] T-S 5068
+a 16 m 39 nu (5, 1) base 2742150 steps [(192090, 122705), (148708, 92555)] T-S 125538
+a 12 m 29 nu (1, 1) base 1795 steps [(192, 192), (150, 150)] T-S 0
+Endpoint triples 28 negative individual summands by count 75

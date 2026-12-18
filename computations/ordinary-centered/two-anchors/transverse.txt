@@ -1,0 +1,1 @@
+Rational identities {'nonzero two-row inputs': 162, 'scalar fixed vectors': 108, 'scalar translation on the slice': 54, 'sharp row denominators': 124, 'sharp two-row denominators': 97, 'transverse orbits': 54, 'two-row tests': 216}

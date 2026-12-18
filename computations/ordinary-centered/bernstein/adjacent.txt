@@ -1,0 +1,21 @@
+b,j 3 2 + - 0 1 first negatives [((3,), -1)]
+b,j 3 3 + - 4 0 first negatives []
+All coefficients checked 4
+b,j 4 2 + - 0 0 first negatives []
+b,j 4 3 + - 0 2 first negatives [((6, 2), -1), ((8,), -1)]
+b,j 4 4 + - 14 0 first negatives []
+All coefficients checked 19
+b,j 5 2 + - 0 1 first negatives [((5,), -1)]
+b,j 5 3 + - 5 0 first negatives []
+b,j 5 4 + - 0 23 first negatives [((5, 5, 5), -1), ((6, 5, 4), -1)]
+b,j 5 5 + - 103 0 first negatives []
+All coefficients checked 108
+b,j 6 2 + - 0 0 first negatives []
+b,j 6 3 + - 0 4 first negatives [((8, 4), -1), ((10, 2), -1)]
+b,j 6 4 + - 30 0 first negatives []
+b,j 6 5 + - 0 150 first negatives [((8, 7, 7, 2), -1), ((8, 8, 5, 3), -1)]
+b,j 6 6 + - 642 0 first negatives []
+All coefficients checked 674
+Sign failures at b,j 8 5 [((17, 15), 2), ((18, 14), 1), ((19, 13), 2)]
+Sign failures at b,j 9 4 [((24, 2, 1), 1), ((25, 2), 1), ((26, 1), 1)]
+Sign failures at b,j 11 3 [((22,), -1)]

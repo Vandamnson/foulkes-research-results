@@ -1,0 +1,2 @@
+Gaussian moment determinants: 52 quotient and scalar constants: 13
+Divisible heights below the source rank: 256475 short, 11120 tall

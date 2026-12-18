@@ -1,0 +1,7 @@
+equal first and second preceding rows 28
+legal predecessor tests 108
+outside the earlier norm estimate 91
+positive increments 60
+strictly outside with positive increment 48
+total columns 13211
+Example a,n,m,nu,columns,K (4, 5, 4, (4, 4), 1085, 1)

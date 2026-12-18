@@ -1,0 +1,6 @@
+formal recoveries 465
+nonzero recovered inputs 361
+nonzero scalar monomials after reduction 4255
+nonzero shear evaluations 394
+shear evaluations 465
+unequal exponents 189

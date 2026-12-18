@@ -1,0 +1,2 @@
+mixed threshold partitions checked by all two-block shuffles 1080
+outer and inner Koszul indices checked 392496

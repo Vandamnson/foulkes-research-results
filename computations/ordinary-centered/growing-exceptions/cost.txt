@@ -1,0 +1,5 @@
+actual losses 762
+cuts 2630
+price tests 118086
+retained deficits 1937
+ties 1757

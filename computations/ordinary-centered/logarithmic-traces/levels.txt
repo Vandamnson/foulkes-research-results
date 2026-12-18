@@ -1,0 +1,2 @@
+Level laws: 2264 labels, 1828 nonintegral means, 18222 recurrences
+Two-coordinate upper tails: 619571 paths, 100706 threshold pairs

@@ -1,0 +1,2 @@
+Cycle identities: 990 full lower height: 477 odd sign: 330
+Ignoring the cap correction changes 48 values, changing parity changes 329

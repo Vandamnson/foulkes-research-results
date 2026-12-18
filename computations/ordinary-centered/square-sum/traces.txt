@@ -1,0 +1,3 @@
+Hook weighted trace identities and norm bounds: 180
+Using all eigenbasis weights changes 126 traces.
+Omitting the moved coordinates entirely changes 138 traces.

@@ -1,0 +1,7 @@
+Moments: 6229 labels and 172145 interlacing pairs
+Largest normalized variance in (4) on this grid: 17955/42592
+Slots 3 degree 4 all 19 partitions verified, 9 nonzero
+Slots 4 degree 3 all 34 partitions verified, 12 nonzero
+Slots 4 degree 5 all 108 partitions verified, 60 nonzero
+Slots 5 degree 4 all 192 partitions verified, 95 nonzero
+Slots 5 degree 3 all 84 partitions verified, 28 nonzero

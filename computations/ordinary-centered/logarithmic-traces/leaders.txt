@@ -1,0 +1,2 @@
+Short strip sequences: 8782 skew shapes with content, 7564 with tied top parts
+Balanced splits: 5519 label and cut choices, 11038 dimension factorizations

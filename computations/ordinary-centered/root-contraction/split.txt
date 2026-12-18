@@ -1,0 +1,11 @@
+normalized coefficient 0 1 0 13862400
+normalized coefficient 1 1 0 4409601715200
+normalized coefficient 1 1 1 -317491323494400
+normalized coefficient 1 1 2 -6779855465549984563200
+normalized coefficient 2 1 0 514017792000000
+normalized coefficient 0 2 2 -147403237754142720000
+degree and seed bounds 8505
+direct Gaussian check 37 0 40 0 J 412 types 1
+direct Gaussian check 40 1 40 2 J 457 types 2
+direct Gaussian check 42 7 41 0 J 406 types 1
+direct Gaussian check 45 15 42 2 J 521 types 1

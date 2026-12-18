@@ -1,0 +1,12 @@
+Exact check (a,s): (6, 4) (S,Ia,T,Ib): (8, 10, 26, 41)
+a=6 mu=(8,8) digits=1,2 t=0.4048 w=0.4189 S/K=1.4043 T/(KG)=0.5345 (T/S)/G=0.3806 correction/lead=0.2121
+Exact check (a,s): (6, 6) (S,Ia,T,Ib): (9, 32, 31, 183)
+No positive spatial price at a=6 r=10, exact coefficients only.
+Exact check (a,s): (10, 6) (S,Ia,T,Ib): (472, 482, 2178, 2254)
+a=10 mu=(16,16) digits=3,4 t=1.7899 w=0.6682 S/K=0.6297 T/(KG)=0.6903 (T/S)/G=1.0962 correction/lead=0.09363
+Exact check (a,s): (10, 10) (S,Ia,T,Ib): (7945, 10935, 52477, 78387)
+a=10 mu=(20,20) digits=4,5 t=0.6646 w=0.4118 S/K=0.8829 T/(KG)=0.6643 (T/S)/G=0.7525 correction/lead=0.1537
+a=15 mu=(28,28) digits=5,6 t=2.6768 w=0.6952 S/K=0.6452 T/(KG)=0.7729 (T/S)/G=1.1979 correction/lead=0.04147
+a=15 mu=(35,35) digits=8,8 t=1.3836 w=0.4566 S/K=0.7344 T/(KG)=0.7720 (T/S)/G=1.0513 correction/lead=0.08251
+a=21 mu=(46,46) digits=7,8 t=3.2033 w=0.6559 S/K=0.7087 T/(KG)=0.8318 (T/S)/G=1.1736 correction/lead=0.02255
+a=21 mu=(56,56) digits=11,12 t=1.8413 w=0.4437 S/K=0.7560 T/(KG)=0.8350 (T/S)/G=1.1046 correction/lead=0.05024

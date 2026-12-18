@@ -1,0 +1,10 @@
+Exact clipped lists: 3456 with ties: 962 retaining a full suffix: 3173
+sigma 0.0. Mixed lattice relative errors for L=10^2,10^4,10^6
+bounded   0.00478990 0.00004911 0.00000049
+growing   0.01104948 0.00032783 0.00002536
+sigma 0.5. Mixed lattice relative errors for L=10^2,10^4,10^6
+bounded   0.00352901 0.00003560 0.00000036
+growing   0.06577097 0.00612689 0.00060835
+sigma 1.0. Mixed lattice relative errors for L=10^2,10^4,10^6
+bounded   0.00352901 0.00003560 0.00000036
+growing   0.06577130 0.00612689 0.00060835

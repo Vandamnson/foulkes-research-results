@@ -1,0 +1,10 @@
+centered reserve comparisons 3666
+free algebra restrictions 5520
+free reserve comparisons 1206
+nonempty marked level placements 9699
+one-site restrictions 5520
+positive free algebra losses 3081
+positive one-site losses 3300
+positive scalar truncation losses 8684
+positive sharp centered estimates 4
+scalar truncations 16560

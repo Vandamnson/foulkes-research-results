@@ -1,0 +1,8 @@
+higher free-degree terms 320
+incorrect block orders killed 3177216
+nonzero block recoveries 64
+nonzero with extra pivot power 32
+permuted exterior lines separated 28474
+positive distinguished characters 70
+positive quadratic separation characters 21
+quadratic separation evaluations 409110

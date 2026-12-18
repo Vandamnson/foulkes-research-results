@@ -1,0 +1,5 @@
+oriented Weyl evaluations 298
+exact column cancellations 30
+degree-one log differences after sign subtraction 144
+log support zeros through degree three 364
+sizes including repeats 30

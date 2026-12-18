@@ -1,0 +1,4 @@
+N=4 m=3 d=7   weights 20   transfer blocks 10   changed 6   grid minima [0, 3]
+N=4 m=4 d=8   weights 35   transfer blocks 20   changed 16   grid minima [0, 2, 3]
+N=5 m=3 d=7   weights 35   transfer blocks 15   changed 8   grid minima [0, 3]
+N=5 m=4 d=9   weights 70   transfer blocks 35   changed 25   grid minima [0, 2, 3]

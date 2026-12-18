@@ -1,0 +1,3 @@
+cleared Laurent identity, terms by u degree [4, 14, 26, 41, 37, 26, 12, 4]
+binary character comparisons by involution 286
+independent ordinary cycle comparisons 56

@@ -1,0 +1,5 @@
+Exact rank certificates at the bound and one column above: 36
+Independent monomials certified across cases: 978
+One column below in degree two. h 1 n 2 rank modulo 1000003 1 out of 2
+One column below in degree two. h 2 n 4 rank modulo 1000003 3 out of 4
+One column below in degree two. h 3 n 6 rank modulo 1000003 5 out of 6

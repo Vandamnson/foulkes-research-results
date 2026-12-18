@@ -1,0 +1,3 @@
+Rectangle reductions 11826 tied 9276 positive multiple 11681 max removed 6
+Binary quartic invariants 119 first eight [1, 1, 1, 1, 2, 1, 2, 2]
+Exact ordinary pairs and source bounds 75 positive sources 74

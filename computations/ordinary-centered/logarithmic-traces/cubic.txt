@@ -1,0 +1,6 @@
+Rectangular tail branching: 818 laws, 11281 atoms
+c=2 and y=0, log(b p) tends to -1 for the adjacent family and +1 for the other
+m=32 -1.069 0.934
+m=48 -1.046 0.956
+m=64 -1.034 0.967
+m=96 -1.023 0.978

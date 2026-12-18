@@ -1,0 +1,10 @@
+involution and charge (10) tests 1406 normalized depth 140
+pair, tails, coefficients, m>a, m>a and positive source, nonzero correction, largest m, largest B
+(6, 7) 2 13 0 0 1 6 8
+(10, 12) 12 163 65 22 31 13 31
+(12, 13) 18 324 191 71 80 16 39
+(16, 17) 28 850 615 349 337 22 63
+(18, 23) 36 1223 951 602 543 26 69
+(24, 25) 52 2472 2188 1594 1192 36 72
+(30, 32) 28 1988 1704 1368 974 36 72
+totals 176 7033 5714 4006 3158

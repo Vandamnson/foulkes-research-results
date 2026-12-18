@@ -1,0 +1,2 @@
+Compression integrals by Dirichlet monomial averages: 882
+Rectangular removal probabilities and child variances: 492

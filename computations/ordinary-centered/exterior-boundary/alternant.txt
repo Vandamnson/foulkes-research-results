@@ -1,0 +1,2 @@
+Symmetrized Weyl factors: 45 Gaussian determinants: 216
+Group sizes 2 through 9 for the determinant, including scaled gaps of 1/100000.

@@ -1,0 +1,10 @@
+sign -1 F 80 z 1/4 points 734 edges 1928 max error 0.01341185, max bound 0.03829853
+sign -1 F 96 z 2 points 734 edges 1928 max error 0.00139688, max bound 0.00377695
+sign -1 F 14 z 3/4 points 74 edges 136 max error 0.01615272, max bound 0.05508111
+sign 1 F 80 z 1/4 points 734 edges 1928 max error 0.01797548, max bound 0.04811514
+sign 1 F 96 z 2 points 734 edges 1928 max error 0.00307399, max bound 0.00714143
+sign 1 F 14 z 3/4 points 74 edges 136 max error 0.02332955, max bound 0.08438774
+G 256 m 64 log singleton ratio -8.6213096, final deletion error 0.2460938
+G 4096 m 512 log singleton ratio -33.3567260, final deletion error 0.1247559
+G 65536 m 4096 log singleton ratio -130.7209921, final deletion error 0.0624847
+G 1048576 m 32768 log singleton ratio -517.4023881, final deletion error 0.0312490

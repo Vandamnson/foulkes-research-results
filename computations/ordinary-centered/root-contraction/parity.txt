@@ -1,0 +1,4 @@
+successive exterior powers, u through 128
+differences 8128 coefficients through center 23075392
+all nonnegative and increasing weakly within each parity through center
+direct convolution cross-check through 12

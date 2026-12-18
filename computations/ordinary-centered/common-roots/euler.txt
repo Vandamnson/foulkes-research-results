@@ -1,0 +1,7 @@
+free Euler identities 5376 including negative p 2856
+a d r defect h u 8 1 2 () 2 2 resolution terms 1 Z dimensions 5005 8008 4290 880
+a d r defect h u 8 2 2 () 2 1 resolution terms 8 Z dimensions 33462 54912 29700 5940
+a d r defect h u 10 2 2 () 3 2 resolution terms 9 Z dimensions 664326 1255280 851760 251160 30485
+a d r defect h u 12 2 4 () 2 1 resolution terms 8 Z dimensions 84322992 241699302 272848680 154252605
+a d r defect h u 16 1 4 () 3 3 resolution terms 1 Z dimensions 67863915 273795795 469364220 446185740 257414850
+a d r defect h u 17 2 4 (1,) 3 2 resolution terms 13 Z dimensions 1349287682895 5722986370050 10383135633675 10542040023060 6581313356310

@@ -1,0 +1,15 @@
+Equality for c=1 including binary Gaussian polynomial: 132
+Odd base c=3. The range 0 to Ha uses the compatible parity.
+q 2 a 6 types 1 max S 1 min T 8
+q 2 a 8 types 1 max S 1 min T 26
+q 2 a 10 types 1 max S 1 min T 76
+q 2 a 12 types 1 max S 1 min T 188
+q 3 a 6 types 4 max S 1 min T 26
+q 3 a 7 types 4 max S 1 min T 243
+q 3 a 8 types 5 max S 1 min T 438
+Even base c=2, q=1. Tensor to ground ratio divided by the dimension of U_y.
+a 12  min 0.17808  max 0.48387
+a 24  min 0.23834  max 0.30954
+a 48  min 0.21358  max 0.27778
+a 96  min 0.20228  max 0.26344
+Binary tensor comparisons: 720

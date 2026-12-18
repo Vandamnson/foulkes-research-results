@@ -1,0 +1,2 @@
+Capped invariant kernels: 149 labels, 59 positive, 22 with loss
+Noncommuting site projections: 31

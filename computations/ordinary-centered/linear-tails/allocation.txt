@@ -1,0 +1,2 @@
+Linear-tail splits: 1680 pieces: 26122 top ties: 840
+Tail at least a^2/4: 1508 full height: 1092

@@ -1,0 +1,2 @@
+Gap allocation: 1800 labels and 21378 pieces, 993 tiny or zero last parts
+Position of largest difference: 894 first, 763 intermediate, 143 last

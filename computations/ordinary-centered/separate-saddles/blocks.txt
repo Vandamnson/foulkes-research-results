@@ -1,0 +1,5 @@
+Labels: 1080 blocks: 5298 largest gap frequencies: [(1, 360), (2, 308), (3, 412)]
+Tied tops: 934 both smaller rows <= a^2: 156 one <= a^2: 156
+Empty tails: 216 nonempty tails: 864
+Deeper labels: 480 blocks: 1099 fourth rows below b sqrt(a): 256
+Deeper largest gaps: [(1, 86), (2, 85), (3, 85), (4, 85), (5, 61), (6, 41), (7, 25), (8, 12)]

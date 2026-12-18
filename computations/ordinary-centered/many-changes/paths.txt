@@ -1,0 +1,3 @@
+Pieri sums: 6357 smaller labels: 25302
+Exact singleton estimates: 776
+First ten positive loss counts: [7, 33, 124, 406, 1201, 3294, 8501, 20879, 49181, 111790]

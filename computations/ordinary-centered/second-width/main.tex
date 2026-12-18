@@ -1,0 +1,377 @@
+\documentclass[12pt,letterpaper,twoside]{article}
+\usepackage[letterpaper,hmargin=1.12in,top=1.04in,bottom=1.00in,headheight=25pt,headsep=18pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,mathtools,amsthm}
+\usepackage{newpxtext,newpxmath}
+
+
+\usepackage{microtype,graphicx,booktabs,xcolor,tikz,titlesec,fancyhdr}
+\usepackage{caption}
+\definecolor{navy}{HTML}{202E40}
+\definecolor{pine}{HTML}{08685F}
+\definecolor{rust}{HTML}{A34D20}
+\definecolor{line}{HTML}{A4BCBA}
+\usepackage[hypertexnames=false,colorlinks,linkcolor=pine,citecolor=pine,urlcolor=pine,
+ pdftitle={Two missing factors and the ordinary Foulkes comparison},pdfauthor={}]{hyperref}
+\usepackage[capitalize,nameinlink,noabbrev]{cleveref}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE,RO]{\small\color{pine}\bfseries\thepage}
+\fancyhead[RE]{\small\color{navy}\itshape Two missing factors and the ordinary Foulkes comparison}
+\fancyhead[LO]{\small\color{navy}\itshape\nouppercase{\leftmark}}
+\renewcommand{\sectionmark}[1]{\markboth{#1}{}}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{line}\leaders\hrule height .45pt\hfill}}
+\titleformat{\section}{\large\bfseries\color{navy}}{\textcolor{pine}{\thesection.}}{.55em}{}
+\titlespacing*{\section}{0pt}{1.0em plus .3em minus .15em}{.45em}
+\titleformat{\subsection}{\normalsize\bfseries\color{pine}}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{.85em}{.32em}
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{1pt plus .5pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\setlength{\emergencystretch}{2em}
+\linespread{1.045}
+\raggedbottom
+\renewcommand{\arraystretch}{1.12}
+\newcommand{\tightlist}{\setlength{\itemsep}{1pt}\setlength{\parskip}{1pt}}
+\newcommand{\pandocbounded}[1]{#1}
+\newcommand{\real}{\mathbb R}
+\newcommand{\complex}{\mathbb C}
+\providecommand{\1}{\mathbf1}
+\widowpenalty=10000
+\clubpenalty=10000
+
+\newcommand{\CC}{\mathbb C}
+\newcommand{\Ss}{\mathfrak S}
+\newcommand{\Sh}{\mathbf S}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\Irr}{\mathsf I}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\E}{\mathcal E}
+\newcommand{\D}{\Delta}
+\newcommand{\subhead}[1]{\par\addvspace{.6em}\noindent{\bfseries\color{navy}#1.}\enspace}
+\newtheoremstyle{statement}{7pt plus 2pt}{6pt plus 2pt}{\itshape}{}{\bfseries\color{pine}}{.}{.52em}{}
+\theoremstyle{statement}
+\newtheorem{thm}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{prop}{Proposition}
+\begin{document}
+\thispagestyle{empty}
+\noindent{\footnotesize\sffamily\color{pine} RESEARCH DRAFT\hfill 13 December 2026}
+\par\vspace{3pt}\hrule height .55pt\vspace{12pt}
+\noindent{\color{navy}\fontsize{24}{28}\selectfont\bfseries
+Two missing factors and the\\ordinary Foulkes comparison\par}
+\vspace{9pt}
+\noindent A degree bound on each vector variable can be tested using products of determinants. At second row $a+2$ it suffices for each variable to be absent from two factors. We use this observation to compare multiplicities when the third row is at most $a$. A separate counting argument applies to certain shapes of arbitrarily large second row.
+
+\par\medskip\noindent{\color{pine}\small Over $\CC$. Independent review is pending. The unrestricted problem remains open in this work.}
+
+\section{The proposed results}
+Write $S_{a,b}(\lambda)$ and $T_{a,b}(\lambda)$ for the coefficients of $s_\lambda$ in $h_a[h_b]$ and $h_b[h_a]$, respectively. Throughout, $2\le a<b$ and $\lambda$ is a partition of $ab$, with absent parts read as zero. The diagonal gives equality. We may assume $\ell(\lambda)\le a$, since otherwise the source vanishes by Pieri.
+
+\begin{thm}\label{main}
+The ordinary inequality $S_{a,b}(\lambda)\le T_{a,b}(\lambda)$ holds whenever
+\[
+                 \boxed{\lambda_2=a+2,\qquad \lambda_3\le a.}
+\]
+There is no further restriction on the number or lengths of the lower rows.
+\end{thm}
+
+\begin{thm}\label{wide}
+Let $\rho=(\lambda_2,\lambda_3,\ldots)$ have width $a+k$ for $k\ge1$. Let $B$ be the sum of one plus the height of each of its $k$ shortest columns,
+\[
+ B=\sum_{i=a+1}^{a+k}(\rho'_i+1).
+ \qquad\text{If}\qquad \lambda_{B+2}\ge B,
+ \qquad\text{then}\qquad S_{a,b}(\lambda)\le T_{a,b}(\lambda).
+\]
+\end{thm}
+For example, if $\lambda_2=a+k$, $\lambda_3\le a$ and $\lambda_{2k+2}\ge2k$, then $B=2k$ and Theorem~\ref{wide} applies. This also gives results with $k$ unbounded. For $k=2$ the general criterion can reach cases excluded by Theorem~\ref{main}. For instance, the tail $(a+2,a+1,5,5,5,5)$ has $B=5$ for $a\ge7$ and meets the criterion whenever the padding is valid. The tied tail $(a+2,a+2,6,6,6,6,6)$ works with $B=6$ for $a\ge8$.
+
+\newpage
+\section{Centered variables and exterior products}
+
+We give the argument from the beginning. It develops the exterior product method in the earlier local draft on second row $a+1$.
+
+\subsection{Three spaces}
+Let $U_j(\rho)$ be the space of translation-invariant highest polynomials of type $\rho$ symmetric in $j$ vector variables, called sites. Take sufficiently many vector coordinates, called letters. Subtracting the mean identifies these polynomials with symmetric polynomials on centered configurations subject to the same highest conditions. Equivalently, for the standard representation $V_j$ of the symmetric group,
+\[
+        U_j(\rho)\simeq(\Sh_\rho V_j)^{\Ss_j},
+        \qquad I_j(\rho)=\dim U_j(\rho).
+\]
+Indeed each letter ranges over the sum-zero subspace, which is self-dual, and the assertion follows by Cauchy decomposition.
+
+Write $F_{j,d}(\rho)$ for the subspace of degree at most $d$ at each site, measured on the independent inputs before centering. For a valid padded shape one has
+\[
+ \dim F_{j,d}(\rho)=[s_{(jd-|\rho|,\rho)}]h_j[h_d].                   \tag{1}
+\]
+Homogenize each site to degree $d$ by a new initial letter. On setting this letter to one, the conditions from the raising operators into it become simultaneous translation invariance. The other highest conditions remain those of type $\rho$. Homogenization and dehomogenization are inverse here. Also the degree at a site is at most $\rho_1$, by horizontal Pieri for its homogeneous component.
+
+Put $n=b$, $w=a+k$, $U=U_n(\rho)$ and $T=F_{n,a}(\rho)$. Appending $n-a$ zeros to a centered configuration gives a surjection
+\[
+                \pi:U\longrightarrow U_a(\rho),\qquad K=\ker\pi .
+\]
+To see surjectivity, polarized power sums generate the symmetric polynomials on sites. Products of sums yield the sums over distinct indices by subtracting contributions with repeated indices inductively. A centered polynomial can first be extended by subtracting the mean. Lift its power-sum expression by using the same positive-degree sums on $n$ centered sites. Restriction recovers it, and equivariance and semisimplicity allow taking the required highest type.
+
+Consequently a sufficient condition for the ordinary comparison is
+\[
+                    K+T=U.                                             \tag{2}
+\]
+Indeed (2) gives $\dim T\ge I_a(\rho)\ge\dim F_{a,b}(\rho)$. This is stronger than the desired bound when $b<w$ and the source cap cuts down $U_a(\rho)$. We will respect that distinction in the exceptional cases.
+
+\subsection{Two tests for a functional}
+Write $\Omega=\{1,\ldots,n\}$, $V=V_n$, $v_i=e_i-\mathbf1/n$, $l_i(x)=x_i$ on $V$, and $H_i=\ker l_i$. For an ordered set $A=(a_0,\ldots,a_c)$ put
+\[
+ \D_A=(e_{a_1}-e_{a_0})\wedge\cdots\wedge(e_{a_c}-e_{a_0}),\qquad
+ v_L=\bigwedge_{i\in L}v_i\quad (|L|=c).
+\]
+Changing order affects only a sign. The singleton difference wedge is the scalar $1$. Each family spans $\wedge^c V$, as seen by using a fixed base point for differences or any $n-1$ site vectors.
+
+Let $c_\alpha$ be the column heights of $\rho$, with $1\le c_\alpha\le a-1$. Use the surjection
+\[
+           Q:\bigotimes_{\alpha=1}^{w}\wedge^{c_\alpha} V
+                       \longrightarrow U .
+\]
+First form the product of flag minors, evaluating a wedge of size $c$ against the first $c$ letters, then average over site permutations. Before averaging this is the projection to the Schur module of highest weight $\rho$. Indeed the minors are highest in the letters and a product of the usual initial minors is nonzero, so equivariance in $V$ and irreducibility give surjectivity. In particular $Q$ is symmetric in columns of equal height.
+
+If (2) fails, pull back a nonzero functional on $U/(K+T)$ by $Q$. This gives a nonzero multilinear functional $G$ satisfying
+\begin{align}
+ G(\bigotimes v_{L_\alpha})&=0 &&\text{if } \left|\bigcup L_\alpha\right|\ge a+1, \tag{3}\\
+ G(\bigotimes\D_{A_\alpha})&=0 &&\text{if every label is absent from at least $k$ sets.} \tag{4}
+\end{align}
+For (3), one covered label must be a zero site after restriction, for every permutation. For (4), differences are unchanged by centering and each determinant has degree at most one in a given site. Thus the product has site degrees at most $w-k=a$. In either test, once some specified factors suffice regardless of the other factors, those other inputs can be arbitrary by linearity.
+
+\section{Counting the missing labels}
+
+\subsection{A contraction lemma}
+Fix $r$ inputs of $G$, leaving $s=w-r\ge2$ columns. Suppose the resulting functional is nonzero and kills $\wedge^c H_i$ in any remaining column of height $c$, for each $i$ of some nonempty proper set $S\subset\Omega$. Let $q=|S|$, $O=\Omega\setminus S$, and let $W$ be the sum-zero subspace on $O$ extended by zero on $S$.
+
+\begin{lemma}\label{count}
+In this situation every remaining height satisfies
+\[
+             c\le r-k+1\quad(q=1),\qquad c\le r-k\quad(q\ge2).
+\]
+\end{lemma}
+\begin{proof}
+In each column the functional factors through contraction by the $q$ covectors $l_i$, $i\in S$, in fixed order,
+\[
+             C_S:\wedge^c V\longrightarrow\wedge^{c-q} W.
+\]
+Indeed the covectors are independent. Extend a basis of $W$ by dual vectors for them. Every basis wedge missing one or more of the dual vectors is killed, and these span the kernel of contraction. Thus $c\ge q$ and a nonzero functional $R$ remains on the contracted factors.
+
+For $D\subseteq O$ of size $c+1-q$ and $S'\subset S$ of size $q-1$,
+\[
+ C_S\D_{S\cup D}=\pm\D_D,\qquad
+ C_S(v_{S'}\wedge v_D)=\text{a nonzero multiple of }\D_D .             \tag{5}
+\]
+Use a base point in $D$ in the first formula. In the second, subtract its site vector from all other vectors in the wedge. The differences inside $D$ lie in $W$. The evaluation matrix of the remaining $q$ vectors has $q-1$ coordinate columns and a column with every entry $-1/n$.
+
+Choose a tuple of $\D_D$ with nonzero $R$ maximizing the size of its union. When $q\ge2$, choose two of the $S'$ in (5) with different omissions. Then the original wedges cover $S$ as well as the union, so that union has size at most $a-q$ by (3). When $q=1$, the same test gives size at most $a$.
+
+A label is private to a set if it occurs in no other remaining set. If the union misses any point $p$ of $O$, every set has a private label. Otherwise expand a set with no such label as a signed sum of replacements $D-\{i\}+\{p\}$, $i\in D$. This is the elementary expansion of a wedge of differences with new base point $p$. Every term increases the union, which is impossible.
+
+For $q=1$ we also need a test at union size $a$, which can include all of $O$. Write $S=\{z\}$, $m=|O|$, and $u_i=e_i-\mathbf1_O/m$. Projection along $v_z$ sends $v_i$ to $u_i$ for $i\in O$. Using $v_z\wedge v_J$ in a designated column instead of $v_D$, contraction gives a nonzero multiple of $u_J=\bigwedge_{i\in J}u_i$ for $|J|=c-1$. By (3) we have
+\[
+        R(\ldots,u_J,\ldots)=0
+        \quad\text{if}\quad
+        |J\cup\bigcup_{\alpha\ne\beta}D_\alpha|\ge a,                 \tag{6}
+\]
+where $\beta$ is the designated column. Thus a set without a private label again gives zero, by expanding $\D_D$ in the $u_{D\setminus\{i\}}$. For $q\ge2$ the bound $a-q<n-q$ already ensures an unused point.
+
+The other $s-1$ sets use at least $s-1$ distinct labels outside a given set. Hence $c+1-q\le a-q-(s-1)$ for $q\ge2$, and $c\le a-(s-1)$ for $q=1$. Substitute $s=a+k-r$.
+\end{proof}
+
+\subsection{Proof of Theorem~\ref{wide}}
+Call a tuple of difference wedges nonzero if $G$ has nonzero value on it. Choose such a tuple minimizing
+\[
+        \sum_{i\in\Omega}\max(0,k-d_i),
+        \qquad d_i=\#\{\alpha:i\notin A_\alpha\}.
+\]
+This minimum is positive by (4). Freeze the $k$ shortest columns first. With just these frozen, the displayed sum computed from their omissions is $B$, by counting memberships. For each label freeze further witnesses of its omissions until the count reaches $\min(k,d_i)$. Each extra column can be chosen to decrease the sum by at least one. Thus $r\le k+B-1$ columns suffice.
+
+Let $S=\{i:d_i<k\}$. In a remaining column any difference wedge missing an $i\in S$ now gives zero by minimality, even if all the other remaining inputs change. Indeed all the previously counted omissions are already witnessed in the frozen columns. These wedges span $\wedge^c H_i$. Since at least $B$ columns have height at least $B+1$ and the shortest $k$ all have height less than $B+1$, one of the tall columns remains. Also $B\le a-2$, hence $s\ge a-B+1\ge3$. Every remaining label set contains $S$ and has size at most $a<n$, so $S$ is proper. Lemma~\ref{count} gives $c\le r-k+1\le B$ on the remaining columns, a contradiction. This proves (2) and the theorem.\hfill$\square$
+
+\section{A test on three columns}
+
+From now on $k=2$. A column of height one will be called short. A label set for a short column is a pair, whose difference vector will be called an edge. We use the following strengthening of Lemma~\ref{count}.
+
+\begin{lemma}\label{three}
+Suppose three difference wedges are fixed and no label occurs in all three. Suppose at most one label occurs twice. If some remaining height is at least three, or at least three remaining heights are two, the resulting functional vanishes.
+\end{lemma}
+\begin{proof}
+If no label occurs twice, (4) applies. Otherwise let $z$ be the repeated label. Only $z$ still needs an omission, so the functional kills $\wedge^c H_z$ in each remaining slot. Here $s=a-1$. Under the hypotheses either $a\ge4$ or the configuration is impossible. By Lemma~\ref{count}, nonvanishing requires every remaining height to be at most two.
+
+Suppose at least three are two. Use the contracted functional above with $S=\{z\}$. A maximizing nonzero tuple has union of size $a$ because a size-two set and $s-1$ private labels require that many. Fix a size-two column and choose, among all tuples of union size $a$, one maximizing the absolute value of $R$. It has nonzero value and every set has a private label by (6). Denote its specified set by $D$. Each other set has exactly one label outside $D$, private to that set. Since $D$ itself has a private label, all the other pairs must use the same member $c$ of $D$. Write $D=\{c,p\}$ with $p$ private.
+
+With all other inputs fixed, put $g(t)=R(\ldots,u_c-u_t,\ldots)$ for $t\in O$. We have $g(p)\ne0$ and $R(\ldots,u_p,\ldots)=0$ by (6) since $c$ occurs elsewhere. Hence
+\[
+                    \sum_{t\in O}g(t)=m g(p),\qquad g(c)=0 .
+\]
+For $t\notin D$, the difference $g(t)-g(p)$ replaces $D$ by $\{p,t\}$. If $t$ is unused, this creates a union larger than $a$. Otherwise the set formerly private at $t$ loses privacy. If it is a pair, its other member $c$ still occurs in at least one further pair. In either case the difference vanishes by (3) or (6). Thus the sum is also $(m-1)g(p)$, a contradiction.
+\end{proof}
+
+\section{Disjoint edges}
+
+To prove Theorem~\ref{main} it is enough to work at $n=a+1,a+2$. If $b\ge a+2$, the source is constant at fixed tail from $b=a+2$ by (1) and the width bound. The padded shape there is valid because $\ell(\rho)\le a-1$. The target cannot decrease. Multiplying by the highest generator of degree one in the polynomial algebra $\Sym(\Sym^a)$ is injective and adds $a$ boxes to the first row. For now take $a\ge10$, so $n\ge11$.
+
+Let $p=a+2-\lambda_3\ge2$ be the number of short columns and $d=\lambda_3$ the number of other columns. Exclude temporarily the three tails
+\[
+                (a+2),\qquad(a+2,1),\qquad(a+2,2).                    \tag{7}
+\]
+The remaining tails have a height at least three or at least three columns of height two.
+
+\begin{prop}\label{edges}
+The functional $G$ vanishes whenever two short columns are given disjoint edges.
+\end{prop}
+\begin{proof}
+If $p\ge3$, use as third edge any edge from a fixed point outside the four endpoints. These span $V$ and Lemma~\ref{three} applies. This proves the assertion in that case.
+
+Suppose $p=2$, so the other $a$ columns have height at least two. If four or more have height at least five, Theorem~\ref{wide} already proves (2) with $B=4$. Hence assume only $t\le3$ columns have height at least five. Call the columns of heights two through four the middle columns.
+
+\subsection{Restricting a symmetric bilinear form}
+Fix a difference wedge with label set $C$ in a middle column. For arbitrary fixed other inputs the two short slots define a symmetric bilinear form $F$. We claim that
+\[
+ F\in \mathcal L+\operatorname{span}\{l_i l_j:i,j\in C,\ i<j\},
+ \qquad \mathcal L=\operatorname{span}\{l_i^2:i\in\Omega\},            \tag{8}
+\]
+where products of linear forms are identified with symmetric bilinear forms by polarization.
+
+Indeed Lemma~\ref{three} kills any pair of disjoint edges meeting $C$ in at most one endpoint in total. Choose $o\notin C$ and use $e_i-e_o$, $i\ne o$, as a basis. In a row $x\notin C\cup\{o\}$ the off-diagonal entries are equal. Compare any two columns via an index $y$ outside $C\cup\{o,x\}$, using the disjoint edges $(x,o)$ and $(i,y)$ for $i\ne o,x,y$. Symmetry makes the common value independent of the outside row. Subtract a multiple of $l_o^2$ to clear those off-diagonal entries, and use the other squares to clear the diagonal. This proves (8).
+
+The coefficients for the distinct pairs in $C$ are unique modulo $\mathcal L$. Indeed in this basis the only off-diagonal pattern from $\mathcal L$ is constant, while the permitted pairs occupy a proper subset of all pairs. If a second middle column has label set $D$, use a pivot outside $C\cup D$, possible since $|C|,|D|\le5$ and $n\ge11$. There is a pair in the basis belonging to neither list of pairs, since the two lists together have at most $20$ entries among at least $45$. Thus the two expansions coincide off the diagonal modulo a constant which must be zero. Only pairs contained in $C\cap D$ survive.
+
+\subsection{Killing each pair coefficient}
+Fix $C$ and a pair $\{i,j\}\subseteq C$. Its coefficient modulo $\mathcal L$ is a multilinear functional on the remaining nonshort columns. It vanishes if any other middle column omits $i$ or $j$, by the preceding argument. Thus it factors through $C_{\{i,j\}}$ in all $s=a-t-1\ge2$ remaining middle columns.
+
+If this coefficient is nonzero, fix pure site wedges in the $t$ columns of height at least five retaining a nonzero functional. Let $P$ be their union outside $\{i,j\}$. Then $|P|\ge t$ since $t\le3$, including $t=0$. On the contracted middle columns choose a nonzero tuple maximizing $|P\cup\bigcup D_\alpha|$ on the $n-2$ outside labels. By (5) the middle columns can cover both $i,j$ by using different omissions. Thus the maximized union has size at most $a-2$ by (3), as otherwise the entire bilinear form vanishes for every choice of the short inputs.
+
+There is an unused outside label, because $n-2\ge a-1$. Expansion through it forces each $D_\alpha$ to have a private label outside $P$. Consequently the union has size at least $|P|+s\ge a-1$, a contradiction. This proves $F\in\mathcal L$ for every input by spanning in the chosen middle column. Every such form vanishes on disjoint edges.
+\end{proof}
+
+\section{The exchange identity}
+
+\subsection{Separating the short columns}
+By Proposition~\ref{edges} and symmetry of the short slots there are multilinear functionals $R_z$ on the remaining columns such that
+\[
+ G(x_1,\ldots,x_p\,;\,A_1,\ldots,A_d)
+        =\sum_{z\in\Omega}\left(\prod_{\beta=1}^p l_z(x_\beta)\right)
+                       R_z(A_1,\ldots,A_d).                            \tag{9}
+\]
+Here is a direct verification. For the first two short slots use the matrix argument of (8) with $C=\varnothing$. The coefficient of $l_z^2$ is recovered by inserting $e_z-e_i$ and $e_z-e_j$ for distinct $i,j\ne z$. If another short slot contains an edge outside $z$, choose $i$ avoiding its endpoints. The coefficient then vanishes by Proposition~\ref{edges}. Since such edges span $H_z$, each further short slot factors through $l_z$. This proves (9).
+
+For fixed pure site wedges in the $d$ remaining slots we obtain
+\[
+        \left|\bigcup_{\alpha=1}^d L_\alpha\right|\ge d+1
+             \quad\Longrightarrow\quad R_z(\bigotimes v_{L_\alpha})=0
+                        \quad\text{for every }z .                     \tag{10}
+\]
+Indeed use $p-2$ short site vectors to reach at least $a+1=d+p-1$ labels, possible because $n\ge a+1$. Leave two short variables free. Equation (3) gives a zero bilinear form, and the squares $l_z^2$ are independent by the coefficient extraction above. No $l_z(v_i)$ is zero.
+
+\subsection{Using the Schur module}
+Fix a nonshort slot of height $c$ and suppress the other nonshort inputs. For $A=y_1\wedge\cdots\wedge y_c$ let $A_j(x)$ replace $y_j$ by $x$ in the same position. In a short slot and this slot we have the exchange identity
+\[
+            G(\ldots,x,\ldots,A,\ldots)
+                  = \sum_{j=1}^c G(\ldots,y_j,\ldots,A_j(x),\ldots).    \tag{11}
+\]
+Indeed the short determinant uses the first letter, also the first row of the longer determinant. Cramer's rule in the $c$ letter coordinates gives (11) when the longer determinant is invertible, hence as a polynomial identity. Averaging and applying a functional preserve it.
+
+Substitute (9) in (11). The coefficient of the product of the $p-1$ remaining short evaluations at $z$ is the alternating form
+\[
+                    (l_z\wedge R_z)(x,y_1,\ldots,y_c),
+\]
+with the wedge taken in the chosen nonshort slot. If $p\ge3$, these products are independent by the same two-edge test. Thus $l_z\wedge R_z=0$ in every slot.
+
+If $p=2$, the only linear relation among the $l_z$ is their sum. Hence the forms $l_z\wedge R_z$ are independent of $z$ as tensors. In a slot of height $c<n-2$ this common form is divisible by every $l_z$, so is zero. Indeed the $l_z$ span $V^*$ of dimension $n-1$, larger than $c+1$. If one such slot exists, the common form in any other slot also vanishes. In the first slot that tensor is still killed by exterior multiplication by $l_z$ for every $z$, because the two operations act on different slots. Its degree there is $c<n-1$.
+
+The only remaining possibility is $p=2$ with all $a$ other heights $n-2$. The bound $c\le a-1$ forces $n=a+1$, with $\rho=(a+2,a^{a-2})$. On $V_a$ the Schur module is $(\det V_a)^a\otimes\Sym^2 V_a$. If $a$ is odd it has no invariants, since an alternating quadratic would be divisible by the Vandermonde after extending from centered inputs. If $a$ is even the invariant line is given by the sum-of-squares quadratic times the determinant power. This line has a nonzero component of weight $a+2$ along a site line, since the quadratic is nonzero there. Thus the degree cap $a+1$ kills the entire line. In both cases the ordinary source is zero.
+
+\subsection{Final use of the covering test}
+Apart from this zero-source case, $l_z\wedge R_z=0$ in every nonshort slot. Equivalently $R_z$ factors through contraction by $l_z$ in every slot, since each exterior covector is then divisible by $l_z$.
+
+If some $R_z$ is nonzero, choose a nonzero tuple of contracted difference wedges maximizing its union. Each set $D_\alpha$ now has size $c_\alpha\ge2$. Equation (5) and (10) give union size at most $d$. If any outside label is unused, every set must have a private label by the replacement argument. If all outside labels are used, the union has size $n-1\ge a\ge d$, hence exactly $d$. A set without a private label would again give zero by expanding in the $u_J$ and covering $z$ as in (6), this time using threshold $d+1$ from (10). Thus each set has a private label in all cases. One set of size two or more and the other $d-1$ private labels already require $d+1$ labels. This contradiction finishes (2) outside (7) and the stated zero-source case.
+
+
+\section{Computing the two coefficients}
+
+We record exact formulas that handle both (7) and all the small parameters. Write $\rho=(a+2,\tau)$ with $\tau_1\le a$. Denote by $\eta\gtrdot\tau$ the partitions obtained by adding one box to $\tau$. Let $\widehat\tau$ drop its first row. For $n=a+1,a+2$ we claim
+\begin{align}
+ S_{a,n}(\lambda)
+   &=I_a(\rho)-\mathbf1_{n=a+1}I_{a-1}(\tau),                         \tag{12}\\
+ T_{a,n}(\lambda)
+   &=I_n(\rho)-I_{n-1}(\tau)-\sum_{\eta\gtrdot\tau}I_{n-1}(\eta)
+    +\mathbf1_{\{a\ {\rm odd},\ \tau_1=a\}}I_{n-2}(\widehat\tau).     \tag{13}
+\end{align}
+
+\subsection{Removing the excessive degrees}
+Let $H=\sum_{r\ge0} h_r$ and $E=\sum_{r\ge0}(-1)^r e_r$ in the alphabet of transverse letters. The character of the unrestricted centered invariants on $j$ sites is $E h_j[H]$. Indeed $h_j[H]$ counts the uncentered symmetric polynomials, and separating off the mean divides by $H$. At a valid padded partition the capped multiplicity is the coefficient of $s_\rho$ in $E h_j[H_{\le d}]$. This follows also by the Weyl character formula. Set the distinguished first letter to one by homogeneity after multiplying by the Weyl denominator. The factors involving that letter give $E$ and the other factors give ordinary Schur coefficient extraction.
+
+In the series in the number of sites, imposing the cap multiplies by
+\[
+                    \sum_{i\ge0}(-t)^i e_i[H_{>d}].
+\]
+A removed degree $a+2$ requires a horizontal strip of full width, leaving $\tau$. A removed degree $a+1$ leaves precisely the $\eta\gtrdot\tau$ by interlacing. Larger degrees contribute nothing. Two removed factors can contribute only when both have degree $a+1$ and $\tau_1=a$, since two strips together fit at most $2a+2$ boxes. Three are impossible since the first three rows total at most $3a+2$.
+
+In the two-factor case the only fitting summand of $e_2[h_{a+1}]$ is $(a+2,a)$, and it occurs exactly for odd $a$. Indeed the two-row constituents $(2a+2-i,i)$ occur once in the tensor square by Pieri and interchange acts by $(-1)^i$, as witnessed by the $i$th power of a two-by-two determinant times the remaining first letters. The skew diagram after deleting $(a+2,a)$ is $\widehat\tau$. This proves (12)--(13).
+
+\subsection{The three exceptional tails}
+Assume $a\ge10$ and put $\tau=(r)$ for $r=0,1,2$, including the empty partition. The amount subtracted from $I_n(\rho)$ in (13) is respectively $1,1,2$. For instance, in degrees at most three the centered invariant series has terms $1,0,h_2,h_3$, by expanding $E h_{n-1}[H]$. The subtraction in (12) for $n=a+1$ is respectively $1,0,1$.
+
+For $D_j(\rho)=I_j(\rho)-I_{j-1}(\rho)$ we have
+\[
+ \begin{array}{c|ccc}
+       r&0&1&2\\ \hline
+       D_{a+1}(a+2,r)&0&1&2\\
+       D_{a+2}(a+2,r)&1&0&1
+ \end{array}                                                          \tag{14}
+\]
+Here are details of the short calculation. The series of differences is $E h_j[H-1]$. In two variables, mark the excess of total degree over $j$ by $q$ and the exponent of the second letter by $z$. For at most three excess degrees there are at most three sites of degree greater than one. The remaining degree-one sites contribute $1+z+z^2$ modulo $z^3$, since $j\ge11$. The two-variable Weyl factor $1-z$ cancels this. Thus $D_j(j+\delta,r)$ in the table is the coefficient of $q^{\delta+r}z^r$ in
+\[
+         (1-q)(1-qz)\prod_{d\ge2}\prod_{i=0}^{d}
+                     (1-q^{d-1}z^i)^{-1}.
+\]
+Expansion through $q^3$ gives (14). For either starting pair the gaps $T-S$ are therefore $0,0,1$, in order.
+
+\section{Finite verification and scope}
+
+For each $2\le a\le9$ and $n\in\{a+1,a+2\}$, enumerate all $\tau$ fitting the rectangle of width $a$ and height $a-2$. Retain exactly
+\[
+                      2(a+2)+|\tau|\le an .
+\]
+The height includes tails giving exactly $a$ rows in $\lambda$. For $a\ge4$ every such $\tau$ is retained, so each starting pair has $\binom{2a-2}{a-2}$ labels. Use (12)--(13) and evaluate $I_j(\mu)$ by the following integer algorithm.
+
+For each partition of $j$ with cycle lengths $d_1,\ldots,d_s$ and multiplicities $m_i$ of parts $i$, put
+\[
+ h_v=[x^v]\frac{1-x}{\prod_{\alpha=1}^s(1-x^{d_\alpha})},
+ \qquad
+ I_j(\mu)=\sum_{\text{cycle types}}
+       \frac{\det(h_{\mu_i-i+l})_{i,l=1}^{\ell(\mu)}}{\prod_i i^{m_i}m_i!}.
+\]
+Take negative indices as zero and the empty determinant as one. The complete series follows by deleting the trivial line in the permutation representation. The determinant is Jacobi--Trudi and the sum is the invariant average. The program \texttt{second.py} implements these steps, including the two rectangle counts for all labels and for $\tau_1=a$.
+
+
+\[
+\begin{array}{c|rr|rr}
+   &\multicolumn{2}{c|}{n=a+1}&\multicolumn{2}{c}{n=a+2}\\
+ a &\text{labels}&\text{equal}&\text{labels}&\text{equal}\\\hline
+ 2&0&0&1&1\\
+ 3&3&3&4&4\\
+ 4&15&5&15&3\\
+ 5&56&8&56&5\\
+ 6&210&14&210&9\\
+ 7&792&26&792&14\\
+ 8&3003&49&3003&26\\
+ 9&11440&106&11440&52
+\end{array}
+\]
+Of the 31,040 comparisons, 325 give equality and 30,715 give $T_{a,n}>S_{a,n}$. This finishes the finite part of Theorem~\ref{main}. Together with the two starting pairs in the general argument and propagation, this proves the stated comparison.\hfill$\square$
+
+\subhead{Additional checks}
+The separate program \texttt{direct.py} enumerates the monomials of $\Sym^j(\Sym^d\CC^5)$ and uses the Weyl alternant to extract both coefficients directly. It also generates the partitions from the full size $an$. It agrees with (12)--(13) on 234 labels through $a=5$ and at $(a,n)=(6,7)$ in at most five rows. The program \texttt{further.py} tests 74 instances of Theorem~\ref{wide} at $k=3,4$ for which at most one excessive site can contribute. All satisfy the stronger dimension bound $\dim T\ge I_a(\rho)$. The program \texttt{structure.py} also tests the linear conditions in (8) and the determinant identity (11). These computations alone cannot establish the general rank assertion.
+
+\subhead{Remaining boundary}
+At width $a+2$ the cases with $\lambda_3=a+1$ or $a+2$ have one or zero short columns. Theorem~\ref{wide} can still apply. In the remaining cases the two free short variables used to separate the squares in (10) are unavailable. The present proof therefore leaves a gap there. One next step is to determine which coefficient functionals can survive with a single short column.
+
+\subhead{Context}
+For background on stable coefficients, see C.~Bowman and R.~Paget, \emph{The partition algebra and the plethysm coefficients I}, \href{https://doi.org/10.1016/j.jalgebra.2023.08.042}{J.~Algebra 655 (2024), 110--138}. The proofs here use the centered model directly. No claim of priority or of injectivity of the canonical map is intended.
+\end{document}

@@ -1,0 +1,5 @@
+Exact partition recurrence identities 2400
+Rational exponential comparisons 13332
+Checks of simultaneous error budgets 9
+Family a=10^8, upper H and lower slack 5374340 3502634
+Determinant degree tests 35

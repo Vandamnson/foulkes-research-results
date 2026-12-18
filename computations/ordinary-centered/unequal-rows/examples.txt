@@ -1,0 +1,13 @@
+q 1 b 6 M 2 one row each. Source 1 target 1
+q 1 b 10 M 3 one row each. Source 1 target 2
+q 1 b 12 M 4 one row each. Source 2 target 5
+q 1 b 14 M 4 one row each. Source 2 target 5
+q 2 b 12 M 2 one row each. Source 1 target 4
+Injection range: 28 positive sources: 13 sources above one: 2
+Degree-one rectangle at heights 2, 2 sites 8 multiplicity 1
+Degree-one rectangle at heights 2, 3 sites 8 multiplicity 1
+Degree-one rectangle at heights 2, 4 sites 10 multiplicity 1
+Upper rows with small differences: 624 positive sources: 226 strict: 293
+Unshifted multiplicity checks: 486
+Both degrees reversed: 24 positive sources: 8 both positive: 8
+Unshifted multiplicity checks: 36

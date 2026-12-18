@@ -1,0 +1,3 @@
+Adaptive block allocation: 1792 labels, 16832 pieces, 488 unsplit
+First lower part above a^1.5: 1792 tail area above a^2: 1209
+Multiple blocks with tail area above 2a^2: 332

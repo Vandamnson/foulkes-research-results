@@ -1,0 +1,4 @@
+d 1 D 1 invariant monomials 1 coordinates 13 orbits 12 degree and recovery checks 48
+d 2 D 2 invariant monomials 2 coordinates 48 orbits 12 degree and recovery checks 48
+d 3 D 4 invariant monomials 25 coordinates 180 orbits 12 degree and recovery checks 48
+d 4 D 4 invariant monomials 465 coordinates 680 orbits 12 degree and recovery checks 48

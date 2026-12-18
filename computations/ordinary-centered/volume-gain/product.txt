@@ -1,0 +1,3 @@
+Block product checks: 720 labels, 14219 pieces
+Gap above k: 720 positions: [1, 2] tied groups: 180
+One macroscopic row and three intermediate rows: 161

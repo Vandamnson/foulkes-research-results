@@ -1,0 +1,3 @@
+Weyl splitting at signs: 5358 characters, 70990 row splits
+Cap formula by class: 6073 traces, 29818 terms, 714 nonzero moved marks
+Scalar exceptions forced to vanish: 491

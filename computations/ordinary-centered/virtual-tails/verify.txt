@@ -1,0 +1,4 @@
+Last-block allocations: 1120 with 31484 pieces, 943 top ties, 374 full height
+Exact comparisons and source bounds: 924 full height: 718
+Positive sources: 596 strict gains: 738 zero targets: 145
+Rank extension checks for base lengths: 557 even and 579 odd

@@ -1,0 +1,10 @@
+Contour evaluations: 864 with repeated poles: 576 complex: 432
+Nonzero extended values at d+r above cap: 96
+    D    H/B        max secondary residue / B      D times the log derivative
+      100    0.145465         2.30316e-01                   3.619877
+     1000    0.282919         2.34670e-02                   3.215915
+    10000    0.465713         1.09528e-03                   2.781954
+   100000    0.632454         1.41197e-05                   2.474838
+  1000000    0.757813         2.23014e-08                   2.285358
+ 10000000    0.843775         1.20247e-12                   2.173200
+100000000    0.900308         2.95549e-19                   2.106348

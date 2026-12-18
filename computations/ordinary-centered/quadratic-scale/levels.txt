@@ -1,0 +1,3 @@
+Degree ratio tests 1680
+Exact clipped gap tests 2178
+Quantitative interval tests 64 minimum factor over lower estimate 11.25787

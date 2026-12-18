@@ -1,0 +1,8 @@
+(7, 8) tails 28 cut 2 products 2214 low coefficients 5040 nonzero high 1719 oracle 1192
+dominant 596 support checks 83 zero leading 220 difference from leading (+,-) 0 305
+(5, 7) tails 3 cut 2 products 495 low coefficients 432 nonzero high 509 oracle 56
+dominant 28 support checks 0 zero leading 1 difference from leading (+,-) 0 27
+(6, 7) tails 3 cut 2 products 459 low coefficients 504 nonzero high 752 oracle 72
+dominant 36 support checks 0 zero leading 3 difference from leading (+,-) 0 33
+(6, 8) tails 2 cut 3 products 440 low coefficients 480 nonzero high 554 oracle 50
+dominant 25 support checks 0 zero leading 0 difference from leading (+,-) 0 25

@@ -1,0 +1,8 @@
+distinct rectangular characters 31
+nonzero distinguished shapes 59440
+nonzero unequal last weight 16
+outside the complementary range 45136
+positive spread certificates 283
+rectangular moment checks 57
+tensor alternants 63700
+unequal expected exponents 32

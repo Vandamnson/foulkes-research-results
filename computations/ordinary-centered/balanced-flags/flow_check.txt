@@ -1,0 +1,2 @@
+Tangent determinants and quadratic coefficient passed on 32 flags
+Deformed two-variable integrals matched the character in 12 cases

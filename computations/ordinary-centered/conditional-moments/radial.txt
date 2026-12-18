@@ -1,0 +1,1 @@
+First and second radial identities: 4047 rows, 29688 weight levels

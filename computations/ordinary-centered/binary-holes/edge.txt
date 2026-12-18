@@ -1,0 +1,2 @@
+Nonnegative denominator identities 968 coefficients 78408
+Actual extreme weights 180 positive gaps 156

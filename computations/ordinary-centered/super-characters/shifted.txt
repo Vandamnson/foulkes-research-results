@@ -1,0 +1,5 @@
+kernel telescoping comparisons 4395
+character comparisons by involution 2275
+independent ordinary cycle comparisons 315
+individual inequalities in shift range, length at most a 27718
+individual inequalities outside shift range, length at most a 14002

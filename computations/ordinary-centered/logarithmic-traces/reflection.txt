@@ -1,0 +1,2 @@
+Complex reflection and Taylor coefficients on 35 flags, 560 samples
+Cubic imaginary part above 1e-6 on 35 flags

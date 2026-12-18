@@ -1,0 +1,6 @@
+string counts vs direct convolution 216
+direct 11 (3, 2, 1, 1, 1, 1, 1, 1) (weight, required, available) [(9, 2, 93166), (7, 4, 79044), (5, 4, 62044), (3, 2, 42725)]
+direct 12 (3, 2, 1, 1, 1, 1, 1, 1, 1) (weight, required, available) [(10, 2, 227433), (8, 4, 196156), (6, 4, 159123), (4, 2, 117304)]
+direct 11 (3, 2, 2, 1, 1, 1, 1, 1) (weight, required, available) [(8, 1, 361977), (6, 3, 294509), (4, 3, 217529), (2, 1, 133503)]
+profiles in finite test [('direct', 3), ('exchange', 3985), ('low cubes', 1080), ('prior', 152), ('stable starts', 580)]
+direct fallbacks [(11, 1, 5, 2, 1), (11, 1, 6, 1, 1), (12, 1, 7, 1, 1)]

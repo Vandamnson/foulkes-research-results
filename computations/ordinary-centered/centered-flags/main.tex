@@ -1,0 +1,496 @@
+\documentclass[12pt,letterpaper,twoside]{article}
+\usepackage[letterpaper,hmargin=1.12in,top=1.04in,bottom=1.00in,headheight=25pt,headsep=18pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,mathtools,amsthm}
+\usepackage{newpxtext,newpxmath}
+
+
+\usepackage{microtype,graphicx,booktabs,xcolor,tikz,titlesec,fancyhdr}
+\usepackage{caption}
+\definecolor{navy}{HTML}{202E40}
+\definecolor{pine}{HTML}{08685F}
+\definecolor{rust}{HTML}{A34D20}
+\definecolor{line}{HTML}{A4BCBA}
+\usepackage[hypertexnames=false,colorlinks,linkcolor=pine,citecolor=pine,urlcolor=pine,
+ pdftitle={Random flags and the ordinary Foulkes comparison},pdfauthor={}]{hyperref}
+\usepackage[capitalize,nameinlink,noabbrev]{cleveref}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE,RO]{\small\color{pine}\bfseries\thepage}
+\fancyhead[RE]{\small\color{navy}\itshape Random flags and the ordinary Foulkes comparison}
+\fancyhead[LO]{\small\color{navy}\itshape\nouppercase{\leftmark}}
+\renewcommand{\sectionmark}[1]{\markboth{#1}{}}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{line}\leaders\hrule height .45pt\hfill}}
+\titleformat{\section}{\large\bfseries\color{navy}}{\textcolor{pine}{\thesection.}}{.55em}{}
+\titlespacing*{\section}{0pt}{1.0em plus .3em minus .15em}{.45em}
+\captionsetup{hypcap=false,font=small,labelfont={sf,bf,color=pine},labelsep=period,skip=5pt}
+\newtheoremstyle{statement}{7pt plus 2pt}{6pt plus 2pt}{\itshape}{}{\bfseries\color{pine}}{.}{.52em}{}
+\theoremstyle{statement}
+\newtheorem{main}{Theorem}
+\renewcommand{\themain}{\Alph{main}}
+\newtheorem{lemma}{Lemma}[section]
+\usepackage{aliascnt}
+\newaliascnt{proposition}{lemma}
+\newtheorem{proposition}[proposition]{Proposition}
+\aliascntresetthe{proposition}
+\crefname{proposition}{Proposition}{Propositions}
+\newtheorem{corollary}[lemma]{Corollary}
+\crefname{main}{Theorem}{Theorems}
+\newcommand{\subhead}[1]{\par\addvspace{.5em}\noindent{\bfseries\color{navy}#1.}\enspace}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Sn}{\mathfrak S}
+\newcommand{\gr}{\operatorname{gr}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\Alt}{\operatorname{Alt}}
+\newcommand{\avg}{\operatorname{avg}}
+\newcommand{\fall}[2]{(#1)_{\underline{#2}}}
+\newcommand{\val}{\operatorname{ev}}
+\newcommand{\KM}{\mathcal K}
+\newcommand{\FF}{\mathcal F}
+\newcommand{\RR}{\mathcal R}
+\newcommand{\paperdate}{13 December 2026}
+\setlength{\parindent}{1.26em}
+\setlength{\parskip}{1pt plus .6pt}
+\setlength{\abovedisplayskip}{6pt plus 2pt minus 1pt}
+\setlength{\belowdisplayskip}{6pt plus 2pt minus 1pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\setlength{\emergencystretch}{1.5em}
+\renewcommand{\arraystretch}{1.12}
+\allowdisplaybreaks[1]
+\linespread{1.09}
+\raggedbottom
+\providecommand{\tightlist}{\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}}
+\newcommand{\D}{\mathsf D}
+\newcommand{\wt}{\operatorname{wt}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\sg}{\mathfrak S}
+\newcommand{\Bcal}{\mathcal B}
+\newcommand{\pos}{\succeq_{\!s}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Std}{\operatorname{Std}}
+\newcommand{\Ent}{\operatorname{Ent}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\SU}{\operatorname{SU}}
+\newcommand{\p}{\mathbb P}
+\newcommand{\HH}{\mathrm{HS}}
+\newcommand{\GG}{\mathbf S}
+\begin{document}
+\thispagestyle{empty}
+\noindent{\footnotesize\sffamily\color{pine} RESEARCH DRAFT\hfill 13 December 2026}
+\par\vspace{3pt}\hrule height .55pt\vspace{12pt}
+\noindent{\color{navy}\fontsize{24}{28}\selectfont\bfseries
+Random flags and the ordinary\\Foulkes comparison\par}
+\vspace{10pt}
+\noindent We give a sufficient condition on an individual partition for the ordinary comparison, valid even at $b=a+1$. We estimate how many centered invariants survive the degree bound on each of the $b$ variables. The proof allows equal rows and imposes no congruence on their lengths.
+
+Over $\C$, let $2\le a<b$, $\lambda=(L,\mu)\vdash ab$, $\ell(\lambda)\le a$, and set
+\[
+ S=[s_\lambda]h_a[h_b],\qquad T=[s_\lambda]h_b[h_a],\qquad
+ r=b-1,\quad M=\mu_1,\quad G=a-\frac{|\mu|}{r}=\frac{L-a}{r}.
+\]
+Use $M=0$ for the empty tail. All logarithms are natural. For a partition $\rho$ with at most $u$ rows let $W_u(\rho)$ be the sum of the $u$ largest numbers
+\[
+                    \min(\rho'_j,u-\rho'_j),\qquad j\ge1 .
+\]
+Use zeros as needed. Put $\D_u(\rho)=\dim\GG_\rho(\C^u)$.
+
+\begin{main}\label{A}
+Suppose $W_r(\mu)\ge1000r\log b$ and either $M\le a$ or
+\[
+             G\ge\sqrt{128\,a(1+M/r)\log b}.
+\]
+Then
+\[
+ \boxed{\quad
+ \left|\frac{b!\,T}{\D_r(\mu)}-1\right|\le 4b^{-7},
+ \qquad T>b^{100(b-a)}S.\quad}
+\]
+\end{main}
+The constants are conservative. Section 2 gives an example with $M=3a/2$. Section 8 gives a version using the exact distribution of one coordinate. The argument bounds multiplicities and makes no assertion about a particular intertwining map. It leaves the unrestricted conjecture open.
+
+\newpage
+\section{Why use the tail?}
+In the ordered formulation of plethysm, the permutation trace is taken on one weight space. Removing the first row trades that weight restriction for a degree cap on polynomials in centered variables. This lets us use a character of a whole Schur module. Two uses of the same flag integral then suffice.
+
+\begin{enumerate}
+\item For a permutation, each column of the tail contributes a compressed unitary determinant. The mean loss from a selection of columns controls the absolute trace. This gives a bound for each permutation, including transpositions.
+\item For an operator stretching a single coordinate, the same integral bounds how often the degree in that coordinate exceeds $a$. Symmetry allows us to test the cap at one site. The stabilizer of that site supplies the factorial needed to compare dimensions.
+\end{enumerate}
+
+\subhead{The two geometric conditions}
+The first condition asks for enough columns separated from the extreme heights $0,r$. Only $r$ columns may be counted. There is no requirement that they have similar heights. The second condition measures the distance of the cap $a$ above the average degree in rank $r$. A larger first row increases that distance.
+
+\begin{center}
+\includegraphics[width=.96\linewidth]{tail.pdf}
+\end{center}
+
+\subhead{What is gained}
+The theorem treats individual labels at every positive gap under its hypotheses. It applies to some shapes with second row longer than both symmetric power parameters. The proof does not require the earlier congruence method or an estimate averaged over partitions. Short first rows need another way of controlling the restrictions on the individual degrees.
+
+\newpage
+\section{An adjacent family with equal lower rows}
+For even $a\ge 131072$ set $b=a+1$ and consider
+\[
+       \lambda=\left(\frac{a^2}{4}+a,\,
+                  \left(\frac{3a}{2}\right)^{a/2}\right).
+\]
+This is a partition of $a(a+1)$. The tail is a rectangle whose width exceeds the target cap $a$ by $a/2$. Its columns have the largest possible contribution to $W_a$. We have
+\[
+    W_a=a^2/2,\qquad G=a/4,\qquad 1+M/a=5/2.
+\]
+The two inequalities of \cref{A} reduce to $a\ge2000\log(a+1)$ and $a\ge5120\log(a+1)$. Both hold at $2^{17}$ and thereafter since $a/\log(a+1)$ is increasing. In particular \cref{A} gives
+\[
+                 T=(1+O(a^{-7}))\,\frac{\D_a(\mu)}{(a+1)!}.
+\]
+
+At the source one has $W_{a-1}=(a-1)(a/2-1)$. The distance of the cap $a+1$ above the mean in rank $a-1$ is
+\[
+            (a+1)-\frac{3a^2}{4(a-1)}
+                        =\frac{a^2-4}{4(a-1)}\ge a/4 .
+\]
+Consequently the same estimate for a capped space proved in Section 8 gives $S=(1+O(a^{-7}))\D_{a-1}(\mu)/a!$. Indeed $1+M/(a-1)<3$ and $a^2/16\ge384(a+1)\log(a+1)$ throughout this range. Weyl's formula now gives
+\[
+ \frac TS=\frac{1+O(a^{-7})}{a+1}
+      \prod_{i=1}^{a/2}\left(1+\frac{3a/2}{a-i}\right)
+       \ \ge\ \frac{(5/2)^{a/2}}{2(a+1)}
+\]
+for all sufficiently large even $a$. In particular the large ratio is realized on a type with positive source multiplicity.
+
+\subhead{A range of gaps}
+Keeping the same tail and replacing $L$ by $ab-3a^2/4$ also meets the hypotheses for $a+1\le b\le 2a$ in this range. Here $W_r\ge a^2/2$ and $G\ge a/4$. The sufficient inequalities $a\ge4000\log(2a)$ and $a\ge5120\log(2a)$ hold already at $2^{17}$ and persist.
+
+\newpage
+\section{Centered polynomials and one distinguished site}
+Let $n$ be the number of sites, $d$ their prescribed degree and $u=n-1$. Write $H_n=\Std_n$ for the sum-zero subspace in the permutation representation $\C^n$. For a tail $\rho$ of length at most $u$, define
+\[
+      I_n(\rho)=\dim\GG_\rho(H_n)^{\sg_n},\qquad
+      F_{n,d}(\rho)=[s_{(nd-|\rho|,\rho)}]h_n[h_d],
+\]
+where the displayed label is a partition. The symmetric group acts by permuting sites.
+
+\begin{lemma}\label{cap}
+Let $\eta$ run over partitions of length at most $u-1$ interlacing $\rho$, so $\rho_i\ge\eta_i\ge\rho_{i+1}$. Then
+\[
+     0\le I_n(\rho)-F_{n,d}(\rho)
+        \le \sum_{\substack{\eta\text{ interlaces }\rho\\|\rho|-|\eta|>d}}
+                        I_{n-1}(\eta).
+\]
+\end{lemma}
+\begin{proof}
+Realize the symmetric power as symmetric polynomials on $n$ vector sites, homogeneous of degree $d$ at each. Use the polynomial representation convention and sufficiently many coordinates. Set the first coordinate at each site to one. The remaining polynomials have degree at most $d$ per site, with inverse given by homogenization. For a highest vector with first part $nd-|\rho|$, the new total degree is $|\rho|$. The raising operators taking any remaining letter into the first become the sums of its site derivatives. Their common kernel is the space invariant under simultaneous translations. Highest weight in the remaining letters then extracts $\rho$.
+
+Linear forms invariant under translations have site coefficients in $H_n$. Their polynomial algebra is the entire translation-invariant ring, by using differences with a chosen site as coordinates. By matrix Cauchy, ignoring the caps gives multiplicity space $\GG_\rho(H_n)$ before site symmetrization. Taking invariants gives $I_n(\rho)$. In this argument the cap is measured in the original site variables.
+
+On a symmetric polynomial it suffices to check site $n$. Split
+\[
+     H_n=H_{n-1}\oplus\C v,\qquad
+     v=e_n-\frac1{n-1}\sum_{j<n}e_j,
+\]
+where $H_{n-1}$ has last coordinate zero. The stabilizer $\sg_{n-1}$ fixes $v$.
+
+\newpage
+\subhead{Why the cap uses this splitting}
+The degree in the $v$ variables equals the degree at the last site. Indeed the variables for $v$ are the last site's coordinates minus averages of the others. The variables for $H_{n-1}$ involve only the other sites. In the highest nonzero $v$ degree, taking the last-site leading term simply replaces each $v$ variable by its last-site coordinate. This substitution is injective on those coefficients, so the degree does not drop.
+
+Branching gives
+\[
+        \GG_\rho(H_n)=\bigoplus_{\eta\text{ interlaces }\rho}
+                  \GG_\eta(H_{n-1})\otimes(\C v)^{\otimes(|\rho|-|\eta|)} .
+\]
+Projection onto the summands of degree above $d$ is $\sg_{n-1}$-equivariant. On the $\sg_n$-invariants its kernel has dimension $F_{n,d}(\rho)$ by the preceding argument. Its image lies in the $\sg_{n-1}$-invariants of the displayed high-degree summands. This gives the upper bound. \end{proof}
+
+\subhead{One random coordinate}
+Let $X$ be the exponent of the last variable when a monomial of $s_\rho$ in $u$ variables is sampled with probability proportional to its coefficient. Branching gives, exactly,
+\begin{equation}\label{branch}
+        \p(X>d)=\frac{1}{\D_u(\rho)}
+             \sum_{\substack{\eta\text{ interlaces }\rho\\|\rho|-|\eta|>d}}
+                                     \D_{u-1}(\eta).
+\end{equation}
+In particular $X\le\rho_1$ and $\E X=|\rho|/u$. To compare \eqref{branch} with \cref{cap} we need a uniform estimate for the invariant fractions, including those of the interlacing shapes. A bound by the full dimensions in \cref{cap} would cost a factorial.
+
+\subhead{A useful exact case}
+If $\rho_1\le d$, the sum in \cref{cap} is empty. Thus $F_{n,d}(\rho)=I_n(\rho)$. We will also use the lemma when $\rho_1>d$, allowing a small loss in exchange for a bound on the single probability \eqref{branch}.
+
+\newpage
+\section{A flag integral for normalized characters}
+Let $\rho$ have column heights $h_j$ and length at most $u$. Use a Haar-distributed orthonormal flag in $\C^u$, represented by the columns of $Q\in\SU(u)$. Let $Q_h$ consist of the first $h$ columns. For any linear operator $A$,
+\begin{equation}\label{flag}
+        \frac{\tr\GG_\rho(A)}{\D_u(\rho)}
+            =\E_Q\prod_j \det(Q_{h_j}^* A Q_{h_j}).
+\end{equation}
+Indeed in the tensor product of exterior powers take the tensor of the unit wedges $e_1\wedge\cdots\wedge e_{h_j}$. This unit vector generates the highest summand $\GG_\rho(\C^u)$. The rank-one projector onto its translate by $Q$ averages to the identity on that summand divided by its dimension, by irreducibility on $\SU(u)$. Taking the trace against $A$ acting on the tensor product gives \eqref{flag}. Polynomial continuation permits singular $A$.
+
+\subhead{A unitary operator}
+For $A$ unitary put
+\[
+             B_h(Q)=(Q^* A Q)_{\{h+1,\ldots,u\},\,\{1,\ldots,h\}} .
+\]
+The squared modulus of the corresponding compressed determinant equals $\det(I-B_h^*B_h)$, at most $\exp(-\|B_h\|_{\HH}^2)$. We use the unnormalized Hilbert--Schmidt norm. Select $u$ columns realizing $W_u(\rho)$, padding with zero heights. Write $J$ for the selected list and define
+\[
+             Z(Q)=\frac1u\sum_{j\in J}\|B_{h_j}(Q)\|_{\HH}^2 .
+\]
+The remaining determinants are bounded by one. Therefore
+\begin{equation}\label{lap}
+          |\tr\GG_\rho(A)|/\D_u(\rho)
+                         \le\E\exp(-uZ/2).
+\end{equation}
+The function $\sqrt Z$ is $2$-Lipschitz. For each block the norm of its change is at most $\|Q^* A Q-R^* A R\|_{\HH}\le2\|Q-R\|_{\HH}$. Taking the root mean square preserves this bound. All blocks come from the same flag, so no independence is used.
+
+\newpage
+\section{A pointwise trace inequality}
+\begin{lemma}\label{LS}
+For $u\ge2$ and $t>0$ the variable above satisfies
+\[
+          \log\E e^{-t Z}\le -\frac{t\,\E Z}{1+16t/u}.
+\]
+\end{lemma}
+\begin{proof}
+We use the logarithmic Sobolev inequality on $\SU(u)$ in the Hilbert--Schmidt metric, with constant $2/u$ in the convention of Meckes \cite[Theorem 5.16]{Meckes}. Explicitly for a smooth real function $g$,
+\[
+     \Ent(g^2)\le (4/u)\E|\nabla g|^2,\qquad
+     \Ent(Y)=\E(Y\log Y)-(\E Y)\log(\E Y).
+\]
+The Lipschitz bound gives $|\nabla Z|^2\le16Z$, including at its zeros by smoothness and nonnegativity. Use $g=e^{-tZ/2}$ and $\phi(t)=\log\E e^{-tZ}$. Dividing by $\E e^{-tZ}$ yields
+\[
+         t\phi'(t)-\phi(t)\le -(16t^2/u)\phi'(t).
+\]
+Thus $((1/t+16/u)\phi(t))'\le0$. Its value in the limit at zero is $-\E Z$, proving the lemma.
+\end{proof}
+
+\subhead{The expected loss}
+A single off-diagonal entry of $Q^*AQ$ has mean square
+\[
+                  \frac{u-|\tr A|^2/u}{u^2-1}.
+\]
+To see this, for a uniform unit vector $x$, $\E|x^*Ax|^2=(u+|\tr A|^2)/(u(u+1))$. Diagonalize $A$ and use the second moments $(1+\mathbf1_{i=j})/(u(u+1))$ of the products $|x_i|^2|x_j|^2$. These follow by normalizing independent complex Gaussians, whose squared moduli are independent exponentials. Subtract the diagonal contribution from the squared norm $u$ and divide by $u(u-1)$. The conjugation law is unchanged on passing from $\SU(u)$ to the full unitary group since scalar phases cancel.
+
+There are $h(u-h)$ entries in the block. Since this is at least $u\min(h,u-h)/2$, we conclude that
+\[
+        \E Z\ge \frac{W_u(\rho)}{2(u^2-1)}
+                        \left(u-\frac{|\tr A|^2}{u}\right).
+\]
+
+\newpage
+\begin{proposition}\label{trace}
+For every $u\ge2$, partition $\rho$ of length at most $u$ and unitary $A$ of rank $u$,
+\[
+ \boxed{\quad \frac{|\tr\GG_\rho(A)|}{\D_u(\rho)}
+   \le \exp\left(-\frac{u\,W_u(\rho)}{36(u^2-1)}
+                \left(u-\frac{|\tr A|^2}{u}\right)\right).\quad}
+\]
+For a permutation $\pi\in\sg_{u+1}$ moving $s$ letters and acting on $H_{u+1}$,
+\[
+      \frac{|\tr\GG_\rho(\pi|_{H_{u+1}})|}{\D_u(\rho)}
+                            \le e^{-s W_u(\rho)/(72u)} .
+\]
+\end{proposition}
+\begin{proof}
+Apply \cref{LS} with $t=u/2$ in \eqref{lap}. The logarithm is at most $-u\,\E Z/18$. For the second assertion use $\tr(\pi|_{H_{u+1}})=u-s$, hence $u-(u-s)^2/u=s(2-s/u)\ge s/2$ since $s\le u+1$.
+\end{proof}
+
+\section{Uniformity after deleting a site}
+Fix $b\ge n=u+1$. If $W_u(\rho)\ge360u\log b$, then
+\begin{equation}\label{regular}
+         \left|\frac{n!\,I_n(\rho)}{\D_u(\rho)}-1\right|\le 2b^{-8}.
+\end{equation}
+Indeed the invariant fraction is the average normalized trace, and at most $n^s$ permutations move $s$ letters. By \cref{trace} the total nonidentity contribution to the sum is at most $\sum_{s\ge2}b^{-4s}\le2b^{-8}$. The hypothesis forces $u\ge 3$ since $W_u\le u^2/2$.
+
+If $\eta$ interlaces $\rho$ then $\eta'_j$ is either $\rho'_j$ or $\rho'_j-1$. When passing from rank $u$ to $u-1$ the contribution from any one column drops by at most one. Retain the selected columns except one. The discarded column cost at most $u/2$. This proves
+\begin{equation}\label{persist}
+                 W_{u-1}(\eta)\ge W_u(\rho)-2u .
+\end{equation}
+Thus $W_u(\rho)\ge1000u\log b$ ensures \eqref{regular} at both ranks, simultaneously for all interlacing shapes.
+
+\newpage
+\section{How much weight can one coordinate carry?}
+Use $u=n-1$, $m=|\rho|/u$, $M=\rho_1$ and $v=1+M/u$. Sample $X$ as in \eqref{branch}. We give a bound independent of any congruence assumption.
+
+\begin{lemma}\label{chernoff}
+If $d>0$ and $d\ge m$, then
+\[
+                    \p(X>d)\le \exp\left(-\frac{(d-m)^2}{16dv}\right).
+\]
+\end{lemma}
+\begin{proof}
+Evaluate \eqref{flag} on $A=I+(e^t-1)e_u e_u^*$ with $t\ge0$. Set $z=e^t-1$ and $P_i=|Q_{ui}|^2$. The rank-one determinant formula gives
+\[
+       \E e^{tX}=\E\prod_j\left(1+z\sum_{i\le h_j}P_i\right)
+                     \le \E\exp\left(z\sum_i\rho_i P_i\right).
+\]
+The row of squares has the law of $(Y_i/Y)_i$ where $Y_i$ are independent mean-one exponentials and $Y=\sum_iY_i$ is independent of their proportions. This independence follows from the change of variables into the sum and proportions. As $\E Y=u$, conditional Jensen in $Y$ gives
+\[
+        \E\exp\left(z\sum_i\rho_i P_i\right)
+         \le \E\exp\left(\frac{z}{u}\sum_i\rho_i Y_i\right)
+         =\prod_i(1-z\rho_i/u)^{-1}
+\]
+whenever $zM/u<1$. For $0\le t\le 1/(4v)$ we have $z\le t+t^2\le2t$ and $zM/u\le1/2$. Using $-\log(1-x)\le x+x^2$ on that interval,
+\[
+     \log\E e^{tX}\le zm+z^2mM/u\le tm+4t^2mv.
+\]
+For $d>m$ take $t=(d-m)/(8dv)$ in the exponential moment bound, using $m\le d$ in the quadratic term. The claim is immediate at $d=m$.
+\end{proof}
+
+\subhead{A direct numerical variant}
+The finite product in the proof can be minimized after multiplication by $e^{-t(d+1)}$. The integer cutoff $d+1$ is valid since $X$ is integral. One may also use \eqref{branch} directly if the interlacing list is small.
+
+\newpage
+\section{An estimate for the capped multiplicity}
+\begin{proposition}\label{capped}
+Take $n=u+1\le b$ and $W_u(\rho)\ge1000u\log b$. Suppose $(nd-|\rho|,\rho)$ is a partition, and let $q=\p(X>d)$. Then
+\[
+ (1-2b^{-8})-n(1+2b^{-8})q
+        \ \le\ \frac{n!\,F_{n,d}(\rho)}{\D_u(\rho)}
+        \ \le\ 1+2b^{-8}.
+\]
+In particular the normalized value differs from one by at most $4b^{-7}$ if $q\le b^{-8}$.
+\end{proposition}
+\begin{proof}
+Use \eqref{regular} on $I_n(\rho)$. By \eqref{persist}, all the summands in the loss estimate of \cref{cap} are bounded above by
+\[
+              (1+2b^{-8})\,\D_{u-1}(\eta)/(n-1)! .
+\]
+Summing and using \eqref{branch} gives the result. The factor $n$ comes from $n!/(n-1)!$. There is no additional union over the sites, since the input is already invariant.
+\end{proof}
+
+\subhead{Using the proposition}
+For the target take $n=b,d=a,\rho=\mu$. If $M\le a$ then $q=0$. Otherwise the condition in \cref{A} gives $q\le b^{-8}$ by \cref{chernoff}. This proves the first assertion of \cref{A}. In either case
+\begin{equation}\label{low}
+                          T\ge \frac{\D_r(\mu)}{2b!}>0.
+\end{equation}
+In fact the weaker test $q\le1/(4b)$ also suffices for \eqref{low} and hence for the strict multiplicity comparison below. This test requires only the rank $r$ tail and the cap $a$. The relative error $4b^{-7}$ uses the stronger test.
+
+For the source take $n=a,d=b$. We will need an upper bound only. We cannot assume that $W_{a-1}$ is large merely because $W_{b-1}$ is. The next step covers the case of small $W_{a-1}$ separately.
+
+\newpage
+\section{Comparing the two ranks}
+Write $l=a-1$, $k=b-a=r-l$ and $A_r=\sum_i\min(\mu_i,r)$. By Weyl's formula, since $\ell(\mu)\le l$,
+\begin{align}
+ \log\frac{\D_r(\mu)}{\D_l(\mu)}
+     &= \sum_{i=1}^l\sum_{j=l+1}^{r}
+               \log\left(1+\frac{\mu_i}{j-i}\right) \notag\\
+     &\ge \frac{k A_r}{2r} \ge 500k\log b . \label{gain}
+\end{align}
+Indeed $\log(1+x)\ge \min(x,1)/2$ for $x\ge0$, and $A_r$ counts all boxes in the first $r$ columns. These columns have maximal total height among selections of $r$ columns, whence $A_r\ge W_r(\mu)$.
+
+\subhead{When $W_l(\mu)\ge360 l\log b$}
+Equations \eqref{regular} and \cref{cap} give $S\le 2\D_l(\mu)/a!$. By \eqref{low} and $b!/a!\le b^k$, the ratio for $S>0$ satisfies $T/S\ge b^{499k}/4>b^{100k}$.
+
+\subhead{When $W_l(\mu)<360l\log b$}
+Use $S\le\D_l(\mu)$. For $k\ge r/2$, \eqref{gain} pays for the full $b!\le b^b$ because $b\le 2k+1$. Suppose then that $k<r/2$, so $k<l$ and $b\le2l$. Among the $r$ columns selected for $W_r$, let $t$ have height greater than $l/2$. Shorter columns have the same contribution in both ranks. Each taller column gains at most $k$ going from $l$ to $r$. At rank $l$ the sum on the $r$ selected columns is at most $r/l$ times the sum of the best $l$ columns. Hence
+\[
+        W_r(\mu)\le (r/l)W_l(\mu)+kt,\qquad kt\ge640r\log b .
+\]
+Now $A_r\ge tl/2$, so \eqref{gain} gives a logarithmic gain of at least $160l\log b$. This covers $b!$ and the desired factor by \eqref{low}, since $b\le2l$ and $k<l$. If $S=0$, positivity in \eqref{low} suffices in every case. This proves \cref{A}. \hfill$\square$
+
+\newpage
+\section{Which hypotheses can be weakened?}
+The following form is useful when membership in a family is easier to check than a finite constant. All implied constants here may depend on $\delta,C$.
+
+\begin{corollary}\label{dense}
+Fix $0<\delta<1/4$ and $C>0$. Suppose $a<b\le 2a$, $\mu_1\le Cb$, and at least $\delta b$ columns of $\mu$ have heights in $[\delta b,b-1-\delta b]$. There exists $K_C$ such that if
+\[
+                        L\ge K_C b^{3/2}\sqrt{\log b},
+\]
+then for all sufficiently large $a$,
+\[
+                 T=(1+O(b^{-7}))\frac{\D_{b-1}(\mu)}{b!},
+          \qquad T\ge e^{\Omega_{\delta,C}((b-a)b)} S .
+\]
+\end{corollary}
+\begin{proof}
+Here $W_r\ge\delta^2 b^2$, and $M/r\le2C$. For example $K_C=2+\sqrt{128(1+2C)}$ suffices for the degree condition of \cref{A}. For the stronger ratio use $A_r\ge W_r$ in \eqref{gain}. If $k\le\delta^2 b/8$, the inequality $W_r\le(r/l)W_l+kr$ from Section 9 gives $W_l\ge c_\delta b^2$, since $l/r$ is bounded below. Thus $S\le2\D_l/a!$ and only $k\log b$ is lost in the factorial ratio. Otherwise $kb$ is of order $b^2$ and the full $b!$ costs only $O(b\log b)$ in the logarithm.
+\end{proof}
+
+\subhead{A thinner tail}
+At $b=a+1$ take $\mu=(2a)^m$ with $m=\lceil 1100\log(a+1)\rceil$ and $L=a(a+1)-2am$. For all sufficiently large $a$, $m<a/2$, $W_a=am$ and $G=a-2m$. Both conditions in \cref{A} hold. Here the number of rows is only logarithmic, and the second row is twice the cap.
+
+\subhead{Where the argument stops}
+If $L=O(b)$ and $a$ is comparable to $b$, then $G=O(1)$. The exponential upper bound of Section 7 alone gives little information in this regime. Also, a tail with almost all columns full at rank $r$ can make $W_r$ small even when its area is large. Neither issue implies a failure of the comparison.
+
+\newpage
+\section{An exact calculation without a parity restriction}
+For $a\ge2$ take $b=a+1$ and
+\[
+      \lambda=\left(a+\frac{a(a+1)}2,\ a-1,a-2,\ldots,1\right).
+\]
+The tail $\rho=(a-1,\ldots,1)$ is within both caps, so this example is in the stable range of the centered calculation. We give exact multiplicities. In particular the computation works also for $a\equiv1,2\pmod4$, when the top row breaks the odd-difference pattern of the remaining rows.
+
+Write $\delta_j=(j-1,\ldots,0)$ and set
+\[
+             H(n)=\dim\GG_{\delta_{n-1}}(H_n)^{\sg_n}.
+\]
+At the target $T=H(a+1)$. At the source the tail in $a-1$ coordinates is $\delta_{a-1}+(1^{a-1})$. This gives the determinant twist of the corresponding Schur module, multiplying the character by the permutation sign. For $a\ge3$ the twist does not affect the average, as we now verify.
+
+\subhead{Evaluating the character}
+On $H_n$ remove one eigenvalue $1$ from the full permutation spectrum. For the remaining eigenvalues $z_i$, the Weyl alternant gives
+\[
+                  s_{\delta_{n-1}}(z)=\prod_{i<j}(z_i+z_j).
+\]
+Any even cycle forces the product to vanish for $n\ge3$. A cycle of length at least four and even contains an opposite pair away from $1$. A two-cycle leaves $-1$ opposite a remaining $1$ if there is a second cycle.
+
+For odd cycle lengths $l_1,\ldots,l_t$ let $\epsilon_l$ be the sign of doubling on $\Z/l\Z$. Within each full cycle the product is $\epsilon_l$ by factoring the Vandermonde of the squared roots. Between two cycles the product is $2^{\gcd(l_i,l_j)}$. Indeed, for a root $x$ of the first cycle, multiplication over the second gives $x^{l_j}+1$, and the powers of $x$ run through a set of roots of odd order with multiplicity $\gcd(l_i,l_j)$. Finally, removing one eigenvalue $1$ divides the product by $2^{t-1}$, since the product of $1+z$ over each full cycle equals two. All surviving permutations are even.
+
+\newpage
+\subhead{The cycle sum}
+For $n\ge3$, with $m_j$ the multiplicities of the parts, we obtain
+\[
+ H(n)=\sum_{\substack{\sigma=(l_1,\ldots,l_t)\vdash n\\l_i\ \text{odd}}}
+   \frac{(\prod_i\epsilon_{l_i})\,2^{\sum_{i<j}\gcd(l_i,l_j)-t+1}}
+        {\prod_j j^{m_j}m_j!},\qquad
+                (S,T)=(H(a),H(a+1))\quad(a\ge3).
+\]
+At $a=2$ the source is the sign representation on two sites before taking invariants, so $S=T=0$. The formula gives
+\begin{center}
+\small
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+$n$ & $H(n)$ & $n$ & $H(n)$ & $n$ & $H(n)$ \\
+\midrule
+3 & 0 & 8 & 50 & 13 & 11846261038\\
+4 & 0 & 9 & 726 & 14 & 3466519600359\\
+5 & 0 & 10 & 18804 & 15 & 1893294705832684\\
+6 & 1 & 11 & 879264 & 16 & 1938770162463774504\\
+7 & 6 & 12 & 75153838 & 17 & 3737058225078129082686\\
+\bottomrule
+\end{tabular}
+\end{center}
+We record why the comparison continues. With $s$ moved points, $m=n-s$ fixed points and $u$ nontrivial odd cycles, the sum of pairwise greatest common divisors among the nontrivial cycles is at most $s(u-1)/2$ by the arithmetic mean bound. Subtracting the absolute character's base-two exponent from the identity exponent $\binom{n-1}2$ gives a difference of at least
+\[
+              (s-u)(m+s/2-1)\ge s(n-2)/3 ,
+\]
+since $u\le s/3$. Hence for $n\ge18$ the nonidentity error relative to the identity is at most
+\[
+                  \sum_{s\ge3}(n2^{-(n-2)/3})^s<1/4
+\]
+and is exponentially small as $n$ grows. The base is below $1/2$ at 18 and decreases. For $a\ge18$ this yields $T/S\ge (3/5)2^{a-1}/(a+1)>1$. The junction at $a=17$ follows from $H(18)\ge(3/4)2^{136}/18!>H(17)$.
+
+Thus $T\ge S$ for all $a\ge2$, strictly for $a\ge5$. The source is positive for $a\ge6$ and $T/S\sim2^{a-1}/(a+1)$. The explicit enumeration is separate from the large-column criterion of \cref{A}.
+
+\newpage
+\section{Finite checks and dependencies}
+\subhead{The loss can be smaller than the bound}
+Take $n=4$, $d=6$ and $\lambda=(10,9,5)$. Here $\rho=(9,5)$ and $\D_3(\rho)=165$. The dimensions of the branches above the cap sum to $36$. At the level of invariants the unrestricted multiplicity is six and the sum of the high-degree invariant dimensions is also six. The capped multiplicity is one. Thus the actual loss is five. The projection in \cref{cap} need not be onto. This small example tests the projection statement and does not meet the large-column condition.
+
+\subhead{Computational checks}
+The accompanying code computes $F_{n,d}$ by enumerating multisets of monomials and applying the Weyl alternant. It computes $I_n$ independently by a cycle sum. On the standard representation a permutation with cycle lengths $l_i$ gives the complete symmetric function series
+\[
+                        (1-z)\prod_i(1-z^{l_i})^{-1}.
+\]
+The numerator removes the trivial line. Jacobi--Trudi determinants then evaluate the tail character. The code also checks dimension sums over interlacing partitions and the mean of the one-coordinate distribution.
+
+Among 1,714 tested labels, 849 had a nonempty set of branches above the cap and 649 had positive loss. The tests include 16,808 interlacing pairs and 3,350 nontrivial character bounds. The two calculations of the staircase average agree in every rank from 3 through 18, including the determinant twist at the source. Finite tests do not certify the general estimates.
+
+\subhead{Dependencies}
+For the analytic input see Meckes \cite{Meckes}. The centered realization and the cap projection are proved here. For context on stabilization of plethysm coefficients see Sarkar \cite{Sarkar}. This draft awaits independent mathematical review. No formal verification or priority claim is made.
+
+\begingroup
+\small
+\begin{thebibliography}{M}
+\bibitem[M]{Meckes} E.\ S.\ Meckes. \href{https://case.edu/artsci/math/mwmeckes/elizabeth/Haar_book.pdf\#page=159}{The Random Matrix Theory of the Classical Compact Groups}. Cambridge University Press, 2019. Theorem 5.16 and the logarithmic Sobolev convention in Chapter 5.
+\bibitem[S]{Sarkar} S.\ Sarkar. \href{https://arxiv.org/abs/2610.07929}{Stability of plethysm coefficients and modified polynomial induction}. arXiv:2610.07929.
+\end{thebibliography}
+\endgroup
+\end{document}

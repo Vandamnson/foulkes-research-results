@@ -1,0 +1,2 @@
+Sign -1 [('changed by corrections', 53), ('negative terms', 73), ('pairs', 31), ('positive sources', 21), ('ties', 16)]
+Sign 1 [('changed by corrections', 72), ('negative terms', 119), ('pairs', 40), ('positive sources', 26), ('ties', 20)]

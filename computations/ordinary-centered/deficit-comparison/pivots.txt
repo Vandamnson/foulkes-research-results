@@ -1,0 +1,7 @@
+quotient dimension 1 extra degree 2 full rank modulo 1000003 1
+quotient dimension 2 extra degree 2 full rank modulo 1000003 10
+quotient dimension 2 extra degree 3 full rank modulo 1000003 20
+quotient dimension 3 extra degree 2 full rank modulo 1000003 45
+quotient dimension 3 extra degree 3 full rank modulo 1000003 165
+quotient dimension 4 extra degree 2 full rank modulo 1000003 136
+nonzero integer pivot coefficients 21

@@ -1,0 +1,3 @@
+Balanced Capelli averages: 3324 labels, 19154 smaller ranks
+Polynomial evaluations: 22478 quadratic identities: 3324
+Labels where the two conditional measures differ: 3264

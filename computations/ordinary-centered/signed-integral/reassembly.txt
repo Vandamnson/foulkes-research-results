@@ -1,0 +1,2 @@
+Exact root-cycle versus simplex checks: 285 nonidentity: 135
+Beyond degree guarantee: 729 differences: 722

@@ -1,0 +1,11 @@
+Nonzero symmetrizations at height 1 and degrees [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+Nonzero symmetrizations at height 2 and degrees [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+Nonzero symmetrizations at height 3 and degrees [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+Degree one, sites 3 rectangles (2, 2) (1,) multiplicity 1
+Degree one, sites 4 rectangles (2, 2, 2) (2,) multiplicity 1
+Degree one, sites 5 rectangles (2, 2, 2, 2) (3,) multiplicity 1
+Degree one, sites 4 rectangles (4, 4) (2, 2) multiplicity 1
+Degree one, sites 5 rectangles (7, 7) (3, 3, 3) multiplicity 1
+Degree one, sites 8 rectangles (4, 4, 4) (2, 2) multiplicity 1
+Degree one, sites 6 rectangles (3, 3, 3) (1, 1, 1) multiplicity 1
+Product checks: 82 positive initial values: 44 strict gains: 63

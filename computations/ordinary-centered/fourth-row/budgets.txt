@@ -1,0 +1,7 @@
+binary cheapest labels 10000
+binary frames 4756
+exact forward difference proofs 2
+high label inverses 25464
+large row and cap checks 20
+profiles with modular grouping tested 1200
+ternary switches 51898

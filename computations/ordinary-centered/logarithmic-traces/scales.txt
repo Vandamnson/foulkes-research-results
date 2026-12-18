@@ -1,0 +1,2 @@
+Grouped padding and allocation means: 700 examples, including 175 adjacent
+All earlier cuts checked: 2450 at ranks up to 2^1000 + 1

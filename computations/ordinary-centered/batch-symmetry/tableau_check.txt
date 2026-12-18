@@ -1,0 +1,3 @@
+base partitions 385 paired odd rows 191
+skew restorations 4310 constant shifts 862 strict increases 1431
+hook assignments 14040 rectangular slot products 36348

@@ -1,0 +1,2 @@
+Coefficient comparisons through rank: 1912 zero mass: 478
+Nonzero checked coefficients: 798 zero-mass series nonzero above rank: 121

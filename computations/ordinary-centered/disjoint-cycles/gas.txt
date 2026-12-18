@@ -1,0 +1,2 @@
+sign -1 exact product comparisons 132 mixed 70 negative 16
+sign 1 exact product comparisons 132 mixed 70 negative 15

@@ -1,0 +1,11 @@
+positive product and bound (3) checks 1170 through normalized degree 211
+corrected estimate checks 1144 including negative alpha 325
+parameters, profiles, individual comparisons, leading term mismatches, signs of the change
+(7, 8) 13 309 200 (0, 200)
+(8, 11) 13 517 382 (0, 382)
+(9, 14) 13 704 543 (0, 543)
+(11, 13) 13 704 491 (0, 491)
+(12, 17) 13 704 465 (0, 465)
+(16, 19) 13 704 361 (0, 361)
+(20, 22) 13 704 257 (0, 257)
+total comparisons 4346 nonzero corrections 2699

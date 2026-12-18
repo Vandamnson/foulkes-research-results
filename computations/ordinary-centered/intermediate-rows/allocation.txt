@@ -1,0 +1,3 @@
+Reserved allocations: 832 pieces: 11004 positions: [3, 4, 5, 6, 7, 8, 9, 10]
+Full height: 480 large tail area: 554 ties at cut: 272
+Nonempty lower block and divisibility before final row: 422

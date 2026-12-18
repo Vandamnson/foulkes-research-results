@@ -1,0 +1,7 @@
+direct rank-two and shear checks 341
+formal recoveries 120
+incorrect ordered terms killed by the ideal 12960
+nonzero ordered values 286
+nonzero recovered vectors 103
+nonzero recoveries with two-row tails 61
+nonzero terms above the recovered free degree 159

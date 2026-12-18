@@ -1,0 +1,19 @@
+Finite tests {'cap active': 849, 'interlacing pairs': 16808, 'ordinary labels': 1714, 'oversized branches': 3104, 'strict losses': 649, 'trace estimates': 3350}
+Strict example n,d,lambda,F,I,upper loss,high dimension,total dimension (4, 6, (10, 9, 5), 1, 6, 6, 36, 165)
+n H(n) verified by centered determinants
+3 0
+4 0
+5 0
+6 1
+7 6
+8 50
+9 726
+10 18804
+11 879264
+12 75153838
+13 11846261038
+14 3466519600359
+15 1893294705832684
+16 1938770162463774504
+17 3737058225078129082686
+18 13606237894684916052511329

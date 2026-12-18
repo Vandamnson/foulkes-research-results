@@ -1,0 +1,4 @@
+cleared identities passed, nonzero Laurent terms 24
+binary comparisons 528
+transverse involution comparisons 132
+ordinary cycle comparisons 42

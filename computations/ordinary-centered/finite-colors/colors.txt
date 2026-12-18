@@ -1,0 +1,9 @@
+Conditioned Schur extractions 790 mixed cross-checks 156
+Positive values 698 tied deficits 133 negative levels before summing 677
+a 5 q 2 mu (6, 2) beta () S 5 T 57
+a 5 q 2 mu (6, 2) beta (1,) S 9 T 59
+a 5 q 2 mu (6, 2) beta (2,) S 20 T 59
+a 8 q 2 mu (9, 2) beta () S 23 T 547
+a 8 q 2 mu (9, 2) beta (1,) S 65 T 744
+a 8 q 2 mu (9, 2) beta (2,) S 180 T 907
+Ordinary comparisons 72

@@ -1,0 +1,6 @@
+additional pivot power 48
+higher free-degree terms 800
+incorrect block orders killed 32256
+nonzero skew recoveries 96
+strictly positive last scalar part 48
+unequal top two scalar parts 48

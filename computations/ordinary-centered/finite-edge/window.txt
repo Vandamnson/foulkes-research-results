@@ -1,0 +1,15 @@
+Groups 256 legal comparisons in range 15815 strict 1610 first gaps 230 negative-index zeros 13799
+First excluded level checked 256 individual formula mismatches 200
+Further gap matches 420 of which strict 406
+Mismatches one beyond gap bound 167
+Excluded samples (a,q,rho,l,J,S,T,predicted-S,predicted-T)
+(8, 1, (1,), 0, 6, 3, 6, 4, 7)
+(8, 1, (2,), 0, 4, 6, 13, 7, 14)
+(10, 1, (4,), 0, 1, 2, 3, 1, 2)
+(8, 1, (1, 1), 0, 5, 8, 19, 9, 20)
+(8, 1, (2, 1), 0, 3, 7, 14, 8, 15)
+(8, 1, (2, 2), 0, 2, 3, 5, 4, 6)
+(8, 1, (1, 1, 1), 0, 4, 8, 17, 9, 18)
+R equals W, equalities 42
+Worked example (37, 28, 2, 1, 1, 1, 1, 1) J 6 mixed (3, 6) individual predictions (4, 7)
+Illustration area checks 100

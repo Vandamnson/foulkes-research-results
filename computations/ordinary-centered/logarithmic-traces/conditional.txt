@@ -1,0 +1,4 @@
+Conditional identity verified on 4137 rows, 218543 edges, 29249 central edges
+Mean conditional variance higher on 3025 lower on 1005 unchanged on 107
+(3, 0, 0) from 3/2 to 4/3
+(2, 1, 0) from 3/4 to 1

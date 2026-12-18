@@ -1,0 +1,3 @@
+Mixed identity: 1729 labels, 606 positive, 1039 odd bases
+Tied positive deficits: 326 labels with zero parts: 767
+Omitting contractions changes 624 values. Ignoring parity changes 434

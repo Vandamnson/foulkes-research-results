@@ -1,0 +1,8 @@
+cycle checks of required target multiplicities 24
+source upper bounds on all binary types 48
+complete source and target by ordinary Weyl formula 12
+shuffles with compatible transverse entries 25695
+last displacement one, initial displacement two 6999
+anchored determinant incidence patterns 5525
+free shifts and contraction identities 756
+projected modules and contraction identities 30

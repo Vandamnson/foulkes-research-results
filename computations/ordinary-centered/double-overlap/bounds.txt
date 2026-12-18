@@ -1,0 +1,6 @@
+sampled parameter bounds 22045
+sufficient test at a=64 q=41 passes all widths through t=2
+sufficient test at a=120 q=81 passes all widths through t=9
+sufficient test at a=272 q=241 passes all widths through t=14
+sufficient test at a=500 q=301 passes all widths through t=66
+sufficient test at a=1000 q=801 passes all widths through t=92

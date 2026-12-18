@@ -1,0 +1,9 @@
+two binary restrictions and exact character identities 1716
+a b r 8 9 4 dimensions source <= upper <= lower <= target 47502 124830 131760 401016
+a b r 8 10 4 dimensions source <= upper <= lower <= target 123816 603426 639000 6358058
+a b r 9 10 4 dimensions source <= upper <= lower <= target 259248 811053 848805 3138516
+a b r 9 11 4 dimensions source <= upper <= lower <= target 663168 4356330 4562250 67212360
+a b r 10 11 4 dimensions source <= upper <= lower <= target 1383525 5032940 5225990 23331825
+a b r 10 12 4 dimensions source <= upper <= lower <= target 3479190 29689990 30805390 659451615
+a b r 12 13 6 dimensions source <= upper <= lower <= target 25788763 101247783 101928463 2856219593
+source and intermediate checks 90 including full target 7

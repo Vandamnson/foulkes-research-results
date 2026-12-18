@@ -1,0 +1,2 @@
+Jacobi moment tests by beta Hankel determinants: 252
+Paired Hermitian Jacobians: 36 and 9 congruences

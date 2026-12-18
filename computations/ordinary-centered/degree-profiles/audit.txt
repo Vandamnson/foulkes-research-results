@@ -1,0 +1,6 @@
+Character comparisons by cycle averaging 156
+Indices checked by direct coefficient multiplication 221
+Two-letter profile bounds checked against exact gains 833
+Refined two-letter profile bounds 970
+Tableau and Pieri checks 469
+Constant checks pass

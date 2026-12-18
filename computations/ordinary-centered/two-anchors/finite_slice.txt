@@ -1,0 +1,10 @@
+exact untruncated summands 31
+finite differences altered by truncation 4955
+increment pairs 4015
+negative finite differences 229
+nonzero slice bounds 3433
+positive sharp slice bounds 1073
+strict certificates 1138
+strict upper overcounts 2730
+summands 10505
+Example (a,n,m,nu,K,C,low upper,high upper,finite lower) (12, 14, 20, (4, 3, 1), 3355, 695, 695, 1090, 2082)

@@ -1,0 +1,5 @@
+Grassmannian vs mixed incidence vs ordinary 20
+a b r h additions deletions 10 12 2 1 (1,) (1,) dimensions 32192160 255958560
+a b r h additions deletions 12 14 2 2 (1, 1) () dimensions 5534615559 52825515834
+a b r h additions deletions 13 15 2 2 (1, 1) (1,) dimensions 117229042476 1117467034320
+a b r h additions deletions 11 12 4 1 (1,) () dimensions 30838138 124340316

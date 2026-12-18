@@ -1,0 +1,10 @@
+Polar decompositions and paired characteristic functions: 120
+Haar block, commutator, and determinant checks: 105
+Spectral splits: 443 with a gap and 7 with a large cluster
+  b         m    max i L_i/N   m^2 L_m/(N H)    w0    w1
+   1024    334      0.13367          6.4066    1.65  2.61
+   4096    576      0.11255          7.7834    1.65  2.59
+  16384    914      0.09729          9.1610    1.65  2.58
+  65536   1365      0.08572         10.5489    1.65  2.58
+ 262144   1943      0.07661         11.9299    1.64  2.58
+1048576   2665      0.06925         13.3128    1.64  2.58

@@ -1,0 +1,9 @@
+Clebsch-Gordan choices 297093
+distinct inputs with same record 1063
+exact inverse checks 6789
+large integer parameter checks 768
+profiles using Y sites 912
+profiles using pure sites 1351
+profiles with negative choice 1548
+profiles with positive choice 715
+records with cutoff replacements 1502

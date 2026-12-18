@@ -1,0 +1,2 @@
+Median deletions: 32873 edges, 6544 positive sharp interval bounds
+Violation counts: 8516 laws, 6582 nontrivial conditional comparisons

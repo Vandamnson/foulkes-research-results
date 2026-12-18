@@ -1,0 +1,19 @@
+cap projection comparisons 2205
+individual upper comparisons 2268
+positive free multiplicities 12980
+positive with two Y rows 7760
+three-site lower bounds 14840
+Example (free,D,a,m,w,eta,H,E,r1,r2) (26976, 479922393, 13, 24, 24, (3, 1), 3, 4, 12, 7)
+Adjacent family (a,b,s,S,Z,D,D-Z,T if computed)
+(5, 6, 1, 8, 6, 12, 6, 14)
+(5, 6, 2, 3, 5, 11, 6, 9)
+(7, 8, 1, 140, 17, 77, 60, 200)
+(7, 8, 4, 14, 13, 89, 76, None)
+(9, 10, 1, 1421, 39, 366, 327, 1748)
+(9, 10, 6, 61, 29, 625, 596, None)
+(11, 12, 1, 10799, 81, 1447, 1366, None)
+(11, 12, 8, 287, 60, 4023, 3963, None)
+(13, 14, 1, 69071, 158, 5086, 4928, None)
+(13, 14, 10, 1339, 117, 23606, 23489, None)
+(15, 16, 1, 392078, 293, 16378, 16085, None)
+(15, 16, 12, 5991, 217, 128507, 128290, None)

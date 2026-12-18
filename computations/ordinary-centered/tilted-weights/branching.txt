@@ -1,0 +1,8 @@
+Shapes: 214 factorial moments of repeated letters: 2728 positive: 1859
+Two tied leading rows of length round(n^1.5), ordinary rank n
+ n   length   mode    largest atom   times sqrt(n)
+ 9      27      3     0.10091427     0.30274280
+16      64      4     0.08000412     0.32001648
+25     125      5     0.06596106     0.32980530
+36     216      6     0.05603975     0.33623849
+49     343      7     0.04868747     0.34081230

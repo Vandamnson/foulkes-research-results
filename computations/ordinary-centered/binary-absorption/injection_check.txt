@@ -1,0 +1,3 @@
+occupation lists 52488 nonempty bands satisfying savings test 2392
+larger cases at the prescribed threshold 192
+compound matrices 35 entries 4706 exterior pairs 203

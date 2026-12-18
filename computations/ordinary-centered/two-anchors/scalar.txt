@@ -1,0 +1,2 @@
+Tableau and cycle-index tests {'nonzero Specht multiplicities': 870, 'positive coefficients': 14399, 'scalar coefficients': 30324}
+Partition growth tests 6888 largest ratio (numerator, denominator) (9253067510731715, 6220808387283062776)

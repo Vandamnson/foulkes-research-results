@@ -1,0 +1,2 @@
+Capelli sums: 2226 labels, 8407 orders, 657706 disjoint choices
+Positive joint traces summed over the complementary pairs: 111581

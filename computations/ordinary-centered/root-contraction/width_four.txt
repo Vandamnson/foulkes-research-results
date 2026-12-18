@@ -1,0 +1,4 @@
+width four profiles a=5..20 5980
+vanishing by count test 4964 by exterior branching 4964
+nonzero bounds paid by projected characters a=5..10 156
+binary constituents with multiplicities in these bounds 555

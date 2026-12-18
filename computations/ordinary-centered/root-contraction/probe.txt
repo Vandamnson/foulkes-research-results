@@ -1,0 +1,2 @@
+coprime quotients checked through p=39 435
+R(16,4) times (U54+U0), negative constituents {1: -1}

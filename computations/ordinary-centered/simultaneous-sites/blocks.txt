@@ -1,0 +1,16 @@
+Block assignments: 8160 at capacity bound: 1728 receiving and occupied: 3994
+Two-column blocks, exact leading terms and shear tests: 288
+b 6 q 1 M 3 one row each, at bound, S 1 T 2
+b 8 q 1 M 5 one row each, at bound, S 2 T 7
+b 10 q 1 M 7 one row each, at bound, S 4 T 24
+b 12 q 1 M 9 one row each, at bound, S 8 T 79
+b 8 q 2 M 3 one row each, at bound, S 1 T 6
+b 10 q 2 M 5 one row each, at bound, S 2 T 65
+b 12 q 2 M 7 one row each, at bound, S 4 T 597
+b 12 q 3 M 5 one row each, at bound, S 2 T 3796
+b 12 q 1 upper (3, 3) lower (3, 3) S 2 T 10
+b 12 q 1 upper (4, 2) lower (4, 2) S 4 T 46
+b 12 q 1 upper (6,) lower (4, 2) S 3 T 24
+b 12 q 2 upper (4,) lower (2, 2) S 1 T 33
+b 12 q 1 upper (7,) lower (4, 3) S 2 T 34
+Multiplicity checks: 41 positive sources: 41 at bound: 9 S>1: 24

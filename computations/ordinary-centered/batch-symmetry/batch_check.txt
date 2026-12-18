@@ -1,0 +1,10 @@
+tensor permutations 2960
+prev None batch (2, 2) free 3 checks 30 nonzero prior 15 zero final among these 3 negative traces 3
+prev None batch (2, 3) free 3 checks 180 nonzero prior 30 zero final among these 8 negative traces 36
+prev None batch (2, 4) free 3 checks 1344 nonzero prior 56 zero final among these 18 negative traces 318
+prev None batch (3, 2) free 3 checks 60 nonzero prior 30 zero final among these 14 negative traces 6
+prev None batch (3, 3) free 3 checks 462 nonzero prior 77 zero final among these 36 negative traces 75
+prev None batch (4, 2) free 3 checks 112 nonzero prior 56 zero final among these 33 negative traces 6
+prev (2, 2) batch (2, 3) free 3 checks 606 nonzero prior 98 zero final among these 17 negative traces 141
+prev (2, 2) batch (3, 2) free 3 checks 202 nonzero prior 98 zero final among these 29 negative traces 33
+prev (3, 2) batch (2, 2) free 2 checks 154 nonzero prior 56 zero final among these 9 negative traces 15

@@ -1,0 +1,9 @@
+S 3 centers (11,) subsets 8 joint coefficients 6 noncommuting restrictions confirmed
+S 3 centers (7, -12) subsets 8 joint coefficients 6 noncommuting restrictions confirmed
+S 3 centers (13, 16, 19) subsets 8 joint coefficients 6 noncommuting restrictions confirmed
+S 4 centers (11,) subsets 16 joint coefficients 24 noncommuting restrictions confirmed
+S 4 centers (7, -12) subsets 16 joint coefficients 24 noncommuting restrictions confirmed
+S 4 centers (13, 16, 19) subsets 16 joint coefficients 24 noncommuting restrictions confirmed
+S 5 centers (11,) subsets 32 joint coefficients 120 noncommuting restrictions confirmed
+S 5 centers (7, -12) subsets 32 joint coefficients 120 noncommuting restrictions confirmed
+S 5 centers (13, 16, 19) subsets 32 joint coefficients 120 noncommuting restrictions confirmed

@@ -1,0 +1,4 @@
+Rectangular labels: 48 positive sources: 38 strict: 5
+Rank-three packed cross-checks: 21
+Exact cycle normalization, square sum, and singleton means: 72
+Symmetric power covariance tests: 49

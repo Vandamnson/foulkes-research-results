@@ -1,0 +1,166 @@
+Generating a fixed tail and transferring its genuine part
+6 December 2026 | Research draft, subject to independent review
+
+1. A statement with arbitrarily many rows
+
+Work over C. Let I>=3 be the outer degree. Let tau be a partition
+of size u, width h and length l, with h=l=0 for the empty tail.
+Let K_tau(I,d) be the binary character formed from h_I[h_d]
+by keeping the shapes (p,q,tau), with p>=q>=h, and replacing each
+Schur character by U_(p-q) with its original multiplicity. Define
+R=Sym(U_I), graded in the usual way. Then the direct sum over
+d>=0 of K_tau(I,d) has a natural graded R-module structure. If
+
+                       u+h+l <= 2I-4,                            (1)
+
+it is generated in degrees at most I-1. In particular this holds
+for a single row tau=(u) whenever u<=I-3.
+
+Consequently for a>=I, b>a with b-a even,
+
+     G(a+b-I,a) K_tau(I,a-1) >= G(a+b-I,b) K_tau(I,b-1).        (2)
+
+This is a comparison of genuine fixed-tail modules with the same
+outer degree I. Its relation to the three-row conjecture, including
+the signed terms still to be handled, is made precise in Section 5.
+
+2. Determinants supported on a common slot
+
+Use I vector variables in dimension 2+l. A point has two binary
+coordinates and l further coordinates. Take polynomials of degree d
+in each variable and average over permutations of the variables.
+Keep highest weight tau in the last l coordinates and require
+invariance under adding linear combinations of the binary coordinates
+to the last coordinates, simultaneously in every variable. The first
+two coordinates carry the binary action. By highest-weight theory
+for the parabolic with Levi GL2 times GL_l this is K_tau(I,d), as
+in all-third-parts-binary-jets.txt for l=1. Multiplication by a
+symmetric multilinear binary form gives the R action.
+
+A spanning set consists of averages of products of the following
+kind. For each column of tau of length r, take a determinant of
+size r+2 on distinct variables and the first r+2 coordinates.
+Multiply these h determinants by binary polynomials in the slots,
+giving multidegree d. To justify the spanning assertion, first take
+highest weight also on the binary pair. The standard highest weight
+tableaux in a tensor product of symmetric powers are products of
+initial-row minors with slot labels of the prescribed content. This
+follows by column alternation in the Schur construction, or by the
+Cauchy decomposition of the polynomial ring on a matrix and the
+usual semistandard basis in the slot factor. The columns of heights
+one and two are entirely binary. Applying binary GL2 to these highest
+vectors spans the required space. Projection by averaging commutes
+with the actions. Conversely all the indicated products satisfy
+the parabolic and last-coordinate conditions.
+
+Suppose d>=I. Condition (1) implies h<=I-2. We may require that
+every determinant of size at least three involve slot 1. If a
+determinant omits it there is an available binary linear factor in
+slot 1 after expanding the free polynomial in monomials. Multiply
+the determinant by that factor. The cofactor identity on the enlarged
+list of variables expresses this as a sum with slot 1 inserted,
+one of the old slots removed, and the same linear factor placed
+on the removed slot. This is expansion of a determinant with a
+repeated linear combination of the first two rows. No earlier
+determinant changes, so iteration suffices.
+
+Fix such a product D and let e_i count the determinants containing
+slot i. We now have
+    e_1=h,   0<=e_i<=h,   sum_(i=2)^I e_i = u+h.                (3)
+
+3. Binary multiplication and its possible obstruction
+
+On X=(P^1)^I put A=O(1,...,1) and F=O(d-e_1,...,d-e_I).
+The symmetric multilinear system U_I in H^0(A) is base-point-free:
+for each tuple of points choose a linear form avoiding all of them
+and take its product over the tuple. Consider the cokernel of
+
+    U_I tensor H^0(F tensor A^(-1)) -> H^0(F).                  (4)
+
+The Koszul complex of the system tensored with F is exact, since
+locally one section is invertible. For p=1,...,I the possible
+obstruction groups are
+    wedge^(p+1) U_I tensor H^p(F tensor A^(-p-1)).               (5)
+In detail, let Z_i be the image from term i+1 into term i with F
+in position zero. The cokernel of (4) embeds in H^1(Z_1). Each
+H^p(Z_p) embeds into H^(p+1)(Z_(p+1)) when (5) vanishes. At the
+last position Z_I is the term I+1. Everything is equivariant for
+permutations of slots preserving the e_i.
+
+By the cohomology of line bundles on the product of lines, a
+nonzero (5) requires at least p indices with e_i>=d-p+1.
+For p=1,2 this is impossible by h<=I-2. For 3<=p<=I-1,
+at least p-1 such indices are outside slot 1. This would give
+  u+h >= (p-1)(I-p+1) >= 2I-4
+by concavity, contrary to (1) for nonempty tau. For the empty
+tail all positive thresholds are impossible. For p=I it remains
+only to consider d=I. Indeed if d>I the I-1 indices outside
+slot 1 would require u+h>=2(I-1).
+
+At p=I, d=I, all e_i must be positive. Call indices other than
+slot 1 with e_i=1 leaves. By (3) there are at least
+             2(I-1)-u-h >= l+2
+leaves. The top group (5) is alternating under permutations of
+the leaves. Each leaf contributes H^1(O(-2)), one-dimensional,
+and swapping two degree-one cohomology factors gives a minus
+sign by the graded Kunneth rule. Equivalently the sign comes
+from permuting the factors of the canonical top differential.
+The factor wedge^(I+1) U_I has trivial slot action. Thus the
+cokernel of (4), if nonzero, is alternating in the leaves.
+
+4. Why the obstruction disappears after averaging
+
+For any free binary polynomial f in H^0(F), its class modulo (4)
+is therefore equal to that of its normalized alternation over the
+leaves. In averaging D times this alternation over all slots, one
+may instead alternate D over the leaves and multiply by f before
+averaging. This follows by changing variables in each summand.
+
+But D is multilinear in the leaf vectors. With the other arguments
+fixed it depends on each leaf only through its class modulo the
+first vector, since every large determinant uses slot 1. At a
+nonzero first vector this quotient has dimension l+1. Alternation
+in at least l+2 arguments vanishes. The identity extends by
+polynomiality to the entire space.
+
+Thus every averaged product comes from (4). Its symmetric
+multilinear factor can be pulled out of the average, leaving an
+element of K_tau(I,d-1). This proves generation. The argument
+also proves generation before averaging under the stronger
+condition u+h<I-1, which ensures an unused slot and removes
+the top obstruction. Finally set s=a-I, t=b-I in Section 3 of
+scalar-interpolation.txt and apply the graded-module surjection
+at shift I-1. The exterior factors have characters G(a+b-I,a)
+and G(a+b-I,b), respectively. This proves (2).
+
+5. Application and limitations in three variables
+
+Put Z_w(n,m)=[z^w](1-z/x)(1-z/y) h_n[h_m](x,y,z), with
+xy=1 for centered characters. Set Z_w=0 for w<0. Exactly,
+
+ Z_w(n,m)=sum_(I=0)^min(w,n) G(n+m-I,m) Z_(w-I)(I,m-1).         (6)
+
+This follows by separating the slots divisible by z, since
+h_m(x,y,z)-h_m(x,y)=z h_(m-1)(x,y,z). In the difference of
+orientations with even b-a, for I>=3 and 2I>=w+3 the contribution
+of K_(w-I) in (6) is genuine by (2) when I<=a, and one-sided for
+I>a. Here K_(0) means the empty tail.
+
+The full right side also has two other Weyl terms. For a constituent
+(p,q,r) of h_I[h_(m-1)], its contribution to the inner Z series is
+
+    z^r U_(p-q) - z^(q+1) U_(p-r+1) + z^(p+2) U_(q-r).
+
+This is Laplace expansion of the ternary alternant. Only the first
+term was compared by (2). In particular a negative reflected term
+can contribute at an ordinary dominant label after multiplying by
+the empty-slot Gaussian. Lower occupied counts also remain. A proof
+for the full three-row family must address both issues.
+
+The threshold cannot simply be removed. For I=3, u=1 one has
+K_(1)(3,2)=0 but K_(1)(3,3)=1, so degree I-1 generation fails.
+Here the invariant at degree three is a ternary determinant times
+the binary Vandermonde. Run python3 -B check_occupied_ternary.py
+for the single-row tests. They check 330 one-step character bounds,
+660 even transfers and 974 full signed recursions. They do not test
+ranks of the multiplication maps or prove generation by themselves.

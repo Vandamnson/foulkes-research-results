@@ -1,0 +1,2 @@
+Contour series through degree six: 2620 rows, 222 rectangles
+Negative, zero and positive third moments: [331, 210, 2079]

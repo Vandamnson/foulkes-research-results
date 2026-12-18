@@ -1,0 +1,12 @@
+Cut tableau sums 822
+column target only 378
+groups with merged sites 390
+groups with several merged sites 168
+marked assignments 1686
+matched source keys 426
+mixed prefactor 364
+other target only 898
+sides 52
+signed groups by loss 288
+unmarked groups 442
+weight comparisons 11074

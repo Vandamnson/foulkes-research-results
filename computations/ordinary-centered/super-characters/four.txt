@@ -1,0 +1,9 @@
+symbolic identity 4 nonzero Laurent terms 112
+symbolic identity 3 nonzero Laurent terms 84
+symbolic identity 2 nonzero Laurent terms 71
+symbolic identity 1 nonzero Laurent terms 62
+symbolic identity -1 nonzero Laurent terms 62
+finite residuals (a,gap,dimension) [(5, 1, 224), (5, 2, 980), (5, 3, 2790), (6, 1, 1554), (6, 2, 6396), (6, 3, 17919), (7, 1, 8910), (7, 2, 35970), (7, 3, 100815)]
+binary comparisons of positive decompositions 331
+involution comparisons 80
+ordinary cycle comparisons 25

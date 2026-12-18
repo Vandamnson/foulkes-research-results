@@ -1,0 +1,4 @@
+Binary profiles: 428 column equalities: 69 individual types: 9450
+Positive source types: 6785 strict gains: 6045
+Cross-checks against direct mixed weights: 286
+Noncolumn positive profiles with an odd total deficit: 167

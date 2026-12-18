@@ -1,0 +1,9 @@
+Example n,F,x,y,z,w: (5, 3, (3,), (1,), (1,), (1,)) pieces [8, -6, 1] value 3
+active and bounded deficits 75
+active deficits 165
+all four lists 39
+leading term changed 211
+negative terms 247
+ordinary pairs 21
+positive sources 21
+splits 255

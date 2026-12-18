@@ -1,0 +1,5 @@
+quotient checks 910
+transverse involution and one-column equalities 180
+cycle and Weyl checks 63
+adjacent and gap-k factorizations 91 85
+negative ordinary differences in sample []

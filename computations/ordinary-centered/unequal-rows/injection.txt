@@ -1,0 +1,3 @@
+q 1 ground polynomial terms 1 exact output checks 54 rank on two degree-four inputs 2
+q 2 ground polynomial terms 2 exact output checks 63 rank on two degree-four inputs 2
+q 3 ground polynomial terms 25 exact output checks 63 rank on two degree-four inputs 2

@@ -1,0 +1,11 @@
+Example: (120, 121, (13173, 615, 615), 117) slacks -2 24
+Family labels: 4492 beyond unit prices: 153 weighted ties: 1
+Polynomial evaluations: (2, 2, 2) sites 6 positive, alternating, translation, determinant
+Polynomial evaluations: (3, 2, 2) sites 10 positive, alternating, translation, determinant
+Polynomial evaluations: (3, 3, 2) sites 20 positive, alternating, translation, determinant
+Polynomial evaluations: (4, 3, 2) sites 35 positive, alternating, translation, determinant
+Small (a,b,s): (6, 7, 0) (S,Ia,T,Ib): (1, 1, 1, 1)
+Small (a,b,s): (6, 7, 2) (S,Ia,T,Ib): (3, 3, 7, 7)
+Small (a,b,s): (10, 11, 0) (S,Ia,T,Ib): (1, 1, 1, 1)
+Small (a,b,s): (10, 11, 2) (S,Ia,T,Ib): (6, 6, 13, 13)
+Small (a,b,s): (10, 11, 4) (S,Ia,T,Ib): (68, 68, 238, 238)

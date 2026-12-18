@@ -1,0 +1,2 @@
+Split alternants: 1099 labels, 3199 cuts, 971 through ties, 1560 positive cuts
+Distinguished-unit identities and degree bounds: 420

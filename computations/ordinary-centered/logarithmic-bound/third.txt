@@ -1,0 +1,2 @@
+Product, third radial moment, fifth cumulant: 1996 labels, 72807 level pairs, 12651 single levels
+Calibration determinant: 3/16

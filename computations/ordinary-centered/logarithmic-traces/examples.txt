@@ -1,0 +1,6 @@
+First-row splitting, endpoint variance and dimension ratios: 1516 labels
+Adjacent family formulas: 1129 cases
+Ordinary 2 5 labels 6 positive sources 3 strict 0
+Ordinary 3 6 labels 37 positive sources 19 strict 10
+Ordinary 4 5 labels 108 positive sources 60 strict 41
+Ordinary 4 6 labels 169 positive sources 104 strict 109

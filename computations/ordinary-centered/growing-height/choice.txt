@@ -1,0 +1,8 @@
+Exact greedy comparisons with competing strips 125510
+400 (401, 401) I 41 xi 0.061923  normalized count error 0.0901  cost gain 23.126
+900 (901, 730, 505, 1) I 117 xi 0.0594096  normalized count error 0.0628  cost gain 76.532
+800 (1700, 190, 140, 7, 1) I 108 xi 0.0514012  normalized count error 0.000738  cost gain 10.092
+600 (5000, 5000, 1800, 7) I 595 xi 0.0308889  normalized count error 0.0266  cost gain 59.73
+1000 (25000, 16500, 14000, 13000, 50, 2) II 1001 xi 4.60911  normalized count error <1e-8  cost gain 39.279
+3000 (8000, 569, 100, 8, 8) I 247 xi 0.0274657  normalized count error 0.0352  cost gain 9.3613
+2500 (44000, 40000, 40000, 500) II 2501 xi 1.06085  normalized count error <1e-8  cost gain 135.23

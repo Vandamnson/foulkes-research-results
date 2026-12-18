@@ -1,0 +1,10 @@
+matching obstruction (120, 120, 120, 118)
+after all subset size inequalities (109, 109, 109, 107)
+layer k=4, tail (2, 1) unweighted {6: 1, 2: 1, 0: -1} with red factor {7: 1, 5: 1, 3: 1}
+layer k=4, tail (2, 2) unweighted {10: 1, 8: 1, 6: 1, 4: 1, 2: 1} with red factor {10: 1, 8: 1, 6: 1, 4: 1, 2: 1}
+failure at fixed k 5 6 (2,) 5 second part 12 gap -1 whole multiplicities 8 8
+cluster vs bundle layers 2760
+both matrices vs ordinary 114
+cluster vs ordinary 303
+cycle traces vs ordinary 628
+nonzero coefficients 1413

@@ -1,0 +1,7 @@
+in range by (parity, d) {('even', 1): 59, ('even', 2): 17, ('odd', 1): 10}
+outside range by agreement {False: 83, True: 92}
+outside (4, 5, 1, (2,), (1, 1), (1, 2))
+('even', 1) (18, 19, 3, (4, 2), (1, 94))
+('even', 2) (18, 20, 3, (3,), (1, 9))
+('odd', 1) (19, 20, 3, (3, 3), (1, 12))
+stable sign checks 129

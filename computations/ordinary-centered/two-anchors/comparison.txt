@@ -1,0 +1,11 @@
+V greater than U 5
+V less than U 18745
+actual cap losses 3534
+adjacent pairs of multiplicities 4189
+bounds by H 20945
+larger gap pairs of multiplicities 736
+negative D minus L 1636
+nonzero V 4353
+overcounts by L 1798
+positive sources 4042
+Sample with V>U, L>0, S>0 (a,m,nu,H,S,T,D,L,V,U) None

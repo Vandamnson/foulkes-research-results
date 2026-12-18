@@ -1,0 +1,3 @@
+Virtual Schur coefficients through rank: 1713 including 479 oversize zeros
+Normalized branching checks: 1234 tableau moment bounds: 1078
+Oversize shapes with nonvanishing higher terms: 141

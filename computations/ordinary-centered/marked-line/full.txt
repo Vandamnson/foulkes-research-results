@@ -1,0 +1,10 @@
+a,b,tail 7 8 (3, 2, 1, 1, 1) binary dimensions 5136 12880 15328
+a,b,tail 8 11 (2, 2, 2, 1, 1, 1) binary dimensions 60060 504000 604800
+comparisons I 105
+comparisons II outside I 48
+remaining parity tests satisfying (8) 8
+target quotient checks 153
+distinct residual scalar checks through a=12 29
+case III empty 16
+case III nonempty 14
+generation obstruction 5

@@ -1,0 +1,2 @@
+Exact simplex moments through rank: 478 oversize shapes: 26
+Different higher moments: 60

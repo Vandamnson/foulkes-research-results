@@ -1,0 +1,2 @@
+Hazard, sequential likelihood and ordered patterns: 6411 laws, 35463 cuts
+Strict increases of the forecast under a low step: 4883

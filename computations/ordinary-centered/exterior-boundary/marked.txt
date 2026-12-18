@@ -1,0 +1,6 @@
+changed by corrections 145
+negative corrections 191
+nonzero corrections 306
+pairs 84
+source positive 60
+ties 28

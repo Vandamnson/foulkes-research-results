@@ -1,0 +1,8 @@
+direct placements 62031
+few pure sites 4332
+grouped placements 29679
+low grade records 126366
+parameter triples 1444
+restriction and cap indices 43320
+strict family cases 96
+First family value a, H, w 100000000000000 36471087151 97665850422334

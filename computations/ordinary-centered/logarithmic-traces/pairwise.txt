@@ -1,0 +1,2 @@
+Pairwise multiplier, energy and Jacobian on 40 flags
+Integrated pairwise flow in rank two on 20 characters

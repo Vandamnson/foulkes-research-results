@@ -1,0 +1,2 @@
+Tail survival: 3721 labels, 23197 ordered partial sums, 5272 strict
+Freed site and cap probability: 3721 comparisons, 2650 with a degree change

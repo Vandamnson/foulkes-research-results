@@ -1,0 +1,2 @@
+Orbital Fourier identity: 243 labels, 947 test spectra, 8523 rational coefficients through order 8
+Components in the ordinary restriction mixtures: 7296
