@@ -1,0 +1,14 @@
+small tails legal equal strict skipped 370 1016 384 632 3
+8 9 independent product 209 261 52
+8 10 independent product 225 333 56
+9 13 independent product 1912 3113 195
+12 13 independent product 97409 111135 13726
+18 19 independent product 20866025 22138903 1272878
+18 25 independent product 99250783 118206812 611487
+printed rows 8 three-row checks 6
+increments total boundary direct nonzero-high nonzero-demand flat 3207 2652 1268 2984 284 180
+powers 20 93 26 743 93 0
+equal 11 77 98 846 188 6031 25489 26834
+separate 19 152 142 67 53 2534 2084 2380 2525 145 145
+derivative 7 2433 2067 3 2064
+double 10 1503 1503 0 1503

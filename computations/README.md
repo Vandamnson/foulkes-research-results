@@ -11,7 +11,7 @@ These are recorded exhaustive comparisons of ordinary Schur multiplicities. For 
 
 The following folders contain the original proof notes, scripts and expected transcripts. The finite checks can be replayed separately from assessing the deductions covering infinitely many degrees. These packages have not been formalized here as Lean theorems.
 
-- [Ordinary Foulkes multiplicities and degree caps](ordinary-centered/README.md), including [three finite tests and a strict family](ordinary-centered/block-restriction/README.md), the [proposed comparison through $2a+3$ boxes below the first row](ordinary-centered/critical-kernel/README.md) and [height estimates](ordinary-centered/sparse-increments/README.md)
+- [Ordinary Foulkes multiplicities and degree caps](ordinary-centered/README.md), including the [proposed bound of $3a-2$ boxes below the first row at every height](ordinary-centered/cap-separation/README.md), [three finite tests and a strict family](ordinary-centered/block-restriction/README.md), the [proposed comparison through $2a+3$ boxes below the first row](ordinary-centered/critical-kernel/README.md) and [height estimates](ordinary-centered/sparse-increments/README.md)
 - [Two-row parity unimodality](two-row-parity/README.txt)
 - [Three rows with third part 8](third-part-8/README.txt), [9](third-part-9/README.txt) and [10](third-part-10/README.txt)
 - [Three rows with third parts 11 through 16](third-parts-11-16/README.txt)

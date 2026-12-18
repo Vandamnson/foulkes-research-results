@@ -1,0 +1,11 @@
+coefficients -36 -138 -142 -8 24
+d 0 values -36
+d 2 values -1800 681 -787/3
+d 3 values 6480 -1206 -2775 6481/2
+triple test for p from 7 to 100
+a tails legal equal strict skipped
+2 2 2 2 0 1
+3 10 18 18 0 2
+4 34 80 51 29 0
+5 94 249 104 145 0
+6 230 667 209 458 0

@@ -4,7 +4,15 @@ This repository collects Lean proofs and exact computations comparing the multip
 
 ## Research drafts on ordinary multiplicities
 
-The [one-site manuscript](computations/ordinary-centered/block-restriction/output/pdf/One-free-site.pdf) proposes three finite bounds. Write $L=ab-\lambda_1$ and $r=\ell(\lambda)$. One bound is **$L\le 2a+r-2$**, reaching $3a-2$ boxes below the first row at height $a$. Another covers every second row of length $a+1$ when $L\le 3a-3$. The [proof guide](computations/ordinary-centered/block-restriction/README.md) gives all three tests, a strict family, a [review record](computations/ordinary-centered/block-restriction/REVIEW.md) and an [exact reduction for adjacent degrees](computations/ordinary-centered/block-restriction/Adjacent.md).
+The [new manuscript](computations/ordinary-centered/cap-separation/output/pdf/Cap-separation.pdf) proposes the comparison for **every height** when
+
+$$
+                 ab-\lambda_1\le 3a-2,\qquad b\ge a\ge1 .
+$$
+
+The argument separates the terms lost to the degree cap from the images of two polarizations. It compares individual increments for $a\ge7$ and uses a finite calculation in smaller degrees. The [proof guide](computations/ordinary-centered/cap-separation/README.md) and [review record](computations/ordinary-centered/cap-separation/REVIEW.md) explain the ten reproducible checks and their limits.
+
+The [earlier one-site manuscript](computations/ordinary-centered/block-restriction/output/pdf/One-free-site.pdf) reaches this boundary at height $a$. It includes a [strict family](computations/ordinary-centered/block-restriction/README.md) and an [exact reduction for adjacent degrees](computations/ordinary-centered/block-restriction/Adjacent.md).
 
 The [polarized products manuscript](computations/ordinary-centered/critical-kernel/output/pdf/Critical-kernel.pdf) proposes the comparison for **all** shapes with $L\le 2a+3$ for $b\ge a\ge2$. Its [review](computations/ordinary-centered/critical-kernel/REVIEW.md) describes the finite rank calculations used in that argument.
 

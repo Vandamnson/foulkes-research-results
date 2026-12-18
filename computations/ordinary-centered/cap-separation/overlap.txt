@@ -1,0 +1,5 @@
+r profiles weights ambient first second sum intersection
+5 4 15 115 52 52 73 31
+6 7 33 543 176 176 250 102
+7 12 67 2445 566 566 810 322
+8 19 124 10238 1626 1626 2341 911
