@@ -1,0 +1,14 @@
+endpoint degree lists checked 4758 extremal indices 46
+singular determinant checks 14
+width three, zero inner costs 22
+a free-site gap lower-bound
+6 8 1
+8 21 2
+10 47 4
+12 95 7
+14 182 12
+16 334 21
+a s tail ordinary gap cap loss
+9 4 (10, 6, 5, 3) 5806 3
+9 4 (11, 5, 5, 3) 3142 4
+10 5 (11, 6, 5, 5) 9610 0

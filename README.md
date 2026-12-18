@@ -4,9 +4,11 @@ This repository collects Lean proofs and exact computations comparing the multip
 
 ## Research drafts on ordinary multiplicities
 
-For $b\ge a\ge2$, the [new manuscript on polarized products](computations/ordinary-centered/critical-kernel/output/pdf/Critical-kernel.pdf) proposes the comparison for all partitions with **at most $2a+3$ boxes below the first row**. It determines two kernels of multiplication on centered configurations. A separate binary calculation handles the exceptional three-letter relation. The [proof guide](computations/ordinary-centered/critical-kernel/README.md) links the companion paper, the [review record](computations/ordinary-centered/critical-kernel/REVIEW.md) and the reproducible rank calculations.
+The [one-site manuscript](computations/ordinary-centered/block-restriction/output/pdf/One-free-site.pdf) proposes three finite bounds. Write $L=ab-\lambda_1$ and $r=\ell(\lambda)$. One bound is **$L\le 2a+r-2$**, reaching $3a-2$ boxes below the first row at height $a$. Another covers every second row of length $a+1$ when $L\le 3a-3$. The [proof guide](computations/ordinary-centered/block-restriction/README.md) gives all three tests, a strict family, a [review record](computations/ordinary-centered/block-restriction/REVIEW.md) and an [exact reduction for adjacent degrees](computations/ordinary-centered/block-restriction/Adjacent.md).
 
-A second [draft on arbitrary height](computations/ordinary-centered/sparse-increments/output/pdf/Sparse-increments.pdf) proposes eventual comparison whenever $\lambda_2=O(a)$ and $\lambda_{K+2}=o(a)$ for some fixed $K\ge1$, uniformly over $b\ge a$. Its sufficient threshold is very large. The [research index](computations/ordinary-centered/README.md) explains both ranges and links the earlier degree-cap work.
+The [polarized products manuscript](computations/ordinary-centered/critical-kernel/output/pdf/Critical-kernel.pdf) proposes the comparison for **all** shapes with $L\le 2a+3$ for $b\ge a\ge2$. Its [review](computations/ordinary-centered/critical-kernel/REVIEW.md) describes the finite rank calculations used in that argument.
+
+The [draft on arbitrary height](computations/ordinary-centered/sparse-increments/output/pdf/Sparse-increments.pdf) proposes eventual comparison whenever $\lambda_2=O(a)$ and $\lambda_{K+2}=o(a)$ for some fixed $K\ge1$, uniformly over $b\ge a$. Its sufficient threshold is very large. The [research index](computations/ordinary-centered/README.md) explains the ranges and links the earlier degree-cap work.
 
 These are partial results under internal review. The computations have been replayed. Independent mathematical review and Lean verification of the drafts are pending.
 

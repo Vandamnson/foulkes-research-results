@@ -1,6 +1,6 @@
 # Ordinary Foulkes multiplicities and degree caps
 
-[Latest manuscript](critical-kernel/output/pdf/Critical-kernel.pdf) · [Proof and checks](critical-kernel/README.md) · [Review record](critical-kernel/REVIEW.md)
+[Latest manuscript](block-restriction/output/pdf/One-free-site.pdf) · [Proof and checks](block-restriction/README.md) · [Review record](block-restriction/REVIEW.md)
 
 For $b\ge a$ in characteristic zero, the ordinary question asks whether every partition $\lambda$ of $ab$ satisfies
 
@@ -12,7 +12,17 @@ This collection studies the inequality through polynomials symmetric in several 
 
 **Status on 18 December 2026.** The new manuscripts propose partial results. They include internal review records and exact checks. The earlier drafts are included as a research archive with their recorded tests. Their arguments have different dependencies and have not all received a fresh line-by-line review. No independent mathematical certification or Lean verification is claimed for these papers. The unrestricted comparison remains open in this work. The drafts were developed with OpenAI Codex and have no assigned byline.
 
-## A finite comparison through two more degrees
+## Three finite tests and a strict family
+
+Write $L=ab-\lambda_1$ for the number of boxes below the first row and $r=\ell(\lambda)$ for the height. For $b\ge a\ge2$ the [one-site manuscript](block-restriction/output/pdf/One-free-site.pdf) proposes comparison under any of the following conditions.
+
+* $L\le 2a+r-2$
+* $L+\lambda_2+\lambda_3\le 4a+3$
+* $\lambda_2\le a+1$ and $L\le 3a-3$
+
+At height $a$ the first test reaches $3a-2$. For even $a\ge6$ and $b>a$, a family at this boundary has positive source and a proposed strict gap. The proof takes a derivative at a vanishing site and constructs a second subspace using two polarizations. The [review record](block-restriction/REVIEW.md) distinguishes the small character table used in the proof from the additional checks. The [adjacent reduction](block-restriction/Adjacent.md) identifies a remaining quotient comparison for larger second rows. The [coefficient supplement](block-restriction/Restriction.md) studies a different multiplication map in the free algebra.
+
+## A comparison through a uniform number of boxes
 
 The [pairs and triples paper](sparse-increments/output/pdf/Pairs-and-triples.pdf) proposes comparison when $ab-\lambda_1\le2a+1$ and a separate strict family. Its last section isolates a kernel problem. The [polarized products paper](critical-kernel/output/pdf/Critical-kernel.pdf) proposes to resolve this problem and reach
 
@@ -59,13 +69,13 @@ Some of the reference directories contain only the material needed by the archiv
 
 ## Reproduction
 
-From this directory, run the following command with Python 3.10 or newer and assertions enabled. It verifies the current manifest and runs 28 checks across the three new packages.
+From this directory, run the following command with Python 3.10 or newer and assertions enabled. It verifies the current manifest and runs 36 checks across four packages.
 
 ~~~sh
-python3 -B critical-kernel/reproduce.py --jobs 3 --previous
+python3 -B block-restriction/reproduce.py --jobs 2 --previous
 ~~~
 
-Omit the last flag to run only the seven new kernel calculations. The earlier [scalar projection manuscript](scalar-channel/output/pdf/Scalar-projection.pdf) has its own [five tests](scalar-channel/README.md) and [review](scalar-channel/REVIEW.md).
+Omit the last flag to run only the eight one-site calculations. Add `--quick` to skip the seven large direct examples. The earlier [scalar projection manuscript](scalar-channel/output/pdf/Scalar-projection.pdf) has its own [five tests](scalar-channel/README.md) and [review](scalar-channel/REVIEW.md).
 
 ~~~sh
 python3 -B scalar-channel/reproduce.py
