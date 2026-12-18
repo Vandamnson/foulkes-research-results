@@ -1,6 +1,6 @@
 # Ordinary Foulkes multiplicities and degree caps
 
-[Latest paper](scalar-channel/output/pdf/Scalar-projection.pdf) · [Proof and checks](scalar-channel/README.md) · [Review record](scalar-channel/REVIEW.md)
+[Latest manuscript](critical-kernel/output/pdf/Critical-kernel.pdf) · [Proof and checks](critical-kernel/README.md) · [Review record](critical-kernel/REVIEW.md)
 
 For $b\ge a$ in characteristic zero, the ordinary question asks whether every partition $\lambda$ of $ab$ satisfies
 
@@ -10,11 +10,25 @@ $$
 
 This collection studies the inequality through polynomials symmetric in several vector arguments, called sites. Centering the sites removes simultaneous translations. The degree limit at each site is the remaining constraint in the multiplicity formula.
 
-**Status on 17 December 2026.** The main manuscript is a proposed partial result. Its proof received an internal review and new exact checks. The earlier drafts are included as a research archive with their recorded tests. Their arguments have different dependencies and have not all received a fresh line-by-line review. No independent mathematical certification or Lean verification is claimed for these papers. The unrestricted comparison remains open in this work. The drafts were developed with OpenAI Codex and have no assigned byline.
+**Status on 18 December 2026.** The new manuscripts propose partial results. They include internal review records and exact checks. The earlier drafts are included as a research archive with their recorded tests. Their arguments have different dependencies and have not all received a fresh line-by-line review. No independent mathematical certification or Lean verification is claimed for these papers. The unrestricted comparison remains open in this work. The drafts were developed with OpenAI Codex and have no assigned byline.
 
-## Several intermediate rows
+## A finite comparison through two more degrees
 
-Write $G=2^{20}K^2$ for an integer $K\ge2$. The [new draft](scalar-channel/Scalar.md) proposes the comparison when
+The [pairs and triples paper](sparse-increments/output/pdf/Pairs-and-triples.pdf) proposes comparison when $ab-\lambda_1\le2a+1$ and a separate strict family. Its last section isolates a kernel problem. The [polarized products paper](critical-kernel/output/pdf/Critical-kernel.pdf) proposes to resolve this problem and reach
+
+$$
+                     ab-\lambda_1\le2a+3,\qquad b\ge a\ge2 .
+$$
+
+The proof uses two exact descriptions of relations between polynomials on centered configurations. [Sections 1–6](critical-kernel/Kernel.md) handle degree $2n$ for $n=a+1$. [Sections 7–12](critical-kernel/Next.md) handle degree $2n+1$. The latter include an explicit relation of type $(2n-2,2,1)$ and a separate treatment of the corresponding multiplicity. The [review](critical-kernel/REVIEW.md) describes the finite calculations needed in the induction and the correction to the polarization normalization.
+
+## A separate result for arbitrary height
+
+For every fixed $K\ge1$ the [height manuscript](sparse-increments/output/pdf/Sparse-increments.pdf) proposes eventual comparison if $\lambda_2=O(a)$ and $\lambda_{K+2}=o(a)$ as $a\to\infty$. The total number of boxes below the first row may be superlinear. The proof uses the [separated coordinate paper](separated-coordinate/output/pdf/Separated-coordinate.pdf) for large heights and a separate estimate when few sites are available. For $K=1$ it uses the [distributed shear argument](distributed-shear/Comparison.md). The [explicit theorem](sparse-increments/Comparison.md) has a very large onset. See the [height review](sparse-increments/REVIEW.md) and [coordinate review](separated-coordinate/REVIEW.md).
+
+## Earlier comparison with several intermediate rows
+
+Write $G=2^{20}K^2$ for an integer $K\ge2$. The [scalar projection draft](scalar-channel/Scalar.md) proposes the comparison when
 
 $$
 a\ge (2G)^{100K},\qquad
@@ -45,7 +59,13 @@ Some of the reference directories contain only the material needed by the archiv
 
 ## Reproduction
 
-From this directory, run the following command with Python 3.10 or newer and assertions enabled. The main paper and its five tests are self-contained.
+From this directory, run the following command with Python 3.10 or newer and assertions enabled. It verifies the current manifest and runs 28 checks across the three new packages.
+
+~~~sh
+python3 -B critical-kernel/reproduce.py --jobs 3 --previous
+~~~
+
+Omit the last flag to run only the seven new kernel calculations. The earlier [scalar projection manuscript](scalar-channel/output/pdf/Scalar-projection.pdf) has its own [five tests](scalar-channel/README.md) and [review](scalar-channel/REVIEW.md).
 
 ~~~sh
 python3 -B scalar-channel/reproduce.py

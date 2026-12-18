@@ -1,0 +1,7 @@
+prime 65537
+4 0 3 (4, 2, 2) 65537 24 19 5 5
+5 0 3 (5, 3, 2) 65537 52 45 7 7
+6 0 4 (6, 2, 2, 2) 65537 342 328 14 14
+full nonempty weights, columns, highest 52 9823 210
+omit nonempty weights, columns, highest 52 5977 123
+pivot nonempty weights, columns, highest 169 20367 790

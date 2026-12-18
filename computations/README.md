@@ -11,9 +11,10 @@ These are recorded exhaustive comparisons of ordinary Schur multiplicities. For 
 
 The following folders contain the original proof notes, scripts and expected transcripts. The finite checks can be replayed separately from assessing the deductions covering infinitely many degrees. These packages have not been formalized here as Lean theorems.
 
+- [Ordinary Foulkes multiplicities and degree caps](ordinary-centered/README.md), including the [proposed comparison through $2a+3$ boxes below the first row](ordinary-centered/critical-kernel/README.md) and [height estimates](ordinary-centered/sparse-increments/README.md)
 - [Two-row parity unimodality](two-row-parity/README.txt)
 - [Three rows with third part 8](third-part-8/README.txt), [9](third-part-9/README.txt) and [10](third-part-10/README.txt)
 - [Three rows with third parts 11 through 16](third-parts-11-16/README.txt)
 - [Further families and propagation results in the degree-150 package](ordinary-1015/README.txt)
 
-Each package retains its original checksum manifest. The repository-wide quick check verifies these manifests and the two recorded exhaustive totals. A fresh exhaustive comparison requires the arithmetic reproduction steps.
+The degree-cap drafts have their own [reproduction commands](ordinary-centered/README.md#reproduction). The repository-wide quick check covers the earlier manifests and the two recorded exhaustive totals. A fresh exhaustive comparison requires the arithmetic reproduction steps.

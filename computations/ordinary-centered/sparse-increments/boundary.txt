@@ -1,0 +1,14 @@
+n shapes negative-before-correction equal
+6 23 1 4
+7 31 2 4
+8 41 1 4
+9 53 1 4
+prime 1000003
+n binary-columns kernel
+4 33 7
+5 63 10
+6 168 13
+7 315 17
+8 720 21
+9 1364 26
+10 2796 31

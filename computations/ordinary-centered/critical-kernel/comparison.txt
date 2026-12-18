@@ -1,0 +1,18 @@
+endpoints evaluated 424
+n tests negative-before-correction equal gap-at-exception strict-next
+7 40 2 4 4 36
+8 52 2 4 8 48
+9 66 2 4 12 62
+a binary-cases
+  exceptional (9, 8, 2, 1) 1 1
+4 7
+  exceptional (17, 10, 2, 1) 8 10
+5 12
+  exceptional (27, 12, 2, 1) 31 35
+6 18
+  exceptional (39, 14, 2, 1) 91 99
+7 25
+  exceptional (53, 16, 2, 1) 224 236
+8 33
+  exceptional (69, 18, 2, 1) 491 510
+9 42

@@ -1,0 +1,11 @@
+k max-width interlacing-pairs nonzero-energy
+2 24 2925 2900
+3 16 20349 20332
+4 10 19448 19437
+5 8 24310 24301
+6 6 12376 12369
+k max-degree words h-blocks distinct-eigenvalues-per-block-summed traces
+2 6 126 27 49 125
+3 6 1092 27 78 183
+4 6 5460 27 85 197
+5 6 19530 27 88 203

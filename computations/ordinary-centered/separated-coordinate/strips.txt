@@ -1,0 +1,18 @@
+k width nested-types walks-left distinct-g broader-bound-failures
+2 12 28809 10 2 449
+3 8 64500 0 3 855
+4 6 59754 0 4 614
+5 5 52626 0 5 399
+k width pairs checked-strips
+2 10 1716 10620
+3 9 15730 66238
+4 7 32670 64588
+5 5 19404 13741
+k simulations distinct-g fills-first-row
+2 1200 2 747
+3 1200 3 930
+4 1200 4 1010
+6 1200 6 1119
+10 1200 10 1168
+24 1200 24 1200
+51 1200 51 1200

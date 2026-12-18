@@ -1,0 +1,7 @@
+active ordered unused cap lo hi inputs assignments outputs repeated-outputs distinct-input-collisions
+3 2 2 6 3 9 84 2268 1131 1131 3
+4 2 3 7 2 8 330 6300 3081 3081 68
+3 3 1 6 2 9 84 13044 2141 2141 33
+4 3 2 5 2 8 126 9936 1647 1647 9
+fixed-assignment-monomials active-with-scalar-one
+9828 3888

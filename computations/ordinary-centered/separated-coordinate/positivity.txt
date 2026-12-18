@@ -1,0 +1,18 @@
+a witnesses minimum-absolute-value vanishing-last-shape
+3 1 6 1
+4 2 6 1
+5 3 6 1
+6 4 6 1
+7 5 6 1
+8 6 6 1
+9 7 6 1
+10 8 6 1
+11 9 6 1
+12 10 6 1
+a b top certified-even certified-odd exception uncovered uncovered-positive certified-above-cap
+3 6 9 11 3 2 4 0 2
+4 5 9 14 8 2 14 8 6
+4 8 10 49 20 3 10 6 19
+5 6 8 58 14 2 17 13 26
+5 7 8 58 31 3 7 5 24
+6 7 6 55 18 2 0 0 0

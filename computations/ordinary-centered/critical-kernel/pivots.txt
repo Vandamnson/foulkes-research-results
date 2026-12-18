@@ -1,0 +1,22 @@
+prime 1000003
+n types weight-columns highest upper-bound
+7 25 1136 28 5
+upper bounds ((8, 7), 1) ((9, 6), 1) ((10, 5), 1) ((11, 4), 1) ((12, 2, 1), 1)
+8 16 2667 93 1
+upper bounds ((14, 2, 1), 1)
+9 16 855 23 1
+upper bounds ((16, 2, 1), 1)
+10 16 3120 130 1
+upper bounds ((18, 2, 1), 1)
+11 16 883 25 1
+upper bounds ((20, 2, 1), 1)
+12 16 3284 145 1
+upper bounds ((22, 2, 1), 1)
+13 16 887 25 1
+upper bounds ((24, 2, 1), 1)
+14 16 3322 148 1
+upper bounds ((26, 2, 1), 1)
+15 16 887 25 1
+upper bounds ((28, 2, 1), 1)
+16 16 3326 148 1
+upper bounds ((30, 2, 1), 1)

@@ -1,0 +1,10 @@
+prime 1000003
+n omit-longest types cols highest removed residual
+5 False 22 2231 64 55 9
+upper bounds ((6, 5), 2) ((7, 4), 2) ((8, 2, 1), 1) ((8, 3), 1) ((9, 2), 1) ((10, 1), 1) ((11,), 1)
+5 True 22 1669 46 45 1
+upper bounds ((6, 5), 1)
+6 False 30 7592 146 137 9
+upper bounds ((7, 6), 2) ((8, 5), 1) ((9, 4), 1) ((10, 2, 1), 1) ((10, 3), 1) ((11, 2), 1) ((12, 1), 1) ((13,), 1)
+6 True 30 4308 77 76 1
+upper bounds ((7, 6), 1)

@@ -1,0 +1,2 @@
+integer configurations 468 nonzero witnesses 36
+five sites (7,4) source, target, forced loss 8 6 2

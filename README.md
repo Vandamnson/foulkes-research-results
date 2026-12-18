@@ -2,11 +2,13 @@
 
 This repository collects Lean proofs and exact computations comparing the multiplicity of a partition $\lambda$ in $h_a[h_b]$ with its multiplicity in $h_b[h_a]$, for $a\le b$ in characteristic zero. **The unrestricted conjecture and the full fixed-rank asymptotic conjecture remain unresolved in this work.** The checked results cover specific families, including families at $b=a+1$.
 
-## New research draft on several intermediate rows
+## Research drafts on ordinary multiplicities
 
-The [17-page manuscript](computations/ordinary-centered/scalar-channel/output/pdf/Scalar-projection.pdf) proposes a comparison with no additional bound on the number of rows. For example, for each fixed integer $K\ge2$ it covers sequences with $\lambda_2=a+o(a)$ and $\lambda_{K+2}=o(a)$ for sufficiently large $a$, uniformly over $b\ge a$. The paper also gives explicit thresholds, a growing-row criterion and a strict family at height $a$. The unrestricted conjecture remains unresolved here.
+For $b\ge a\ge2$, the [new manuscript on polarized products](computations/ordinary-centered/critical-kernel/output/pdf/Critical-kernel.pdf) proposes the comparison for all partitions with **at most $2a+3$ boxes below the first row**. It determines two kernels of multiplication on centered configurations. A separate binary calculation handles the exceptional three-letter relation. The [proof guide](computations/ordinary-centered/critical-kernel/README.md) links the companion paper, the [review record](computations/ordinary-centered/critical-kernel/REVIEW.md) and the reproducible rank calculations.
 
-See the [review record](computations/ordinary-centered/scalar-channel/REVIEW.md), [reproducible checks](computations/ordinary-centered/scalar-channel/README.md) and [earlier degree-cap results](computations/ordinary-centered/README.md). These are research drafts awaiting independent review, separate from the Lean theorems below.
+A second [draft on arbitrary height](computations/ordinary-centered/sparse-increments/output/pdf/Sparse-increments.pdf) proposes eventual comparison whenever $\lambda_2=O(a)$ and $\lambda_{K+2}=o(a)$ for some fixed $K\ge1$, uniformly over $b\ge a$. Its sufficient threshold is very large. The [research index](computations/ordinary-centered/README.md) explains both ranges and links the earlier degree-cap work.
+
+These are partial results under internal review. The computations have been replayed. Independent mathematical review and Lean verification of the drafts are pending.
 
 ## A theorem near the diagonal
 
