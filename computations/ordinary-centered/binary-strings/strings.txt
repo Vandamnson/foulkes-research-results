@@ -1,0 +1,7 @@
+L=2 comparisons=64 positive=18 positive below previous threshold=18
+L=4 comparisons=76 positive=39 positive below previous threshold=39
+L=6 comparisons=88 positive=65 positive below previous threshold=65
+L 2 top multiplicities [1, 0, 2] loss 3
+L 4 top multiplicities [1, 0, 2, 2, 7] loss 10
+L 6 top multiplicities [1, 0, 2, 2, 7, 8, 22] loss 32
+L 8 top multiplicities [1, 0, 2, 2, 7, 8, 22, 27, 63] loss 95

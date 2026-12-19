@@ -1,0 +1,7 @@
+modulus=1000003 nontrivial truncations=529 positions removed=7265
+Largest tested rank and parameters (20, (6, 6, 6, 6), 3, 12)
+box=(6, 6, 6, 6) d=5 slice=12 retained=230/231 rank=56/56
+box=(6, 4, 2, 2, 2, 2) d=3 slice=9 retained=362/363 rank=52/52
+box=(2, 2, 2, 2, 2, 2, 2, 2) d=2 slice=8 retained=1106/1107 rank=36/36
+box=(6, 6, 6, 6, 6, 6) d=2 slice=18 retained=3130/9331 rank=21/21
+box=(6, 6, 6, 6, 6, 6) d=4 slice=18 retained=5890/9331 rank=126/126

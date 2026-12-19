@@ -1,6 +1,6 @@
 # Ordinary Foulkes multiplicities and degree caps
 
-[Absorbing the correction](binary-correction/README.md) · [Exact stabilization](binary-stability/README.md) · [Moving a row and more](rectangle-window/README.md) · [Exterior powers and long rows](exterior-rectangle/README.md) · [One short row](one-deficit/README.md) · [Veronese transfers](veronese-transfer/README.md) · [Nonlinear sites](nonlinear-sites/README.md) · [Height-independent bound](outer-scale/README.md) · [Pair traces](pair-trace/README.md) · [Moving equal degrees](degree-shift/README.md) · [Second site](second-site/README.md) · [Adding sites](polarized-quotient/README.md) · [Redistribution](redistribution/README.md) · [Common factor](shared-factor/README.md) · [Sum bound](sum-bound/README.md) · [Review](sum-bound/REVIEW.md) · [Earlier manuscript through $3a$](triple-degree/output/pdf/Three-a.pdf)
+[A transfer action](binary-strings/README.md) · [Absorbing the correction](binary-correction/README.md) · [Exact stabilization](binary-stability/README.md) · [Moving a row and more](rectangle-window/README.md) · [Exterior powers and long rows](exterior-rectangle/README.md) · [One short row](one-deficit/README.md) · [Veronese transfers](veronese-transfer/README.md) · [Nonlinear sites](nonlinear-sites/README.md) · [Height-independent bound](outer-scale/README.md) · [Pair traces](pair-trace/README.md) · [Moving equal degrees](degree-shift/README.md) · [Second site](second-site/README.md) · [Adding sites](polarized-quotient/README.md) · [Redistribution](redistribution/README.md) · [Common factor](shared-factor/README.md) · [Sum bound](sum-bound/README.md) · [Review](sum-bound/REVIEW.md) · [Earlier manuscript through $3a$](triple-degree/output/pdf/Three-a.pdf)
 
 For $b\ge a$ in characteristic zero, the ordinary question asks whether every partition $\lambda$ of $ab$ satisfies
 
@@ -11,6 +11,10 @@ $$
 This collection studies the inequality through polynomials symmetric in several vector arguments, called sites. Centering the sites removes simultaneous translations. The degree limit at each site is the remaining constraint in the multiplicity formula.
 
 **Status on 19 December 2026.** The new manuscripts propose partial results. They include internal review records and exact checks. The earlier drafts are included as a research archive with their recorded tests. Their arguments have different dependencies and have not all received a fresh line-by-line review. No independent mathematical certification or Lean verification is claimed for these papers. The unrestricted comparison remains open in this work. The drafts were developed with OpenAI Codex and have no assigned byline.
+
+## A transfer action on the finite correction
+
+For odd $b=a+1$ and $e=\lambda_a\le2$ put $w=\sum_{i<a}|\lambda_i-(b+1)|$ and $\sigma_1=\max(0,b+1-\lambda_{a-1})$. The [draft](binary-strings/Comparison.md) proposes $S\le T$ when $b\ge2w+4-\sigma_1$. For one deficit among the first $a-1$ rows this is about $3w/2$. The [paper](binary-strings/output/pdf/Binary-strings.pdf) expresses the loss in terms of high spins for a second $\mathfrak{sl}_2$ action, then uses interpolation to put these copies in the stable target alongside the source. The [guide](binary-strings/README.md) and [review record](binary-strings/REVIEW.md) include the limitations and three reproducible checks.
 
 ## Absorbing the finite correction
 

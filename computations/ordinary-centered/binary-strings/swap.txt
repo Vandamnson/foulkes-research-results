@@ -1,0 +1,6 @@
+130 spin cutoffs at three auxiliary degrees, 83 with strict truncation at weight zero
+L=2 h=8 b=33 S=A=217 T=31872 loss=3
+L=4 h=10 b=39 S=A=676 T=280625 loss=10
+L=6 h=12 b=45 S=A=1983 T=2227325 loss=32
+L=8 h=14 b=51 S=A=5509 T=16187236 loss=95
+L=10 h=16 b=57 S=A=14639 T=109108147 loss=269
