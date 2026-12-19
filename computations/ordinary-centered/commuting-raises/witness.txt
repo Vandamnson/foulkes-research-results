@@ -1,0 +1,6 @@
+Exterior check 15504 subsets, positive and negative sums 7 6
+Witness 4 0 terms 1 equations 6
+Witness 6 2 terms 6 equations 19
+Witness 8 2 terms 6 equations 19
+Witness 11 4 terms 120 equations 43
+Witness 14 4 terms 120 equations 43

@@ -1,0 +1,10 @@
+seed 4 4 (16,) deficits (6, 6, 6) excess (10,) multiplicity 1
+seed 5 4 (9, 6, 2, 2, 1) deficits (5, 4, 4) excess (3,) multiplicity 1
+6 source split 2 0 target steps (637, 275, 54, 3) second space 218
+8 source split 2 2 target steps (388, 179, 51, 17) second space 77
+10 source split 1 0 target steps (182, 93, 36, 24) second space 20
+12 source split 0 0 target steps (65, 38, 18, 15) second space 4
+14 source split 0 0 target steps (18, 12, 7, 6) second space 1
+16 source split 0 0 target steps (4, 3, 2, 2) second space 0
+18 source split 0 0 target steps (1, 1, 1, 1) second space 0
+{'width differences': 94, 'pairs': 142, 'at least two deficit rows': 54, 'at least three deficit rows': 12, 'two excess rows': 59, 'source restricted by L': 7, 'target restricted by L': 90, 'tie': 6}
