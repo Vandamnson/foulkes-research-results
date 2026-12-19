@@ -1,6 +1,6 @@
 # Ordinary Foulkes multiplicities and degree caps
 
-[Redistribution](redistribution/README.md) · [Common factor](shared-factor/README.md) · [Sum bound](sum-bound/README.md) · [Review](sum-bound/REVIEW.md) · [Earlier manuscript through $3a$](triple-degree/output/pdf/Three-a.pdf)
+[Adding sites](polarized-quotient/README.md) · [Redistribution](redistribution/README.md) · [Common factor](shared-factor/README.md) · [Sum bound](sum-bound/README.md) · [Review](sum-bound/REVIEW.md) · [Earlier manuscript through $3a$](triple-degree/output/pdf/Three-a.pdf)
 
 For $b\ge a$ in characteristic zero, the ordinary question asks whether every partition $\lambda$ of $ab$ satisfies
 
@@ -11,6 +11,10 @@ $$
 This collection studies the inequality through polynomials symmetric in several vector arguments, called sites. Centering the sites removes simultaneous translations. The degree limit at each site is the remaining constraint in the multiplicity formula.
 
 **Status on 18 December 2026.** The new manuscripts propose partial results. They include internal review records and exact checks. The earlier drafts are included as a research archive with their recorded tests. Their arguments have different dependencies and have not all received a fresh line-by-line review. No independent mathematical certification or Lean verification is claimed for these papers. The unrestricted comparison remains open in this work. The drafts were developed with OpenAI Codex and have no assigned byline.
+
+## A transfer that keeps both degree bounds
+
+The [adding sites draft](polarized-quotient/Comparison.md) proposes the finite condition $\lambda_2+\lambda_3\le a+\ell(\lambda)$ for the ordinary comparison at $b\ge a\ge2$. The transfer acts on translation equations in which a linear site has zero derivative. The proof gives a strict family with $ab-\lambda_1=a^2-2a+3$ at $b=a+1$. [Section 7](polarized-quotient/Comparison.md#7-what-remains-when-a-second-degree-is-large) isolates a remaining contribution from two or more large degrees. The [reading copy](polarized-quotient/output/pdf/Adding-sites.pdf), [guide](polarized-quotient/README.md) and [review](polarized-quotient/REVIEW.md) give the proof and exact checks.
 
 ## Redistribution at arbitrary height
 

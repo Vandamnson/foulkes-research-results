@@ -1,0 +1,6 @@
+side <= 11 height <= 3 {'checked': 687, 'edge': 192, 'full': 33, 'ordinary': 56, 'ordinary_strict_positive': 0, 'paid': 199, 'short': 64, 'strict': 0}
+side <= 8 height <= 4 {'checked': 417, 'edge': 170, 'full': 61, 'ordinary': 89, 'ordinary_strict_positive': 32, 'paid': 173, 'short': 59, 'strict': 75}
+side <= 7 height <= 5 {'checked': 355, 'edge': 168, 'full': 117, 'ordinary': 152, 'ordinary_strict_positive': 81, 'paid': 149, 'short': 60, 'strict': 122}
+side <= 6 height <= 6 {'checked': 132, 'edge': 64, 'full': 68, 'ordinary': 80, 'ordinary_strict_positive': 36, 'paid': 49, 'short': 48, 'strict': 35}
+tall (12, 6, 4, 4, 4) source 1 target 4 extra 1
+tall (18, 8, 6, 6, 6, 6, 6) source 1 target 10 extra 3

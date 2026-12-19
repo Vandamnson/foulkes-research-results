@@ -4,6 +4,14 @@ This repository collects Lean proofs and exact computations comparing the multip
 
 ## Research drafts on ordinary multiplicities
 
+The [new draft on adding sites](computations/ordinary-centered/polarized-quotient/Comparison.md) proposes the ordinary comparison for $b\ge a\ge2$ under the finite condition
+
+$$
+                        \lambda_2+\lambda_3\le a+\ell(\lambda).
+$$
+
+The proof compares increases in the site count and the degree cap together. It gives strict comparison with positive source at $b=a+1$ for every odd $a\ge5$ and $\lambda=(3a-3,a+1,(a-1)^{a-2})$. The [six-page reading copy](computations/ordinary-centered/polarized-quotient/output/pdf/Adding-sites.pdf), [guide](computations/ordinary-centered/polarized-quotient/README.md) and [internal review](computations/ordinary-centered/polarized-quotient/REVIEW.md) include the remaining obstruction and reproducible checks. Independent review and formal verification are pending.
+
 The [redistribution argument](computations/ordinary-centered/redistribution/Comparison.md) proposes the ordinary inequality at every height for $b\ge a\ge2$ when
 
 $$
