@@ -1,0 +1,2 @@
+1764 two-rotation tests, 1056 with positive rank
+spins 0 to 20, first bound 0 to 6, second bound 0 to 11

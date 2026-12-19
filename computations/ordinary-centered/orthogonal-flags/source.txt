@@ -1,0 +1,12 @@
+outer 2 inner 3 direct comparisons 4
+outer 3 inner 3 direct comparisons 10
+outer 4 inner 3 direct comparisons 21
+outer 3 inner 5 direct comparisons 15
+outer 4 inner 5 direct comparisons 31
+outer 5 inner 3 direct comparisons 37
+odd direct total 118
+69 source checks, 8 positive losses, 59 in the stated stable range
+sigma=(3) theta=(5) b 5 limit 7 source 2
+sigma=(3) theta=(5) b 7 limit 7 source 6
+sigma=(3) theta=(5) b 9 limit 7 source 7
+sigma=(3) theta=(5) b 11 limit 7 source 7

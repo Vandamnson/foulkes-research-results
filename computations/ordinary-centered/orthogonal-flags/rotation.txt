@@ -1,0 +1,2 @@
+No final degree bound [2108, 940, 202, 87] loss 115
+All bounds [1022, 394, 68, 3] loss 65

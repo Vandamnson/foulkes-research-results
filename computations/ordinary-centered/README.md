@@ -1,6 +1,6 @@
 # Ordinary Foulkes multiplicities and degree caps
 
-[All deficit rows](binary-rows/README.md) · [A transfer action](binary-strings/README.md) · [Absorbing the correction](binary-correction/README.md) · [Exact stabilization](binary-stability/README.md) · [Moving a row and more](rectangle-window/README.md) · [Exterior powers and long rows](exterior-rectangle/README.md) · [One short row](one-deficit/README.md) · [Veronese transfers](veronese-transfer/README.md) · [Nonlinear sites](nonlinear-sites/README.md) · [Height-independent bound](outer-scale/README.md) · [Pair traces](pair-trace/README.md) · [Moving equal degrees](degree-shift/README.md) · [Second site](second-site/README.md) · [Adding sites](polarized-quotient/README.md) · [Redistribution](redistribution/README.md) · [Common factor](shared-factor/README.md) · [Sum bound](sum-bound/README.md) · [Review](sum-bound/REVIEW.md) · [Earlier manuscript through $3a$](triple-degree/output/pdf/Three-a.pdf)
+[Rotation bounds](orthogonal-flags/README.md) · [All deficit rows](binary-rows/README.md) · [A transfer action](binary-strings/README.md) · [Absorbing the correction](binary-correction/README.md) · [Exact stabilization](binary-stability/README.md) · [Moving a row and more](rectangle-window/README.md) · [Exterior powers and long rows](exterior-rectangle/README.md) · [One short row](one-deficit/README.md) · [Veronese transfers](veronese-transfer/README.md) · [Nonlinear sites](nonlinear-sites/README.md) · [Height-independent bound](outer-scale/README.md) · [Pair traces](pair-trace/README.md) · [Moving equal degrees](degree-shift/README.md) · [Second site](second-site/README.md) · [Adding sites](polarized-quotient/README.md) · [Redistribution](redistribution/README.md) · [Common factor](shared-factor/README.md) · [Sum bound](sum-bound/README.md) · [Review](sum-bound/REVIEW.md) · [Earlier manuscript through $3a$](triple-degree/output/pdf/Three-a.pdf)
 
 For $b\ge a$ in characteristic zero, the ordinary question asks whether every partition $\lambda$ of $ab$ satisfies
 
@@ -11,6 +11,10 @@ $$
 This collection studies the inequality through polynomials symmetric in several vector arguments, called sites. Centering the sites removes simultaneous translations. The degree limit at each site is the remaining constraint in the multiplicity formula.
 
 **Status on 19 December 2026.** The new manuscripts propose partial results. They include internal review records and exact checks. The earlier drafts are included as a research archive with their recorded tests. Their arguments have different dependencies and have not all received a fresh line-by-line review. No independent mathematical certification or Lean verification is claimed for these papers. The unrestricted comparison remains open in this work. The drafts were developed with OpenAI Codex and have no assigned byline.
+
+## Rotation bounds for ordinary Foulkes multiplicities
+
+The [paper](orthogonal-flags/output/pdf/Orthogonal-flags.pdf) uses rotation frequencies for even inner degrees and powers of a shear operator for odd inner degrees. At odd $b=a+1$ the [draft](orthogonal-flags/Comparison.md) gives $T=\dim(U\cap V)$, $B=\dim V$ and $F_1-(B-T)=\dim(\mathcal W/(U+V))$ for the first spin count $F_1$. This accounts for later rows and the finite site correction in one quotient. Equation (15) isolates the remaining rank inequality. The [guide](orthogonal-flags/README.md) and [review record](orthogonal-flags/REVIEW.md) include both parity checks and the example with $F_1=115$.
 
 ## An alternating formula for all deficit rows
 

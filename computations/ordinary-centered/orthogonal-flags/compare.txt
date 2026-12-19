@@ -1,0 +1,7 @@
+outer 3 inner 2 direct comparisons 7 heights [2, 3]
+outer 3 inner 4 direct comparisons 13 heights [1, 2, 3]
+outer 4 inner 2 direct comparisons 13 heights [2, 3, 4]
+outer 4 inner 4 direct comparisons 31 heights [2, 3, 4]
+outer 5 inner 2 direct comparisons 23 heights [3, 4, 5]
+direct total 87
+adjacent 95 including larger e 35 nonzero losses 36 strict rank drops 14
