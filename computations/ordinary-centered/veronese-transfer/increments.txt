@@ -1,0 +1,13 @@
+growing-height parameter checks 2006
+full 35 36 (36, 32) cap 1507 sites 2944923 difference 2943416
+n 1 shift 0 source 2 overlap 0 image 2 polarized from 65
+full 35 36 (42, 32) cap 892484 sites 99647594 difference 98755110
+n 1 shift 6 source 381 overlap 1 image 380 polarized from 2316
+n 2 shift 0 source 4 overlap 0 image 4 polarized from 971
+n 2 shift 6 source 700 overlap 4 image 696 polarized from 17373
+n 3 shift 0 source 5 overlap 0 image 5 polarized from 7683
+n 3 shift 6 source 1098 overlap 6 image 1092 polarized from 93104
+n 4 shift 0 source 8 overlap 0 image 8 polarized from 44079
+n 4 shift 6 source 1640 overlap 10 image 1630 polarized from 404002
+n 6 shift 0 source 14 overlap 0 image 14 polarized from 805053
+n 6 shift 6 source 3132 overlap 18 image 3114 polarized from 4986881

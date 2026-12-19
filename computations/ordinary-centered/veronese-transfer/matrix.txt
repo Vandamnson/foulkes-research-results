@@ -1,0 +1,4 @@
+dimension 2 bound 3 donor minimum 3 matrices 50 scalar injections 33 matrices with long targets 48 weight checks 300 rank sum 7836
+dimension 3 bound 2 donor minimum 2 matrices 50 scalar injections 33 matrices with long targets 50 weight checks 500 rank sum 14480
+dimension 2 bound 4 donor minimum 2 matrices 50 scalar injections 30 matrices with long targets 50 weight checks 150 rank sum 2066
+dimension 3 bound 4 donor minimum 2 matrices 50 scalar injections 32 matrices with long targets 50 weight checks 200 rank sum 3772

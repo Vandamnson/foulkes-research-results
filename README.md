@@ -4,6 +4,8 @@ This repository collects Lean proofs and exact computations comparing the multip
 
 ## Research drafts on ordinary multiplicities
 
+The [Veronese transfer paper](computations/ordinary-centered/veronese-transfer/Comparison.md) proposes a sharp injectivity criterion for inserting an arbitrary number of symmetric sites of degree $t$ from one donor. At $t=1$ the operator is the usual two-position lowering operator. A calculation on projective space gives the kernel and image for whole matrices of transfers in a specified range. For selected terms with consecutive site counts, the paper calculates the exact overlap for one transfer and gives another that separates the inputs under additional hypotheses. The [eight-page paper](computations/ordinary-centered/veronese-transfer/output/pdf/Veronese-transfer.pdf), [guide](computations/ordinary-centered/veronese-transfer/README.md) and [review record](computations/ordinary-centered/veronese-transfer/REVIEW.md) explain what remains for the full inequality.
+
 The [height-independent trace draft](computations/ordinary-centered/outer-scale/Comparison.md) proposes the ordinary comparison for every height and every $b\ge a\ge2$ when
 
 $$

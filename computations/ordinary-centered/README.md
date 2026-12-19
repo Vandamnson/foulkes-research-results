@@ -1,6 +1,6 @@
 # Ordinary Foulkes multiplicities and degree caps
 
-[Nonlinear sites](nonlinear-sites/README.md) · [Height-independent bound](outer-scale/README.md) · [Pair traces](pair-trace/README.md) · [Moving equal degrees](degree-shift/README.md) · [Second site](second-site/README.md) · [Adding sites](polarized-quotient/README.md) · [Redistribution](redistribution/README.md) · [Common factor](shared-factor/README.md) · [Sum bound](sum-bound/README.md) · [Review](sum-bound/REVIEW.md) · [Earlier manuscript through $3a$](triple-degree/output/pdf/Three-a.pdf)
+[Veronese transfers](veronese-transfer/README.md) · [Nonlinear sites](nonlinear-sites/README.md) · [Height-independent bound](outer-scale/README.md) · [Pair traces](pair-trace/README.md) · [Moving equal degrees](degree-shift/README.md) · [Second site](second-site/README.md) · [Adding sites](polarized-quotient/README.md) · [Redistribution](redistribution/README.md) · [Common factor](shared-factor/README.md) · [Sum bound](sum-bound/README.md) · [Review](sum-bound/REVIEW.md) · [Earlier manuscript through $3a$](triple-degree/output/pdf/Three-a.pdf)
 
 For $b\ge a$ in characteristic zero, the ordinary question asks whether every partition $\lambda$ of $ab$ satisfies
 
@@ -11,6 +11,10 @@ $$
 This collection studies the inequality through polynomials symmetric in several vector arguments, called sites. Centering the sites removes simultaneous translations. The degree limit at each site is the remaining constraint in the multiplicity formula.
 
 **Status on 19 December 2026.** The new manuscripts propose partial results. They include internal review records and exact checks. The earlier drafts are included as a research archive with their recorded tests. Their arguments have different dependencies and have not all received a fresh line-by-line review. No independent mathematical certification or Lean verification is claimed for these papers. The unrestricted comparison remains open in this work. The drafts were developed with OpenAI Codex and have no assigned byline.
+
+## A transfer from Veronese evaluation
+
+The [Veronese transfer draft](veronese-transfer/Comparison.md) uses the evaluation of degree-$t$ forms on projective space. With at least two letters, transferring $z$ new sites into a symmetric group of $b$ old sites of degree $t$ is injective exactly when the remaining donor degree is at least $b$, for every $t,z\ge1$. A filtration gives a scalar matrix test and an exact relation formula for a family of operators preserving the translation equations. The [eight-page paper](veronese-transfer/output/pdf/Veronese-transfer.pdf) applies this formula to selected parts of both ordinary increments, including families of quadratic tail area and increasing height. A second choice of the operators removes all the measured overlap in the growing family. The [guide](veronese-transfer/README.md) and [review](veronese-transfer/REVIEW.md) explain the restrictions and five exact checks.
 
 ## Using nonlinear low sites
 

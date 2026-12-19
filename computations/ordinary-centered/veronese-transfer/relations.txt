@@ -1,0 +1,7 @@
+centered polynomials 26 commutator columns 78
+(1, 6, 3, 2) weights 73 columns 73 relations 1 weights with overlap 1
+(1, 6, 4, 2) weights 83 columns 294 relations 2 weights with overlap 2
+(1, 6, 5, 3) weights 82 columns 333 relations 3 weights with overlap 3
+(2, 6, 4, 2) weights 72 columns 275 relations 3 weights with overlap 3
+(2, 6, 5, 1) weights 12 columns 24 relations 4 weights with overlap 4
+(1, 8, 4, 2) weights 85 columns 679 relations 2 weights with overlap 2

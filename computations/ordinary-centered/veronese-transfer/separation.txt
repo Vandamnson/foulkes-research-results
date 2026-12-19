@@ -1,0 +1,5 @@
+scalar n 2 inputs 90 old loss 2 new loss 0
+scalar n 3 inputs 120 old loss 3 new loss 0
+scalar n 4 inputs 150 old loss 4 new loss 0
+joint highest weight (22,) inputs 3 old rank 2 new rank 3
+joint highest weight (22, 1) inputs 4 old rank 3 new rank 4
