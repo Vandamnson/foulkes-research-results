@@ -1,0 +1,5 @@
+Five checks against mixed cycles and monomial orbits
+r=1 b=53 L=2 S=A=3301 T=6060243 B=6060246 loss=3
+r=2 b=67 L=4 S=A=23460 T=276240244 B=276240254 loss=10
+r=3 b=81 L=6 S=A=143933 T=9850488956 B=9850488988 loss=32
+r=4 b=95 L=8 S=A=789255 T=290228070971 B=290228071066 loss=95

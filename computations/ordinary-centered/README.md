@@ -1,6 +1,6 @@
 # Ordinary Foulkes multiplicities and degree caps
 
-[Exact stabilization](binary-stability/README.md) · [Moving a row and more](rectangle-window/README.md) · [Exterior powers and long rows](exterior-rectangle/README.md) · [One short row](one-deficit/README.md) · [Veronese transfers](veronese-transfer/README.md) · [Nonlinear sites](nonlinear-sites/README.md) · [Height-independent bound](outer-scale/README.md) · [Pair traces](pair-trace/README.md) · [Moving equal degrees](degree-shift/README.md) · [Second site](second-site/README.md) · [Adding sites](polarized-quotient/README.md) · [Redistribution](redistribution/README.md) · [Common factor](shared-factor/README.md) · [Sum bound](sum-bound/README.md) · [Review](sum-bound/REVIEW.md) · [Earlier manuscript through $3a$](triple-degree/output/pdf/Three-a.pdf)
+[Absorbing the correction](binary-correction/README.md) · [Exact stabilization](binary-stability/README.md) · [Moving a row and more](rectangle-window/README.md) · [Exterior powers and long rows](exterior-rectangle/README.md) · [One short row](one-deficit/README.md) · [Veronese transfers](veronese-transfer/README.md) · [Nonlinear sites](nonlinear-sites/README.md) · [Height-independent bound](outer-scale/README.md) · [Pair traces](pair-trace/README.md) · [Moving equal degrees](degree-shift/README.md) · [Second site](second-site/README.md) · [Adding sites](polarized-quotient/README.md) · [Redistribution](redistribution/README.md) · [Common factor](shared-factor/README.md) · [Sum bound](sum-bound/README.md) · [Review](sum-bound/REVIEW.md) · [Earlier manuscript through $3a$](triple-degree/output/pdf/Three-a.pdf)
 
 For $b\ge a$ in characteristic zero, the ordinary question asks whether every partition $\lambda$ of $ab$ satisfies
 
@@ -11,6 +11,10 @@ $$
 This collection studies the inequality through polynomials symmetric in several vector arguments, called sites. Centering the sites removes simultaneous translations. The degree limit at each site is the remaining constraint in the multiplicity formula.
 
 **Status on 19 December 2026.** The new manuscripts propose partial results. They include internal review records and exact checks. The earlier drafts are included as a research archive with their recorded tests. Their arguments have different dependencies and have not all received a fresh line-by-line review. No independent mathematical certification or Lean verification is claimed for these papers. The unrestricted comparison remains open in this work. The drafts were developed with OpenAI Codex and have no assigned byline.
+
+## Absorbing the finite correction
+
+For $b=a+1$ odd and $e=\lambda_a\le2$ define $w=\sum_{i<a}|\lambda_i-(b+1)|$. The [draft](binary-correction/Comparison.md) proposes $S\le T$ when $4b\ge7w+16+e$. In terms of $M$ boxes moved from $(b^a)$, it gives the comparison for $M\le b+K$ with $2b\ge21K+51$, or $2b\ge21K+29$ if $e=0$. The [paper](binary-correction/output/pdf/Binary-correction.pdf) absorbs an unbounded range of correction orders using the earlier [binary formula](binary-stability/README.md). See the [guide](binary-correction/README.md) and [review record](binary-correction/REVIEW.md) for the examples and reproducible checks.
 
 ## Exact stabilization at adjacent odd widths
 

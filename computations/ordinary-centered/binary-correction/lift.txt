@@ -1,0 +1,12 @@
+L=2 e=0 inputs=10 expanded terms=21 nonzero spaces=6
+L=2 e=1 inputs=11 expanded terms=23 nonzero spaces=6
+L=2 e=2 inputs=12 expanded terms=24 nonzero spaces=6
+L=4 e=0 inputs=81 expanded terms=330 nonzero spaces=15
+L=4 e=1 inputs=98 expanded terms=375 nonzero spaces=15
+L=4 e=2 inputs=108 expanded terms=385 nonzero spaces=15
+L=6 e=0 inputs=570 expanded terms=3805 nonzero spaces=28
+L=6 e=1 inputs=733 expanded terms=4825 nonzero spaces=28
+L=6 e=2 inputs=814 expanded terms=5182 nonzero spaces=28
+L=8 e=0 inputs=3599 expanded terms=39898 nonzero spaces=45
+L=8 e=1 inputs=4820 expanded terms=51300 nonzero spaces=45
+L=8 e=2 inputs=5390 expanded terms=55665 nonzero spaces=45

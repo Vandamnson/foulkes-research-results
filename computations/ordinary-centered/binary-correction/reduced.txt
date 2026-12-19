@@ -1,0 +1,13 @@
+L=0 comparisons=3 positive=3 largest=1
+L=2 comparisons=24 positive=18 largest=4
+L=4 comparisons=51 positive=48 largest=19
+L=6 comparisons=60 positive=60 largest=109
+Single rows, e=0
+[(0, 1), (2, 3), (4, 10), (6, 32), (8, 95), (10, 269), (12, 738), (14, 1947), (16, 4984), (18, 12416), (20, 30154)]
+Growing tails, e=0
+r=1 m=0 lower=2 loss=3
+r=2 m=1 lower=2 loss=5
+r=3 m=1 lower=3 loss=21
+r=4 m=2 lower=3 loss=23
+r=5 m=2 lower=4 loss=99
+r=6 m=3 lower=4 loss=101
