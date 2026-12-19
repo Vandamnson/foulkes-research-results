@@ -1,0 +1,5 @@
+p 3 k 2 first-row solutions 9 later-row solutions 27 nonzero corrections 27
+p 3 k 3 first-row solutions 36 later-row solutions 42 nonzero corrections 42
+p 4 k 2 first-row solutions 48 later-row solutions 108 nonzero corrections 108
+p 4 k 4 first-row solutions 320 later-row solutions 220 nonzero corrections 220
+p 4 k 6 first-row solutions 816 later-row solutions 332 nonzero corrections 332

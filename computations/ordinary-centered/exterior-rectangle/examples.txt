@@ -1,0 +1,3 @@
+12 comparisons with untransposed mixed and direct plethysm
+b 12 transpose (5, 2, 2) source 1 target 1234
+b 18 transpose (7, 4, 4) source 1 target 207333

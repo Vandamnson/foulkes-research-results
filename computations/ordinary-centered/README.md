@@ -1,6 +1,6 @@
 # Ordinary Foulkes multiplicities and degree caps
 
-[One short row](one-deficit/README.md) · [Veronese transfers](veronese-transfer/README.md) · [Nonlinear sites](nonlinear-sites/README.md) · [Height-independent bound](outer-scale/README.md) · [Pair traces](pair-trace/README.md) · [Moving equal degrees](degree-shift/README.md) · [Second site](second-site/README.md) · [Adding sites](polarized-quotient/README.md) · [Redistribution](redistribution/README.md) · [Common factor](shared-factor/README.md) · [Sum bound](sum-bound/README.md) · [Review](sum-bound/REVIEW.md) · [Earlier manuscript through $3a$](triple-degree/output/pdf/Three-a.pdf)
+[Exterior powers and long rows](exterior-rectangle/README.md) · [One short row](one-deficit/README.md) · [Veronese transfers](veronese-transfer/README.md) · [Nonlinear sites](nonlinear-sites/README.md) · [Height-independent bound](outer-scale/README.md) · [Pair traces](pair-trace/README.md) · [Moving equal degrees](degree-shift/README.md) · [Second site](second-site/README.md) · [Adding sites](polarized-quotient/README.md) · [Redistribution](redistribution/README.md) · [Common factor](shared-factor/README.md) · [Sum bound](sum-bound/README.md) · [Review](sum-bound/REVIEW.md) · [Earlier manuscript through $3a$](triple-degree/output/pdf/Three-a.pdf)
 
 For $b\ge a$ in characteristic zero, the ordinary question asks whether every partition $\lambda$ of $ab$ satisfies
 
@@ -11,6 +11,10 @@ $$
 This collection studies the inequality through polynomials symmetric in several vector arguments, called sites. Centering the sites removes simultaneous translations. The degree limit at each site is the remaining constraint in the multiplicity formula.
 
 **Status on 19 December 2026.** The new manuscripts propose partial results. They include internal review records and exact checks. The earlier drafts are included as a research archive with their recorded tests. Their arguments have different dependencies and have not all received a fresh line-by-line review. No independent mathematical certification or Lean verification is claimed for these papers. The unrestricted comparison remains open in this work. The drafts were developed with OpenAI Codex and have no assigned byline.
+
+## An odd base and a fixed number of short rows
+
+The [exterior-power paper](exterior-rectangle/Comparison.md) takes fixed $q\ge1$, $j\ge2$ and proposes the comparison for sufficiently large $a$ when $b=a+q$, $c=b+j-1$ is odd and $\lambda_{a-j}\ge c$. Let $R$ count rows of length at least $c+2$. For $R$ sufficiently large the [paper](exterior-rectangle/output/pdf/Exterior-rectangle.pdf) obtains a gain of at least $C R^7$ for $q+j=3$, and a positive power of $b$ for larger $q+j$. The bounded-$R$ argument uses the earlier [reversed comparison](reverse-growth/Theorem.md). The [guide](exterior-rectangle/README.md) and [review](exterior-rectangle/REVIEW.md) include four exact checks and a family with a missing last row.
 
 ## One short row at adjacent degrees
 

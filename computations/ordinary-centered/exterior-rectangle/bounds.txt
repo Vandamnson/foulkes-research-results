@@ -1,0 +1,4 @@
+capacity pairs 7021 through p=120
+cyclic shifts of monomials 252760
+ordered flag increments 362878
+binary branching values 9261 largest multiplicity of U_6 2

@@ -1,0 +1,10 @@
+p 2 linear 0 quadratic 1 labels 2 sum of multiplicities 4 in kernels 0
+p 2 linear 1 quadratic 1 labels 3 sum of multiplicities 24 in kernels 6
+p 2 linear 2 quadratic 1 labels 5 sum of multiplicities 84 in kernels 28
+p 2 linear 3 quadratic 1 labels 7 sum of multiplicities 220 in kernels 88
+p 2 linear 0 quadratic 2 labels 5 sum of multiplicities 22 in kernels 0
+p 2 linear 1 quadratic 2 labels 7 sum of multiplicities 162 in kernels 0
+p 2 linear 2 quadratic 2 labels 11 sum of multiplicities 678 in kernels 61
+p 3 linear 1 quadratic 1 labels 3 sum of multiplicities 300 in kernels 36
+p 3 linear 2 quadratic 1 labels 5 sum of multiplicities 3675 in kernels 675
+p 3 linear 0 quadratic 2 labels 5 sum of multiplicities 330 in kernels 0
