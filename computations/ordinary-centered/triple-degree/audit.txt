@@ -1,0 +1,13 @@
+worked example (11, 8, 8) 7519 7727 12369 4850 208
+rectangular witness p=5..80
+integer determinant reduced mod 1000003 seed 21 291847
+integer determinant reduced mod 1000003 seed 2026 651037
+derivative dimension kernel rank 8411 11 8400
+double dimension kernel rank 4925 0 4925
+ordinary legal equal strict 695 119 576
+increments count equal outer inner 13550 266 25679226097 264978125
+reserves shapes charges 3369 42002
+first whole tested nonzero 2643 2066
+first loss shapes charges 843 24417
+allocations 50230 16219 311 1854313 187
+intersections 27

@@ -1,0 +1,3 @@
+prime seed dimension rank determinant
+1000003 21 42 42 291847
+1000003 2026 42 42 651037

@@ -1,0 +1,17 @@
+prime 1000003
+map n excess y columns source kernel rank
+double 9 6 9 156 156 0 156
+double 9 6 12 192 192 0 192
+double 10 7 10 280 280 0 280
+double 10 7 13 348 348 0 348
+double 11 8 11 609 609 0 609
+double 11 8 15 776 776 0 776
+double 12 9 12 1116 1116 0 1116
+double 12 9 16 1448 1448 0 1448
+derivative 9 6 2 355 274 0 274
+derivative 9 6 3 707 552 0 552
+derivative 9 6 4 1224 962 0 962
+derivative 10 7 2 631 509 0 509
+derivative 10 7 3 1306 1064 0 1064
+derivative 11 8 2 1088 900 0 900
+derivative 9 6 9 5222 4150 11 4139

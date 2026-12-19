@@ -1,0 +1,14 @@
+whole p diagrams nonzero available-on-predecessors
+whole 12 140 109 40
+whole 13 211 163 55
+whole 14 309 240 110
+whole 15 448 351 164
+whole 16 637 498 300
+whole 17 898 705 458
+loss p shapes charges least-surplus
+loss 18 118 3412 1
+loss 19 127 3675 18
+loss 20 136 3938 39
+loss 21 145 4201 64
+loss 22 154 4464 97
+loss 23 163 4727 136

@@ -1,6 +1,6 @@
 # Ordinary Foulkes multiplicities and degree caps
 
-[Latest manuscript](next-derivative/output/pdf/One-more-box.pdf) · [Proof and checks](next-derivative/README.md) · [Review record](next-derivative/REVIEW.md)
+[Latest manuscript](triple-degree/output/pdf/Three-a.pdf) · [Proof and checks](triple-degree/README.md) · [Review record](triple-degree/REVIEW.md)
 
 For $b\ge a$ in characteristic zero, the ordinary question asks whether every partition $\lambda$ of $ab$ satisfies
 
@@ -14,9 +14,13 @@ This collection studies the inequality through polynomials symmetric in several 
 
 ## A bound at every height
 
-The [extension through $3a-1$](next-derivative/Comparison.md) proposes ordinary comparison for $b\ge a\ge1$ when $ab-\lambda_1\le3a-1$. It analyzes the first [missing class](next-derivative/Obstruction.md) in a partial polarization test and [replaces that summand](next-derivative/Detection.md). A [four-site argument](next-derivative/Four.md) separates the high degrees at later steps. For $(a,b)=(9,10)$ the multiplicity of $(64,11,8,7)$ increases from $11{,}373$ to $17{,}463$. The [review record](next-derivative/REVIEW.md) explains the finite table for $a\le8$ and the additional checks.
+The [latest draft](triple-degree/Comparison.md) proposes the comparison for $b\ge a\ge1$ when $ab-\lambda_1\le3a$. It gives a [description of relations among powers of site ideals](triple-degree/Powers.md) in a range where directness fails. A [bound on the loss](triple-degree/Detection.md) and a [replacement argument](triple-degree/Reserve.md) cover classes invisible to the partial test. At $(a,b)=(9,10)$ the multiplicity of $(63,11,8,8)$ increases from $7{,}727$ to $12{,}369$. The [review record](triple-degree/REVIEW.md) distinguishes the finite proof steps from the supporting checks.
 
 ## The preceding degree
+
+The [extension through $3a-1$](next-derivative/Comparison.md) proposes ordinary comparison for $b\ge a\ge1$ when $ab-\lambda_1\le3a-1$. It analyzes the first [missing class](next-derivative/Obstruction.md) in a partial polarization test and [replaces that summand](next-derivative/Detection.md). A [four-site argument](next-derivative/Four.md) separates the high degrees at later steps. For $(a,b)=(9,10)$ the multiplicity of $(64,11,8,7)$ increases from $11{,}373$ to $17{,}463$. The [review record](next-derivative/REVIEW.md) explains the finite table for $a\le8$ and the additional checks.
+
+## Cap separation
 
 The [cap separation manuscript](cap-separation/output/pdf/Cap-separation.pdf) proposes the comparison for $b\ge a\ge1$ when
 
@@ -83,7 +87,13 @@ Some of the reference directories contain only the material needed by the archiv
 
 ## Reproduction
 
-From this directory, run the following command with Python 3.10 or newer and assertions enabled. It verifies the new manifest and repeats twelve checks in the extension. Add the optional flag described in the [guide](next-derivative/README.md) for the larger orbit calculation.
+From this directory, run the following command with Python 3.10 or newer and assertions enabled. It verifies the new manifest and repeats eight checks in the extension. The [guide](triple-degree/README.md) describes the two optional rank calculations.
+
+~~~sh
+python3 -B triple-degree/reproduce.py --jobs 2
+~~~
+
+To repeat the twelve standard checks in the preceding draft, run the following.
 
 ~~~sh
 python3 -B next-derivative/reproduce.py --jobs 2
