@@ -1,0 +1,3 @@
+threshold, degree and gain margins 3240
+multiset count majorants 100
+increment reduction margins 200

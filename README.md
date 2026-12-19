@@ -14,6 +14,8 @@ For sufficiently large $a$ the constant can be increased to $10^{-18}$. This cov
 
 A [companion note](computations/ordinary-centered/linear-limit/README.md) shows why the same pair transfer cannot work in general if all low-degree sites must stay linear. The obstruction concerns the restricted target, and occurs even in a family where the ordinary comparison holds.
 
+The [nonlinear-site follow-up](computations/ordinary-centered/nonlinear-sites/README.md) overcomes that obstruction for the specified inputs using the fewest nonlinear low sites permitted by the cap. The [paper](computations/ordinary-centered/nonlinear-sites/output/pdf/Nonlinear-sites.pdf) gives a further reduction for small quadratic tail area under an additional third-row hypothesis. Bounding the remaining contribution is open in this work.
+
 The [pair trace paper](computations/ordinary-centered/pair-trace/Comparison.md) proposes the ordinary inequality for every $b\ge a\ge2$ under either of the following bounds, with $h=\ell(\lambda)$ and $\mu=(\lambda_2,\lambda_3,\ldots)$.
 
 $$

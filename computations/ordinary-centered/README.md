@@ -1,6 +1,6 @@
 # Ordinary Foulkes multiplicities and degree caps
 
-[Height-independent bound](outer-scale/README.md) · [Pair traces](pair-trace/README.md) · [Moving equal degrees](degree-shift/README.md) · [Second site](second-site/README.md) · [Adding sites](polarized-quotient/README.md) · [Redistribution](redistribution/README.md) · [Common factor](shared-factor/README.md) · [Sum bound](sum-bound/README.md) · [Review](sum-bound/REVIEW.md) · [Earlier manuscript through $3a$](triple-degree/output/pdf/Three-a.pdf)
+[Nonlinear sites](nonlinear-sites/README.md) · [Height-independent bound](outer-scale/README.md) · [Pair traces](pair-trace/README.md) · [Moving equal degrees](degree-shift/README.md) · [Second site](second-site/README.md) · [Adding sites](polarized-quotient/README.md) · [Redistribution](redistribution/README.md) · [Common factor](shared-factor/README.md) · [Sum bound](sum-bound/README.md) · [Review](sum-bound/REVIEW.md) · [Earlier manuscript through $3a$](triple-degree/output/pdf/Three-a.pdf)
 
 For $b\ge a$ in characteristic zero, the ordinary question asks whether every partition $\lambda$ of $ab$ satisfies
 
@@ -11,6 +11,10 @@ $$
 This collection studies the inequality through polynomials symmetric in several vector arguments, called sites. Centering the sites removes simultaneous translations. The degree limit at each site is the remaining constraint in the multiplicity formula.
 
 **Status on 19 December 2026.** The new manuscripts propose partial results. They include internal review records and exact checks. The earlier drafts are included as a research archive with their recorded tests. Their arguments have different dependencies and have not all received a fresh line-by-line review. No independent mathematical certification or Lean verification is claimed for these papers. The unrestricted comparison remains open in this work. The drafts were developed with OpenAI Codex and have no assigned byline.
+
+## Using nonlinear low sites
+
+The [nonlinear-site draft](nonlinear-sites/Comparison.md) handles the inputs of the earlier [obstruction](linear-limit/Obstruction.md) while keeping all high degrees fixed. In the positive-site quotient the minimum number of nonlinear sites allowed by the degree cap suffices. The [eight-page paper](nonlinear-sites/output/pdf/Nonlinear-sites.pdf) then uses repeated low degrees for a comparison at arbitrary height. For $d=ab-\lambda_1\le 10^{-34}a^2$, $\lambda_2>a$ and $\lambda_3\ge a/1000$, it reduces a possible negative difference to the part of the marked cap image with linearly many nonlinear sites. A sufficient estimate on that part remains open. The [guide](nonlinear-sites/README.md) and [review](nonlinear-sites/REVIEW.md) explain the four checks.
 
 ## A height-independent trace bound
 

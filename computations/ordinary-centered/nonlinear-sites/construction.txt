@@ -1,0 +1,2 @@
+profiles 144 forward and reversed cutoffs 479232
+max new sites 52371909039450065274151436031331592689295039026 max distinct degrees 3115

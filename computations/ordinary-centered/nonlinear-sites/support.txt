@@ -1,0 +1,5 @@
+a bottom cutoff nonlinear cutoff 4 1 0 {'bottom': 0, 'cap': 11, 'dense': 6, 'few nonlinear': 5, 'types': 11}
+a bottom cutoff nonlinear cutoff 5 2 1 {'bottom': 7, 'cap': 46, 'dense': 31, 'few nonlinear': 8, 'types': 18}
+a bottom cutoff nonlinear cutoff 6 2 1 {'bottom': 8, 'cap': 62, 'dense': 42, 'few nonlinear': 12, 'types': 18}
+a bottom cutoff nonlinear cutoff 6 3 2 {'bottom': 28, 'cap': 62, 'dense': 12, 'few nonlinear': 22, 'types': 18}
+a bottom cutoff nonlinear cutoff 7 3 2 {'bottom': 30, 'cap': 71, 'dense': 12, 'few nonlinear': 29, 'types': 18}
