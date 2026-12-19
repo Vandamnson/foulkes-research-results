@@ -1,0 +1,10 @@
+d=2 m=3 n=1   equations= 4 multipliers= 1   inconsistent (outside range)
+d=2 m=1 n=2   equations= 2 multipliers= 2   solved, 1 terms
+d=2 m=2 n=2   equations= 3 multipliers= 2   solved, 2 terms
+d=2 m=3 n=3   equations= 4 multipliers= 2   solved, 2 terms
+d=2 m=4 n=5   equations= 5 multipliers= 3   solved, 2 terms
+d=2 m=5 n=5   equations= 6 multipliers= 3   solved, 3 terms
+d=2 m=6 n=6   equations= 7 multipliers= 4   solved, 4 terms
+d=3 m=1 n=6   equations= 6 multipliers=103   solved, 1 terms
+d=3 m=2 n=6   equations=21 multipliers=103   solved, 5 terms
+d=3 m=3 n=6   equations=55 multipliers=103   solved, 9 terms

@@ -1,0 +1,5 @@
+10 three-way checks with direct plethysm and mixed characters
+b=75 s=1 M=76   S=2 T=17
+b=77 s=1 M=78   S=2 T=17
+b=123 s=2 M=125   S=3 T=122
+b=125 s=2 M=127   S=3 T=122

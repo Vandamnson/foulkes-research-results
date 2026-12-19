@@ -1,0 +1,6 @@
+10608 sets of boundary parameters, both parities
+Counting slack checked through J=10000 and at J=10^8, 10^80
+M=16000000000000 J=40000 length=7 -> 800003 marker=5000003,5000004 retained=6
+(2, 3) diagonal scalar 10 two alphabets 100
+(2, 3, 5) diagonal scalar 2520 two alphabets 6350400
+(3, 4, 5) diagonal scalar 27720 two alphabets 768398400

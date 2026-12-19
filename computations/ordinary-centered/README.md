@@ -1,6 +1,6 @@
 # Ordinary Foulkes multiplicities and degree caps
 
-[Exterior powers and long rows](exterior-rectangle/README.md) · [One short row](one-deficit/README.md) · [Veronese transfers](veronese-transfer/README.md) · [Nonlinear sites](nonlinear-sites/README.md) · [Height-independent bound](outer-scale/README.md) · [Pair traces](pair-trace/README.md) · [Moving equal degrees](degree-shift/README.md) · [Second site](second-site/README.md) · [Adding sites](polarized-quotient/README.md) · [Redistribution](redistribution/README.md) · [Common factor](shared-factor/README.md) · [Sum bound](sum-bound/README.md) · [Review](sum-bound/REVIEW.md) · [Earlier manuscript through $3a$](triple-degree/output/pdf/Three-a.pdf)
+[Moving a row and more](rectangle-window/README.md) · [Exterior powers and long rows](exterior-rectangle/README.md) · [One short row](one-deficit/README.md) · [Veronese transfers](veronese-transfer/README.md) · [Nonlinear sites](nonlinear-sites/README.md) · [Height-independent bound](outer-scale/README.md) · [Pair traces](pair-trace/README.md) · [Moving equal degrees](degree-shift/README.md) · [Second site](second-site/README.md) · [Adding sites](polarized-quotient/README.md) · [Redistribution](redistribution/README.md) · [Common factor](shared-factor/README.md) · [Sum bound](sum-bound/README.md) · [Review](sum-bound/REVIEW.md) · [Earlier manuscript through $3a$](triple-degree/output/pdf/Three-a.pdf)
 
 For $b\ge a$ in characteristic zero, the ordinary question asks whether every partition $\lambda$ of $ab$ satisfies
 
@@ -11,6 +11,12 @@ $$
 This collection studies the inequality through polynomials symmetric in several vector arguments, called sites. Centering the sites removes simultaneous translations. The degree limit at each site is the remaining constraint in the multiplicity formula.
 
 **Status on 19 December 2026.** The new manuscripts propose partial results. They include internal review records and exact checks. The earlier drafts are included as a research archive with their recorded tests. Their arguments have different dependencies and have not all received a fresh line-by-line review. No independent mathematical certification or Lean verification is claimed for these papers. The unrestricted comparison remains open in this work. The drafts were developed with OpenAI Codex and have no assigned byline.
+
+## Moving a row and more from the rectangle
+
+Let $q=b-a\ge1$ and let $M$ count boxes moved from the rectangle $(b^a)$. The [draft](rectangle-window/Comparison.md) proposes $S\le T$ for $M\le b+K$ and $\sqrt b\ge10^6(K+(q+1)^2)$. For odd $b$ the condition on $b$ can be replaced by $b\ge2d(d+1)(6K+43q+4)+d(d-1)$ with $d=q+1$. The [paper](rectangle-window/output/pdf/Rectangle-window.pdf) combines the finite results with the earlier [interpolation theorem](slot-interpolation/main.tex) for a uniform large-width consequence. The [guide](rectangle-window/README.md) and [review record](rectangle-window/REVIEW.md) include five reproducible checks. The conclusion concerns ordinary multiplicities, with no assertion about the rank of the canonical map at the original degrees.
+
+The dependencies are included with their original checks and review records. The [disjoint transfer argument](disjoint-transfer/README.md) handles a sufficiently large bottom row and uses the [reserved sites construction](reserve/README.md). The [interpolation paper](slot-interpolation/README.md) covers large gaps in the uniform corollary.
 
 ## An odd base and a fixed number of short rows
 
