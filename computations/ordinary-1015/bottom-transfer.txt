@@ -1,0 +1,104 @@
+A determinant lift for adjacent Foulkes pairs
+6 December 2026   |   Research proof draft, characteristic zero
+
+Claim. For every positive a, the multiplicity of lambda in h_a[h_{a+1}]
+is at most that in h_{a+1}[h_a] whenever lambda_a >= 3. Partitions of
+length greater than a have zero source by Pieri. The argument below
+is independent of the rank computations for individual pairs.
+
+1. Slot transfer lemma
+
+Use a independent vector variables x_1,...,x_a in V* with dim V=a
+and one extra variable x_0. Work over C. Put
+
+   E_ij = x_i . partial_{x_j},    D_I = product_{j in I} E_0j.
+
+Factors commute for I contained in [a]. Let F have degree d in each
+of the a variables and no x_0. If 1 <= d <= a-2 and D_J F vanishes
+for every J of size d+1, then F is a scalar multiple of det(X)^d.
+
+Indeed, fix I of size d. The operator D_I is injective on this
+multidegree. Each transfer takes a donor of degree d to a recipient
+of current degree r<d. In the Fischer inner product (monomials
+orthogonal, squared norms their multi-index factorials) the adjoint
+of E_0j is E_j0, and
+
+   ||E_0j P||^2 - ||E_j0 P||^2 = (deg_j P - deg_0 P) ||P||^2.
+
+For G=D_I F and j outside I, the two degrees are now equal to d.
+Thus E_0j G=0 implies E_j0 G=0. For distinct j,l outside I, their
+commutator [E_j0,E_0l] gives E_jl G=0. Since E_jl commutes with D_I,
+this implies E_jl F=0. Here the same d transfers remain injective
+on E_jl F, since all donors in I still have degree d. Any two
+distinct retained indices can be left outside I by d <= a-2.
+Consequently F is invariant under elementary column additions, hence
+under SL_a acting on slot labels. Its values on invertible matrices
+are forced by homogeneity to be F(1) det(X)^d. Density finishes.
+
+Conversely the determinant power is killed by all these operators.
+In det(X)^d a transfer replaces a column by x_0 in a determinant,
+and two such replacements in one determinant give zero. In particular
+on either slot symmetry, one fixed D_J detects every vector modulo
+the rectangle, since permutations carry that J through all subsets.
+
+2. Removing the full columns
+
+It suffices to compare types of length at most a on V of dimension a
+by stability of Schur characters. Write b=a+1 and t=lambda_a. A
+source vector is a polynomial f of multidegree (b^a), symmetric in
+the a slots. In type lambda it factors as
+
+    f = det(X)^t F,     d=b-t,    mu=lambda-(t^a).
+
+This follows from the matrix Cauchy decomposition, since multiplying
+by det^t identifies the entire (mu,mu) summand with the (lambda,lambda)
+summand, shifting both GL_a weights. The residual F has slot degrees
+d, slot character chi=sgn^t and V-type mu with mu_a=0. In particular
+d>=0. For d>0 the rectangle (d^a) is excluded. If t>=3 then d<=a-2,
+so D_J is injective here for any fixed J of size k=d+1.
+
+3. Lifting and detecting the result
+
+For y_0,...,y_a in V* put Delta_j=(-1)^j det(y_0,...,omit y_j,...,y_a).
+The minors permute with a common sign, and sum_j Delta_j y_j=0.
+On the subspace y_0=-sum_{i=1}^a y_i they all equal det(y_1,...,y_a).
+
+For d>0 let H be the chi projector on all a+1 slots applied to D_J F
+(relabel x as y). Projectors here are normalized signed averages,
+with sign given by chi. The multidegrees e occurring have one entry
+k=d+1, k entries d-1, and a-k entries d. Define
+
+    L(H) = sum_e H_e product_{j=0}^a Delta_j^{e_j-d+1},
+
+where H_e denotes the multidegree e part. Every exponent is
+nonnegative and their sum is ad-(a+1)(d-1)=t. Each output slot has
+degree e_i+t-(e_i-d+1)=a. The sign of the minor product cancels chi,
+so the output is symmetric. This map is GL(V)-equivariant with a
+det^t twist on the input, exactly the one removed from f.
+
+To detect L(H), restrict to y_0=-sum y_i, where it becomes det(X)^t
+times the restriction of H. Divide off this common factor and extract
+the component of degree d in each retained variable. Denote this
+restriction and coefficient operation on H by R. Then
+
+    R H = (-1)^k/(a+1) P_chi^{[a]} D_J^* D_J F.
+
+Indeed any term with its special k-slot retained already exceeds d
+there. The permutations fixing 0 contribute 1/(a+1) times the
+retained chi average. In them each lowered slot must receive exactly
+one letter from the substituted k-slot. By Taylor expansion this is
+(-1)^k product_{j in J} E_j0, followed by setting y_0=0. The latter
+evaluation is automatic after all k derivatives. No factorial remains
+because the k requested increments are each one. Taking inner product
+with F gives (-1)^k ||D_J F||^2/(a+1), since F has character chi.
+Thus L(H) is injective on the source component, including all copies.
+
+If d=0 the only possible source is det(X)^{a+1}, symmetric only for
+a+1 even. In that case product_{j=0}^a Delta_j is nonzero, symmetric
+and of the required degree and type. This proves the claim.
+
+Scope. This map is defined on the indicated components. It gives
+no injectivity claim for the canonical Howe map. When t=2 the
+argument in Section 1 cannot leave two indices outside I. When t=1
+there is no subset of size d+1. Shorter partitions also require
+further arguments. No general propagation for this lift is assumed.

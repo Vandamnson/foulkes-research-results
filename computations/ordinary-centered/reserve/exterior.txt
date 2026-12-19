@@ -1,0 +1,13 @@
+k m n e | absolute value
+1 3 7 4 | 6
+1 4 9 4 | 24
+2 2 9 6 | 2
+2 3 13 6 | 6
+2 4 17 6 | 24
+2 5 21 6 | 120
+3 3 19 8 | 6
+4 4 33 10 | 24
+nonzero evaluations on 12 dense tests 12
+s=2 ordinary coefficients 1 2
+smaller construction coefficient s 2 value 0
+smaller construction coefficient s 4 value 1

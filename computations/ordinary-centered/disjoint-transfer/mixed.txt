@@ -1,0 +1,6 @@
+gap two profile count, with repetitions 106 41
+total contributions by b [(8, 4), (10, 33), (12, 224), (14, 1420), (16, 8621)]
+two positive and two negative rows, c | ranks for k=0,1,2,3
+4 | [6, 6, 5, 0]
+5 | [10, 10, 9, 0]
+6 | [27, 27, 26, 9]

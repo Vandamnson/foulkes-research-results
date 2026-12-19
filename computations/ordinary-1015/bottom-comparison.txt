@@ -1,0 +1,80 @@
+Adjacent pairs with two or more complete columns
+6 December 2026 | Proof guide and scope for independent review
+
+Theorem in this draft. In characteristic zero, for every a>=1
+and partition lambda of a(a+1) with lambda_a>=2,
+
+  [s_lambda] h_a[h_(a+1)] <= [s_lambda] h_(a+1)[h_a].
+
+No numerical cutoff or conjectural kernel calculation is needed.
+The proof constructs an injection on the indicated isotypic parts.
+It has not been formally verified or externally refereed.
+
+Proof route
+
+1. Partitions with more than a rows have zero source by Pieri.
+   In dimension a remove t=lambda_a full columns from a source
+   polynomial, leaving degree d=a+1-t per slot, with permutation
+   character sign^t. Read Sections 2 and 3 of bottom-transfer.txt.
+   The complementary minors restore precisely the removed twist.
+   Their equality on the sum-zero subspace supplies a coefficient
+   test that detects the lifted polynomial in the original target.
+
+2. For t>=3, at most a-2 letters remain per slot. Section 1 of
+   bottom-transfer.txt leaves two unused slots and proves that
+   a kernel vector must be a determinant power. This is excluded
+   by the residual last part being zero. The case d=0 is handled
+   separately in Section 3 there.
+
+3. For t=2, d=a-1 and the residual is symmetric. The three-slot
+   argument in bottom-three.txt Sections 1 and 2 gives the odd
+   third-row condition used in both parity proofs. Its explicit
+   preimage identifies the sign and normalizes the projection.
+
+   If a is even, d is odd. Use bottom-odd-branching.txt. After
+   splitting off a second column, a four-slot interlacing argument
+   forces an antisymmetry incompatible with the order of the two
+   differentiations. The all-slot derivative is injective, so
+   Section 3 of bottom-transfer.txt applies. An independent
+   calculation of the four-slot obstruction, using harmonic
+   polynomials instead of the interlacing formulas, is given in
+   bottom-odd-four.txt. The argument for the vanishing of J in
+   bottom-odd-peel.txt Section 3 is repeated in both proofs.
+
+   If a is odd, d is even. Use bottom-even.txt. Here two possible
+   high slots give another component of the adjoint. Its inner
+   product on the first kernel has strictly positive sign because
+   of the negative scalars in equation (3). This proves surjectivity
+   of the centered extraction and gives an injection by its adjoint.
+   No claim about the first derivative alone is needed.
+
+Only the indicated sections are needed for this theorem. The
+smaller-degree checks and restricted result in bottom-boundary.txt
+are useful independent diagnostics. Its reference to K_6 as a
+remaining problem concerns a stronger auxiliary kernel statement.
+
+4. Propagation for an additional family
+
+By width-propagation.txt the same comparison holds for every
+b>=a+1, lambda_a>=2, lambda_2<=a+1. For a>=2 fix the tail below
+row one and remove a(b-a-1) boxes from the first row. The remaining
+shape is a partition since the tail has at most a-1 entries each
+at most a+1. Its last part has not changed. The source then stays
+constant as the first row grows, and the target is nondecreasing.
+The case a=1 is equality. Likewise rectangles-and-first-row.txt
+Section 3 permits adding any even number r>=a of full columns to
+an adjacent example, taking b=a+1+r and increasing every part by r.
+
+Limits. The proof supplies no general comparison for lambda_a=0,1
+or for arbitrary larger gaps. Some t=1 bounds and a failure of a
+simpler projection are in bottom-transfer-audit.txt. The new maps
+do not change the singularity of the canonical map at (5,5).
+
+5. Single map and subsequent boundaries
+
+Sections 8 and 9 of foulkes-adjacent-lift.tex identify one routing M
+that works on the entire indicated range, and explicitly show its
+failure at (a^2-1,a+1) for every a>=3. See simple-adjacent-map.txt
+for verification instructions. For last part one, one-column-count.txt
+uses a different sufficient condition from a Koszul differential.
+The signed projection W is treated separately in bottom-marked-branching.txt.

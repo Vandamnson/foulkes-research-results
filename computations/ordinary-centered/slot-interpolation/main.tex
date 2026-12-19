@@ -1,0 +1,498 @@
+\documentclass[11pt,letterpaper,twoside]{article}
+\usepackage[letterpaper,hmargin=1.08in,top=1.04in,bottom=1.00in,headheight=22.5pt,headsep=18pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,mathtools,amsthm}
+\usepackage{newpxtext,newpxmath}
+
+
+\usepackage{microtype,graphicx,booktabs,xcolor,tikz,titlesec,fancyhdr}
+\usepackage{caption}
+\definecolor{navy}{HTML}{202E40}
+\definecolor{pine}{HTML}{08685F}
+\definecolor{rust}{HTML}{A34D20}
+\definecolor{line}{HTML}{A4BCBA}
+\usepackage[hypertexnames=false,colorlinks,linkcolor=pine,citecolor=pine,urlcolor=pine,
+ pdftitle={Interpolation on permutation orbits and the Foulkes comparison},pdfauthor={}]{hyperref}
+\usepackage[capitalize,nameinlink,noabbrev]{cleveref}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE,RO]{\small\color{pine}\bfseries\thepage}
+\fancyhead[RE]{\small\color{navy}\itshape Interpolation on permutation orbits and the Foulkes comparison}
+\fancyhead[LO]{\small\color{navy}\itshape\nouppercase{\leftmark}}
+\renewcommand{\sectionmark}[1]{\markboth{#1}{}}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{line}\leaders\hrule height .45pt\hfill}}
+\titleformat{\section}{\large\bfseries\color{navy}}{\textcolor{pine}{\thesection.}}{.55em}{}
+\titlespacing*{\section}{0pt}{1.0em plus .3em minus .15em}{.45em}
+\captionsetup{hypcap=false,font=small,labelfont={sf,bf,color=pine},labelsep=period,skip=5pt}
+\newtheoremstyle{statement}{7pt plus 2pt}{6pt plus 2pt}{\itshape}{}{\bfseries\color{pine}}{.}{.52em}{}
+\theoremstyle{statement}
+\newtheorem{main}{Theorem}
+\renewcommand{\themain}{\Alph{main}}
+\newtheorem{lemma}{Lemma}[section]
+\usepackage{aliascnt}
+\newaliascnt{proposition}{lemma}
+\newtheorem{proposition}[proposition]{Proposition}
+\aliascntresetthe{proposition}
+\crefname{proposition}{Proposition}{Propositions}
+\newtheorem{corollary}[lemma]{Corollary}
+\crefname{main}{Theorem}{Theorems}
+\newcommand{\subhead}[1]{\par\addvspace{.5em}\noindent{\bfseries\color{navy}#1.}\enspace}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Sn}{\mathfrak S}
+\newcommand{\gr}{\operatorname{gr}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\Alt}{\operatorname{Alt}}
+\newcommand{\avg}{\operatorname{avg}}
+\newcommand{\fall}[2]{(#1)_{\underline{#2}}}
+\newcommand{\val}{\operatorname{ev}}
+\newcommand{\KM}{\mathcal K}
+\newcommand{\FF}{\mathcal F}
+\newcommand{\RR}{\mathcal R}
+\newcommand{\paperdate}{13 December 2026}
+\setlength{\parindent}{1.26em}
+\setlength{\parskip}{1pt plus .6pt}
+\setlength{\abovedisplayskip}{6pt plus 2pt minus 1pt}
+\setlength{\belowdisplayskip}{6pt plus 2pt minus 1pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\setlength{\emergencystretch}{1.5em}
+\renewcommand{\arraystretch}{1.12}
+\allowdisplaybreaks[1]
+\linespread{1.055}
+\raggedbottom
+\providecommand{\tightlist}{\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\core}{\mathcal C}
+\newcommand{\Om}{\Omega}
+\newcommand{\GL}{\mathrm{GL}}
+\newcommand{\sg}{\mathfrak S}
+\begin{document}
+\newcommand{\DD}{\mathsf D}
+\newcommand{\Orb}{\mathcal P}
+\newcommand{\supp}{\operatorname{supp}}
+\thispagestyle{empty}
+\noindent{\footnotesize\sffamily\color{pine} RESEARCH DRAFT\hfill 13 December 2026}
+\par\vspace{3pt}\hrule height .55pt\vspace{13pt}
+\noindent{\color{navy}\fontsize{24}{28}\selectfont\bfseries
+Interpolation on permutation orbits\\and the Foulkes comparison\par}
+\vspace{10pt}
+\noindent We construct products of minors that distinguish all orderings of a configuration of $b$ points. Multiplying by these products before averaging makes it possible to recover an ordered polynomial. A dimension estimate then gives a sufficient condition for the ordinary Foulkes comparison in terms of the area in the first $b$ columns.
+
+Work over $\C$. For integers $1\le a<b$ and a partition $\lambda\vdash ab$ write
+\[
+ f_{a,b}(\lambda)=[s_\lambda]h_a[h_b],\qquad
+ \DD_n(\lambda)=\dim\mathbf S_\lambda(\C^n).
+\]
+Here $f_{a,b}$ is the stable multiplicity in $\Sym^a(\Sym^b V)$ and $\mathbf S_\lambda$ denotes the Schur functor. Put
+\[
+       k=b-a,\qquad N=N_b(\lambda)=\sum_i\min(\lambda_i,b)
+                        =\sum_{j=1}^b\lambda'_j.
+\]
+We may assume $\ell(\lambda)\le a$ throughout. Longer shapes are absent from the source by Pieri's rule.
+
+\begin{main}\label{A}
+There is an absolute constant $C$ such that, for all sufficiently large $b$, uniformly in $a$ and $\lambda$ as above,
+\[
+   \boxed{\quad kN\ge b^2\exp(C\sqrt{\log b})\quad\Longrightarrow\quad
+       f_{b,a}(\lambda)\ \ge\ \exp\!\left(\frac{kN}{4b}\right)\DD_a(\lambda) .\quad}
+\]
+In particular the same factor holds over $f_{a,b}(\lambda)$.
+\end{main}
+
+\subhead{A consequence for the shape}
+At any fixed ratio $b/a>1$, a counterexample would have at most $b^{1+o(1)}$ boxes in the first $b$ columns. In particular all but $b^{1+o(1)}$ boxes would have to lie in $b^{o(1)}$ top rows. The argument also permits sublinear gaps between $a$ and $b$.
+
+\subhead{How many shapes are left?}
+When $a\ge cb$ and $b-a\ge b^\beta$ for fixed $0<c,\beta<1$, the test leaves undecided at most an $e^{-\Omega(b)}$ fraction of shapes with positive source multiplicity. Their share of the source dimension at $\dim V=a$ is at most $e^{-\Omega(b^2)}$.
+
+\subhead{Scope}
+The constant in the proof is large. A sharper logarithmic bound for polynomial gaps and heights appears on the next page. The estimates leave open very concentrated shapes and fixed gaps. They concern the ordinary multiplicities and make no assertion about the rank of the canonical Foulkes--Howe map.
+
+\newpage
+\section{Where the estimate applies}
+Write $m_j=\lambda'_j$. For an integer $h\le\min(a,k)$ put
+\[
+                    E_h=\sum_{\substack{1\le j\le b\\m_j\ge h}}m_j .
+\]
+Thus $N-E_h\le b h$. The proof gives the following more precise result.
+
+\begin{main}\label{B}
+There is an absolute $C_0>0$ such that for sufficiently large $b$ the following holds. For $\exp(\sqrt{\log b})\le h\le\min(a,k)$, put
+\[
+                     r=\left\lceil\frac{6\log b}{\log h}\right\rceil .
+\]
+If $k E_h\ge e^{C_0 r}b^2(\log b)^2$, then
+\[
+                  f_{b,a}(\lambda)\ge e^{kN/(4b)}\DD_a(\lambda).
+\]
+\end{main}
+
+\begin{center}
+\includegraphics[width=.97\linewidth]{area.pdf}
+\captionof{figure}{Only the first $b$ columns enter $N$. The darker part counts $E_h$, including the tops of all columns that reach row $h$.}
+\end{center}
+
+\subhead{An example below the ratio two}
+Let $a=b-\lceil b^{2/3}\rceil$. For large $b$, every shape of length at most $a$ containing a square of side $\lceil b^{3/4}\rceil$ satisfies \cref{B}. Indeed take $h=\lceil b^{1/2}\rceil$. Then $r\le12$ and $k E_h\ge b^{13/6}$, which eventually exceeds the stated threshold.
+
+\subhead{Plan of proof}
+Section 2 converts interpolation into a multiplicity bound. Sections 3 through 7 build the interpolating products. Their heights may vary within a factor of two. The crucial combinatorial observation is that a nonzero minor must meet every row support. By learning those supports from a list of minors we can rule out every unwanted permutation. Sections 8 and 9 compare dimensions and give the consequences. Section 10 counts the remaining shapes and Section 11 gives a small exact example.
+
+\newpage
+\section{Recovering an ordered polynomial}\label{interp}
+Use a square $b$-by-$b$ matrix $X$ of variables whose columns are the slots. Regard the columns as covectors, using the flag for which initial-coordinate minors are highest vectors. For a subset $I\subseteq[b]=\{1,\ldots,b\}$ let
+\[
+                 [I](X)=\det X_{[|I|],I}
+\]
+with increasing column order. Let $X_\pi$ have column $i$ equal to column $\pi(i)$ of $X$. Write $\mathcal H_\nu$ for the coordinate highest vectors of weight $\nu$ on $X$. By matrix Cauchy this is a copy of $\mathbf S_\nu(\C^b)$ under changes of slots. A product of initial minors of heights given by the columns of $\nu$ lies in $\mathcal H_\nu$.
+
+Choose some columns of $\lambda$, with heights $m_1^*,\ldots,m_t^*$ in any order. Let $\nu$ be the partition formed by the chosen columns and $\mu$ the one formed by the rest. Thus $\mu+\nu=\lambda$ row by row. A degree vector is \emph{balanced} if its entries differ by at most one.
+
+\begin{lemma}\label{orbit}
+Suppose that there are $b!$ products $P_\sigma$, each with these chosen heights and the same balanced slot degrees $w_i$. Suppose the square matrix
+\[
+                      \big(P_\sigma(X_\pi)\big)_{\sigma,\pi\in\sg_b}
+\]
+is invertible over $\C(X)$. Then
+\[
+             f_{b,a}(\lambda)\ge
+                  \frac{\DD_b(\mu)}{b!\,(e(a+1))^b}.
+\]
+\end{lemma}
+\begin{proof}
+As $\sum w_i\le ab$, balance gives $w_i\le a$. Take $F\in\mathcal H_\mu$ of multidegree $(a-w_i)$. For each $\sigma$ form
+\[
+                  \frac{1}{b!}\sum_{\pi\in\sg_b}
+                             P_\sigma(X_\pi)F(X_\pi).
+\]
+The product of highest vectors is highest of the sum weight, and slot permutations commute with coordinate changes. Each average has weight $\lambda$ and degree $a$ in every slot. It belongs to the highest vectors in $\Sym^b(\Sym^a V)$. If all averages are zero, matrix inversion gives $F(X_\pi)=0$ for all $\pi$. Hence the dimension of this residual weight space is at most $b!\,f_{b,a}(\lambda)$.
+
+A balanced weight maximizes the weight multiplicity. Indeed, moving one unit from a larger entry to one smaller by at least two is injective by the two-slot $\mathfrak{sl}_2$ strings. More explicitly, in a string of weights $l,l-2,\ldots,-l$, lowering is injective at positive weight. The weight here is the difference of the selected slot degrees. Iterate and permute the coordinates. There are at most $\binom{ab+b}{b}\le(e(a+1))^b$ possible weights, by counting weak compositions. This gives the assertion.
+\end{proof}
+
+\newpage
+\section{A family of sparse rows}\label{rows}
+Our interpolation statement uses $b,h,r$ from \cref{B}. The height parameter $H$ may be any integer in $[h,b/2]$. In the construction all test sizes lie between $H$ and $\min(2H,b/2)$.
+
+\begin{proposition}\label{products}
+There is an absolute $C_1$ and an integer
+\[
+                     t\le e^{C_1r}(b/H)\log b
+\]
+such that for every list of $t$ test sizes in this range there exist products as in \cref{orbit}. More precisely the products have those sizes, common balanced degrees and invertible evaluation matrix. The statement also holds if every size $m$ is replaced by $b-m$.
+\end{proposition}
+
+\noindent The proof occupies this section and the next four. Let
+\[
+    L=10^5,\qquad n=\lfloor H/(Lr)\rfloor,\qquad
+    u=rn,\qquad d=\lfloor(b-u+1)/n\rfloor .
+\]
+For large $b$, uniformly in our range,
+\begin{equation}\label{rough}
+       u\le H/L,\quad
+       \frac{L r b}{2H}\le d,\quad d+3\le\frac{3L r b}{H},
+       \qquad \log(n/2)\ge\tfrac34\log h .
+\end{equation}
+Indeed $6\le r\le 6\sqrt{\log b}+1$ and $h\ge e^{\sqrt{\log b}}$.
+
+\begin{lemma}\label{rigid}
+There are $u$ subsets $D_i$ of the $b$ slots with these properties.
+\begin{enumerate}\setlength{\itemsep}{1pt}
+\item Each size lies in $[d,d+3]$. Any two sets intersect in at most $d/4$ slots.
+\item Each slot belongs to at most $r$ sets.
+\item Only the identity permutation of slots preserves the family of sets.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+Regard the $u$ rows as vertices. A slot specifies the set of rows containing it. Use $u-1$ slots for the edges of a tree on the rows, with one branch vertex and three arms of lengths $1,2,u-4$. These slots have size two as sets of rows. The tree has no nonidentity automorphism because the arms have different lengths.
+
+Partition the rows into $r$ groups of $n$. For the remaining $B=b-u+1$ slots choose one row from each group. Within a group use a uniform random ordering of a list of length $B$ in which each row appears $d$ or $d+1$ times. The groups are independent. Including the tree gives the required sizes and incidence bound.
+
+\newpage
+The probability that two given remaining slots have identical row sets is at most $(2/n)^r$. Indeed within one group the chance of a repeat is at most $d/(B-1)$. A union bound over fewer than $b^2$ pairs gives $o(1)$ by \eqref{rough} and the choice of $r$.
+
+Rows in the same group share no remaining slots. For rows in different groups, condition on the locations of the first. With $j=\lceil d/8\rceil$, the probability that at least $j$ of its locations are shared is at most
+\[
+          \binom{d+1}{j}\left(\frac{d+1}{B}\right)^j
+                      \le (50/n)^j .
+\]
+Here we sample without replacement. The union bound over at most $u^2$ pairs is $o(1)$, since $d\ge Lr$ and $\log(50^{-1}n)\ge\frac12\log h$ eventually. The tree adds at most one common slot. Fix a successful choice. A permutation preserving the row supports induces a permutation of rows preserving the size-two slots, hence the tree. Once the rows are fixed every slot is fixed, since their incident row sets are distinct.
+\end{proof}
+
+\section{Sampling a minor}\label{sample}
+
+Take a matrix $Q$ with entries in row $i$ supported on $D_i$ for $1\le i\le u$, and all entries allowed below those rows. Use independent indeterminates at all allowed positions. For a set $T$ of $m\ge u$ slots, $[T](Q)\ne0$ precisely when the first $u$ rows have distinct representatives in $T$. A matching extends to the other rows, and distinct full matchings give distinct monomials. In particular, every such $T$ meets every $D_i$.
+
+\begin{center}
+\includegraphics[width=.98\linewidth]{supports.pdf}
+\captionof{figure}{A small illustration of the rule. Dark entries give representatives. After the exchange on the right the top row misses the selected columns, forcing the minor to vanish.}
+\end{center}
+
+\subhead{Sampling rule}
+Choose a uniformly random system of distinct representatives of the rows $D_i$. Complete its $u$ slots to size $m$ by uniform sampling without replacement from the remaining $b-u$ slots. We first control the cost of avoiding specified slots in this experiment.
+
+\newpage
+\section{Recognizing the row supports}\label{hit}
+
+\begin{lemma}\label{marginal}
+For lists of size at least $l\ge4r$ with each slot in at most $r$ lists, a uniform system of distinct representatives assigns any given slot to a specified list with probability at most $2/l$.
+\end{lemma}
+\begin{proof}
+Hall's condition holds by counting incidences. Induct on the number of lists. Delete the specified list and sample a uniform system for the others. By induction each possible choice for the deleted list is occupied with probability at most $2r/l\le1/2$. There are at least $l/2$ extensions on average and at most one using the specified slot. Counting extensions proves the bound, including the one-list case.
+\end{proof}
+
+\begin{lemma}\label{avoid}
+Suppose $|S|\le d+3$ and $S$ contains no $D_i$. Write $s=\min_i|D_i\setminus S|$. For a random test $T$ as in \cref{sample},
+\[
+               \Pr(T\cap S=\varnothing)\ge e^{-Ar}\,s/d,\qquad A=30L .
+\]
+Also, for each slot $v$, $\Pr(v\in T)\le4H/b$.
+\end{lemma}
+\begin{proof}
+Set aside a row $i_0$ attaining $s$. For $i\ne i_0$, $s+|D_i\setminus S|\ge 2d-d/4-|S|$, by taking their union. Since $s\le |D_i\setminus S|$, every other row retains at least $d/3$ choices.
+
+In the system omitting $i_0$, delete the incidences with $S$ one at a time. Each deletion retains at least a fraction $1-6/d$ of the systems by \cref{marginal}. There are at most $r(d+3)$ deletions, so at least a fraction $e^{-14r}$ remains. Among these avoiding systems each of the $s$ choices for $i_0$ is occupied with probability at most $6r/d\le1/2$. Thus there are at least $s/2$ extensions on average. The original system had at most $d+3$ extensions per choice for the other rows.
+
+Conditional on successful avoidance, the uniform completion avoids $S$ with probability at least
+\[
+    (1-2(d+3)/b)^m\ge e^{-4(d+3)m/b}\ge e^{-24 Lr}
+\]
+since $m\le b/2$ and $(d+3)/b=o(1)$. Combining these bounds proves the first assertion. For the second, the chance of being a representative is at most $2r/d$ by \cref{marginal}. Completion adds at most $2H/(b-u)$. Use \eqref{rough}.
+\end{proof}
+
+\newpage
+\subhead{A separating list}
+Take
+\[
+                     t_0=\left\lceil100e^{Ar}d\log b\right\rceil .
+\]
+Sample $t_0$ tests independently with any prescribed sizes in the allowed interval. Call a set a hitting set if it meets every test. There is a choice of tests such that
+\begin{enumerate}\setlength{\itemsep}{2pt}
+\item every hitting set of size at most $d+3$ contains some $D_i$,
+\item no slot appears more than $12t_0H/b$ times.
+\end{enumerate}
+Indeed, for each $s\ge1$ the number of possible exceptions to the first assertion with minimum deficit $s$ is at most $b^{2s+5}$. Choose one of at most $b$ rows, delete $s$ slots, then add at most $s+3$ outside it. The chance for each such set to hit all tests is at most $b^{-100s}$ by \cref{avoid}. Summing gives $o(1)$. For the second assertion each count is a sum of independent indicators of total mean at most $4t_0H/b$. The probability of reaching three times that upper bound is at most $(e/3)^{12t_0H/b}$ by the exponential moment bound. This is $o(1/b)$ by \eqref{rough}.
+
+Fix a successful list $T_1,\ldots,T_{t_0}$ and put $P=\prod_\ell[T_\ell]$. We claim
+\begin{equation}\label{one}
+              P(Q_\pi)\ne0\quad\Longleftrightarrow\quad\pi=1 .
+\end{equation}
+If the product survives, $\pi^{-1}D_i$ hits every test and hence contains a row support. The supports form an antichain by the intersection bound. The preimages of those of smallest size must therefore be supports of that size and exhaust them. Induct on size. If the preimage of a larger support contained a smaller one, its image would contain a smaller support by the preceding bijections, contradicting the antichain property. Thus every preimage equals a support. Apply \cref{rigid}. The identity survives by construction. All nonvanishing assertions are over the field of the allowed entries of $Q$.
+
+\section{Balancing the slot degrees}\label{pad}
+
+Set $t_1=10^4t_0$ and $t=t_0+t_1$. Use the first $t_0$ prescribed sizes for \eqref{one}. We will use the remaining $t_1$ sizes to make the degrees the same for every row of the interpolation matrix. Let $W$ be the sum of all $t$ sizes divided by $b$, and fix any integer vector $w$ with this mean and entries $\lfloor W\rfloor$ or $\lceil W\rceil$.
+
+\newpage
+\subhead{Reserved representatives}
+For $\sigma\in\sg_b$, relabel the first tests to $\sigma^{-1}T_\ell$. Their product at $Q_\pi$ survives precisely for $\pi=\sigma$. On the remaining tests first reserve $u$ distinct representatives per test at $Q_\sigma$. These choices can be made so that every slot is reserved at most $12t_1 H/(L b)$ times. Indeed make the choices independently and uniformly. Each slot has probability at most $2r/d\le4H/(Lb)$ per trial. The same exponential moment estimate as above gives the claim.
+
+Write $v_j$ for the first-list occurrences of slot $j$, $z_j$ for its reservations and $c_j=w_j-v_j-z_j$. Put $X_0=t_1 H/b$. Then $W\ge X_0$, $v_j\le12X_0/10^4$, $z_j\le12X_0/L$ and $X_0$ tends to infinity. In particular
+\begin{equation}\label{near}
+    c_j\ge0.99W,\qquad c_j+z_j\le1.01W,\qquad z_j\le0.01W.
+\end{equation}
+
+\subhead{Completing the tests}
+Each remaining test of size $m$ needs $m-u$ further distinct slots outside its reservations. Slot $j$ must occur $c_j$ more times. Totals agree. For any subset of $x$ remaining tests, write $z_j(x)$ for the reservations of slot $j$ among them. By integral max-flow it suffices that their total additional demand be at most
+\[
+                         \sum_{j=1}^b \min\{c_j,x-z_j(x)\}.
+\]
+Indeed the network uses a unit edge for each allowed test-slot pair and the indicated demands and capacities at the ends. Minimizing over the slot side of a cut gives this sum.
+
+For $x\le\min c_j$ the sum is $x(b-u)$, sufficient. For $x\ge\max(c_j+z_j)$ it is the full capacity. Otherwise it is at least $0.98Wb$ by \eqref{near}, while demand is at most $xb/2\le1.01Wb/2$. Thus the completion exists. The reserved representatives certify nonvanishing at $Q_\sigma$ for every added minor.
+
+\subhead{Interpolation}
+The completed product $P_\sigma$ has degree vector $w$. Its evaluation matrix at $Q$ is diagonal with nonzero diagonal. The determinant is therefore a nonzero polynomial on unrestricted matrices. By \eqref{rough}, $t\le e^{C_1r}(b/H)\log b$ with $C_1=A+20$, since $r\ge6$ absorbs the constant factors. This proves the first assertion of \cref{products}.
+
+\newpage
+\section{Complementary heights}\label{dual}
+We finish \cref{products}. The matrix $Q$ is invertible over the field of its entries because a matching of the first $u$ rows extends to all $b$ rows. Let $J$ reverse the row order and put $Q^\vee=JQ^{-\mathsf T}$. Complementary minors give
+\[
+      [I^c](Q^\vee)=\pm\frac{[I](Q)}{\det Q}.
+\]
+Indeed the last $b-|I|$ rows of $Q^{-\mathsf T}$ correspond to the complement of the initial $|I|$ rows of $Q$. Moreover $(Q_\pi)^\vee=(Q^\vee)_\pi$ because permutation matrices are orthogonal. Thus complementing every index set in the products preserves the diagonal nonvanishing test, now at $Q^\vee$. The common slot degrees become $t-w_i$ and remain balanced. This proves the second assertion.
+
+\subhead{Why the complement matters}
+A height $m$ costs an amount controlled by $\min(m,b-m)$. Near the diagonal a column of height $a$ can be treated using its $k=b-a$ omitted slots. Thus a large proportion of full columns can still be useful when $k/b$ tends to zero.
+
+\section{The dimension comparison}\label{compare}
+
+For the chosen columns of heights $m_\ell^*$, multiplication of highest vectors gives
+\begin{equation}\label{cost}
+   \DD_b(\lambda)\le
+       \DD_b(\mu)\prod_{\ell=1}^t\binom{b}{m_\ell^*}.
+\end{equation}
+In fact the product map from $\mathcal H_\mu$ tensored with the corresponding exterior powers to $\mathcal H_\lambda$ is equivariant for slot changes. Its image contains the product of leading minors of shape $\lambda$, hence equals the irreducible target. No independence of the products is assumed.
+
+On the other hand Weyl's dimension formula gives
+\begin{align}
+ \log\frac{\DD_b(\lambda)}{\DD_a(\lambda)}
+  &=\sum_{i=1}^a\sum_{j=a+1}^b
+              \log\!\left(1+\frac{\lambda_i}{j-i}\right)\notag\\
+  &\ge k\sum_{i=1}^a\log(1+\lambda_i/b)
+    \ \ge\ \frac{kN}{2b}. \label{gain}
+\end{align}
+The last inequality uses $\log(1+x)\ge\frac12\min(x,1)$ for $x\ge0$. Also $f_{a,b}(\lambda)\le\DD_a(\lambda)$, since the symmetric source highest vectors sit inside a single slot weight space of that module.
+
+\newpage
+\begin{proof}[Proof of \cref{B}]
+For each of the columns counted in $E_h$, let $x_j=\min(m_j,b-m_j)$. Since $h\le k$ and $m_j\le a$, we have $x_j\ge h$. Also $x_j\ge (k/b)m_j$. Hence
+\[
+               \sum x_j\ge(k/b)E_h\ge e^{C_0 r}b(\log b)^2 .
+\]
+Group the columns by the intervals $[H,2H)$ with $H=2^i h$, $i\ge0$, containing $x_j$. Split each interval into two groups according as $m_j\le b/2$ or $m_j>b/2$. There are at most $6\log b$ groups for large $b$. One group therefore contains at least
+\[
+                         e^{C_0r}(b/H)\log b\,/12
+\]
+columns. Choose $C_0=C_1+2$. This gives at least $t$ columns as in \cref{products}, either directly or by complementing all sizes. Select exactly $t$ of them.
+
+Apply \cref{orbit}, \eqref{cost} and \eqref{gain}. As $x_j\le2H$ on the selected group,
+\[
+\begin{aligned}
+ \log\frac{f_{b,a}(\lambda)}{\DD_a(\lambda)}
+    &\ge \frac{kN}{2b} - 2Ht\log b -\log(b!)-b\log(e(a+1))\\
+    &\ge \frac{kN}{2b} - (2e^{C_1r}+4)b(\log b)^2 .
+\end{aligned}
+\]
+Here the positive lower bound in \cref{orbit} ensures the logarithm exists. Since $N\ge E_h$, our choice of $C_0$ makes the loss at most $kN/(4b)$. All constants are independent of the shape and of the two powers.
+\end{proof}
+
+\begin{proof}[Proof of \cref{A}]
+Take $h=\lceil e^{\sqrt{\log b}}\rceil$. Since $N\le ab\le b^2$ and $k\le b$, the hypothesis ensures that both $k$ and $a$ are at least $h$ for large $C$ and $b$. Then
+\[
+       k E_h\ge kN-kbh\ge b^2\big(e^{C\sqrt{\log b}}-h\big).
+\]
+Here $r\le6\sqrt{\log b}+1$. Taking $C=7C_0+4$ gives the hypothesis of \cref{B} for all sufficiently large $b$.
+\end{proof}
+
+\subhead{A polynomial height cutoff}
+For each fixed $0<\alpha<1$, take $h=\lceil b^\alpha\rceil\le\min(a,k)$. Then $r\le\lceil6/\alpha\rceil$. Consequently the sufficient condition becomes $kE_h\ge C_\alpha b^2(\log b)^2$, with a constant depending only on $\alpha$.
+
+\newpage
+\section{What remains for the ordinary conjecture}\label{remaining}
+
+\subhead{A restriction on any counterexample}
+Suppose $b$ is sufficiently large and $f_{a,b}(\lambda)>f_{b,a}(\lambda)$. By \cref{A},
+\[
+              N_b(\lambda)<\frac{b^2}{k}e^{C\sqrt{\log b}} .
+\]
+Let $s=\lfloor (b/k)e^{C\sqrt{\log b}}\rfloor$. Only the first $s$ rows can have length at least $b$, since each such row contributes $b$ to $N_b$. All lower rows are counted in full. Hence
+\[
+             \sum_{i>s}\lambda_i<\frac{b^2}{k}e^{C\sqrt{\log b}} .
+\]
+For $k\ge c b$ with fixed $c>0$, this is a bound of $b^{1+o(1)}$ boxes below $b^{o(1)}$ rows. For $k\ge b^\beta$ with fixed $0<\beta<1$, it gives at most $b^{2-\beta+o(1)}$ boxes below $b^{1-\beta+o(1)}$ rows.
+
+\subhead{Rectangles with positive source multiplicity}
+Let $n$ tend to infinity through even integers, $a=n^3$, $b=a+n^2$, and take $\lambda=(b^a)$. Here $N=ab$ and $k=n^2$, so \cref{A} applies eventually. In the source the determinant of the $a$ old slots to the power $b$ is symmetric since $b$ is even. It is the unique highest vector up to scale, since $\DD_a(\lambda)=1$. Thus
+\[
+                  f_{a,b}(\lambda)=1,\qquad
+                  f_{b,a}(\lambda)\ge \exp(n^5/4).
+\]
+The gap divided by $a$ tends to zero in this family.
+
+\subhead{Two limitations}
+The separation argument pays for all $b!$ orderings, and the row supports require enough distinct incidence patterns for all the slots. For a shape with only a few long rows, the dimension gain in \eqref{gain} can be too small for these costs. For fixed $k$, even $N=b^2$ would fail the hypothesis of \cref{A}. Neither case is resolved by this draft.
+
+\newpage
+\section{Counting the remaining shapes}\label{count}
+
+Let $\mathcal S$ consist of the partitions of $ab$ with $f_{a,b}(\lambda)>0$. Let $\mathcal U$ be those in $\mathcal S$ that fail the sufficient condition of \cref{A}. This counts all the shapes left undecided by that test, including any for which the comparison might follow by other means.
+
+\begin{main}\label{C}
+Suppose $a\ge c b$ and $b-a\ge b^\beta$ for fixed $0<c,\beta<1$. Then
+\[
+ \frac{|\mathcal U|}{|\mathcal S|}\le e^{-\Omega(b)},\qquad
+ \frac{\sum_{\mathcal U} f_{a,b}(\lambda)}
+      {\sum_{\mathcal S} f_{a,b}(\lambda)}\le e^{-\Omega(b^2)} .
+\]
+The second bound also holds when each multiplicity is weighted by $\DD_a(\lambda)$, giving the corresponding fraction of the dimension of $\Sym^a(\Sym^b\C^a)$.
+\end{main}
+
+\begin{proof}
+Write $T=b^2 e^{C\sqrt{\log b}}/k\le b^{2-\beta+o(1)}$ and $s=\lfloor T/b\rfloor$. As in \cref{remaining}, every shape in $\mathcal U$ has at most $T$ boxes below the first $s$ rows. Thus
+\[
+           |\mathcal U|\le (ab+1)^s e^{3\sqrt T}
+                              \le \exp(b^{1-\beta/2+o(1)}).
+\]
+Indeed the number of partitions of size at most $T$ is bounded by $e^{\sqrt T}\prod_{j\ge1}(1-e^{-j/\sqrt T})^{-1}$. The logarithm of the product is
+$\sum_{l\ge1}1/(l(e^{l/\sqrt T}-1))\le\sqrt T\sum_{l\ge1}l^{-2}\le2\sqrt T$.
+
+For a lower bound on $|\mathcal S|$, put $m=\lfloor a/2\rfloor$. Take any subset of $2,4,\ldots,2m$ as the distinct lower row lengths. Fill the first row to obtain total size $ab$. This is a partition for large $a$ since the lower rows sum to at most $m(m+1)$. It has at most $a$ rows and $\lambda_2\le a\le b$, with missing parts set equal to zero.
+
+Take the product of leading minors of sizes $i\ge2$ with exponents $\lambda_i-\lambda_{i+1}$. These exponents are even. Each of the $a$ slots has degree at most $\lambda_2$, so complete its degree to $b$ with powers of its first coordinate. This gives the prescribed weight. Average over the slots. With all first coordinates positive and the minors generically nonzero, every term is positive. Thus $|\mathcal S|\ge2^m$, proving the first estimate.
+
+\newpage
+\subhead{Bounding multiplicities in the remaining shapes}
+Weyl's formula gives
+\[
+     \DD_a(\lambda)
+       \ \le\ \prod_{i=1}^a\binom{\lambda_i+a-1}{a-1}
+       \ \le\ (ab+a)^{N_b(\lambda)}.
+\]
+For the first inequality discard the subtractions of $\lambda_j$ in the numerators and extend each row's product to $a-1$ factors. For the second use the smaller of the two binomial exponents $\lambda_i$ and $a-1$. As $f_{a,b}(\lambda)\le\DD_a(\lambda)$ and $N_b(\lambda)<T$ on $\mathcal U$, both the unweighted and weighted numerator are at most
+\[
+                     |\mathcal U|(ab+a)^{2T}=\exp(o(b^2)).
+\]
+
+\subhead{The size of the full source}
+Let $M=\binom{a+b-1}{b}$. Then
+\[
+  \sum_{\mathcal S}f_{a,b}(\lambda)\DD_a(\lambda)
+            =\binom{M+a-1}{a}\ge\frac{M^a}{a!}.
+\]
+To bound the unweighted sum from below, matrix Cauchy gives
+\[
+     \sum_{\rho\vdash ab}\DD_a(\rho)^2
+        =\binom{a^2+ab-1}{ab}
+        \le (ab+1)^a M^a .
+\]
+Indeed, decompose polynomials in an $a$-by-$a$ matrix by their $a$ column degrees. For any degree tuple $(d_i)$ the corresponding dimension is $\prod_i\binom{a+d_i-1}{d_i}$. This is maximized at $d_i=b$ by the decreasing ratio of successive binomial coefficients. There are at most $(ab+1)^a$ tuples.
+
+Consequently
+\[
+           \sum_{\mathcal S} f_{a,b}(\lambda)\ge
+                  \frac{M^{a/2}}{a!(ab+1)^{a/2}} .
+\]
+Since $M\ge\binom{2a-2}{a-1}\ge2^{a-1}$ and $a\ge cb$, the last expression is $\exp(\Omega(b^2))$. This proves both estimates.
+\end{proof}
+
+\subhead{Interpretation}
+In dimension $a$, the direct sum of the source isotypic components covered by \cref{A} admits an equivariant embedding into the target by semisimplicity. Its relative codimension is at most $e^{-\Omega(b^2)}$ in the range of \cref{C}. A single missing type with a multiplicity deficit would still matter for the full conjecture.
+\newpage
+\section{A six-slot calculation}\label{six}
+
+The following example tests the interpolation mechanism at small parameters. The large-parameter hypotheses are not required for this calculation. Take $a=5$, $b=6$ and write $[ijk]$ for the initial minor in columns $i,j,k$, with the same convention for other lengths. Put
+\[
+     P=[4][6][5][35][246][1245][1345][1236]^2 .
+\]
+Every slot has degree four. The coordinate weight is $\nu=(9,6,5,4)$.
+
+\subhead{A diagonal evaluation}
+Let the six row supports of $Q$ be
+\[
+                      456,\quad 34,\quad25,\quad136,\quad14,\quad16 .
+\]
+For $1\le i,j\le6$ set $Q_{ij}=2+7(i-1)+(j-1)^2$ on these supports and zero elsewhere. Exhausting the $720$ permutations gives $P(Q_\pi)\ne0$ exactly for the identity. Relabeling the product therefore gives the invertible matrix of \cref{orbit}. Since $\det Q=-222312060$, the complementary calculation can be checked on the same example.
+
+\subhead{One product already gives sixteen vectors}
+For a standard tableau $T$ of shape $\mu=(3,2,1)$ on $1,\ldots,6$, let $F_T$ be the product of its three column minors. There are sixteen such tableaux. The polynomials
+\[
+                   A_T(X)=\sum_{\pi\in\sg_6}P(X_\pi)F_T(X_\pi)
+\]
+are symmetric, of degree five per slot and weight $\lambda=\nu+\mu=(12,8,6,4)$. In this example all sixteen are independent.
+
+Here is a reproducible determinant certificate. Starting with $x_0=1$ take $x_j$ to be the least nonnegative residue of $16807x_{j-1}$ modulo $2147483647$. Fill sixteen $4$-by-$6$ matrices successively in row order with $x_j\bmod101$, beginning at $j=1$. Only the first four rows enter the polynomials. Use these matrices for the rows of the evaluation matrix and order the tableaux lexicographically by their row words, reading each row from the left starting with the top row. Exact integer elimination yields
+\[
+                       \det\big(A_T(X_i)\big)_{i,T}
+                               \equiv 133189\pmod{1000003}.
+\]
+A separate weight enumeration followed by Weyl alternation gives
+\[
+             f_{5,6}(12,8,6,4)=10,\qquad f_{6,5}(12,8,6,4)=23.
+\]
+The single-product rank here is stronger than the general simultaneous recovery statement. We use only the simultaneous statement in the asymptotic proof.
+\vfill
+\noindent{\small\color{navy}\textit{Research status.} This byline-free draft was developed with OpenAI Codex. It awaits independent mathematical review and a priority assessment. The accompanying finite checks exercise components of the construction. No formal proof verification is claimed.}
+\end{document}

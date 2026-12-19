@@ -1,0 +1,9 @@
+a b deficits excesses | S H lifted bonus T
+9 10 (3, 2) (5,) | 1 1 1 1 7
+9 10 (3, 2) (4, 1) | 1 1 1 1 11
+11 12 (3, 2) (5,) | 1 1 1 1 7
+11 12 (3, 2) (4, 1) | 1 1 1 1 11
+17 18 (5,) (5,) | 2 2 2 1 8
+16 18 (5,) (5,) | 2 2 2 1 124
+13 16 (5,) (5,) | 2 2 2 1 29271
+{'multirow grid': 309, 'one row each grid': 118, 'positive H fully lifted': 53, 'positive bonus': 30, 'strict scalar upper bound': 8, 'two independent extractions': 38}

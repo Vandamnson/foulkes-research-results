@@ -1,0 +1,19 @@
+d b c | shifted copies target
+1 22 6 | 1 18
+1 22 7 | 1 30
+1 22 8 | 1 59
+1 22 9 | 2 101
+1 22 10 | 3 183
+1 22 11 | 4 309
+1 22 12 | 7 539
+1 22 13 | 9 888
+1 22 14 | 13 1483
+d b c | shifted copies target
+2 24 13 | 1 775496
+2 24 14 | 2 1878021
+padding lists verified 8032
+B 1 replacement choices at least 2^6972
+B 3 replacement choices at least 2^19977
+B 10 replacement choices at least 2^63135
+B 40 replacement choices at least 2^236567
+B 100 replacement choices at least 2^564994

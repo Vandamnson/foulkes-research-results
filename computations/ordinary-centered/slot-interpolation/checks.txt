@@ -1,0 +1,7 @@
+Sparse and complementary survivors 1 1 of 720 det Q -222312060 P(Q) 2595573727718864162596551853056
+Unnormalized evaluation rank 16 determinant mod 1000003 133189
+Independent plethysm calculation (12, 8, 6, 4) (10, 23)
+Systems and representative sets 244536 28488
+Hitting-set search: tests, nonempty subsets, minimal supports 4500 63003 7
+Completed tests and slot counts 9901 [4551, 4551, 4551, 4551, 4551, 4551, 4551, 4551, 4550, 4550, 4550, 4550, 4550, 4550, 4550, 4550, 4550, 4550]
+Weyl comparisons and matrix Cauchy: partitions 950

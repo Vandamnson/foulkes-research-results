@@ -1,0 +1,17 @@
+200 gap schedules, verified transfer positions 2727100
+size 2 squarefree coefficient -2
+gap 2 block 0 Taylor supports 4 surviving 1
+gap 2 block 1 Taylor supports 1 surviving 1
+gap 2 block 2 Taylor supports 4 surviving 1
+gap 2 block 3 Taylor supports 1 surviving 1
+size 4 squarefree coefficient 576
+gap 3 block 0 Taylor supports 27 surviving 1
+gap 3 block 1 Taylor supports 9 surviving 1
+gap 3 block 2 Taylor supports 27 surviving 1
+gap 3 block 3 Taylor supports 1 surviving 1
+gap 4 block 0 Taylor supports 576 surviving 1
+gap 4 block 1 Taylor supports 16 surviving 1
+gap 4 block 2 Taylor supports 576 surviving 1
+gap 4 block 3 Taylor supports 16 surviving 1
+full average (roles preserved, coefficient) counts [((False, 0), 4800), ((True, 4), 240)]
+normalized coefficient 4 / 21
