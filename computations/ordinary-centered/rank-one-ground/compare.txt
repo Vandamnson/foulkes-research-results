@@ -1,0 +1,13 @@
+positive height defect 1 6 (1,) (2, 1) 0 0 1
+positive height defect 2 6 (1,) (2, 1) 0 0 1
+Direct kernels and mixed checks {'pairs': 101, 'direct pairs': 29, 'changed by nonlinear terms': 52, 'below full rank': 13, 'interior': 136, 'ordinary steps': 68, 'source step positive': 17, 'source step larger': 0, 'none': 62, 'height': 4, 'positive height defect': 2}
+Tie at 8 (5,) (4,) values, old, correction, type [(1, 0, 1, 'tie'), (4, 0, 3, 'tie')] kernel dimensions (2, 7)
+Tie at 10 (5,) (2,) values, old, correction, type [(0, 0, 1, 'tie'), (0, 0, 5, 'tie')] kernel dimensions (1, 5)
+For sigma=(3), theta=(5), c, source, target, increments
+6 2 3 2 3
+8 6 20 4 17
+10 7 44 1 24
+12 7 59 0 15
+14 7 65 0 6
+16 7 67 0 2
+18 7 68 0 1

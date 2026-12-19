@@ -1,0 +1,1 @@
+504 rational determinant comparisons, 126 nonzero, 126 negative
