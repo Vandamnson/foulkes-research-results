@@ -4,7 +4,15 @@ This repository collects Lean proofs and exact computations comparing the multip
 
 ## Research drafts on ordinary multiplicities
 
-The [new draft on adding sites](computations/ordinary-centered/polarized-quotient/Comparison.md) proposes the ordinary comparison for $b\ge a\ge2$ under the finite condition
+The [second-site draft](computations/ordinary-centered/second-site/Comparison.md) proposes a comparison without row-gap assumptions for $b\ge a\ge2$ when
+
+$$
+                  \lambda_2+\lambda_3\le a+\ell(\lambda)+1.
+$$
+
+A separate argument in the same draft allows a growing excess above $a+\ell(\lambda)$ when there is a gap between the third and fourth rows. It includes a strict family with positive source at $a=40s$, $b=a+1$ and excess $2s+2$. The [eight-page paper](computations/ordinary-centered/second-site/output/pdf/Second-site.pdf), [guide](computations/ordinary-centered/second-site/README.md) and [internal review](computations/ordinary-centered/second-site/REVIEW.md) give the hypotheses, the two constructions and exact checks. Independent review and formal verification are pending.
+
+The [earlier draft on adding sites](computations/ordinary-centered/polarized-quotient/Comparison.md) proposes the ordinary comparison for $b\ge a\ge2$ under the finite condition
 
 $$
                         \lambda_2+\lambda_3\le a+\ell(\lambda).

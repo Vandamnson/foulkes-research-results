@@ -1,0 +1,8 @@
+mixed parameter tests 1593 including quadratic 90 assignments 353493
+strict 40 excess 4 tail area 750 extra pair 41 20
+strict 80 excess 6 tail area 2938 extra pair 81 38
+strict 200 excess 12 tail area 18142 extra pair 201 92
+strict 400 excess 22 tail area 72282 extra pair 401 182
+strict 1200 excess 62 tail area 648842 extra pair 1201 542
+extra criterion (15, 13, 19, 12, 4) True
+extra criterion (18, 18, 23, 16, 6) False

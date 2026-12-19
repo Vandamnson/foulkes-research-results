@@ -1,6 +1,6 @@
 # Ordinary Foulkes multiplicities and degree caps
 
-[Adding sites](polarized-quotient/README.md) · [Redistribution](redistribution/README.md) · [Common factor](shared-factor/README.md) · [Sum bound](sum-bound/README.md) · [Review](sum-bound/REVIEW.md) · [Earlier manuscript through $3a$](triple-degree/output/pdf/Three-a.pdf)
+[Second site](second-site/README.md) · [Adding sites](polarized-quotient/README.md) · [Redistribution](redistribution/README.md) · [Common factor](shared-factor/README.md) · [Sum bound](sum-bound/README.md) · [Review](sum-bound/REVIEW.md) · [Earlier manuscript through $3a$](triple-degree/output/pdf/Three-a.pdf)
 
 For $b\ge a$ in characteristic zero, the ordinary question asks whether every partition $\lambda$ of $ab$ satisfies
 
@@ -10,7 +10,11 @@ $$
 
 This collection studies the inequality through polynomials symmetric in several vector arguments, called sites. Centering the sites removes simultaneous translations. The degree limit at each site is the remaining constraint in the multiplicity formula.
 
-**Status on 18 December 2026.** The new manuscripts propose partial results. They include internal review records and exact checks. The earlier drafts are included as a research archive with their recorded tests. Their arguments have different dependencies and have not all received a fresh line-by-line review. No independent mathematical certification or Lean verification is claimed for these papers. The unrestricted comparison remains open in this work. The drafts were developed with OpenAI Codex and have no assigned byline.
+**Status on 19 December 2026.** The new manuscripts propose partial results. They include internal review records and exact checks. The earlier drafts are included as a research archive with their recorded tests. Their arguments have different dependencies and have not all received a fresh line-by-line review. No independent mathematical certification or Lean verification is claimed for these papers. The unrestricted comparison remains open in this work. The drafts were developed with OpenAI Codex and have no assigned byline.
+
+## Two large site degrees
+
+The [second-site paper](second-site/Comparison.md) proposes the ordinary comparison through $\lambda_2+\lambda_3\le a+\ell(\lambda)+1$ with no assumption on the fourth row. Write $k=\lambda_2+\lambda_3-a-\ell(\lambda)$. For $k>0$ a simple additional range is $\lambda_3\le\ell(\lambda)$, $\ell(\lambda)-\lambda_4\ge5k$ and $\lambda_3-\lambda_4\ge3k$. The [guide](second-site/README.md) gives the more general criterion. The [reading copy](second-site/output/pdf/Second-site.pdf) illustrates the horizontal strips used to distinguish copies, and the [review](second-site/REVIEW.md) includes five exact tests. Three or more large site degrees can still contribute outside the proved ranges.
 
 ## A transfer that keeps both degree bounds
 

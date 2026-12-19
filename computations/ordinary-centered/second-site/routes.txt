@@ -1,0 +1,2 @@
+paths grouped by output {'B positive': 46048, 'paths': 64104, 'shapes': 765, 'slow': 16635, 'two equal top sites': 4938, 'z positive': 55797}
+most paths at one input shape (378, (42, 35, (56, 25, 10)))

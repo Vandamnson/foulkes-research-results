@@ -1,0 +1,5 @@
+polarizations {'checks': 2808, 'odd': 1320} zero control (7, 5, 3, 3)
+sides 6 5 {'H1 edge': 2, 'H2 edge': 1, 'beyond previous area': 14, 'exception': 1, 'labels': 16, 'positive input': 12, 'strict': 15}
+sides 7 5 {'H1 edge': 0, 'H2 edge': 0, 'beyond previous area': 7, 'labels': 16, 'positive input': 12, 'strict': 16}
+sides 8 5 {'H1 edge': 0, 'H2 edge': 0, 'beyond previous area': 1, 'labels': 16, 'positive input': 12, 'strict': 16}
+sides 7 6 {'H1 edge': 0, 'H2 edge': 1, 'beyond previous area': 15, 'exception': 1, 'labels': 65, 'positive input': 48, 'strict': 62}

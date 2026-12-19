@@ -1,0 +1,4 @@
+(8, 7, 0) {'capacity': 9, 'old paths': 146, 'paths': 15, 'used': 3, 'width exceeds cap': 12, 'x positive': 0, 'z positive': 0}
+(13, 12, 1) {'capacity': 138, 'old paths': 1811, 'paths': 99, 'used': 9, 'width exceeds cap': 15, 'x positive': 3, 'z positive': 3}
+(14, 13, 1) {'capacity': 138, 'old paths': 1811, 'paths': 99, 'used': 9, 'width exceeds cap': 0, 'x positive': 3, 'z positive': 3}
+(15, 14, 1) {'capacity': 138, 'old paths': 1811, 'paths': 99, 'used': 9, 'width exceeds cap': 0, 'x positive': 3, 'z positive': 3}

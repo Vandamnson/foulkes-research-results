@@ -1,0 +1,15 @@
+sides 7 8 tail (10, 5, 2, 2, 2, 2) source 19 target 164 B(j,i) 4 B(i,j) 39
+sides 7 8 tail (10, 5, 2, 2, 2, 1) source 57 target 319 B(j,i) 9 B(i,j) 53
+sides 7 8 tail (10, 5, 2, 2, 1, 1) source 59 target 236 B(j,i) 6 B(i,j) 23
+sides 7 8 tail (10, 5, 2, 1, 1, 1) source 24 target 70 B(j,i) 1 B(i,j) 2
+sides 7 8 tail (10, 5, 1, 1, 1, 1) source 3 target 6 B(j,i) 0 B(i,j) 0
+sides 7 8 tail (9, 6, 2, 2, 2, 2) source 18 target 161 B(j,i) 3 B(i,j) 35
+sides 7 8 tail (9, 6, 2, 2, 2, 1) source 54 target 308 B(j,i) 7 B(i,j) 43
+sides 7 8 tail (9, 6, 2, 2, 1, 1) source 54 target 223 B(j,i) 4 B(i,j) 16
+sides 7 8 tail (9, 6, 2, 1, 1, 1) source 20 target 64 B(j,i) 0 B(i,j) 1
+sides 7 8 tail (9, 6, 1, 1, 1, 1) source 2 target 5 B(j,i) 0 B(i,j) 0
+sides 7 8 tail (8, 7, 2, 2, 2, 2) source 11 target 96 B(j,i) 2 B(i,j) 20
+sides 7 8 tail (8, 7, 2, 2, 2, 1) source 31 target 186 B(j,i) 3 B(i,j) 24
+sides 7 8 tail (8, 7, 2, 2, 1, 1) source 31 target 138 B(j,i) 1 B(i,j) 8
+sides 7 8 tail (8, 7, 2, 1, 1, 1) source 13 target 42 B(j,i) 0 B(i,j) 0
+sides 7 8 tail (8, 7, 1, 1, 1, 1) source 2 target 4 B(j,i) 0 B(i,j) 0
