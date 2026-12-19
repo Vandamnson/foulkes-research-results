@@ -1,0 +1,12 @@
+b 8 diagonals 264 zero 1
+b 10 diagonals 892 zero 0
+b 12 diagonals 2673 zero 0
+b 14 diagonals 7327 zero 0
+b 16 diagonals 18770 zero 0
+b 10 first-order blocks 160
+b 12 first-order blocks 310
+b 14 first-order blocks 532
+b 16 first-order blocks 840
+b 18 first-order blocks 1248
+b 20 first-order blocks 1770
+b 30 first-order blocks 6580

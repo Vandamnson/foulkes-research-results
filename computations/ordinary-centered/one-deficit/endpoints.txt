@@ -1,0 +1,10 @@
+odd seed 5 2 0 () source 1 target 1
+odd seed 5 1 1 (2,) source 1 target 1
+odd seed 5 0 0 (2,) source 1 target 2
+odd seed 5 0 1 (3,) source 1 target 1
+odd seed 7 0 2 (3, 1) source 1 target 5
+b 4 labels 9 positive source 5 strict 0 positive ties 5 direct comparisons 9
+b 5 labels 16 positive source 4 strict 3 positive ties 3 direct comparisons 16
+b 6 labels 27 positive source 12 strict 16 positive ties 3 direct comparisons 27
+b 7 labels 42 positive source 5 strict 21 positive ties 1 direct comparisons 0
+b 8 labels 39 positive source 27 strict 36 positive ties 3 direct comparisons 0

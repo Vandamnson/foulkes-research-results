@@ -1,0 +1,7 @@
+b 8 profiles by dimension [13, 76, 93, 61, 21] total 264 without scalar 1
+b 10 profiles by dimension [28, 187, 271, 232, 133, 41] total 892 without scalar 0
+b 12 profiles by dimension [56, 412, 681, 678, 504, 266, 76] total 2673 without scalar 0
+b 14 profiles by dimension [103, 847, 1547, 1711, 1471, 1012, 502, 134] total 7327 without scalar 0
+b 16 profiles by dimension [184, 1648, 3283, 3923, 3709, 2957, 1927, 909, 230] total 18770 without scalar 0
+b 18 profiles by dimension [316, 3075, 6597, 8402, 8485, 7430, 5645, 3524, 1591, 384] total 45449 without scalar 0
+b 20 profiles by dimension [528, 5536, 12700, 17062, 18135, 16911, 14147, 10364, 6238, 2708, 626] total 104955 without scalar 0
