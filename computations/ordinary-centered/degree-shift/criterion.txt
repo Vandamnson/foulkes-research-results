@@ -1,0 +1,10 @@
+Area envelope, nonvacuous parameter tuples through height 1000 1166596
+strict family 1 Data(a=65, h=65, c=16, t0=49, g=1, p=8, f=3, u=1, d=256) A, B (432, 119) ratio 432/119
+strict family 2 Data(a=129, h=129, c=32, t0=97, g=1, p=17, f=11, u=4, d=1016) A, B (1334, 495) ratio 1334/495
+strict family 10 Data(a=641, h=641, c=160, t0=481, g=1, p=88, f=67, u=25, d=25240) A, B (28696, 12558) ratio 14348/6279
+strict family 100 Data(a=6401, h=6401, c=1600, t0=4801, g=1, p=885, f=704, u=268, d=2520400) A, B (2745980, 1259987) ratio 2745980/1259987
+strict family 500 Data(a=32001, h=32001, c=8000, t0=24001, g=1, p=4428, f=3532, u=1346, d=63002000) A, B (68426710, 31499937) ratio 68426710/31499937
+finite test Data(a=160, h=160, c=40, t0=120, g=1, p=29, f=18, u=6, d=2496) A, B (1715, 1271) passes True
+finite test Data(a=200, h=199, c=49, t0=150, g=3, p=16, f=9, u=2, d=3360) A, B (3555, 3366) passes True
+finite test Data(a=90, h=89, c=22, t0=68, g=4, p=13, f=7, u=2, d=452) A, B (390, 460) passes False
+finite test None A, B None passes False

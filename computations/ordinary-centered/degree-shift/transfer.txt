@@ -1,0 +1,7 @@
+R,y 5 2 input (6, 6) shift 1 receiver 5 dimension 168 rank 168
+R,y 6 4 input (8, 8) shift 2 receiver 6 dimension 315 rank 315
+R,y 4 3 input (6, 6, 6) shift 1 receiver 4 dimension 420 rank 420
+R,y 5 3 input (7, 8, 8) shift 1 receiver 5 dimension 2160 rank 2160
+R,y 3 3 input (6, 6) shift 2 receiver 4 dimension 112 rank 112
+R,y 7 5 input (9, 10) shift 2 receiver 6 dimension 880 rank 880
+R,y 5 0 input (3, 3) shift 1 receiver 7 dimension 60 rank 48

@@ -1,6 +1,6 @@
 # Ordinary Foulkes multiplicities and degree caps
 
-[Second site](second-site/README.md) · [Adding sites](polarized-quotient/README.md) · [Redistribution](redistribution/README.md) · [Common factor](shared-factor/README.md) · [Sum bound](sum-bound/README.md) · [Review](sum-bound/REVIEW.md) · [Earlier manuscript through $3a$](triple-degree/output/pdf/Three-a.pdf)
+[Moving equal degrees](degree-shift/README.md) · [Second site](second-site/README.md) · [Adding sites](polarized-quotient/README.md) · [Redistribution](redistribution/README.md) · [Common factor](shared-factor/README.md) · [Sum bound](sum-bound/README.md) · [Review](sum-bound/REVIEW.md) · [Earlier manuscript through $3a$](triple-degree/output/pdf/Three-a.pdf)
 
 For $b\ge a$ in characteristic zero, the ordinary question asks whether every partition $\lambda$ of $ab$ satisfies
 
@@ -11,6 +11,10 @@ $$
 This collection studies the inequality through polynomials symmetric in several vector arguments, called sites. Centering the sites removes simultaneous translations. The degree limit at each site is the remaining constraint in the multiplicity formula.
 
 **Status on 19 December 2026.** The new manuscripts propose partial results. They include internal review records and exact checks. The earlier drafts are included as a research archive with their recorded tests. Their arguments have different dependencies and have not all received a fresh line-by-line review. No independent mathematical certification or Lean verification is claimed for these papers. The unrestricted comparison remains open in this work. The drafts were developed with OpenAI Codex and have no assigned byline.
+
+## Moving equal degrees together
+
+The [degree shift paper](degree-shift/Comparison.md) proposes the comparison for $b>a\ge2$, $h=\ell(\lambda)\le a$ and $16(ab-\lambda_1)\max\{a-h+1,\min(b,\lambda_2)-a\}\le h^2$. At $h=a$ and $b=a+1$ the allowed area below the first row is $a^2/16$. An empty interval between degrees permits a group of arbitrarily many factors to transfer powers to one receiver. At full height the inverse count uses a forced sum of two degrees. The [reading copy](degree-shift/output/pdf/Degree-shift.pdf), [guide](degree-shift/README.md) and [internal review](degree-shift/REVIEW.md) include a strict family, a stronger finite criterion and five exact checks.
 
 ## Two large site degrees
 

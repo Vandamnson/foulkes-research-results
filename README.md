@@ -4,6 +4,15 @@ This repository collects Lean proofs and exact computations comparing the multip
 
 ## Research drafts on ordinary multiplicities
 
+The [degree shift draft](computations/ordinary-centered/degree-shift/Comparison.md) proposes a bound for $b>a\ge2$, $h=\ell(\lambda)\le a$ and $d=ab-\lambda_1$. With $Z=\max\{a-h+1,\min(b,\lambda_2)-a\}$, it gives
+
+$$
+           16Zd\le h^2\quad\Longrightarrow\quad
+                   [s_\lambda]h_a[h_b]\le [s_\lambda]h_b[h_a].
+$$
+
+At $b=a+1$ and $h=a$ this covers every shape with $d\le a^2/16$. The proof shifts equal site degrees together, allowing linearly many sites to attain the cap in a strict family. The [seven-page paper](computations/ordinary-centered/degree-shift/output/pdf/Degree-shift.pdf), [guide](computations/ordinary-centered/degree-shift/README.md) and [internal review](computations/ordinary-centered/degree-shift/REVIEW.md) give the construction and checks. Independent review and formal verification are pending.
+
 The [second-site draft](computations/ordinary-centered/second-site/Comparison.md) proposes a comparison without row-gap assumptions for $b\ge a\ge2$ when
 
 $$

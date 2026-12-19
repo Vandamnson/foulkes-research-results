@@ -1,0 +1,1 @@
+n=1, all 43680 minors, total degree 256 coefficient at simultaneous degree 132 mod 65537 = 64666

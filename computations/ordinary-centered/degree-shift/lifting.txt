@@ -1,0 +1,7 @@
+(4, 5, 3, 7, 3) {'C': 2, 'K': 2, 'blocks': 12, 'columns': 38, 'examples': 5, 'second top': 0, 'target high': 0, 'target tied': 0, 'upper': 4, 'upper strict': 2}
+(5, 6, 3, 9, 3) {'C': 4, 'K': 6, 'blocks': 25, 'columns': 136, 'examples': 8, 'second top': 0, 'target high': 1, 'target tied': 0, 'upper': 6, 'upper strict': 2}
+(6, 7, 3, 11, 3) {'C': 9, 'K': 18, 'blocks': 59, 'columns': 654, 'examples': 14, 'second top': 0, 'target high': 6, 'target tied': 0, 'upper': 12, 'upper strict': 3}
+(6, 8, 3, 10, 3) {'C': 2, 'K': 2, 'blocks': 12, 'columns': 38, 'examples': 5, 'second top': 0, 'target high': 0, 'target tied': 0, 'upper': 4, 'upper strict': 2}
+(5, 6, 4, 13, 2) {'C': 43, 'K': 64, 'blocks': 114, 'columns': 2135, 'examples': 23, 'second top': 5, 'target high': 19, 'target tied': 0, 'upper': 58, 'upper strict': 10}
+(6, 7, 4, 14, 2) {'C': 92, 'K': 159, 'blocks': 198, 'columns': 4624, 'examples': 30, 'second top': 4, 'target high': 71, 'target tied': 0, 'upper': 122, 'upper strict': 17}
+(7, 8, 4, 16, 2) {'C': 207, 'K': 402, 'blocks': 349, 'columns': 11884, 'examples': 39, 'second top': 5, 'target high': 223, 'target tied': 11, 'upper': 255, 'upper strict': 26}

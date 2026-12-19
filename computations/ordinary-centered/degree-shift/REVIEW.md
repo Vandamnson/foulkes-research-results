@@ -1,0 +1,33 @@
+# Internal review of the degree shift
+
+[Proof](Comparison.md) · [Reading copy](output/pdf/Degree-shift.pdf) · [Reproduction](README.md#reproduction)
+
+This record describes a self-review. The manuscript has no independent mathematical certification or Lean proof.
+
+## Mathematical audit
+
+1. **Comparison being proved.** The tail stays fixed as each side increases from $a$ to $b$. The diagonal term cancels and both increments are nonnegative. If $m\le a$ the cap increments vanish. The proof needs (4) only for $a<i\le\min(m,b)$. Its graph compares entire increments, including many possible original site counts. It gives no general comparison of each pair of mixed differences.
+
+2. **Direction of (6).** The top coefficient in one labeled position forgets the symmetry between that position and other sites of the same degree. This is safe for the upper bound on $C_i$. The leading terms use two filtrations, first the number of nonempty sites, then the sum of high degrees. All terms from differentiating a high site are lower in this order. Derivatives of linear low sites drop the support. The surviving equations use exactly the kernels modulo constants.
+
+3. **Exact target terms.** The fixed tail can occur in a product with a high multiset $\beta$ only through a residual type contained in $\mu$, even when one expands a virtual character. For $k=i-\ell(\beta)$, the argument gives $|\eta|+\eta_1\le (k-1)c$ separately for each such residual type. This includes the empty multiset. The Weyl calculation therefore involves two legal first rows. First cohomology vanishes by the one-cochain calculation, so the signed coefficient equals the kernel multiplicity. Without the area bound, replacing the signed character by kernels would require further proof.
+
+4. **Occupied sites.** A direct Pieri bound gives $j\ge h-1$ only. The estimate $P\le h-3$ gives $q\ge2$. At that point the length of $L_{q,c}$ is at most $q-1$ by the large-cap argument. This proves $j\ge h$, needed for the sharper inverse bound. The analogous length statement for a single site would fail on a linear bracket.
+
+5. **Commuting transfers.** Creation of linear brackets commutes with derivatives modulo constants. It preserves each fixed monomial in the higher low brackets, so the weight-string criterion applies on all components. In the next transfer the residual kernel is left alone. The ordered donor operators commute with each other, and their product respects permutations among equal donors. Every changed degree lands above $t$. All remaining degrees are at most $t$, and both new degrees are distinct and unoccupied. These facts identify the symmetric powers in the output. Arbitrary symmetrization after transferring between ordered factors would require a separate argument.
+
+6. **Repeated high entries.** An initial estimate treated the number of distinct large degrees and the number of transfers as interchangeable. That would undercount the contribution of repeated donors. In the revised proof $u$ counts every entry above $t_0$, and $v$ counts distinct entries at most $t_0$. The condition $P\le t_0-c$ guarantees that the combined list has its $k$th smallest degree at least $c+k$, including repeats in the upper group. This is the purpose of (9). Thus $L\le u$, and at least $J+(2-G)u$ ordered choices survive for each interval. The two endpoint values in (3) use this corrected count.
+
+7. **Reversing an edge.** For a fixed output and $t$, the number $L$ is known before choosing either new degree. For each fixed $j$ the sum is then known and two different unordered pairs with that sum cannot share a value. The count uses both orders. After deleting the pair, the value of $j$ can also be recovered from the sum, and then $q$ is known. Different cutoffs leading to the same output are counted on both sides of the estimate. Summing inequalities over edges avoids a simultaneous-injectivity claim.
+
+8. **Uniform and strict results.** For $m>a$ the quadratic hypothesis implies $h>16Z$. Thus the strict finite endpoint inequalities in Section 6 apply with the specified floor and ceiling. In (10) selecting $r$ sites forces each determinant to attain degree one on all those sites before taking powers. A complementary row for the constant column exists in each contributing determinant. The even powers give a nonzero polynomial by evaluation on real configurations. This proves $C_b>0$ for the family, which is enough for strictness.
+
+## Checks and scope
+
+* [Kernel calculations](lifting.txt) compare 769 blocks on 19,509 monomial columns with the full padded plethysms for 124 small shapes. The source upper bound is strict on 62 of them. The target formula agrees in every test. The total contribution with another top degree on the source side is 14, and the total target contribution with repeated high degrees is 11. The calculations use [bracket matrices](../polarized-quotient/singleton.py) and [Weyl alternation](../polarized-quotient/mixed.py). They test (6) under its area hypothesis, including examples outside the hypotheses of (4).
+* [Rank calculations](transfer.txt) use exact integer elimination on six two-letter maps, including equal groups and an initially empty receiver. All six have full column rank. For two donors of degree three and a receiver starting at five, transferring one from each gives rank 48 in dimension 60. This last test violates the size assumption and illustrates why the weight-string check is needed.
+* [Degree lists](profiles.txt) test 433,800 labeled edges from 348 input lists, with 36,032 choices moving an equal pair or larger equal group. A separate list has 16 sites at the cap and 30,976 choices. These tests verify only degree combinatorics. The displayed lists are not assumed to have positive multiplicity.
+* [Numerical bounds](criterion.txt) check 1,166,596 nonvacuous integer triples through height 1000 using the maximum allowed area. The test uses upper bounds for the three prefix counts. It also checks the strict family through $n=500$ and examples where the finite test succeeds or fails. A failed sufficient condition does not establish a counterexample.
+* [Leading coefficient](witness.txt) uses the first family member, $a=65$, $b=66$. Scale the first two sites by a single parameter on a moment curve. The degree-132 coefficient forces degree 66 at both of them. Computing all 43,680 minors and interpolating the sum modulo 65537 gives 64666, matching the direct leading coefficient. This tests one nonzero cap increment without evaluating the full multiplicities.
+
+The uniform result depends on the mathematical argument. The calculations test identities, implementation details and examples.

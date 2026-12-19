@@ -1,0 +1,6 @@
+(30, 30, 1, 2, 1) A,B 70 40 {'arcs': 2662, 'inputs': 24, 'max in': 16, 'min out': 100, 'shift': 294, 'tied shift': 0}
+(50, 49, 2, 2, 1) A,B 198 156 {'arcs': 21580, 'inputs': 75, 'max in': 52, 'min out': 260, 'shift': 1416, 'tied shift': 0}
+(120, 118, 3, 3, 2) A,B 1075 930 {'arcs': 272302, 'inputs': 165, 'max in': 62, 'min out': 1388, 'shift': 135332, 'tied shift': 15416}
+(120, 120, 4, 4, 2) A,B 465 372 {'arcs': 137256, 'inputs': 84, 'max in': 62, 'min out': 1392, 'shift': 75816, 'tied shift': 20616}
+illustration (120, (123, 124, 124)) (100, 73, 60, (60, 73, 119, 120, 120))
+16 top sites 513 choices 30976 A,B (18530, 7998)
