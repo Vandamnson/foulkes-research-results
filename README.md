@@ -12,6 +12,8 @@ $$
 
 The new argument uses relations between powers of site ideals and a supply of extra copies from two equal largest degrees. The [proof guide](computations/ordinary-centered/triple-degree/README.md) and [review record](computations/ordinary-centered/triple-degree/REVIEW.md) give the argument and its computational dependencies. Independent mathematical review and Lean verification are pending.
 
+Two follow-up notes address the unrestricted problem. The [rank formula](computations/ordinary-centered/pieri-cuts/README.md) tests a family of maps through the preceding degree for arbitrary partitions. The [kernel calculation](computations/ordinary-centered/first-collision/README.md) explains why the derivative formula changes beyond the displayed range. Neither establishes a further uniform bound.
+
 The [preceding draft](computations/ordinary-centered/next-derivative/README.md) treats $3a-1$. It identifies one summand missed by a partial polarization test and replaces it using two equal high degrees.
 
 The [cap separation manuscript](computations/ordinary-centered/cap-separation/output/pdf/Cap-separation.pdf) treats the range through $3a-2$ at every height. It separates the terms lost to the degree cap from the images of two polarizations. See its [proof guide](computations/ordinary-centered/cap-separation/README.md) and [review record](computations/ordinary-centered/cap-separation/REVIEW.md).

@@ -12,6 +12,12 @@ This collection studies the inequality through polynomials symmetric in several 
 
 **Status on 18 December 2026.** The new manuscripts propose partial results. They include internal review records and exact checks. The earlier drafts are included as a research archive with their recorded tests. Their arguments have different dependencies and have not all received a fresh line-by-line review. No independent mathematical certification or Lean verification is claimed for these papers. The unrestricted comparison remains open in this work. The drafts were developed with OpenAI Codex and have no assigned byline.
 
+## A rank question for arbitrary tails
+
+The [Pieri predecessor note](pieri-cuts/Pieri.md) gives an exact formula for the best rank of a family of maps with one free choice in the preceding degree. Its [path procedure](pieri-cuts/augment.py) increases the rank or identifies a subset that prevents an improvement. The proof does not require a bound on the tail size. A uniform proof that the optimal rank reaches the source dimension is missing. The [worked example](pieri-cuts/README.md) illustrates the distinction.
+
+The [transfer calculation](first-collision/Transfer.md) describes the new kernel that appears beyond the range of the derivative lemma. For a donor with $k$ free slots, it gives the exact multiplicities in the first possible transverse degree $k+1$ and a divisibility criterion in all degrees. The [cap corrections and double polarization](first-collision/README.md) explain what survives at $3a+1$. No comparison through that degree is claimed.
+
 ## A bound at every height
 
 The [latest draft](triple-degree/Comparison.md) proposes the comparison for $b\ge a\ge1$ when $ab-\lambda_1\le3a$. It gives a [description of relations among powers of site ideals](triple-degree/Powers.md) in a range where directness fails. A [bound on the loss](triple-degree/Detection.md) and a [replacement argument](triple-degree/Reserve.md) cover classes invisible to the partial test. At $(a,b)=(9,10)$ the multiplicity of $(63,11,8,8)$ increases from $7{,}727$ to $12{,}369$. The [review record](triple-degree/REVIEW.md) distinguishes the finite proof steps from the supporting checks.
