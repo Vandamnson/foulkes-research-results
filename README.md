@@ -14,6 +14,8 @@ The new argument uses relations between powers of site ideals and a supply of ex
 
 The follow-up notes address the unrestricted problem. The [rank formula](computations/ordinary-centered/pieri-cuts/README.md) tests a family of maps through the preceding degree for arbitrary partitions. The [kernel calculation](computations/ordinary-centered/first-collision/README.md) explains why the derivative formula changes beyond the displayed range. The [corner identities and trace test](computations/ordinary-centered/corner-weights/README.md) give a formula for the best rank of the Pieri construction using positive scalings. A uniform estimate proving injectivity is still missing.
 
+The [power-sum filtration](computations/ordinary-centered/moment-deformation/README.md) compares the individual orders of the two multiplicities. For a tail of height $h\ge2$ it gives an order-by-order comparison through tail degree $b+h$. The [determinant argument](computations/ordinary-centered/moment-deformation/Height.md) identifies the first relation at each height.
+
 The [preceding draft](computations/ordinary-centered/next-derivative/README.md) treats $3a-1$. It identifies one summand missed by a partial polarization test and replaces it using two equal high degrees.
 
 The [cap separation manuscript](computations/ordinary-centered/cap-separation/output/pdf/Cap-separation.pdf) treats the range through $3a-2$ at every height. It separates the terms lost to the degree cap from the images of two polarizations. See its [proof guide](computations/ordinary-centered/cap-separation/README.md) and [review record](computations/ordinary-centered/cap-separation/REVIEW.md).
