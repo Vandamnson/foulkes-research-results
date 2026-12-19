@@ -1,0 +1,5 @@
+parameter combinations 1488
+family n 1 area threshold met False old height test False
+family n 100000000 area threshold met False old height test False
+family n 10000000000 area threshold met True old height test False
+family n 100000000000000000000 area threshold met True old height test False

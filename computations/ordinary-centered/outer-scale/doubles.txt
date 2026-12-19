@@ -1,0 +1,2 @@
+individual swap identities 544 nonzero 496
+triple evaluations 22 nonzero 21

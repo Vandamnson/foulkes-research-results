@@ -1,0 +1,3 @@
+marks 1 inputs 180180 ambiguous outputs 15643 max actual fiber 4
+marks 2 inputs 280280 ambiguous outputs 23546 max actual fiber 4
+larger mixed lists 3600

@@ -4,6 +4,14 @@ This repository collects Lean proofs and exact computations comparing the multip
 
 ## Research drafts on ordinary multiplicities
 
+The [height-independent trace draft](computations/ordinary-centered/outer-scale/Comparison.md) proposes the ordinary comparison for every height and every $b\ge a\ge2$ when
+
+$$
+             \sum_{j\ge2}\lambda_j^2\le 10^{-60}a^3 .
+$$
+
+For sufficiently large $a$ the constant can be increased to $10^{-18}$. This covers every family with $\lambda_2=O(a)$ and $ab-\lambda_1=o(a^2)$ eventually. The [eleven-page paper](computations/ordinary-centered/outer-scale/output/pdf/Outer-scale.pdf), [guide](computations/ordinary-centered/outer-scale/README.md) and [review](computations/ordinary-centered/outer-scale/REVIEW.md) include a finite criterion with the larger constant, a simultaneous test for several degree-two sites and five exact checks. Independent review and formal verification are pending.
+
 The [pair trace paper](computations/ordinary-centered/pair-trace/Comparison.md) proposes the ordinary inequality for every $b\ge a\ge2$ under either of the following bounds, with $h=\ell(\lambda)$ and $\mu=(\lambda_2,\lambda_3,\ldots)$.
 
 $$

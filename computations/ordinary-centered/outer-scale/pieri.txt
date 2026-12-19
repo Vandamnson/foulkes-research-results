@@ -1,0 +1,3 @@
+one mark paths 760 max fiber 2
+two mark paths 44266 max fiber 4
+discarded pair spectral tests 5850
