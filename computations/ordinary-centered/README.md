@@ -16,6 +16,8 @@ This collection studies the inequality through polynomials symmetric in several 
 
 The [Pieri predecessor note](pieri-cuts/Pieri.md) gives an exact formula for the best rank of a family of maps with one free choice in the preceding degree. Its [path procedure](pieri-cuts/augment.py) increases the rank or identifies a subset that prevents an improvement. The proof does not require a bound on the tail size. A uniform proof that the optimal rank reaches the source dimension is missing. The [worked example](pieri-cuts/README.md) illustrates the distinction.
 
+The [corner identities](corner-weights/Corners.md) isolate smaller families of predecessors that detect the source and span the target. The [trace formula](corner-weights/Trace.md) recovers the optimal nullity by varying positive scalings. A value below one certifies injectivity for that shape. The [exact checks](corner-weights/README.md) also exhibit an obstruction to a fixed choice of source metric. The unrestricted estimate remains open.
+
 The [transfer calculation](first-collision/Transfer.md) describes the new kernel that appears beyond the range of the derivative lemma. For a donor with $k$ free slots, it gives the exact multiplicities in the first possible transverse degree $k+1$ and a divisibility criterion in all degrees. The [cap corrections and double polarization](first-collision/README.md) explain what survives at $3a+1$. No comparison through that degree is claimed.
 
 ## A bound at every height

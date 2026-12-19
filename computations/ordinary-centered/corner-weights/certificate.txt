@@ -1,0 +1,24 @@
+a b lambda 3 5 (9, 4, 2)
+nu A tr(R) weighted-source target
+(9, 3, 0) 11 14/45 14/81 52/135
+(9, 2, 1) 14 0 0 0
+(8, 4, 0) 17 28/297 28/243 89/270
+(8, 3, 1) 21 0 0 0
+(8, 2, 2) 23 7/45 119/405 17/45
+(7, 4, 1) 26 32/945 128/1701 104/945
+(7, 3, 2) 29 0 0 23/54
+(6, 4, 2) 33 4/35 12/35 13/35
+total 1 2
+a b shape 4 5 (16, 4, 0, 0) dimensions 2 2
+nonzero source blocks 4 plus signed 9 target 4
+source 204/247 28/39 0 140/57 target 204/65 56/65 0 0
+scalar rescaling: column rank 4, augmented rank 5
+trace bound with metric change 340781/586300
+a b lambda 4 5 (12, 6, 2, 0) dimensions 3 4
+unit scales 6474030401/6821288250
+integer square root scales 18 31 40 26 50 70 35 70 108 90 147 180
+scaled bound lies in 321 to 322 times 1/10000
+a b lambda 5 6 (22, 8, 0, 0, 0) dimensions 4 4
+unit scales 60570200881/43612536240
+integer square root scales 235 453 802 1309 1986 2809
+scaled bound lies in 727 to 728 times 1/10000

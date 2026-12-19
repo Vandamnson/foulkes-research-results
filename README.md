@@ -12,7 +12,7 @@ $$
 
 The new argument uses relations between powers of site ideals and a supply of extra copies from two equal largest degrees. The [proof guide](computations/ordinary-centered/triple-degree/README.md) and [review record](computations/ordinary-centered/triple-degree/REVIEW.md) give the argument and its computational dependencies. Independent mathematical review and Lean verification are pending.
 
-Two follow-up notes address the unrestricted problem. The [rank formula](computations/ordinary-centered/pieri-cuts/README.md) tests a family of maps through the preceding degree for arbitrary partitions. The [kernel calculation](computations/ordinary-centered/first-collision/README.md) explains why the derivative formula changes beyond the displayed range. Neither establishes a further uniform bound.
+The follow-up notes address the unrestricted problem. The [rank formula](computations/ordinary-centered/pieri-cuts/README.md) tests a family of maps through the preceding degree for arbitrary partitions. The [kernel calculation](computations/ordinary-centered/first-collision/README.md) explains why the derivative formula changes beyond the displayed range. The [corner identities and trace test](computations/ordinary-centered/corner-weights/README.md) give a formula for the best rank of the Pieri construction using positive scalings. A uniform estimate proving injectivity is still missing.
 
 The [preceding draft](computations/ordinary-centered/next-derivative/README.md) treats $3a-1$. It identifies one summand missed by a partial polarization test and replaces it using two equal high degrees.
 

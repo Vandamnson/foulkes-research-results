@@ -1,0 +1,13 @@
+a b shape 3 5 (9, 4, 2) dimensions 1 2
+nonzero source blocks 5 plus signed 1 target 6
+source 20/27 7/9 40/27 target 44/27 7/9 16/27
+a b shape 3 7 (12, 6, 3) dimensions 1 3
+nonzero source blocks 6 plus signed 0 target 8
+source 60/77 6/7 15/11 target 120/77 6/7 45/77
+a b shape 4 5 (16, 4, 0, 0) dimensions 2 2
+nonzero source blocks 4 plus signed 9 target 4
+source 204/247 28/39 0 140/57 target 204/65 56/65 0 0
+a b shape 4 6 (16, 4, 4, 0) dimensions 2 4
+nonzero source blocks 5 plus signed 10 target 5
+source 108/133 0 12/7 28/19 target 18/7 0 10/7 0
+verified all Gram entries, raw extraction scales and the mixed moment
