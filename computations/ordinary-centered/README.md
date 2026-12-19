@@ -1,6 +1,6 @@
 # Ordinary Foulkes multiplicities and degree caps
 
-[A transfer action](binary-strings/README.md) · [Absorbing the correction](binary-correction/README.md) · [Exact stabilization](binary-stability/README.md) · [Moving a row and more](rectangle-window/README.md) · [Exterior powers and long rows](exterior-rectangle/README.md) · [One short row](one-deficit/README.md) · [Veronese transfers](veronese-transfer/README.md) · [Nonlinear sites](nonlinear-sites/README.md) · [Height-independent bound](outer-scale/README.md) · [Pair traces](pair-trace/README.md) · [Moving equal degrees](degree-shift/README.md) · [Second site](second-site/README.md) · [Adding sites](polarized-quotient/README.md) · [Redistribution](redistribution/README.md) · [Common factor](shared-factor/README.md) · [Sum bound](sum-bound/README.md) · [Review](sum-bound/REVIEW.md) · [Earlier manuscript through $3a$](triple-degree/output/pdf/Three-a.pdf)
+[All deficit rows](binary-rows/README.md) · [A transfer action](binary-strings/README.md) · [Absorbing the correction](binary-correction/README.md) · [Exact stabilization](binary-stability/README.md) · [Moving a row and more](rectangle-window/README.md) · [Exterior powers and long rows](exterior-rectangle/README.md) · [One short row](one-deficit/README.md) · [Veronese transfers](veronese-transfer/README.md) · [Nonlinear sites](nonlinear-sites/README.md) · [Height-independent bound](outer-scale/README.md) · [Pair traces](pair-trace/README.md) · [Moving equal degrees](degree-shift/README.md) · [Second site](second-site/README.md) · [Adding sites](polarized-quotient/README.md) · [Redistribution](redistribution/README.md) · [Common factor](shared-factor/README.md) · [Sum bound](sum-bound/README.md) · [Review](sum-bound/REVIEW.md) · [Earlier manuscript through $3a$](triple-degree/output/pdf/Three-a.pdf)
 
 For $b\ge a$ in characteristic zero, the ordinary question asks whether every partition $\lambda$ of $ab$ satisfies
 
@@ -11,6 +11,10 @@ $$
 This collection studies the inequality through polynomials symmetric in several vector arguments, called sites. Centering the sites removes simultaneous translations. The degree limit at each site is the remaining constraint in the multiplicity formula.
 
 **Status on 19 December 2026.** The new manuscripts propose partial results. They include internal review records and exact checks. The earlier drafts are included as a research archive with their recorded tests. Their arguments have different dependencies and have not all received a fresh line-by-line review. No independent mathematical certification or Lean verification is claimed for these papers. The unrestricted comparison remains open in this work. The drafts were developed with OpenAI Codex and have no assigned byline.
+
+## An alternating formula for all deficit rows
+
+At odd $b=a+1$ the [draft](binary-rows/Comparison.md) proposes the comparison for $M\le b+K$ moved boxes and $b\ge8K+18$, or $b\ge8K+10$ if $\lambda_a=0$. The [paper](binary-rows/output/pdf/Binary-rows.pdf) expresses both differences from the limits at $\lambda_a\le2$ by an alternating sum of spin counts and terms for the finite number of sites. A determinant substitution handles a family with unbounded loss. For $(11,6,3,0)$ the first spin count is already larger than the whole stable target. See the [guide](binary-rows/README.md) and the [internal review](binary-rows/REVIEW.md) for the precise statements and three reproducible checks.
 
 ## A transfer action on the finite correction
 

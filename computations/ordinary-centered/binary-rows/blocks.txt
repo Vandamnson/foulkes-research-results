@@ -1,0 +1,2 @@
+706 polynomial checks, 566 with multiple brackets, 46267 terms
+All three shear derivatives vanish and every leading part agrees.
