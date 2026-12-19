@@ -1,0 +1,7 @@
+81398 extra monomials balanced with a bracket outside the source image
+s=1 onset=11   (A,B)=(2, 17)
+s=2 onset=15   (A,B)=(3, 122)
+Universal moment equations below the necessary linear degree
+d=2 m=4 n=2   equations= 5 multipliers= 2   inconsistent (outside range)
+d=2 m=6 n=4   equations= 7 multipliers= 3   inconsistent (outside range)
+d=3 m=4 n=6   equations=120 multipliers=103   inconsistent (outside range)

@@ -1,0 +1,8 @@
+163 mixed comparisons, 28 also by direct plethysm
+82 in exact range, 1 below the coarse onset
+26 at b=2w-1, 17 with a one-copy loss, 56 below that edge
+b=7 sigma=(1,) theta=(3,)   (S,T,A,B)=(1, 2, 1, 3)
+b=7 sigma=(2,) theta=(2,)   (S,T,A,B)=(1, 6, 1, 7)
+b=5 sigma=(2,) theta=(1,)   (S,T,A,B)=(1, 1, 1, 2)
+b=7 sigma=(1, 1) theta=(2,)   (S,T,A,B)=(0, 0, 0, 0)
+b=3 sigma=() theta=(2,)   (S,T,A,B)=(1, 1, 1, 2)

@@ -1,0 +1,19 @@
+# Review record
+
+Internal review of [Exact stabilization at adjacent odd widths](Comparison.md), 19 December 2026. The manuscript is a research proposal awaiting independent review. The checks concern ordinary characteristic-zero multiplicities. They do not establish a rank assertion for the canonical map.
+
+## Points checked in the proof
+
+* The reference is $c=b+1$ even. Exactly one row, the last, is omitted when forming $\sigma$. The $q=1$ extra zero row in the target supplies the additional leading part $c$. The site numbers are $c-2$ and $c-1$. The dual mixed convention agrees with [the matrix model](../rectangle-window/Comparison.md#2-matrix-and-polynomial-models).
+* In (8) the cross factor for the two positive alphabets uses $Z\otimes H^*$, while the contractions use $H\otimes X$ and $Z\otimes X$. The auxiliary $\operatorname{Sym}^e H$ is included once. The scalar degree $Dk+v-h+e=Dk+2$ accounts for the contragredient weights, including negative ones.
+* The cancellation yielding (10) takes place after restriction to $K_D$, summing all site counts first. It need not hold at a fixed number of nonground modes. Restricting to $w\le b$ in (12) keeps all binary counts and bounds their midpoints by $c$. Thus the alternating tail starts at $c+2$, the first excluded even part, and the extracted power is $2w-c$.
+* The rescaling for the correction multiplies $Z$ by $z$, $X$ by $z^3$ and the auxiliary term by $z^e$. The exponents add to $h+3v+e=2w+2$. The two linear cancellations leave the negative numerator $1-z^2 Z_i$ and both factors for $X_j$. The first-row bound follows for each summand by Pieri even though the whole series is signed.
+* At the first loss $w\ge2$ and $b=2w-1\ge w+1$. If the source limit is zero there is nothing to compare. Otherwise the one-letter cases obey $v\ge1$, $v-2\le h\le2v$. Each additional witness in Section 5 uses a bracket absent from the entire binary injection, and the swap preserves this property. At $h=1$, $v=3$ the second bracket has small bidegree $(0,2)$. An initial transcription as $(1,2)$ in the test script failed its degree check and was corrected to agree with the proof.
+* In Section 6 the sharper constants follow from $v=M-r\le3K+4+e$, hence $2w-1\le12K+11+6e$. The only use of the [transfer argument](../disjoint-transfer/Surplus.md) in the new comparison is to cover $e\ge3$ in the corollary. The direct equality and correction formulas use [mixed Cauchy](../mixed-center/Mixed.md). The binary injection is the one in [Product](../reverse-growth/Product.md).
+* Section 7 tests the earlier projection on the product of the row sums to the $m$th power. The chosen right circle preserves Haar measure. Every degree-$dn$ multiplier has lowest possible circle weight at least $-dn$. The argument needs even $m+n$ for the monomial subgroup average to be one. It proves necessity for all-input recovery only.
+
+## Evidence and limits
+
+[The orbit calculation](orbits.py) counts balanced monomials and fixed monomials under the swap, then uses Weyl differences on the two smaller alphabets. This differs from the direct and mixed cycle computations. [The correction calculation](correction.py) expands (11) by truncated geometric series, letting the zero-cost letters fill the remaining weights. It compares with the difference of the orbit count and the mixed multiplicity. The two checks overlap and their sample counts are not additive.
+
+[The boundary script](boundary.py) verifies the degrees and a distinguishing bracket for each witness in a finite grid, also computing the two limiting pairs from (7). Its three rational moment systems test the strict obstruction while meeting the separate quadratic bound. See [the saved records and commands](README.md#reproduction). No finite grid verifies the general assertions or bounds the sign of the ordinary comparison outside the proved ranges.

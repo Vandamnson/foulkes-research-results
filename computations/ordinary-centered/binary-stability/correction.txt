@@ -1,0 +1,6 @@
+112 exact coefficient comparisons
+L=0   checked=26 nonzero=17
+L=2   checked=28 nonzero=26
+L=4   checked=32 nonzero=32
+L=6   checked=20 nonzero=20
+L=8   checked=6 nonzero=6
