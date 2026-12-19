@@ -1,6 +1,6 @@
 # Ordinary Foulkes multiplicities and degree caps
 
-[Latest manuscript](cap-separation/output/pdf/Cap-separation.pdf) · [Proof and checks](cap-separation/README.md) · [Review record](cap-separation/REVIEW.md)
+[Latest manuscript](next-derivative/output/pdf/One-more-box.pdf) · [Proof and checks](next-derivative/README.md) · [Review record](next-derivative/REVIEW.md)
 
 For $b\ge a$ in characteristic zero, the ordinary question asks whether every partition $\lambda$ of $ab$ satisfies
 
@@ -13,6 +13,10 @@ This collection studies the inequality through polynomials symmetric in several 
 **Status on 18 December 2026.** The new manuscripts propose partial results. They include internal review records and exact checks. The earlier drafts are included as a research archive with their recorded tests. Their arguments have different dependencies and have not all received a fresh line-by-line review. No independent mathematical certification or Lean verification is claimed for these papers. The unrestricted comparison remains open in this work. The drafts were developed with OpenAI Codex and have no assigned byline.
 
 ## A bound at every height
+
+The [extension through $3a-1$](next-derivative/Comparison.md) proposes ordinary comparison for $b\ge a\ge1$ when $ab-\lambda_1\le3a-1$. It analyzes the first [missing class](next-derivative/Obstruction.md) in a partial polarization test and [replaces that summand](next-derivative/Detection.md). A [four-site argument](next-derivative/Four.md) separates the high degrees at later steps. For $(a,b)=(9,10)$ the multiplicity of $(64,11,8,7)$ increases from $11{,}373$ to $17{,}463$. The [review record](next-derivative/REVIEW.md) explains the finite table for $a\le8$ and the additional checks.
+
+## The preceding degree
 
 The [cap separation manuscript](cap-separation/output/pdf/Cap-separation.pdf) proposes the comparison for $b\ge a\ge1$ when
 
@@ -79,7 +83,13 @@ Some of the reference directories contain only the material needed by the archiv
 
 ## Reproduction
 
-From this directory, run the following command with Python 3.10 or newer and assertions enabled. It verifies the new manifest and repeats all ten checks in the cap separation paper.
+From this directory, run the following command with Python 3.10 or newer and assertions enabled. It verifies the new manifest and repeats twelve checks in the extension. Add the optional flag described in the [guide](next-derivative/README.md) for the larger orbit calculation.
+
+~~~sh
+python3 -B next-derivative/reproduce.py --jobs 2
+~~~
+
+To repeat the ten checks in the cap separation paper, run the following.
 
 ~~~sh
 python3 -B cap-separation/reproduce.py --jobs 2

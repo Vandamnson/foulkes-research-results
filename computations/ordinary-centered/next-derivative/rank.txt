@@ -1,0 +1,18 @@
+paired derivative and endpoint counts p=7..1000
+map n excess Y columns source kernel rank
+double 8 4 8 42 42 0 42
+double 8 4 10 47 47 0 47
+derivative 8 4 2 146 115 0 115
+derivative 8 4 3 267 212 0 212
+derivative 8 4 4 432 345 0 345
+double 9 5 9 72 72 0 72
+double 9 5 11 83 83 0 83
+derivative 9 5 2 271 222 0 222
+derivative 9 5 3 521 430 0 430
+derivative 9 5 4 884 734 0 734
+double 10 6 10 180 180 0 180
+double 10 6 13 210 210 0 210
+derivative 10 6 2 485 404 0 404
+derivative 10 6 3 976 821 0 821
+derivative 10 6 4 1726 1463 0 1463
+derivative 8 4 8 1175 945 5 940

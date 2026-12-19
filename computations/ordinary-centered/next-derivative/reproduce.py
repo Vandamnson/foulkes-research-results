@@ -1,0 +1,47 @@
+"""Verify the submitted files and replay each calculation with assertions enabled."""
+from argparse import ArgumentParser
+from concurrent.futures import ThreadPoolExecutor
+from hashlib import sha256
+from pathlib import Path
+from subprocess import check_output
+import sys
+
+here=Path(__file__).resolve().parent
+root=here.parent
+tests=('rank','comparison','full_ideal','finite','allocation','apolar',
+       'detect','witness','graphs','replace','width','audit')
+
+def replay(name):
+    result=check_output([sys.executable,'-B',name+'.py'],cwd=here)
+    expected=(here/(name+'.txt')).read_bytes()
+    if result!=expected:
+        raise RuntimeError('Transcript mismatch for '+name)
+    print(name,'matched',flush=True)
+
+def main():
+    if not __debug__:sys.exit('Run without Python optimization.')
+    parser=ArgumentParser(description=__doc__)
+    parser.add_argument('--jobs',type=int,choices=(1,2,3),default=1)
+    parser.add_argument('--hashes-only',action='store_true',help='Verify the files without rerunning the tests.')
+    parser.add_argument('--extended',action='store_true',help='Also rerun the six orbit tests with a C++17 compiler.')
+    args=parser.parse_args()
+    chosen=tests+('extended',) if args.extended else tests
+    rows=(here/'SHA256SUMS').read_text().splitlines()
+    checked=set()
+    for row in rows:
+        h,rel=row.split('  ')
+        file=(root/rel).resolve()
+        if not file.is_relative_to(root) or file in checked:sys.exit('Invalid path '+rel)
+        if sha256(file.read_bytes()).hexdigest()!=h:sys.exit('Hash mismatch for '+rel)
+        checked.add(file)
+    required={here/(t+s) for t in tests+('extended',) for s in ('.py','.txt')}
+    required.update(here/name for name in ('Comparison.md','Detection.md','Next.md','reduction.cpp',
+          'Four.md','Obstruction.md','output/pdf/One-more-box.pdf'))
+    if not required<=checked:sys.exit('Incomplete test manifest.')
+    print('Verified',len(rows),'files',flush=True)
+    if args.hashes_only:return
+    with ThreadPoolExecutor(max_workers=args.jobs) as pool:
+        for result in pool.map(replay,chosen):pass
+    print('Reproduced',len(chosen),'transcripts.',flush=True)
+
+if __name__=='__main__':main()

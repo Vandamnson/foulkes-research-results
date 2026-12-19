@@ -1,0 +1,9 @@
+small tails comparisons equal strict 708 2678 300 2378
+increments cost demand flat 4201 2651 272 399
+example 9 10 (64, 11, 8, 7) 11373 17463 6090
+example 10 11 (81, 12, 9, 8) 61047 87477 26430
+orbit tests 6
+graphs total requiring-reduction 850374 36686
+apolar ambient kernel products span 38066 24697 134535 24697
+derivative weights columns source kernel rank 10 6883 5691 5 5686
+double weights columns source kernel rank 6 634 634 0 634

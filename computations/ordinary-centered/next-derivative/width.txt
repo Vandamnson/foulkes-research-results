@@ -1,0 +1,5 @@
+width a tails equality nonzero-kernel
+width 7 13 0 2
+width 8 15 0 3
+width 9 18 0 3
+width 10 21 0 4

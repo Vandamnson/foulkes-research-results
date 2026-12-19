@@ -1,0 +1,11 @@
+prime 1000003
+p double-count high-degree ambient-weight image-weight strips
+9 3 3 6 4 16
+10 2 4 4 3 18
+11 3 4 6 4 20
+12 2 5 4 3 22
+13 3 5 6 4 24
+14 2 6 4 3 26
+511 3 254 6 4 1020
+512 2 255 4 3 1022
+p=9..512 multiplicity and strip checks 261576

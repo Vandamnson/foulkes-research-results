@@ -4,15 +4,17 @@ This repository collects Lean proofs and exact computations comparing the multip
 
 ## Research drafts on ordinary multiplicities
 
-The [new manuscript](computations/ordinary-centered/cap-separation/output/pdf/Cap-separation.pdf) proposes the comparison for **every height** when
+The [latest draft](computations/ordinary-centered/next-derivative/output/pdf/One-more-box.pdf) proposes the comparison for **every height** when
 
 $$
-                 ab-\lambda_1\le 3a-2,\qquad b\ge a\ge1 .
+                 ab-\lambda_1\le 3a-1,\qquad b\ge a\ge1 .
 $$
 
-The argument separates the terms lost to the degree cap from the images of two polarizations. It compares individual increments for $a\ge7$ and uses a finite calculation in smaller degrees. The [proof guide](computations/ordinary-centered/cap-separation/README.md) and [review record](computations/ordinary-centered/cap-separation/REVIEW.md) explain the ten reproducible checks and their limits.
+A partial polarization test misses one irreducible summand in the new degree. The proposed proof replaces it using two sites of equal high degree. The [proof guide](computations/ordinary-centered/next-derivative/README.md) and [review record](computations/ordinary-centered/next-derivative/REVIEW.md) cover the uniform argument for $a\ge9$, the 2,678 finite comparisons for smaller degrees and the additional checks. Independent mathematical review and Lean verification are pending.
 
-The [earlier one-site manuscript](computations/ordinary-centered/block-restriction/output/pdf/One-free-site.pdf) reaches this boundary at height $a$. It includes a [strict family](computations/ordinary-centered/block-restriction/README.md) and an [exact reduction for adjacent degrees](computations/ordinary-centered/block-restriction/Adjacent.md).
+The [cap separation manuscript](computations/ordinary-centered/cap-separation/output/pdf/Cap-separation.pdf) treats the range through $3a-2$ at every height. It separates the terms lost to the degree cap from the images of two polarizations. See its [proof guide](computations/ordinary-centered/cap-separation/README.md) and [review record](computations/ordinary-centered/cap-separation/REVIEW.md).
+
+The [earlier one-site manuscript](computations/ordinary-centered/block-restriction/output/pdf/One-free-site.pdf) reaches $3a-2$ at height $a$. It includes a [strict family](computations/ordinary-centered/block-restriction/README.md) and an [exact reduction for adjacent degrees](computations/ordinary-centered/block-restriction/Adjacent.md).
 
 The [polarized products manuscript](computations/ordinary-centered/critical-kernel/output/pdf/Critical-kernel.pdf) proposes the comparison for **all** shapes with $L\le 2a+3$ for $b\ge a\ge2$. Its [review](computations/ordinary-centered/critical-kernel/REVIEW.md) describes the finite rank calculations used in that argument.
 
