@@ -1,0 +1,8 @@
+10^20 runs=18 L=4141754931480 K=2947..165051 high<=6 batches<=4
+  baseline=2070877465740 tests for the strict family passed
+10^24 runs=18 L=34514624429007516 K=3536..198060 high<=6 batches<=4
+  baseline=17257312214503758 tests for the strict family passed
+10^32 runs=18 L=2588596832175563738650851 K=4715..264080 high<=6 batches<=4
+  baseline=1294298416087781869325424 tests for the strict family passed
+10^50 runs=18 L=1656701972592360792736545253435535744836414 K=7368..412625 high<=6 batches<=4
+  baseline=828350986296180396368272626717767872418206 tests for the strict family passed

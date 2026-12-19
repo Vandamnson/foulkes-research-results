@@ -4,6 +4,14 @@ This repository collects Lean proofs and exact computations comparing the multip
 
 ## Research drafts on ordinary multiplicities
 
+The [redistribution argument](computations/ordinary-centered/redistribution/Comparison.md) proposes the ordinary inequality at every height for $b\ge a\ge2$ when
+
+$$
+            ab-\lambda_1\le \left(\frac{a}{10^7\log a}\right)^2 .
+$$
+
+This includes every fixed multiple of $a$ below the first row for sufficiently large $a$, even for $b=a+1$. A stronger test ignores short rows and gives strict comparison with positive source in a family of height $1+a/2$ and tail size of order $a^2/\log a$. The [eight-page manuscript](computations/ordinary-centered/redistribution/output/pdf/Redistribution.pdf), [guide](computations/ordinary-centered/redistribution/README.md) and [review record](computations/ordinary-centered/redistribution/REVIEW.md) include the proof dependencies and reproducible checks. Independent review and formal verification are pending.
+
 For $d=ab-\lambda_1$, the [common-factor argument](computations/ordinary-centered/shared-factor/Comparison.md) proposes the ordinary comparison at every height through $d=2b-a-8$ under an explicit finite test. It suffices that $b>a\ge12$ and $b\le a^2/100$. The test also holds eventually along sequences with $a\to\infty$ and $a<b=o(a^2)$. The proof uses the [quotient by pair relations](computations/ordinary-centered/shared-factor/Factor.md) and [two disjoint choices of degree profiles](computations/ordinary-centered/shared-factor/Matching.md). The [guide](computations/ordinary-centered/shared-factor/README.md) and [internal review](computations/ordinary-centered/shared-factor/REVIEW.md) give finite examples and reproduction details. Independent review and Lean verification are pending.
 
 The [degree-profile argument](computations/ordinary-centered/sum-bound/Sum.md) proposes the ordinary comparison through $d=a+b$ for $b\ge2a+1$ and $a\ge3$, where $d=ab-\lambda_1$. Combined with the [earlier manuscript](computations/ordinary-centered/triple-degree/output/pdf/Three-a.pdf), the proposed range at every height is

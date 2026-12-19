@@ -1,0 +1,6 @@
+sites 3 weights 87 columns 434 largest 12
+sites 4 weights 84 columns 1656 largest 69
+sites 5 weights 79 columns 3120 largest 158
+sites 6 weights 75 columns 4129 largest 273
+sites 7 weights 69 columns 3894 largest 303
+outside lemma with B=2, sites 4 weight (2,2), rank 1 of 3

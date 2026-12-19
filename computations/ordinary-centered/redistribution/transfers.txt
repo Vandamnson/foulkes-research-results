@@ -1,0 +1,9 @@
+Illustration in Section 6, degree 104 unit moves 30
+shape, input with four symmetric twos, ordered input, output
+(70, 26, 8) 1 1 419619
+(73, 26, 5) 10 104 244880
+(74, 27, 3) 22 296 110731
+(78, 22, 4) 20 214 184425
+(80, 24) 15 81 8281
+(85, 17, 2) 28 324 40891
+dominated pairs 8945 Schur comparisons 558691

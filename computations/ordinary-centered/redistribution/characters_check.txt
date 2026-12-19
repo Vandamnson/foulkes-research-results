@@ -1,0 +1,5 @@
+a=4 b<=7 degree<=8 height<=3 {'beyond_3a': 0, 'extra_nonzero': 17, 'full_support': 0, 'increments': 120, 'negative_first_bound': 4, 'pair_nonzero': 4, 'positive_cap': 13, 'tails': 40}
+a=5 b<=8 degree<=12 height<=4 {'beyond_3a': 0, 'extra_nonzero': 87, 'full_support': 0, 'increments': 462, 'negative_first_bound': 18, 'pair_nonzero': 42, 'positive_cap': 86, 'tails': 154}
+a=6 b<=9 degree<=18 height<=3 {'beyond_3a': 0, 'extra_nonzero': 207, 'full_support': 55, 'increments': 819, 'negative_first_bound': 82, 'pair_nonzero': 185, 'positive_cap': 447, 'tails': 273}
+a=7 b<=9 degree<=23 height<=3 {'beyond_3a': 108, 'extra_nonzero': 412, 'full_support': 224, 'increments': 1026, 'negative_first_bound': 165, 'pair_nonzero': 412, 'positive_cap': 728, 'tails': 513}
+a=8 b<=11 degree<=26 height<=2 {'beyond_3a': 27, 'extra_nonzero': 136, 'full_support': 74, 'increments': 585, 'negative_first_bound': 107, 'pair_nonzero': 152, 'positive_cap': 416, 'tails': 195}
