@@ -1,0 +1,32 @@
+a b max-height shapes positive-source-beyond-3a low-demand high-demand
+3 7 10 139 2 3 2
+3 8 11 195 7 3 2
+4 9 6 298 18 11 7
+  endpoint (9, 4) S T Ka Kb 7 19 15 3
+  endpoint (8, 3, 2) S T Ka Kb 2 24 23 1
+4 10 6 388 38 11 7
+  endpoint (10, 4) S T Ka Kb 11 32 24 3
+  endpoint (9, 3, 2) S T Ka Kb 2 33 32 1
+5 11 5 509 56 24 22
+  endpoint (11, 5) S T Ka Kb 39 102 68 5
+  endpoint (10, 4, 2) S T Ka Kb 42 223 186 5
+  endpoint (10, 2, 2, 2) S T Ka Kb 5 55 52 2
+5 12 5 628 121 24 22
+  endpoint (12, 5) S T Ka Kb 56 150 99 5
+  endpoint (11, 4, 2) S T Ka Kb 53 319 271 5
+  endpoint (11, 2, 2, 2) S T Ka Kb 5 76 73 2
+5 16 3 406 230 23 13
+  endpoint (16, 5) S T Ka Kb 133 423 295 5
+  endpoint (15, 4, 2) S T Ka Kb 135 1067 937 5
+6 13 4 609 93 50 42
+  endpoint (13, 6) S T Ka Kb 222 516 306 12
+  endpoint (12, 5, 2) S T Ka Kb 340 1284 954 10
+6 14 4 717 199 50 43
+  endpoint (14, 6) S T Ka Kb 304 743 451 12
+  endpoint (13, 5, 2) S T Ka Kb 460 1894 1444 10
+7 15 3 458 52 66 41
+  endpoint (15, 7) S T Ka Kb 965 2062 1117 20
+  endpoint (14, 6, 2) S T Ka Kb 2409 7036 4656 29
+8 17 3 640 65 101 61
+  endpoint (17, 8) S T Ka Kb 4056 7979 3965 42
+  endpoint (16, 7, 2) S T Ka Kb 13382 32690 19368 60

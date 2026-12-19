@@ -4,13 +4,15 @@ This repository collects Lean proofs and exact computations comparing the multip
 
 ## Research drafts on ordinary multiplicities
 
-The [latest draft](computations/ordinary-centered/triple-degree/output/pdf/Three-a.pdf) proposes the comparison for **every height** when
+The [degree-profile argument](computations/ordinary-centered/sum-bound/Sum.md) proposes the ordinary comparison through $d=a+b$ for $b\ge2a+1$ and $a\ge3$, where $d=ab-\lambda_1$. Combined with the [earlier manuscript](computations/ordinary-centered/triple-degree/output/pdf/Three-a.pdf), the proposed range at every height is
 
 $$
-                 ab-\lambda_1\le 3a,\qquad b\ge a\ge1 .
+                 d\le\max(3a,a+b),\qquad b\ge a\ge3 .
 $$
 
-The new argument uses relations between powers of site ideals and a supply of extra copies from two equal largest degrees. The [proof guide](computations/ordinary-centered/triple-degree/README.md) and [review record](computations/ordinary-centered/triple-degree/REVIEW.md) give the argument and its computational dependencies. Independent mathematical review and Lean verification are pending.
+The [second argument](computations/ordinary-centered/sum-bound/Larger.md) retains both caps. It gives a further finite criterion and an asymptotic comparison for all $d\le(1+\eta)b$ with fixed $0<\eta<1/3$ when $a=o(b)$ and $b=o(a^2)$ as $a$ grows. The [proof guide](computations/ordinary-centered/sum-bound/README.md) and [internal review](computations/ordinary-centered/sum-bound/REVIEW.md) include checks against the full plethysms. Independent mathematical review and Lean verification are pending.
+
+The [earlier proof through $3a$](computations/ordinary-centered/triple-degree/README.md) uses relations between powers of site ideals and additional copies from two equal largest degrees. Its [review record](computations/ordinary-centered/triple-degree/REVIEW.md) gives the computational dependencies.
 
 The follow-up notes address the unrestricted problem. The [rank formula](computations/ordinary-centered/pieri-cuts/README.md) tests a family of maps through the preceding degree for arbitrary partitions. The [kernel calculation](computations/ordinary-centered/first-collision/README.md) explains why the derivative formula changes beyond the displayed range. The [corner identities and trace test](computations/ordinary-centered/corner-weights/README.md) give a formula for the best rank of the Pieri construction using positive scalings. A uniform estimate proving injectivity is still missing.
 

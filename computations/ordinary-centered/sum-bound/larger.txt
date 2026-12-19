@@ -1,0 +1,10 @@
+a b d 11 66 79
+  label (647, 77, 2) S T C D lower 2682411 3025728 306 250 114
+  label (647, 75, 4) S T C D lower 16158947 24097937 736 427 20
+  label (647, 71, 8) S T C D lower 173439962 494081572 1461 306 0
+  label (647, 68, 11) S T C D lower 578582391 2678194414 1157 54 0
+  label (647, 67, 12) S T C D lower 804237642 4351898846 959 20 0
+profiles a b E N 11 66 12 5 count 269 repeated 0 min spare 12
+profiles a b E N 18 175 34 9 count 62903 repeated 1 min spare 38
+two-color inputs at size 11 copies 1 count 78
+two-color inputs at size 18 copies 2 count 18145

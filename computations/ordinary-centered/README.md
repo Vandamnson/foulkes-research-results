@@ -1,6 +1,6 @@
 # Ordinary Foulkes multiplicities and degree caps
 
-[Latest manuscript](triple-degree/output/pdf/Three-a.pdf) · [Proof and checks](triple-degree/README.md) · [Review record](triple-degree/REVIEW.md)
+[Degree profiles and full multiplicities](sum-bound/README.md) · [Review](sum-bound/REVIEW.md) · [Earlier manuscript through $3a$](triple-degree/output/pdf/Three-a.pdf)
 
 For $b\ge a$ in characteristic zero, the ordinary question asks whether every partition $\lambda$ of $ab$ satisfies
 
@@ -12,13 +12,19 @@ This collection studies the inequality through polynomials symmetric in several 
 
 **Status on 18 December 2026.** The new manuscripts propose partial results. They include internal review records and exact checks. The earlier drafts are included as a research archive with their recorded tests. Their arguments have different dependencies and have not all received a fresh line-by-line review. No independent mathematical certification or Lean verification is claimed for these papers. The unrestricted comparison remains open in this work. The drafts were developed with OpenAI Codex and have no assigned byline.
 
+## Full multiplicities from the power-sum relations
+
+Write $d=ab-\lambda_1$. The [comparison through the sum of the degrees](sum-bound/Sum.md) proposes the ordinary inequality for $d\le a+b$ when $b\ge2a+1$ and $a\ge3$. The proof removes both caps in a character calculation and uses relations on pairs of factors. Together with the [earlier manuscript](triple-degree/README.md) it gives the proposed bound $d\le\max(3a,a+b)$ for $b\ge a\ge3$.
+
+The [second draft](sum-bound/Larger.md) keeps the cap corrections. It gives a finite criterion and eventual comparison at every height for $d\le(1+\eta)b$ when $a=o(b)$ and $b=o(a^2)$ as $a$ grows, for each fixed $0<\eta<1/3$. The [guide and checks](sum-bound/README.md) cover both drafts.
+
 ## A rank question for arbitrary tails
 
 The [Pieri predecessor note](pieri-cuts/Pieri.md) gives an exact formula for the best rank of a family of maps with one free choice in the preceding degree. Its [path procedure](pieri-cuts/augment.py) increases the rank or identifies a subset that prevents an improvement. The proof does not require a bound on the tail size. A uniform proof that the optimal rank reaches the source dimension is missing. The [worked example](pieri-cuts/README.md) illustrates the distinction.
 
 The [corner identities](corner-weights/Corners.md) isolate smaller families of predecessors that detect the source and span the target. The [trace formula](corner-weights/Trace.md) recovers the optimal nullity by varying positive scalings. A value below one certifies injectivity for that shape. The [exact checks](corner-weights/README.md) also exhibit an obstruction to a fixed choice of source metric. The unrestricted estimate remains open.
 
-The [transfer calculation](first-collision/Transfer.md) describes the new kernel that appears beyond the range of the derivative lemma. For a donor with $k$ free slots, it gives the exact multiplicities in the first possible transverse degree $k+1$ and a divisibility criterion in all degrees. The [cap corrections and double polarization](first-collision/README.md) explain what survives at $3a+1$. No comparison through that degree is claimed.
+The [transfer calculation](first-collision/Transfer.md) describes the new kernel that appears beyond the range of the derivative lemma. For a donor with $k$ free slots, it gives the exact multiplicities in the first possible transverse degree $k+1$ and a divisibility criterion in all degrees. The [cap corrections and double polarization](first-collision/README.md) explain what survives at $3a+1$. That transfer calculation alone leaves the comparison through that degree open.
 
 ## A filtration by number of power sums
 
@@ -28,7 +34,7 @@ The [formal curve argument](moment-deformation/Jets.md) handles repeated copies 
 
 ## A bound at every height
 
-The [latest draft](triple-degree/Comparison.md) proposes the comparison for $b\ge a\ge1$ when $ab-\lambda_1\le3a$. It gives a [description of relations among powers of site ideals](triple-degree/Powers.md) in a range where directness fails. A [bound on the loss](triple-degree/Detection.md) and a [replacement argument](triple-degree/Reserve.md) cover classes invisible to the partial test. At $(a,b)=(9,10)$ the multiplicity of $(63,11,8,8)$ increases from $7{,}727$ to $12{,}369$. The [review record](triple-degree/REVIEW.md) distinguishes the finite proof steps from the supporting checks.
+The [earlier manuscript](triple-degree/Comparison.md) proposes the comparison for $b\ge a\ge1$ when $ab-\lambda_1\le3a$. It gives a [description of relations among powers of site ideals](triple-degree/Powers.md) in a range where directness fails. A [bound on the loss](triple-degree/Detection.md) and a [replacement argument](triple-degree/Reserve.md) cover classes invisible to the partial test. At $(a,b)=(9,10)$ the multiplicity of $(63,11,8,8)$ increases from $7{,}727$ to $12{,}369$. The [review record](triple-degree/REVIEW.md) distinguishes the finite proof steps from the supporting checks.
 
 ## The preceding degree
 

@@ -1,0 +1,10 @@
+a through 19 and 2a < b <= 5a
+a and a-1 4076
+one extra smaller slot 17954
+one redirected entry 17
+overlap 51
+profiles 303225
+single 561
+two largest slots 181332
+direct star expansions through a = 13 count 363
+explicit symmetrized polynomial checks through a = 15 count 699
