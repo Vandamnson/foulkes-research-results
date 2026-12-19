@@ -4,6 +4,8 @@ This repository collects Lean proofs and exact computations comparing the multip
 
 ## Research drafts on ordinary multiplicities
 
+For $d=ab-\lambda_1$, the [common-factor argument](computations/ordinary-centered/shared-factor/Comparison.md) proposes the ordinary comparison at every height through $d=2b-a-8$ under an explicit finite test. It suffices that $b>a\ge12$ and $b\le a^2/100$. The test also holds eventually along sequences with $a\to\infty$ and $a<b=o(a^2)$. The proof uses the [quotient by pair relations](computations/ordinary-centered/shared-factor/Factor.md) and [two disjoint choices of degree profiles](computations/ordinary-centered/shared-factor/Matching.md). The [guide](computations/ordinary-centered/shared-factor/README.md) and [internal review](computations/ordinary-centered/shared-factor/REVIEW.md) give finite examples and reproduction details. Independent review and Lean verification are pending.
+
 The [degree-profile argument](computations/ordinary-centered/sum-bound/Sum.md) proposes the ordinary comparison through $d=a+b$ for $b\ge2a+1$ and $a\ge3$, where $d=ab-\lambda_1$. Combined with the [earlier manuscript](computations/ordinary-centered/triple-degree/output/pdf/Three-a.pdf), the proposed range at every height is
 
 $$

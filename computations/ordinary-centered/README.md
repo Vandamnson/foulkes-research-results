@@ -1,6 +1,6 @@
 # Ordinary Foulkes multiplicities and degree caps
 
-[Degree profiles and full multiplicities](sum-bound/README.md) · [Review](sum-bound/REVIEW.md) · [Earlier manuscript through $3a$](triple-degree/output/pdf/Three-a.pdf)
+[Common factor](shared-factor/README.md) · [Sum bound](sum-bound/README.md) · [Review](sum-bound/REVIEW.md) · [Earlier manuscript through $3a$](triple-degree/output/pdf/Three-a.pdf)
 
 For $b\ge a$ in characteristic zero, the ordinary question asks whether every partition $\lambda$ of $ab$ satisfies
 
@@ -13,6 +13,8 @@ This collection studies the inequality through polynomials symmetric in several 
 **Status on 18 December 2026.** The new manuscripts propose partial results. They include internal review records and exact checks. The earlier drafts are included as a research archive with their recorded tests. Their arguments have different dependencies and have not all received a fresh line-by-line review. No independent mathematical certification or Lean verification is claimed for these papers. The unrestricted comparison remains open in this work. The drafts were developed with OpenAI Codex and have no assigned byline.
 
 ## Full multiplicities from the power-sum relations
+
+For $d=ab-\lambda_1$, the [common-factor argument](shared-factor/Comparison.md) proposes the ordinary comparison at every height through $d=2b-a-8$ under an explicit finite test. It suffices that $b>a\ge12$ and $b\le a^2/100$. The test also holds eventually along sequences with $a\to\infty$ and $a<b=o(a^2)$. The proof uses the [quotient by pair relations](shared-factor/Factor.md) and [two disjoint choices of degree profiles](shared-factor/Matching.md). The [guide](shared-factor/README.md) and [internal review](shared-factor/REVIEW.md) give finite examples and reproduction details. Independent review and Lean verification are pending.
 
 Write $d=ab-\lambda_1$. The [comparison through the sum of the degrees](sum-bound/Sum.md) proposes the ordinary inequality for $d\le a+b$ when $b\ge2a+1$ and $a\ge3$. The proof removes both caps in a character calculation and uses relations on pairs of factors. Together with the [earlier manuscript](triple-degree/README.md) it gives the proposed bound $d\le\max(3a,a+b)$ for $b\ge a\ge3$.
 

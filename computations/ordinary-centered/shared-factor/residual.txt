@@ -1,0 +1,2 @@
+two-color group maps 70
+a b d 240 600 952 all-quadratic slots 351 high group degrees 101 extra pairs [(3, 7), (4, 6), (5, 5)]

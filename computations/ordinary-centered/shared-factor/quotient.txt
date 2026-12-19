@@ -1,0 +1,9 @@
+(2, 2, 2) 2 ambient quotient predicted 27 21 20
+(3, 2, 2, 2, 2, 2) 2 ambient quotient predicted 972 288 288
+(3, 3, 2, 2) 3 ambient quotient predicted 3600 972 972
+(4, 2, 3, 4, 2) 2 ambient quotient predicted 900 192 192
+(5, 3, 3) 3 ambient quotient predicted 2100 495 495
+site reduction a height last-degree profile-weights 3 3 9 57
+site reduction a height last-degree profile-weights 4 3 9 51
+site reduction a height last-degree profile-weights 4 2 11 56
+site reduction a height last-degree profile-weights 5 2 11 52
