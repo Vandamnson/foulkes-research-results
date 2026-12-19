@@ -1,0 +1,11 @@
+integer parameter audits 24648
+a=10^40 n=10^32 L=2 guaranteed X/Y > 2082 old area certified False
+a=10^50 n=10^40 L=2 guaranteed X/Y > 208246 old area certified False
+a=10^60 n=10^48 L=2 guaranteed X/Y > 20824656 old area certified False
+a=10^80 n=10^64 L=2 guaranteed X/Y > 208246563931 old area certified False
+a=10^120 n=10^96 L=2 guaranteed X/Y > 20824656393169512703 old area certified True
+a=10^64 L=2 square-root lower bound verified
+a=10^128 L=4 square-root lower bound verified
+a=10^256 L=8 square-root lower bound verified
+a=10^512 L=16 square-root lower bound verified
+a=10^1024 L=32 square-root lower bound verified

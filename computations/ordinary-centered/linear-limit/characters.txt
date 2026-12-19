@@ -1,0 +1,11 @@
+a c n L 12 5 1 2 degrees 9 both positive 9 total X 70 total Y on D 567
+a c n L 16 7 2 3 degrees 21 both positive 21 total X 12717 total Y on D 208173
+a c n L 20 7 2 2 degrees 29 both positive 29 total X 35066 total Y on D 985642
+a c n L 24 9 3 3 degrees 49 both positive 49 total X 5138575 total Y on D 643154219
+binary moments 8 3 4 36 growth tests 0
+direct enumeration through 4 sites matched
+binary moments 10 5 4 44 growth tests 0
+direct enumeration through 4 sites matched
+binary moments 60 20 15 915 growth tests 8
+binary moments 100 27 24 2424 growth tests 15
+binary moments 144 52 36 5220 growth tests 29

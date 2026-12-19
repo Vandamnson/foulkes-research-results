@@ -12,6 +12,8 @@ $$
 
 For sufficiently large $a$ the constant can be increased to $10^{-18}$. This covers every family with $\lambda_2=O(a)$ and $ab-\lambda_1=o(a^2)$ eventually. The [eleven-page paper](computations/ordinary-centered/outer-scale/output/pdf/Outer-scale.pdf), [guide](computations/ordinary-centered/outer-scale/README.md) and [review](computations/ordinary-centered/outer-scale/REVIEW.md) include a finite criterion with the larger constant, a simultaneous test for several degree-two sites and five exact checks. Independent review and formal verification are pending.
 
+A [companion note](computations/ordinary-centered/linear-limit/README.md) shows why the same pair transfer cannot work in general if all low-degree sites must stay linear. The obstruction concerns the restricted target, and occurs even in a family where the ordinary comparison holds.
+
 The [pair trace paper](computations/ordinary-centered/pair-trace/Comparison.md) proposes the ordinary inequality for every $b\ge a\ge2$ under either of the following bounds, with $h=\ell(\lambda)$ and $\mu=(\lambda_2,\lambda_3,\ldots)$.
 
 $$
