@@ -1,0 +1,6 @@
+pair interpolation, a through 18 matrices 1614 with paths 130
+a k excess-limit 3 4 5 coefficients 126 corrected entries 12
+a k excess-limit 4 5 7 coefficients 288 corrected entries 22
+a k excess-limit 5 6 10 coefficients 605 corrected entries 40
+a k excess-limit 8 8 12 coefficients 1664 corrected entries 68
+a k excess-limit 11 12 14 coefficients 3795 corrected entries 99

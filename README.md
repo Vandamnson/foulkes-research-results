@@ -16,6 +16,8 @@ The follow-up notes address the unrestricted problem. The [rank formula](computa
 
 The [power-sum filtration](computations/ordinary-centered/moment-deformation/README.md) compares the individual orders of the two multiplicities. For a tail of height $h\ge2$ it gives an order-by-order comparison through tail degree $b+h$. The [determinant argument](computations/ordinary-centered/moment-deformation/Height.md) identifies the first relation at each height.
 
+The [formal curve argument](computations/ordinary-centered/moment-deformation/Jets.md) handles repeated copies in the least order allowed by degree. For $d=ka-s$, $k\ge2$, $0\le s<a$, it proposes the comparison in order $k$ for every tail $\rho$ when $2s<a$, and for $d-\rho_1\le a-s$ throughout the range. The [review and checks](computations/ordinary-centered/moment-deformation/Jets-review.md) include examples beyond $3a$. The larger orders can still contribute to the ordinary multiplicities.
+
 The [preceding draft](computations/ordinary-centered/next-derivative/README.md) treats $3a-1$. It identifies one summand missed by a partial polarization test and replaces it using two equal high degrees.
 
 The [cap separation manuscript](computations/ordinary-centered/cap-separation/output/pdf/Cap-separation.pdf) treats the range through $3a-2$ at every height. It separates the terms lost to the degree cap from the images of two polarizations. See its [proof guide](computations/ordinary-centered/cap-separation/README.md) and [review record](computations/ordinary-centered/cap-separation/REVIEW.md).

@@ -24,6 +24,8 @@ The [transfer calculation](first-collision/Transfer.md) describes the new kernel
 
 The [common presentation](moment-deformation/Moments.md) compares the associated graded pieces for the two ideals of multisymmetric relations. The first layer allowed by height satisfies the comparison in every degree. The [determinant proof](moment-deformation/Height.md) covers every layer through $d=b+h$ for a tail of degree $d$ and height $h\ge2$. The [proof guide and reproducible checks](moment-deformation/README.md) include two obstructions to stronger assertions and explain what remains to prove.
 
+The [formal curve argument](moment-deformation/Jets.md) handles repeated copies in the least order allowed by degree. For $d=ka-s$, $k\ge2$, $0\le s<a$, it proposes the comparison in order $k$ for every tail $\rho$ when $2s<a$, and for $d-\rho_1\le a-s$ throughout the range. The [review and checks](moment-deformation/Jets-review.md) include examples beyond $3a$. The larger orders can still contribute to the ordinary multiplicities.
+
 ## A bound at every height
 
 The [latest draft](triple-degree/Comparison.md) proposes the comparison for $b\ge a\ge1$ when $ab-\lambda_1\le3a$. It gives a [description of relations among powers of site ideals](triple-degree/Powers.md) in a range where directness fails. A [bound on the loss](triple-degree/Detection.md) and a [replacement argument](triple-degree/Reserve.md) cover classes invisible to the partial test. At $(a,b)=(9,10)$ the multiplicity of $(63,11,8,8)$ increases from $7{,}727$ to $12{,}369$. The [review record](triple-degree/REVIEW.md) distinguishes the finite proof steps from the supporting checks.
