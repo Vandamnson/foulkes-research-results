@@ -1,0 +1,7 @@
+weights on one path 1 9 449 restricted pair dimensions 1 98
+cut 8 ordered inputs 6 supports [11, 12, 13] weighted use 1942 total trace 127206
+cut 9 ordered inputs 6 supports [11, 12, 13] weighted use 1942 total trace 127206
+cut 10 ordered inputs 6 supports [11, 12, 13] weighted use 1942 total trace 127206
+cut 11 ordered inputs 12 supports [12, 13, 14, 16, 17, 18] weighted use 6090 total trace 127206
+cut 18 ordered inputs 12 supports [12, 13, 14, 16, 17, 18] weighted use 6090 total trace 127206
+binary equality K=C=1 from a=3 through 40

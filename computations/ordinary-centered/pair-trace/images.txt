@@ -1,0 +1,5 @@
+R,y,L 7 3 0 x 4 rank 8 columns reaching second part L 8
+R,y,L 8 4 1 x 5 rank 45 columns reaching second part L 41
+R,y,L 9 5 2 x 6 rank 220 columns reaching second part L 216
+R,y,L 10 5 2 x 7 rank 286 columns reaching second part L 282
+R,y,L 11 6 3 x 8 rank 1365 columns reaching second part L 1353

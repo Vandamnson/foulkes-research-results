@@ -1,0 +1,6 @@
+matrices (4, 3, 2) letters 3 {'highest vectors': 19, 'noncommuting': 14, 'pair polynomials': 57}
+matrices (5, 4, 3, 2) letters 2 {'highest vectors': 52, 'noncommuting': 50, 'pair polynomials': 312}
+matrices (4, 3, 2, 1) letters 3 {'highest vectors': 53, 'noncommuting': 44, 'pair polynomials': 318}
+Pieri traces (9, 7, 6, 5) types 218 pair-type blocks 5496 overlapping dimensions 82
+Pieri traces (13, 12, 10, 9, 8) types 1285 pair-type blocks 116741 overlapping dimensions 511
+Pieri traces (24, 21, 19, 15) types 560 pair-type blocks 50150 overlapping dimensions 108

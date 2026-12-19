@@ -1,0 +1,11 @@
+All height margins checked from 76 through 200000
+Net factor from the trace bound 265/216
+strict family 1 Data(h=512, d=42256, m=768, p=28, energy=1024512, squares=4437248) w 101
+strict family 2 Data(h=1024, d=169184, m=1536, p=56, energy=8202240, squares=35523584) w 201
+strict family 10 Data(h=5120, d=4232800, m=7680, p=286, energy=1026816000, squares=4443008000) w 995
+strict family 250 Data(h=128000, d=2645980000, m=192000, p=7166, energy=16047840000000, squares=69431600000000) w 24835
+test Data(h=120, d=239, m=121, p=4, energy=11374, squares=14759) squares pass True row test True
+test Data(h=300, d=6542, m=301, p=10, energy=141470, squares=300002) squares pass False row test True
+test Data(h=500, d=16924, m=510, p=10, energy=401880, squares=1029128) squares pass True row test True
+test Data(h=512, d=58544, m=768, p=77, energy=4520256, squares=7564544) squares pass False row test False
+test Data(h=512, d=11174, m=768, p=50, energy=4233216, squares=4768892) squares pass False row test False

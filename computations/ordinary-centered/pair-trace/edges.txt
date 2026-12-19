@@ -1,0 +1,5 @@
+(78, 100, 136) {'final': 59652, 'inputs': 134, 'internal': 32928, 'several shifted': 0}
+(104, 115, 144) {'final': 182610, 'inputs': 522, 'internal': 353620, 'several shifted': 16716}
+reverse final distinct j 13 {'edges': 420, 'max per pair': 15, 'ordered pairs': 28}
+reverse internal distinct j 1 {'edges': 396, 'max per pair': 16, 'ordered pairs': 26}
+sample path q=510 (768,) (True, 694, 129, 639, (129, 639)) (False, 567, 130, 385, (129, 130, 385, 638))

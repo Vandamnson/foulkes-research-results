@@ -4,6 +4,16 @@ This repository collects Lean proofs and exact computations comparing the multip
 
 ## Research drafts on ordinary multiplicities
 
+The [pair trace paper](computations/ordinary-centered/pair-trace/Comparison.md) proposes the ordinary inequality for every $b\ge a\ge2$ under either of the following bounds, with $h=\ell(\lambda)$ and $\mu=(\lambda_2,\lambda_3,\ldots)$.
+
+$$
+         100\sum_j\mu_j^2\le h^3
+          \qquad\text{or}\qquad
+         256\sum_j\mu_j(\mu_j-h/8)_+\le h^3 .
+$$
+
+The proof controls overlapping contributions by a sum of traces and treats intermediate transfers together. The [seven-page paper](computations/ordinary-centered/pair-trace/output/pdf/Pair-trace.pdf), [guide](computations/ordinary-centered/pair-trace/README.md) and [internal review](computations/ordinary-centered/pair-trace/REVIEW.md) give a stronger criterion, a strict family with both $a-h$ and $b-a$ growing linearly, and five exact checks. Independent review and formal verification are pending.
+
 The [degree shift draft](computations/ordinary-centered/degree-shift/Comparison.md) proposes a bound for $b>a\ge2$, $h=\ell(\lambda)\le a$ and $d=ab-\lambda_1$. With $Z=\max\{a-h+1,\min(b,\lambda_2)-a\}$, it gives
 
 $$
