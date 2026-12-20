@@ -1,0 +1,15 @@
+marked (a,b)  compatible inputs  marked nonzeros  common rows  rows
+marked (2, 3) 2 2 1 2
+marked (2, 4) 7 4 4 4
+marked (2, 5) 26 8 7 8
+marked (3, 3) 1 1 1 1
+marked (3, 4) 6 6 1 5
+marked (3, 5) 90 36 16 25
+marked (4, 5) 24 24 1 15
+remainder (a,b) r  residual outputs for fixed whole blocks
+remainder (2, 4) 0 1
+remainder (3, 4) 1 1
+remainder (3, 5) 2 10
+remainder (3, 8) 2 10
+remainder (4, 6) 2 35
+remainder (4, 10) 2 35
