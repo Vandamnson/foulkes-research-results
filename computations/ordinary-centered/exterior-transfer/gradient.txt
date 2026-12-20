@@ -1,0 +1,12 @@
+2 3 labeled weight (2, 1, 1) target 7 rank 3 image 4
+3 3 labeled weight (3, 3, 3) target 132 rank 77 image 55
+3 4 labeled weight (3, 2, 2, 2) target 396 rank 264 image 132
+4 2 labeled weight (8, 8) target 186 rank 101 image 85
+3 3 symmetric weight (3, 3, 3) target 29 rank 19 image 10
+3 3 alternating weight (3, 3, 3) target 17 rank 8 image 9
+4 3 symmetric weight (6, 5, 5) target 267 rank 199 image 68
+4 3 alternating weight (6, 5, 5) target 116 rank 73 image 43
+5 2 symmetric weight (13, 12) target 65 rank 45 image 20
+5 2 alternating weight (13, 12) target 1 rank 0 image 1
+6 2 symmetric weight (18, 18) target 214 rank 156 image 58
+6 2 alternating weight (18, 18) target 1 rank 0 image 1

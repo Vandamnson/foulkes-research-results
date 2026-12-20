@@ -1,0 +1,11 @@
+a = 3 boundary verified by the entire reverse operator
+a 4 supports of sizes a+1 and a+2 4 5 columns 170
+a 5 supports of sizes a+1 and a+2 7 10 columns 462
+a 6 supports of sizes a+1 and a+2 12 17 columns 1036
+a 7 supports of sizes a+1 and a+2 19 29 columns 2240
+a 8 supports of sizes a+1 and a+2 31 47 columns 4509
+a 9 supports of sizes a+1 and a+2 49 74 columns 8630
+a 10 supports of sizes a+1 and a+2 76 116 columns 16148
+a 11 supports of sizes a+1 and a+2 118 180 columns 29496
+a 12 supports of sizes a+1 and a+2 182 276 columns 52598
+All support tests injective. All dimension a+2 boundary relations vanish.

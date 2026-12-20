@@ -1,0 +1,7 @@
+a 3 h 3 weight (3, 3, 3) columns 6 rows 17
+reverse rank 3 compressed rank 3
+a 4 h 3 weight (6, 5, 5) columns 36 rows 116
+reverse rank 36 compressed rank 36
+a 5 h 3 weight (9, 8, 8) columns 384 rows 1330
+reverse rank 384 compressed rank 379
+All inverses, coefficient slices and D*Lj identities verified exactly.
