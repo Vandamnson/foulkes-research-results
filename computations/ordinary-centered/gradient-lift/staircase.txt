@@ -1,0 +1,17 @@
+labeled (1, 1) weight (1, 1, 1, 1) ambient 12 exchange rank 6 lift 6
+labeled (1, 1, 2) weight (2, 2, 2, 1) ambient 87 exchange rank 36 lift 51
+labeled (1, 1, 2, 3) weight (4, 4, 3) ambient 351 exchange rank 123 lift 228
+labeled (2, 2, 2) weight (3, 3, 3) ambient 132 exchange rank 77 lift 55
+labeled (3, 3, 3, 3) weight (8, 8) ambient 186 exchange rank 101 lift 85
+labeled (3, 3, 3) weight (4, 4, 4) ambient 415 exchange rank 295 lift 120
+labeled (2, 3, 3, 4) weight (8, 8) ambient 172 exchange rank 92 lift 80
+labeled (1, 1, 2, 3, 4) weight (8, 8) ambient 202 exchange rank 52 lift 150
+donors (2, 2, 3, 4) y 3 marked 24 local 19 lift 18
+nonzero exchange on the local solution 3
+ordinary (2, 3) weight (2, 2, 2) ambient 12 ranks (8, 7) multiplicities of weight (4, 5)
+ordinary (2, 5) weight (4, 3, 3) ambient 54 ranks (47, 45) multiplicities of weight (7, 9)
+ordinary (3, 4) weight (4, 4, 4) ambient 82 ranks (59, 57) multiplicities of weight (23, 25)
+ordinary (3, 5) weight (5, 5, 5) ambient 358 ranks (318, 309) multiplicities of weight (40, 49)
+ordinary (3, 6) weight (9, 9) ambient 48 ranks (40, 40) multiplicities of weight (8, 8)
+ordinary (4, 5) weight (10, 10) ambient 36 ranks (24, 24) multiplicities of weight (12, 12)
+ordinary (4, 6) weight (12, 12) ambient 100 ranks (82, 82) multiplicities of weight (18, 18)

@@ -1,0 +1,2 @@
+residual (1, 1) weight (2, 1, 1) marked 7 auxiliary 14 ranks (14, 17) local and lift 4
+residual (1, 1, 2) weight (2, 2, 2, 1) marked 87 auxiliary 327 ranks (327, 363) local and lift 51
