@@ -1,0 +1,2 @@
+a h 3 3 weight (3, 3, 3) dimensions 17 60 common nullity 3
+a h 4 3 weight (6, 5, 5) dimensions 116 592 common nullity 0

@@ -1,0 +1,9 @@
+a h t = 3 4 1 basis 4 weights 13 dimensions (+,-) 15 1 failed sign tests 0 0
+a h t = 4 5 1 basis 5 weights 21 dimensions (+,-) 24 1 failed sign tests 0 0
+a h t = 6 4 2 basis 10 weights 212 dimensions (+,-) 1980 120 failed sign tests 0 0
+a h t = 7 4 2 basis 10 weights 165 dimensions (+,-) 1155 45 failed sign tests 0 0
+a h t = 8 4 2 basis 10 weights 116 dimensions (+,-) 440 10 failed sign tests 0 0
+a h t = 9 3 3 basis 10 weights 37 dimensions (+,-) 99 1 failed sign tests 0 0
+Outside the theorem
+a h t = 3 3 2 basis 6 weights 30 dimensions (+,-) 105 15 failed sign tests 0 12
+Pair expansions agree through pair total a-1. All tests used integer arithmetic.

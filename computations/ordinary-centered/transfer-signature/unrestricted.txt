@@ -1,0 +1,21 @@
+separation a h = 3 4 dim K 4 columns 80 rank mod 10009 80
+separation a h = 4 3 dim K 4 columns 15 rank mod 10009 15
+separation a h = 4 4 dim K 7 columns 1225 rank mod 10009 1225
+multiplication a h = 4 4 dim K 5 columns 175 rank mod 10009 175
+power a h = 3 3 dim K 3 columns 10 rank mod 10009 10
+power a h = 3 5 dim K 5 columns 350 rank mod 10009 350
+power a h = 4 5 dim K 5 columns 350 rank mod 10009 350
+power a h = 6 4 dim K 10 columns 17640 rank mod 10009 17640
+sign reversal a 5 pairs 105
+sign reversal a 7 pairs 378
+sign reversal a 9 pairs 990
+Verified nonzero input in the full kernel at a=3 on three letters.
+h = d = 3 fraction of forms 0.4000000
+h = d = 4 fraction of forms 0.4000000
+h = d = 5 fraction of forms 0.3650794
+h = d = 6 fraction of forms 0.3614719
+h = d = 7 fraction of forms 0.3554779
+h = d = 20 fraction of forms 0.3408633
+h = d = 50 fraction of forms 0.3363160
+h = d = 100 fraction of forms 0.3348197
+h = d = 200 fraction of forms 0.3340753
