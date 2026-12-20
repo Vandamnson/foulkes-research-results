@@ -1,0 +1,41 @@
+a h n  staircase dimension  final kernel dimension
+2 2 4 6 23
+2 3 4 48 375
+3 2 5 36 284
+3 2 6 36 521
+a h d symmetric  first relations  free  generated  at a+d
+2 2 3 False 11 90 54 36
+2 2 3 True 8 60 39 21
+2 3 2 False 116 756 531 225
+2 3 2 True 71 441 321 120
+3 2 2 False 131 640 424 216
+3 2 2 True 45 200 144 56
+3 2 3 False 131 1280 937 343
+3 2 3 True 45 400 316 84
+a h d symmetric  removed  at a+d  actual multiples  quotient by projected relations
+2 3 2 False 9 225 162 63
+2 3 2 True 6 120 91 29
+3 2 2 False 16 216 108 108
+3 2 2 True 5 56 42 14
+3 2 3 False 16 343 196 147
+3 2 3 True 5 84 69 15
+degree vector, h, p, symmetric, chain, outgoing, incoming, homology
+balanced rows checked for 2<=a<=40 and 1<=p<=20
+(4, 4) 3 1 False 600 225 375 0
+(4, 4) 3 1 True 330 120 210 0
+(5, 5, 5) 2 1 False 500 216 284 0
+(5, 5, 5) 2 1 True 140 56 84 0
+(7, 7) 2 2 False 108 83 25 0
+(7, 7) 2 2 True 63 48 15 0
+(8, 8, 8) 2 2 False 2058 1319 739 0
+(8, 8, 8) 2 2 True 504 315 189 0
+(7, 7) 3 2 False 6615 3408 3207 0
+(7, 7) 3 2 True 3465 1770 1695 0
+(9, 9) 2 3 False 49 49 0 0
+(9, 9) 2 3 True 28 28 0 0
+(11, 11, 11) 2 3 False 2916 2404 512 0
+(11, 11, 11) 2 3 True 660 540 120 0
+(5, 8) 3 2 False 4200 2295 1905 0
+(3, 5, 7) 2 1 False 420 192 228 0
+(5, 8, 11) 2 2 False 1680 1112 568 0
+boundary (3, 3) 3 1 True 126 55 70 1
