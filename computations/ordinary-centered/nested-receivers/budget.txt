@@ -1,0 +1,6 @@
+L N D 2 [10, 62] 68 cumulative calls 54
+L N D 3 [14, 162, 720] 732 cumulative calls 390
+L N D 4 [18, 332, 1820, 9260] 9280 cumulative calls 3015
+L N D 5 [22, 590, 3840, 23340, 140340] 140370 cumulative calls 30231
+total ('calls', 30231) ('growth', 33612) ('projections', 109497) ('returns', 30150) ('roots', 81) ('rounds', 25068)
+finite parameter tests 11542
