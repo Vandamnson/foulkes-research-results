@@ -1,0 +1,5 @@
+a h 2 2 weight (3, 3) columns 7 modular nullity 4 marked image dimension 4
+a h 2 3 weight (2, 2, 2) columns 21 modular nullity 7 marked image dimension 7
+a h 3 2 weight (6, 6) columns 44 modular nullity 19 marked image dimension 19
+a h 3 3 weight (4, 4, 4) columns 415 modular nullity 120 marked image dimension 120
+a h 4 2 weight (10, 10) columns 381 modular nullity 146 marked image dimension 146

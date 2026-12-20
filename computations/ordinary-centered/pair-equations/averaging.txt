@@ -1,0 +1,11 @@
+a 3 normalized pairings h=1,2,3,4 1/18 1/9 1/6 2/9
+a 4 normalized pairings h=1,2,3,4 1/16 1/8 3/16 1/4
+a 5 normalized pairings h=1,2,3,4 3/50 3/25 9/50 6/25
+a 6 normalized pairings h=1,2,3,4 1/18 1/9 1/6 2/9
+a 7 normalized pairings h=1,2,3,4 5/98 5/49 15/98 10/49
+a 8 normalized pairings h=1,2,3,4 3/64 3/32 9/64 3/16
+a 9 normalized pairings h=1,2,3,4 7/162 7/81 7/54 14/81
+a 10 normalized pairings h=1,2,3,4 1/25 2/25 3/25 4/25
+a 11 normalized pairings h=1,2,3,4 9/242 9/121 27/242 18/121
+a 12 normalized pairings h=1,2,3,4 5/144 5/72 5/48 5/36
+a 13 normalized pairings h=1,2,3,4 11/338 11/169 33/338 22/169

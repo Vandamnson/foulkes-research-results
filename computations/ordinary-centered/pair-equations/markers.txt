@@ -1,0 +1,11 @@
+a k h 2 2 2 inputs 100 orders 2 longest marked expansion 45
+a k h 3 1 3 inputs 3 orders 1 longest marked expansion 21
+a k h 3 2 3 inputs 3 orders 2 longest marked expansion 453
+a k h 3 3 2 inputs 3 orders 6 longest marked expansion 448
+a k h 4 1 3 inputs 3 orders 1 longest marked expansion 66
+a 2 unique normalized values -1/2 -3/2
+a 3 unique normalized values -1/3 -5/6 -11/6
+a 4 unique normalized values -1/4 -7/12 -13/12 -25/12
+a 5 unique normalized values -1/5 -9/20 -47/60 -77/60 -137/60
+a 6 unique normalized values -1/6 -11/30 -37/60 -19/20 -29/20 -49/20
+a 7 unique normalized values -1/7 -13/42 -107/210 -319/420 -153/140 -223/140 -363/140

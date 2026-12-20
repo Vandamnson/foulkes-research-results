@@ -1,0 +1,11 @@
+c h 2 2 energy columns 4 off-diagonal identities 6
+c h 3 2 energy columns 9 off-diagonal identities 12
+c h 4 2 energy columns 16 off-diagonal identities 20
+c h 5 2 energy columns 25 off-diagonal identities 30
+c h 6 2 energy columns 36 off-diagonal identities 42
+c h 7 2 energy columns 49 off-diagonal identities 56
+c h 8 2 energy columns 64 off-diagonal identities 72
+c h 9 2 energy columns 81 off-diagonal identities 90
+c h 3 3 energy columns 36 off-diagonal identities 60
+c h 4 3 energy columns 100 off-diagonal identities 150
+c h 5 3 energy columns 225 off-diagonal identities 315

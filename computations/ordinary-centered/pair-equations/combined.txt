@@ -1,0 +1,4 @@
+Earlier kernel example has 6 nonzero commutator entries.
+a h 3 3 weight (3, 3, 3) columns 6 reverse rank 3 commutator rank 6
+a h 4 3 weight (6, 5, 5) columns 36 reverse rank 36 commutator rank 36
+a h 5 3 weight (9, 8, 8) columns 384 reverse rank 384 commutator rank 384
