@@ -1,0 +1,5 @@
+a q r s beta T 3 0 1 1 2 1 max weight 13 equation rank 150 target rows 39
+a q r s beta T 3 1 2 1 2 1 max weight 20 equation rank 441 target rows 78
+a q r s beta T 3 2 1 1 3 1 max weight 6 equation rank 84 target rows 25
+a q r s beta T 4 2 2 1 2 2 max weight 4 equation rank 70 target rows 15
+a q r s beta T 4 3 2 2 2 1 max weight 4 equation rank 70 target rows 15

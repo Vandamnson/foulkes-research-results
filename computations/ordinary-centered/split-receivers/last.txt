@@ -1,0 +1,6 @@
+a m q r letters s beta 4 2 0 2 3 1 3 tuples 8 growth identities 8
+a m q r letters s beta 5 2 2 0 3 2 6 tuples 8 growth identities 16
+a m q r letters s beta 6 3 2 3 4 4 4 tuples 8 growth identities 24
+a m q r letters s beta 8 4 5 2 3 5 7 tuples 8 growth identities 32
+a m q r letters s beta 9 5 6 4 3 7 5 tuples 8 growth identities 56
+a m q r letters s beta 8 4 10 1 2 6 3 tuples 8 growth identities 88

@@ -1,0 +1,6 @@
+a p g cap 1368 2 1400 4 columns 38 maximum ratio 723625/16842816
+a p g cap 2052 3 1450 3 columns 23 maximum ratio 823783894075/30243810971808
+a p g cap 2736 4 1550 3 columns 23 maximum ratio 361522081375/17549780101632
+a p g cap 3420 5 1500 2 columns 9 maximum ratio 41695/2807136
+a p g cap 2052 3 9 6 columns 196 maximum ratio 119031948144/255616123898275
+a p g cap 4104 6 2052 2 columns 9 maximum ratio 10259/590976

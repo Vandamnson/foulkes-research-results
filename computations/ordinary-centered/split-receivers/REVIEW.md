@@ -1,0 +1,28 @@
+# Internal review of Splitting the receivers
+
+20 December 2026. This is a self-review of the [research draft](Split.md). Independent mathematical review and formal verification remain pending. The computations check parts of the argument and finite examples. They do not give a general proof by enumeration.
+
+## Proof audit
+
+**Prior dependencies.** The proof uses the extraction bound, separation by columns and ordered transfer count of [Several missing rows](../several-free-slots/Several.md). It uses the composable sections, projection induction and list accounting of [the preceding draft](../receiver-descent/Descent.md). It does not invoke either main theorem outside its range. The first prefix test rules out a failure when a receiver can add $m$ boxes to the ordinary prefix. In the final extraction the receiver is filled from the input and the joint prefix is already bounded by that of $\mu$.
+
+**Scaling in Lemma 3.** The old small-matrix bound assumed $Lg\le2a$. The current choice of weight $1/(36\binom ai)$ gives contributions at most $\rho/6$ and $36\rho^2/(1-36\rho)$. At $\rho\le1/684$ their sum is at most $2\rho/9$. This keeps the exponential bound below two when $Lg\le3a$. The extra $Y^r$ is present throughout the list induction. The counts that pay for a loss of an ordinary product are unchanged.
+
+**Fixed copies.** A fixed lift has no assigned role until the sum over assignments is expanded. At most $m$ fixed tests can occupy old roles. Every fixed test reaching a receiver contributes a full factor $x(Z)$. Thus $C\ge m$ compensates for any loss in the exponents at (13) and at the end of a round. The identity $H_{x^m}^U=YH_{x^p}^{UT}$ holds for both roles and accounts for the exact additional $Y^r$ after the exterior tests have been assigned.
+
+**Transposition.** The mixed projections in Section 5 can be protected projections of previous lifts as well as projections of allowed tests. This keeps all terms of the induction within the hypotheses. The $p$ possible old evaluations require at most $p(m+1)$ powers on $U$ and $p(p+1)$ on $T$. Transposing the $p+f-j$ remaining substitutions starts each returned point at degree $b-\beta-r+p-j$. The last donor degree is $a-\beta+1$ since $r+f=g$. In the statement of Lemma 4 we made the lower bound on this degree explicit. The optional increase in (12) also requires $a-s\ge2C$. The estimates in Section 7 provide both bounds.
+
+**Last position.** Differentiating a product with different powers on the two groups leaves the term $r(\partial_{x,y}Y)D_0$ in (16). Multiplying by $Y$ first in that elimination makes this a polynomial multiple of the initial identity. In (17) only one argument is projected. The remaining $f$ free arguments give arbitrary degree-$f$ completions. At the next step the two extra powers clear the whole denominator of the lifted term. Its remaining exponent is $b-1-j$, which is at least $b-e$. The unrestricted degree at the mark therefore grows by $a-s-1$ until the cap is reached. The last step counts even when $f=0$.
+
+**Iteration.** At the beginning of a round the exponent required on the active points increases by $f_i-f_{i-1}$. The remaining $m-2$ list steps increase it by $f_i$ plus a fixed allowance each time. Returning to the original $m$ equations leaves $f_i$ independent substitutions to remove at empty receivers. No polynomial factor is cancelled from an annihilating identity. The comparison of the endpoints of the limiting intervals does not imply containment of the finite sufficient tests.
+
+## Exact checks
+
+* [Fixed tests](fixed.py) and [output](fixed.txt) use 24 seeded rational tuples. The calculation enumerates 280,768 assignments, including 151,344 where an exterior test reaches a receiver and 220,944 with a fixed test in an old role. These subsets can overlap. It checks the outside grouping, both uses of the fixed lift and 2,200 terms in the projection expansion.
+* [Last position](last.py) and [output](last.txt) compute the lift on a basis, evaluate the averaged expressions and independently differentiate the product in 48 seeded tuples. The correction in (16) is nonzero in all samples with $r>0$. There are 224 checks of the projected update, including multiple updates with $a-s=2$.
+* [Binary spans](span.py) and [output](span.txt) build the raw equations at $p=1$ in two letters. All 172 target rows are in their spans by rational elimination. The first two examples include every weight. The final three are truncated to the weights shown. These are local polynomial spaces with prescribed outside completion degrees. Their dimensions need not satisfy Theorem 1.
+* [Scaling](dominance.py) and [output](dominance.txt) differentiate three-letter monomials one donor at a time on 298 columns of six local systems. Five have more than $2a$ transfers. Some use a smaller transverse cap than the lemma. The calculation checks the actual diagonal and the total weight after scaling.
+* [Degrees](degrees.py) and [output](degrees.txt) check 872 sets of parameters. The calculation includes 1,317,607 choices of projection degrees, 67,882 list steps, 37,139 updates of the last interval and 20,322 rounds. This isolates degree accounting and does not assume that every parameter set admits a partition satisfying the column condition.
+* [Families](family.py) and [output](family.txt) check the finite example, 2,400 examples of (21) and 198 of (22). They verify the cut, exponents, padding, prefix tests and the bounds for interpolation. The multiplicity lower bound follows from the highest-vector proof. The scripts do not compute the full large multiplicities.
+
+See the [reproduction instructions](README.md#reproduction). The unrestricted ordinary Foulkes conjecture remains open in this work.
