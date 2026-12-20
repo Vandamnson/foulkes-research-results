@@ -1,0 +1,8 @@
+small profiles and gaps 195611
+m g 1 2 count tuples 7 earlier terms of 10000 4772
+m g 2 3 count tuples 54 earlier terms of 10000 7402
+m g 3 6 count tuples 371 earlier terms of 10000 9111
+m g 4 2 count tuples 1289 earlier terms of 10000 8264
+m g 5 9 count tuples 10991 earlier terms of 10000 9768
+m g 7 12 count tuples 173874 earlier terms of 10000 9913
+m g 9 4 count tuples 480573 earlier terms of 10000 9789

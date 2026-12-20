@@ -1,0 +1,5 @@
+a p g cap 36 1 9 1 columns 3 max off-diagonal/diagonal 0
+a p g cap 72 2 7 4 columns 38 max off-diagonal/diagonal 1512/73769
+a p g cap 108 3 3 6 columns 196 max off-diagonal/diagonal 18417456/1291700683
+a p g cap 144 4 2 5 columns 120 max off-diagonal/diagonal 1422482544/124534921225
+a p g cap 108 3 14 3 columns 23 max off-diagonal/diagonal 11735199/213932804

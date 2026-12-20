@@ -1,0 +1,6 @@
+a m g letters 4 1 3 3 tuples 4 grouped terms 24
+a m g letters 5 2 1 3 tuples 6 grouped terms 66
+a m g letters 6 2 5 3 tuples 6 grouped terms 222
+a m g letters 7 3 2 3 tuples 8 grouped terms 336
+a m g letters 8 3 7 2 tuples 8 grouped terms 1856
+a m g letters 8 4 3 2 tuples 10 grouped terms 1630

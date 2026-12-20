@@ -1,0 +1,28 @@
+# Internal review of Several missing rows
+
+20 December 2026. This review accompanies the [research draft](Several.md). Its mathematical claims are proposed partial results. The unrestricted ordinary Foulkes conjecture remains open here. The computations exercise separate ingredients and do not certify the theorem for all inputs.
+
+## Main points checked
+
+**Choice of the marked slots.** The Cartan inclusion acts on slot labels. After splitting the alphabets, the minimum in Section 3 is taken over actual monomials with nonzero coefficients. With $j$ receivers outside, the original inside group has size $m+j$ and can lose at most $j(m+j)$ letters of the first alphabet. This is why the column condition runs through $L+g$, capped at $a$. Once all receivers are inside, minimality excludes arrivals of the first alphabet from outside. Taking a coefficient outside preserves symmetry among the $m$ marked slots.
+
+**Filled receivers.** The first-letter bound in Lemma 2 includes the initial receiver degree $r$. At a first failed ordinary transfer the donors have degree at least $d-D-g+1$ and the receiver can add up to $m$ boxes to their prefix. The second line of (7) includes that full loss. In Section 7, the receiver was filled by the marked slots of the same input, so the receiver and the ordinary slots together already have types contained in $\mu$.
+
+**Denominators.** Formula (6) gives a left inverse to multiplication by $U$ on degree $m$. A projected form $Q$ evaluates to zero on $UZ$. Every surviving term of (9) therefore has at most $m$ denominators, cleared by $X^{m(m+1)}$. The proof first removes ordinary products with the $R_j$ independent. Substituting $(P_j)_U$ back later is justified by ordinary multiplication. The largest intermediate degree is $D+g$ or $D+c$, both within the available ordinary degrees.
+
+**Two directions.** With $j$ projected forms and $h$ coming from the $c$ arbitrary tests, the unprojected pure tests number $m+g-c-j+h$. After the proposed division the power of $Y$ is $m-j+h$. The factor $m-j$ is needed. The initial computational implementation omitted it and failed the equality with the direct symmetric sum. The corrected check tests the exact exponent used in the proof. Once $X^D P$ is available, $P$ is independent of $x$. Ordinary extraction in this auxiliary direction now removes $X^D$ by Lemma 2. The argument never cancels an annihilating polynomial in a quotient.
+
+**The second selection.** In Section 6 the outside marked lists and the ordinary positions are different groups. The count $w$ tracks ordinary contributions to inside receivers. The number of ordinary products $Y$ lost to all receivers is at most $j+w$. Inequality (12) accounts for that number and the possible extra letters on outside marked lists. When no such loss or exchange remains, fixing the ordinary multipliers leaves the symmetric calculation of Lemma 4. Its scaling counts complete orbit averages, with the first-letter derivative weights divided out column by column.
+
+**Comparison with earlier tests.** The earlier project draft *An ordinary comparison from the first rows below the top* uses a coefficient at least $g$ on the triangular number in its prefix bound. The example in Section 8 compares with that inequality on the rows meeting the chosen columns. The selection of positions and the small matrix scaling also draw on the earlier notes named in Sections 1 and 6. Those notes are local research drafts. All steps needed for the present theorem are included in the paper. No priority claim or ranking of all prior results is intended.
+
+## Checks and limits
+
+* [Splitting](splitting.py) and [output](splitting.txt) use 42 seeded rational tuples. They check the inverse in the truncated symmetric algebra and 4,134 grouped terms for $1\le m\le4$, including both $g<m$ and $g>m$. The direct sum over assignments is computed by a recursion on subsets.
+* [Exchanges](exchange.py) and [output](exchange.txt) check the first selection on 195,611 small profiles with gaps. They check 667,159 integer tuples for (12) in seven settings, and 70,000 seeded assignments of individual letters. This tests the degree bounds and the induction order.
+* [Small symmetric groups](blocks.py) and [output](blocks.txt) differentiate monomials in three letters using the actual remaining degree at each step. On 380 columns the direct scaled sums satisfy the diagonal and total weight estimates of Lemma 4. Some of these tests only use part of the allowed transverse range.
+* [Filled receivers](partial.py) and [output](partial.txt) test the first-letter restriction and (4) by exact elimination on 2,003 dominant monomial columns in nine small spaces, eight with nonzero highest kernels. The receiver starts with one, two or three letters.
+* [Binary transpose](transpose.py) and [output](transpose.txt) build the raw row space with elementary symmetric polynomials. The 66 extra normalized equations and 153 individual extraction tests lie in that space on the specified slices. The last input parameter caps the total second-letter degree. These are local spaces with independently chosen ordinary degrees, so the parameters need not satisfy Theorem 1. The two rank checks use [rational elimination](../alternating-recovery/operators.py).
+* [Family](family.py) and [output](family.txt) check (7) and the other degree losses on 25,823 parameter choices, and the shape, slot degrees, source construction and thresholds at 1,980 pairs of family indices plus the individual examples in the output. Closure of the highest equations and the general multiplicity lower bound use the proof in Section 8.
+
+Independent mathematical review and formal verification remain pending.

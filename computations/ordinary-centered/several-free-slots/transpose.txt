@@ -1,0 +1,6 @@
+a m g d cap 3 2 3 11 12 raw rank normalized-extra extraction 297 195 10 0
+a m g d cap 3 2 5 13 14 raw rank normalized-extra extraction 540 315 27 0
+a m g d cap 4 2 4 14 13 raw rank normalized-extra extraction 2486 1274 22 0
+a m g d cap 4 3 4 20 19 raw rank normalized-extra extraction 2082 1334 7 0
+a m g d cap 6 2 3 26 4 raw rank normalized-extra extraction 155 148 0 70
+a m g d cap 7 2 4 32 3 raw rank normalized-extra extraction 92 91 0 83
