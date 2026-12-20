@@ -1,6 +1,6 @@
 # Relations between successive Foulkes transfers
 
-[Twelve-page paper](output/pdf/Strips.pdf) · [Argument](Strips.md) · [Internal review](REVIEW.md) · [Earlier filtration](../averaged-pairs/Averaging.md)
+[Fourteen-page paper](output/pdf/Strips.pdf) · [Argument](Strips.md) · [Internal review](REVIEW.md) · [Earlier filtration](../averaged-pairs/Averaging.md)
 
 Byline-free research draft of 20 December 2026 developed with OpenAI Codex. Independent mathematical review and formal verification are pending. The unrestricted ordinary Foulkes conjecture remains open.
 
@@ -12,25 +12,28 @@ Let $Y$ be the polynomial algebra on $W=\operatorname{Sym}^a V$ and $X_n=\operat
 * [Theorem 7](Strips.md#10-a-finite-length-theorem-from-one-multiplication) shows that every hyperplane of $W$ still generates $D_n$ from $D_{n-1}$ for $n\ge a+1$. At a pure power the proof bounds degrees in transverse directions, then uses invariant differential operators to identify the only possible missing functional on $X_n$.
 * [Corollary 8](Strips.md#101-a-finite-test-from-the-square-and-the-next-degree) bounds the degrees that enter this test. Even the module presented over $Y$ using only those first relations vanishes in relative degrees at least $\dim D_a$. This number can be large. The paper also gives a stronger sufficient condition requiring only data at $a,a+1$ and polynomial multiplication.
 
+[Proposition 9](Strips.md#11-what-would-a-defect-of-rank-two-look-like) reduces a proposed improvement from hyperplanes to subspaces of codimension two to two explicit polynomial identities. A nonzero solution would give a rank-two obstruction after adjoining a letter. [Corollary 10](Strips.md#111-detecting-a-missing-letter) isolates the first identity as an injectivity question about a single marked letter. It is settled here on two letters. The general question remains open.
+
 ## Relations between strips
 
 [Theorem 1](Strips.md#3-an-upper-bound-on-successive-products) bounds input ranks by successive refinements of products. [Lemma 2](Strips.md#4-what-happens-when-two-relations-coincide) matches the losses when two relations have the same leading term. Applying it throughout the Koszul complex gives [Theorem 4](Strips.md#5-a-matching-bound-for-the-output), a lower bound on the output using earlier products and skew tableaux. It becomes exact at full depth. A [cut of a directed graph](Strips.md#8-a-certificate-for-the-ordinary-comparison) gives a sufficient comparison at a given partition. The paper includes a failure of the two-strip estimate for every order of the active predecessors.
 
 ## Reproducing the checks
 
-The five tests use integer arithmetic and standard-library Python with assertions enabled. They import the earlier [rank routines](../averaged-pairs/flags.py) and [character counter](../sum-bound/characters.py). Tested with Python 3.13.5.
+The six tests use integer arithmetic and standard-library Python with assertions enabled. They import the earlier [rank routines](../averaged-pairs/flags.py) and [character counter](../sum-bound/characters.py). Tested with Python 3.13.5.
 
 * [tableaux.py](tableaux.py) checks the signed two-strip rule, then computes symmetric quotient pivots and alternating leading paths independently. [Transcript](tableaux.txt)
 * [bounds.py](bounds.py) constructs the two bounds with data below the target degree and compares them to direct multiplication ranks. [Transcript](bounds.txt)
 * [order.py](order.py) recovers actual Pieri lines by interpolation and tests changes of order. [Transcript](order.txt)
 * [certificates.py](certificates.py) matches exceptional triples, checks formula (14), enumerates all cuts on seven small networks and verifies the two displayed inequalities in Section 8. [Transcript](certificates.txt)
 * [fibers.py](fibers.py) omits the pure-power generator in the full slot algebra. It also tests the degree bound on separate bilinear systems with no common projective zero. [Transcript](fibers.txt)
+* [marked.py](marked.py) compares the expansion after adjoining a letter to both terms of the derivative calculation. It checks the two linear systems and a nonzero control outside the degree range. [Transcript](marked.txt)
 
 ~~~sh
 set -e
 set -o pipefail
 shasum -a 256 -c SHA256SUMS
-for name in tableaux bounds order certificates fibers
+for name in tableaux bounds order certificates fibers marked
 do
     python3 -B "$name.py" | diff -u "$name.txt" -
 done

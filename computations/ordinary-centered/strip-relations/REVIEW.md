@@ -27,3 +27,9 @@
 * Nine full-space calculations check the codimension-one conclusion at the pure power before passing to $D$. The six auxiliary bilinear systems use the coefficients of a product of two univariate polynomials. Nonzero polynomials have nonzero product. The tests include systems with a surviving component in degree $m-1$ and zero in degree $m$. They do not assert such survival for the Foulkes modules or test the existence of $B$ in (19).
 
 The bounds apply independently of the small calculations. No unrestricted result follows from the checks.
+
+## The marked letter and the rank-two test
+
+Proposition 9 allows the dimension to vary in the equivalence. A solution of (23) supplies a polynomial in one additional dimension. The coefficient of the new letter in the input product is $LP+tQ$. The part proportional to $t$ vanishes by the first identity. Symmetry in all factors then proves vanishing on split forms, and the second identity supplies the rank bound. The lower bound uses both the injectivity of the dual product and Theorem 7. In the opposite direction a closed rank locus contains a highest line. The binary quotient argument ensures a nonzero derivative. Corollary 10 quantifies over all dimensions for the same reason.
+
+The marked computation compares all coefficients in the expanded product to the two terms separately. The seven tests inside the degree range give zero nullities for both systems. In the independent control at $a=3,n=2$ and dimension three both nullities are three. The three rows of the adjugate supply independent solutions by evaluation at the identity matrix. This control lies outside the injectivity range in Section 1. No rank-two exclusion in general is claimed.

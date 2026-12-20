@@ -412,3 +412,68 @@ Thus $Y_{m-1}\otimes T\to Y_m\otimes D_a$ is onto. This proves $E_m=0$ and gener
 A version using only the square and the next degree dispenses even with $R$. Require $1\otimes B$ to carry $\ker(Y_d\otimes I_a\to Y_{a+d})$ into $Y_{d-1}T$ for $1\le d<m$. The source kernel uses ordinary polynomial multiplication. By the vanishing just proved this condition gives $J\twoheadrightarrow E$ in all degrees, hence is sufficient. Passing to $R$ in (19) can weaken this requirement.
 
 The dimension $m$ may be very large. The bound expresses a consequence of the linear relations alone. It does not compare the two modules in the intervening degrees, and a uniform solution to the linear conditions with invertible $B$ is still missing.
+
+## 11. What would a defect of rank two look like?
+
+Fix $n\ge a+1$ and now allow the number of letters to vary. A strengthening of (20) would allow every subspace of codimension two in $W$. By duality and Theorem 7 this fails exactly when some nonzero member of $D_n^\vee$ has a dual product of rank two.
+
+View $F\in X_n^\vee$ as a polynomial of degree $a$ on $S^n V$. With compatible nonzero scalar normalizations the same dual product is the polynomial $F(LQ)$ in $L\in V$ and $Q\in S^{n-1}V$. Indeed multiplication by $L^a$ sends $Q^a$ to $(LQ)^a$ in the slot algebra. The rank here is the dimension of the span of the coefficient polynomials in $L$ as $Q$ varies. Also
+$$
+    F\in D_n^\vee\quad\Longleftrightarrow\quad
+                     F(L_1\cdots L_n)=0\quad\text{for all } L_i\in V .
+$$
+This follows by spanning $Y_n$ with products of pure powers. In particular $D_n=0$ for at most two letters because all complex binary forms split.
+
+**Proposition 9.** A defect of rank two exists in some dimension if and only if there is a letter space $U$ with independent $x,y\in U^\vee$ and a nonzero homogeneous polynomial map
+$$
+       A:S^n U\longrightarrow (S^{n-1}U)^\vee
+                       \qquad\text{of degree }a-1
+$$
+satisfying both identities
+$$
+\begin{aligned}
+    A(LQ)(Q)&=0,\\
+    A(LQ)(LP)&\in\operatorname{span}\{x(L)^a,x(L)^{a-1}y(L)\}
+                     \quad\text{as a polynomial in }L .
+\end{aligned}                                                     \tag{23}
+$$
+Here $Q\in S^{n-1}U$ and $P\in S^{n-2}U$ are arbitrary.
+
+**Proof.** First suppose (23). Add one letter $z$ and define a degree-$a$ polynomial on $S^n(U\oplus\mathbb C z)$ by
+$$
+            \widetilde F(T+zQ+z^2P+\cdots)=A(T)(Q).
+$$
+The arguments on the right vary independently, so this is nonzero. Its product is
+$$
+   \widetilde F\big((L+tz)(Q+zP+\cdots)\big)
+                  = A(LQ)(LP+tQ) = A(LQ)(LP).
+$$
+On a product of $n$ linear factors it is therefore independent of the $z$ coordinate of the first factor. By symmetry the same holds for every factor. Setting all those coordinates to zero gives zero. Thus $\widetilde F$ belongs to the dual cokernel. Its product has rank at most two by (23), hence exactly two by injectivity and Theorem 7.
+
+Conversely, the locus of products of rank at most two in the projective dual cokernel is closed and invariant. If nonempty it contains a highest line. Indeed diagonal scaling first gives a weight vector by taking a limit. Among such vectors choose a lexicographically largest weight in the locus. Any nonzero simple raise would give a larger weight by taking the leading term in the corresponding one-parameter unipotent action. Use the order on the dual letters for this argument.
+
+For such an $F$ the two-dimensional coefficient space in $S^a V^\vee$ is invariant under the upper triangular action. It is spanned by monomials and is closed under replacing any letter by an earlier one. Thus it is spanned by $x^a,x^{a-1}y$ for the first two dual letters. There must be some $v\in\ker x\cap\ker y$ for which
+$$
+                   A(T)(Q)=dF_T(vQ)
+$$
+is nonzero. Otherwise $F$ factors through the binary quotient by $\ker x\cap\ker y$, where vanishing on split forms forces zero. Take $U=V$. Varying $L$ by $tv$ in $F(LQ)$ gives the first identity. Varying $Q$ by $tvP$ gives the second. This proves the equivalence.
+
+### 11.1. Detecting a missing letter
+
+The first identity in (23) has a meaning on its own. Say a direction $v$ is absent from a polynomial on $V$ if the polynomial is unchanged by adding any multiple of $v$ to its argument.
+
+**Corollary 10.** At fixed $a,n$, consider the linear map
+$$
+       A\longmapsto\big((L,Q)\longmapsto A(LQ)(Q)\big).              \tag{24}
+$$
+It is injective for every $U$ if and only if the following implication holds for every $V$ and $F\in X_n^\vee$. If $v$ is absent from $L\mapsto F(LQ)$ for every $Q$, then $F$ factors through $S^n(V/\mathbb C v)$.
+
+**Proof.** Differentiating gives $A(T)(Q)=dF_T(vQ)$ in the kernel of (24). If $A=0$, the polynomial is constant in the directions $vS^{n-1}V$, exactly the kernel of the quotient to $S^n(V/\mathbb C v)$. Conversely any nonzero element of the kernel of (24) gives the polynomial $\widetilde F$ above. Its product omits the letter $z$ but $\widetilde F$ depends on the component $zQ$. In fact the same argument with split forms places it in the dual cokernel without using the second identity.
+
+Suppose $D_n$ is nonzero for some letter space and let $h_0$ be the least dimension supporting it. Injectivity of (24) for every $U$ would imply a lower bound of $h_0$ for the rank of every nonzero dual product on $D_n^\vee$. Indeed take a highest line in the closed locus of products of minimum rank $r$ in a fixed dimension. Its coefficient space has $r$ monomials. If any uses the $j$th letter then closure under upper triangular substitutions forces the $j$ monomials obtained by retaining one of the first $j$ letters and filling all other positions by the first. Hence only the first $r$ letters occur. Corollary 10 would force the polynomial itself to descend to $r$ letters. It still vanishes on all split forms, giving $r\ge h_0$.
+
+**The first identity on two letters.** For a binary form $T=L_1\cdots L_n$ with distinct projective factors, the $n$ products $T/L_i$ form a basis of $S^{n-1}U$. Indeed evaluation where $L_j$ vanishes kills all of them except $T/L_j$. Thus the first identity alone gives $A(T)=0$ on a dense set and $A=0$. In higher dimension split forms need not be dense.
+
+**A check outside the degree range.** For $a=3,n=2$ on three letters identify a quadratic form $T$ with a symmetric matrix. Fix a nonzero coordinate row $c$ and take $A(T)=c\operatorname{adj}(T)$. This is a nonzero quadratic map. The matrix of $LQ$ is $(LQ^{\mathsf T}+QL^{\mathsf T})/2$ in column coordinates. For independent $L,Q$ it has rank two with image spanned by $L,Q$. Its adjugate kills this image. For dependent inputs the adjugate vanishes. Thus both equations of (23) hold with zero on the left. Here the dual product itself can have a kernel. The construction does not give a rank-two obstruction in the range of Proposition 9.
+
+The two identities together retain the exact rank-two question for $n\ge a+1$. Even a proof excluding rank two would still leave the general comparison in Proposition 6 open.

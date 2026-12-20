@@ -14,7 +14,7 @@ This collection studies the inequality through polynomials symmetric in several 
 
 ## Relations between successive Foulkes transfers
 
-The [twelve-page paper](strip-relations/output/pdf/Strips.pdf) gives two approaches. The [matching theorem](strip-relations/Strips.md#5-a-matching-bound-for-the-output) counts overlapping relations in the Koszul complex and yields a lower bound at any depth. The [geometric argument](strip-relations/Strips.md#10-a-finite-length-theorem-from-one-multiplication) shows that the cokernel at the square, presented with just the relations from one multiplication, generates a module of finite length. This gives a sufficient condition for all larger degrees on a single equivariant map. Its existence is unproved. See the [checks](strip-relations/README.md) and [internal review](strip-relations/REVIEW.md).
+The [fourteen-page paper](strip-relations/output/pdf/Strips.pdf) gives two approaches. The [matching theorem](strip-relations/Strips.md#5-a-matching-bound-for-the-output) counts overlapping relations in the Koszul complex and yields a lower bound at any depth. The [geometric argument](strip-relations/Strips.md#10-a-finite-length-theorem-from-one-multiplication) shows that the cokernel at the square, presented with just the relations from one multiplication, generates a module of finite length. This gives a sufficient condition for all larger degrees on a single equivariant map. Its existence is unproved. A [further reduction](strip-relations/Strips.md#11-what-would-a-defect-of-rank-two-look-like) characterizes rank-two obstructions to a stronger generation statement. See the [checks](strip-relations/README.md) and [internal review](strip-relations/REVIEW.md).
 
 ## A filtration for averaged Foulkes transfers
 
