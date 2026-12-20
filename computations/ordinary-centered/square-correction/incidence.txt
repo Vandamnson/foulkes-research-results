@@ -1,0 +1,8 @@
+order 2 square 3 input 10 orbit counts (2, 3, 4) pointed kernel 0
+  constant line and products F 0 O 0 identity works True invertible solution True
+  constant line and full next space F 0 O 0 identity works True invertible solution True
+  exact exchange dimension 1, E C e = C+ z0 on 4 partners
+order 3 square 280 input 5775 orbit counts (5, 18, 24) pointed kernel 0
+  constant line and products F 6 O 3 identity works False invertible solution True
+  constant line and full next space F 0 O 0 identity works True invertible solution True
+  exact exchange dimension 1, E C e = C+ z0 on 216 partners

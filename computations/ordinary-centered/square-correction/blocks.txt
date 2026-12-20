@@ -1,0 +1,3 @@
+correlated direct sums [63, 81] attaining the bounds [18, 9]
+125 skew combinations, 124 of rank two and one zero
+projected annihilator tests 54 strict intersection vs projection 27

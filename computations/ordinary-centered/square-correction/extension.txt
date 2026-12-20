@@ -1,0 +1,6 @@
+n 5 s 2 extension dimensions (5, 0) identity on ideal (True, False) second dual (0, 0)
+n 5 s 3 extension dimensions (5, 0) identity on ideal (True, False) second dual (0, 0)
+n 6 s 2 extension dimensions (6, 0) identity on ideal (True, False) second dual (0, 0)
+n 6 s 3 extension dimensions (6, 0) identity on ideal (True, False) second dual (0, 0)
+n 7 s 2 extension dimensions (7, 0) identity on ideal (True, False) second dual (0, 0)
+n 7 s 3 extension dimensions (7, 0) identity on ideal (True, False) second dual (0, 0)
