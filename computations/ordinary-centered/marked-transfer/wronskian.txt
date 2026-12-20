@@ -1,0 +1,16 @@
+degree 2 generators 1 nonzero full extractions 0 projected 0 first derivative 2 second derivative of square 8
+ gap 1 products 1 span 1 ambient difference 1 over Q
+ gap 2 products 3 span 3 ambient difference 3 over Q
+ gap 3 products 6 span 6 ambient difference 6 over Q
+degree 3 generators 5 nonzero full extractions 5 projected 0 first derivative 284 second derivative of square 161312
+ gap 1 products 5 span 5 ambient difference 5 over Q
+ gap 2 products 20 span 16 ambient difference 16 over Q
+ gap 3 products 50 span 35 ambient difference 35 over Q
+degree 4 generators 21 nonzero full extractions 21 projected 0 first derivative 1516992 second derivative of square 4602529456128
+ gap 1 products 21 span 21 ambient difference 21 over Q
+ gap 2 products 105 span 70 ambient difference 70 over Q
+ gap 3 products 315 span 162 ambient difference 162 over Q
+degree 5 generators 84 nonzero full extractions 84 projected 0 first derivative 505733117952 second derivative of square 511531973186903089348608
+ gap 1 products 84 span 84 ambient difference 84 mod 10009
+ gap 2 products 504 span 288 ambient difference 288 mod 10009
+ gap 3 products 1764 span 693 ambient difference 693 mod 10009

@@ -1,0 +1,16 @@
+(2, 2, 3) receivers 1 input 18 solutions 9 forbidden high coordinates 3 mixed at leading degree 0
+(2, 2, 3) receivers 2 input 36 solutions 13 forbidden high coordinates 6 mixed at leading degree 5
+(3, 3, 3) receivers 1 input 60 solutions 24 forbidden high coordinates 6 mixed at leading degree 0
+(3, 3, 3) receivers 2 input 210 solutions 45 forbidden high coordinates 21 mixed at leading degree 54
+(3, 4, 4) receivers 1 input 350 solutions 50 forbidden high coordinates 130 mixed at leading degree 0
+(3, 4, 4) receivers 2 input 1925 solutions 87 forbidden high coordinates 715 mixed at leading degree 616
+(4, 4, 3) receivers 1 input 150 solutions 50 forbidden high coordinates 10 mixed at leading degree 0
+(4, 4, 3) receivers 2 input 825 solutions 116 forbidden high coordinates 55 mixed at leading degree 294
+(4, 5, 3) receivers 1 input 210 solutions 60 forbidden high coordinates 30 mixed at leading degree 0
+(4, 5, 3) receivers 2 input 1155 solutions 135 forbidden high coordinates 165 mixed at leading degree 378
+retained dimension 2 direction degree 1 joint kernel 0
+retained dimension 2 direction degree 2 joint kernel 0
+retained dimension 2 direction degree 3 joint kernel 0
+retained dimension 3 direction degree 1 joint kernel 1
+retained dimension 3 direction degree 2 joint kernel 0
+retained dimension 3 direction degree 3 joint kernel 0

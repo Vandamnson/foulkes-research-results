@@ -1,0 +1,13 @@
+(2, 2, 3) input 21 binary 6 rank 15 positive weights 10 largest 2
+(2, 3, 3) input 55 binary 10 rank 45 positive weights 21 largest 4
+(3, 3, 3) input 220 binary 20 rank 200 positive weights 45 largest 10
+(3, 4, 3) input 680 binary 35 rank 645 positive weights 78 largest 23
+(4, 4, 3) input 3060 binary 70 rank 2990 positive weights 136 largest 68
+(4, 5, 3) input 10626 binary 126 rank 10500 positive weights 210 largest 176
+(2, 2, 4) input 55 binary 6 rank 49 positive weights 30 largest 3
+(2, 3, 4) input 210 binary 10 rank 200 positive weights 77 largest 5
+(3, 3, 4) input 1540 binary 20 rank 1520 positive weights 210 largest 24
+(3, 4, 4) input 7770 binary 35 rank 7735 positive weights 442 largest 70
+outside (3, 2, 3) weight two input 15 rational kernel 1
+outside (4, 3, 3) weight two input 100 rational kernel 5
+outside (5, 4, 3) weight two input 560 rational kernel 21

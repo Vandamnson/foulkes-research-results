@@ -1,0 +1,6 @@
+type (14, 7, 2, 2) ambient 659 highest 4 canonical rank 3
+monomials 456 nonzero first derivatives at fixed product 28
+first derivative (0, 3, 0, 2) 221466149388288
+extracted coefficients 28 after binary removal 22
+nonzero first jets 28 after binary removal 22
+visible by transverse degree [(1, 10), (2, 12)]
