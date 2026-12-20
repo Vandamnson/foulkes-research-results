@@ -12,6 +12,19 @@ With $a$ labeled points $v_i$, prescribe the values of a symmetric multilinear f
 * [Theorem 3](Pointed.md#6-omitting-several-points) allows arbitrary subsets of $q$ points to be omitted. On $a$ points one can prescribe their values independently when they are multiples of the determinant to power $\min(q,a-q)$. In the symmetric problem the [missing letter map](../strip-relations/Strips.md#111-detecting-a-missing-letter) at fixed $a$ only needs to be tested at the square in dimension $a-1$. The paper gives this test at $a=4$.
 * [Theorem 4](Pointed.md#7-how-many-letters-must-come-from-the-last-row) applies for every $b\ge a\ge2$ and every partition with exactly $a$ rows. If the last row has length $l<a$, the projection retains only terms using the last letter at least $\lfloor l/2\rfloor$ times. If $l\ge a$ one can retain just the pure power of that letter. This restricts the possible horizontal strips in the kernel estimate (20). The [binary estimate](../marked-transfer/Binary.md#6-the-ordinary-comparison-and-the-square-kernel) is a separate restriction. Neither provides the general comparison with the reverse kernel.
 
+## How the two bounds compare
+
+For exactly $a$ rows with $a\ge3$ and $l\ge2$, every strip retained by Theorem 4 removes at least one box below row two. Thus its bound for the full kernel is at least as strong as the [binary bound (20)](../marked-transfer/Binary.md#6-the-ordinary-comparison-and-the-square-kernel) there. For $l=1$ outside the extra range of Theorem 4 the last-row test keeps all strips. The binary bound can then give strictly more information. It also applies to shorter partitions and to successive orders of vanishing.
+
+At $(a,b)=(5,6)$ the [comparison](strips.txt) starts with the eight kernel types of [Cheung, Ikenmeyer and Mkrtchyan, Theorem 6(b)](https://arxiv.org/pdf/1509.03944#page=3). It counts five-row partitions obtained by adding a horizontal strip of five boxes. An excluded partition is one for which the indicated test removes every predecessor in that list.
+
+| Last row | Partitions | Initial strips | Binary strips retained | Last-row strips retained | Partitions excluded by binary | Partitions excluded by last-row |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| One box | 82 | 157 | 130 | 157 | 4 | 0 |
+| At least two boxes | 102 | 182 | 176 | 150 | 1 | 6 |
+
+The two tests exclude ten distinct partitions, with just $(17,6,3,2,2)$ excluded by both. For each partition we can take the smaller of two upper bounds. Intersecting the two lists of retained strips would need an additional proof in general. The comparison at this order is already known by part (a) of the cited theorem.
+
 ## Reproduction
 
 Use Python 3.10 or newer with assertions enabled and NumPy installed. Keep the neighboring folders. Run here in Bash or Zsh.

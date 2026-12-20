@@ -1,7 +1,17 @@
 five-row types, strips, retained, types excluded (184, 339, 307, 6)
+last row, types, strips, binary retained, last-row retained, excluded by binary, excluded by last-row
+1 (82, 157, 130, 157, 4, 0)
+>=2 (102, 182, 176, 150, 1, 6)
+excluded by both [(17, 6, 3, 2, 2)]
+excluded only by binary [(12, 12, 3, 2, 1), (13, 12, 2, 2, 1), (16, 6, 4, 3, 1), (17, 5, 4, 3, 1)]
+excluded only by last-row [(13, 6, 6, 3, 2), (14, 6, 6, 2, 2), (15, 6, 5, 2, 2), (16, 6, 3, 3, 2), (16, 6, 4, 2, 2)]
+(12, 12, 3, 2, 1) ordinary multiplicities 1 3
 (13, 6, 6, 3, 2) ordinary multiplicities 2 9
+(13, 12, 2, 2, 1) ordinary multiplicities 1 4
 (14, 6, 6, 2, 2) ordinary multiplicities 3 9
 (15, 6, 5, 2, 2) ordinary multiplicities 2 9
 (16, 6, 3, 3, 2) ordinary multiplicities 0 1
 (16, 6, 4, 2, 2) ordinary multiplicities 3 11
+(16, 6, 4, 3, 1) ordinary multiplicities 2 9
+(17, 5, 4, 3, 1) ordinary multiplicities 1 5
 (17, 6, 3, 2, 2) ordinary multiplicities 1 5
