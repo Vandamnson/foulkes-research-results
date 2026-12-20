@@ -1,0 +1,6 @@
+a g k 4 1 2 ordinary degree 3 binary rank 21 spectral margin 2
+a g k 5 3 4 ordinary degree 12 binary rank 85 spectral margin 12
+a g k 6 5 7 ordinary degree 30 binary rank 252 spectral margin 36
+a g k 8 7 18 ordinary degree 119 binary rank 1143 spectral margin 136
+a g k 10 4 24 ordinary degree 207 binary rank 1302 spectral margin 115
+a g k 5 9 2 ordinary degree 4 binary rank 75 spectral margin 10

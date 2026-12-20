@@ -1,0 +1,5 @@
+a m g letters 5 2 4 3 compositions grouped terms assignments 15 42 180
+a m g letters 6 3 2 3 compositions grouped terms assignments 30 174 900
+a m g letters 8 3 5 3 compositions grouped terms assignments 30 381 5040
+a m g letters 8 4 3 2 compositions grouped terms assignments 45 1002 22680
+a m g letters 9 5 2 2 compositions grouped terms assignments 60 2163 105840

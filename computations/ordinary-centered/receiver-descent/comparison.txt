@@ -1,0 +1,15 @@
+L g m p 2 388 2 2 list tuples and earlier terms 54 46
+L g m p 3 700 3 2 list tuples and earlier terms 54 46
+L g m p 4 6 4 3 list tuples and earlier terms 371 353
+L g m p 6 11 6 4 list tuples and earlier terms 2221 2186
+L g m p 7 3 7 6 list tuples and earlier terms 17723 17625
+L g m p 8 500 8 5 list tuples and earlier terms 11641 11580
+L g m p 9 222 8 7 list tuples and earlier terms 211076 210928
+L g m p 9 4 9 8 list tuples and earlier terms 187213 187000
+area comparisons 4851
+new criterion only 532
+a b area old threshold relaxed new threshold copies 480 528 9216 10680 5566 13
+a b area old threshold relaxed new threshold copies 1200 1320 57600 72696 35695 31
+a b area old threshold relaxed new threshold copies 12000 13200 5760000 7638456 3623950 301
+a b area old threshold relaxed new threshold copies 48000 52800 92160000 122713656 58055800 1201
+earlier criterion only 199
