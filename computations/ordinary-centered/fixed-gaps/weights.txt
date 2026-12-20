@@ -1,0 +1,4 @@
+orthogonal row pairs 48 nonzero minors 2822
+two-height integer comparisons 1438 feasible tied cases 53
+charge and column divisibility checks 8250
+cumulative label counts 221400 including empty first core 66270

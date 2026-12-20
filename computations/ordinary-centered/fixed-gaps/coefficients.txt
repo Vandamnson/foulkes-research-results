@@ -1,0 +1,36 @@
+bracket extractions 260
+e negative 66
+e positive 138
+e zero 56
+no deficit letters 28
+no excess letters 40
+ordinary pairs 169
+positive coefficient 124
+a, v, k = 4 2 0 source = 1
+a, v, k = 4 4 0 source = 2
+a, v, k = 4 4 1 source = 1
+a, v, k = 5 2 0 source = 1
+a, v, k = 5 4 0 source = 2
+a, v, k = 5 4 1 source = 1
+a, v, k = 6 2 0 source = 1
+a, v, k = 6 4 0 source = 2
+a, v, k = 6 4 1 source = 1
+a, v, k = 6 6 0 source = 4
+a, v, k = 6 6 1 source = 3
+a, v, k = 6 6 2 source = 1
+a, v, k = 7 2 0 source = 1
+a, v, k = 7 4 0 source = 2
+a, v, k = 7 4 1 source = 1
+a, v, k = 7 6 0 source = 4
+a, v, k = 7 6 1 source = 3
+a, v, k = 7 6 2 source = 1
+a, v, k = 8 2 0 source = 1
+a, v, k = 8 4 0 source = 2
+a, v, k = 8 4 1 source = 1
+a, v, k = 8 6 0 source = 4
+a, v, k = 8 6 1 source = 3
+a, v, k = 8 6 2 source = 1
+a, v, k = 8 8 0 source = 7
+a, v, k = 8 8 1 source = 8
+a, v, k = 8 8 2 source = 3
+positive sources checked 27

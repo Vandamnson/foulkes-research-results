@@ -1,0 +1,6 @@
+letters, cutoff, matrix size, translations 1 2 3 1
+letters, cutoff, matrix size, translations 2 3 10 3
+letters, cutoff, matrix size, translations 3 4 35 6
+letters, cutoff, matrix size, translations 4 5 126 10
+letters, cutoff, matrix size, translations 7 1 8 28
+source weight and count checks 272160

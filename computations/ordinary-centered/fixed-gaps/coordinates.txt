@@ -1,0 +1,8 @@
+L, R = 1 1 core and both response ranks at D = 0, 1 [(2, 2, 2), (3, 2, 2)]
+L, R = 1 2 core and both response ranks at D = 0, 1 [(6, 3, 3), (7, 3, 3)]
+L, R = 2 1 core and both response ranks at D = 0, 1 [(6, 3, 3), (7, 3, 3)]
+L, R = 2 2 core and both response ranks at D = 0, 1 [(11, 4, 4), (12, 4, 4)]
+L, R = 3 2 core and both response ranks at D = 0, 1 [(18, 5, 5), (19, 5, 5)]
+L, R = 2 3 core and both response ranks at D = 0, 1 [(18, 5, 5), (19, 5, 5)]
+rank triples checked 42
+prime 1000003 normalized arrays after individual actions 336 coordinates compared 96000

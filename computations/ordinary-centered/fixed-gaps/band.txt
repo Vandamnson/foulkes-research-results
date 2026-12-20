@@ -1,0 +1,7 @@
+mixed sources, even b 69 positive 15 odd b 30
+orders tested 204556 nonzero sign factors 25388
+q=3, m, a, b = 1 7 10 signed sum -350150421433081135104
+q=3, m, a, b = 2 7 10 signed sum 970139901394944
+q=3, m, a, b = 3 7 10 signed sum -165888
+q=3, m, a, b = 5 13 16 signed sum -186266861067829248
+marked site budgets 82726
