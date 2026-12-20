@@ -1,0 +1,11 @@
+a g t 5 1 4 profiles, single changes, outputs 126 30 455
+a g t 5 1 4 signed determinant and degree tests 30
+a g t 6 2 5 profiles, single changes, outputs 462 42 1308
+a g t 6 2 5 signed determinant and degree tests 42
+a g t 7 3 5 profiles, single changes, outputs 792 56 3234
+a g t 7 3 5 signed determinant and degree tests 56
+a g t 8 4 6 profiles, single changes, outputs 3003 72 8696
+a g t 8 4 6 signed determinant and degree tests 72
+a g t 8 5 7 profiles, single changes, outputs 6435 72 9152
+a g t 8 5 7 signed determinant and degree tests 72
+t=4 gap=2 allows two exchanged positions in the support count

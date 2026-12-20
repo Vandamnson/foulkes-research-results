@@ -15,6 +15,8 @@ The main idea is to label the $g$ new arguments temporarily. When the labels are
 
 The earlier [matching argument](../alternating-recovery/Matchings.md) also covers some diagrams with last part one. That range is useful alongside the new tests.
 
+**Adjacent pairs.** For $b=a+1$ the [6 December proof guide](../../ordinary-1015/bottom-comparison.txt) already proposes the comparison for every $\lambda_a\ge2$, with no area restriction. Some supporting drafts named in that guide are outside this archive. That argument still awaits independent review. The contribution here includes families with growing gap and the description of the exchanged coefficients.
+
 ## Reproduction
 
 Keep the sibling directories in this repository. From this directory run the following commands in Bash or Zsh with Python 3.10 or later and assertions enabled. The five checks use the Python standard library.

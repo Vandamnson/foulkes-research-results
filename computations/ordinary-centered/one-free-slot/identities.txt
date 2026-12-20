@@ -1,0 +1,5 @@
+a g h 4 1 2 exact tuples 6, all key factors nonzero 6
+a g h 5 2 3 exact tuples 6, all key factors nonzero 6
+a g h 7 3 4 exact tuples 6, all key factors nonzero 6
+a g h 8 6 3 exact tuples 6, all key factors nonzero 6
+a g h 9 7 5 exact tuples 6, all key factors nonzero 6
