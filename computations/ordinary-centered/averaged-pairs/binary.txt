@@ -1,0 +1,10 @@
+a b weights through a (total dimensions), ranks at second weight b
+                    dimension  t=1  t=1/37
+3 4 7               4 3 4
+3 5 7               5 5 5
+3 7 7               8 8 8
+4 5 12               6 5 6
+4 6 12               9 9 9
+5 6 19               10 9 10
+5 7 19               13 13 13
+Both cross products symmetric in every weight tested.
