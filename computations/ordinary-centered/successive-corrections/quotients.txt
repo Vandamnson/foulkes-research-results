@@ -1,0 +1,12 @@
+a 2 actual square eigenvalues [-1, 2] actual marked kernel zero
+ modified image, marked pair orbits 8 quotients 1 one-subset overcounts 0
+  (kept, functions, restrictions, solutions) (1, 0, 0, 1) count 1
+a 3 actual square eigenvalues [-12, -4, 2, 8, 36] actual marked kernel zero
+ modified image, marked pair orbits 75 quotients 15 one-subset overcounts 14
+  (kept, functions, restrictions, solutions) (1, 0, 0, 1) count 4
+  (kept, functions, restrictions, solutions) (2, 0, 0, 2) count 4
+  (kept, functions, restrictions, solutions) (2, 1, 1, 1) count 2
+  (kept, functions, restrictions, solutions) (3, 1, 1, 2) count 1
+  (kept, functions, restrictions, solutions) (3, 2, 2, 1) count 2
+  (kept, functions, restrictions, solutions) (3, 3, 2, 1) count 1
+  (kept, functions, restrictions, solutions) (4, 6, 3, 1) count 1

@@ -1,0 +1,6 @@
+flag m 1 excess 1 tested subspaces 8 solutions 0 successive images [1, 0]
+flag m 2 excess 1 tested subspaces 16 solutions 1 successive images [2, 1, 0]
+flag m 4 excess 1 tested subspaces 32 solutions 6 successive images [4, 3, 2, 1, 0]
+flag m 5 excess 2 tested subspaces 40 solutions 10 successive images [5, 4, 3, 2, 1, 0]
+opposite orders 144 lifted projectors 316 strict bounds 4
+cubic pencil zero, product diagonal 1 -1 0
