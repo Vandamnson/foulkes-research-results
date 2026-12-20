@@ -1,0 +1,5 @@
+slot identities 384
+directions 2 tests 132 total source rank 4446
+directions 3 tests 42 total source rank 4839
+below threshold a=4 k=1 m=3 h=2 8 5
+highest equations before dropping cubics 336

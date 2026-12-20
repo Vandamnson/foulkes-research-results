@@ -1,0 +1,5 @@
+type (14, 7, 2, 2) weight dimension 659 highest 4
+canonical rank on highest vectors 3 kernel 1
+kernel monomial count 456 coefficient directions 28 after tangent removal 24 after enlarged removal 21
+transverse degrees and direction counts [(0, 1), (1, 3), (2, 6), (3, 6), (4, 6), (5, 6)]
+each coefficient killed at (5,4) 28
