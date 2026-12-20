@@ -1,0 +1,3 @@
+balanced dimensions 24258
+normal dimensions [6, 40, 185, 756]
+Weyl split checks 1700

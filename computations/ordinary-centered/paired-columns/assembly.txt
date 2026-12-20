@@ -1,0 +1,2 @@
+rescaled trials 1560 with dominant short height 763
+large integer trials 16 order repairs across both tests 4

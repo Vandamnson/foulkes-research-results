@@ -1,0 +1,2 @@
+binary differences 30300 zeros 448 near center 3681
+exterior alternant evaluations 465
