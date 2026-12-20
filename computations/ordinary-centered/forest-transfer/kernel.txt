@@ -1,0 +1,2 @@
+witness polynomial by increasing order {9: 1658880, 10: 4976640, 11: 3732480}
+direct Cauchy matrix at parameter one 40 49 rank 40

@@ -1,0 +1,13 @@
+nonzero source orbit coefficients 23
+all image coefficients zero over Z, nullity one at (7, 4, 4)
+forest ((3, 2, 0, 0, 0), (0, 1, 3, 1, 0), (0, 0, 0, 2, 3))
+universal weight dimensions 40 49
+forest rank modulo 1000003 39
+7 32000/01310/00023 orbit 360 cycle factor 8 value 0 rank 39
+8 32000/01220/00113 orbit 360 cycle factor 4 value 0 rank 32
+9 31100/02120/00113 orbit 360 cycle factor 4 value 3456 rank 40
+9 31100/01130/01103 orbit 60 cycle factor 8 value -6912 rank 40
+9 32000/01211/00122 orbit 360 cycle factor 2 value 0 rank 39
+9 31100/02021/00212 orbit 360 cycle factor 2 value 0 rank 39
+two-cycle weighted sum on witness 1658880
+forest plus weighted two-cycle rank 40
