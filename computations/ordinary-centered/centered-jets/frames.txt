@@ -1,0 +1,23 @@
+orders (1, 2, 2) degree 2 excess -3 dimension 0
+orders (1, 2, 2) degree 3 excess -2 dimension 0
+orders (1, 2, 2) degree 4 excess -1 dimension 4
+orders (1, 2, 2) degree 5 excess 0 dimension 18
+orders (1, 2, 2) degree 6 excess 1 dimension 39
+orders (1, 2, 2) degree 8 excess 3 dimension 106
+orders (0, 1, 2) degree 2 excess -1 dimension 0
+orders (0, 1, 2) degree 3 excess 0 dimension 6
+orders (0, 1, 2) degree 4 excess 1 dimension 17
+orders (0, 1, 2) degree 6 excess 3 dimension 58
+orders (1, 1, 1, 1) degree 2 excess -2 dimension 0
+orders (1, 1, 1, 1) degree 3 excess -1 dimension 1
+orders (1, 1, 1, 1) degree 4 excess 0 dimension 81
+orders (1, 1, 1, 1) degree 5 excess 1 dimension 405
+orders (0, 1, 1, 2) degree 3 excess -1 dimension 0
+orders (0, 1, 1, 2) degree 4 excess 0 dimension 54
+orders (0, 1, 1, 2) degree 5 excess 1 dimension 306
+orders (1, 1, 2, 2) degree 4 excess -2 dimension 0
+orders (1, 1, 2, 2) degree 5 excess -1 dimension 9
+orders (1, 1, 2, 2) degree 6 excess 0 dimension 324
+inverse and six labeled transfers at excess -1 verified
+inverse and six labeled transfers at excess 0 verified
+inverse and six labeled transfers at excess 1 verified

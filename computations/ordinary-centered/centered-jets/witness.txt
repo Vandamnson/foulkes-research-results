@@ -1,0 +1,16 @@
+a 2 triple support 25 balanced coefficient 12 minimum surplus 0
+a 3 triple support 46 balanced coefficient -40 minimum surplus 0
+a 4 triple support 73 balanced coefficient 140 minimum surplus 0
+a 5 triple support 106 balanced coefficient -504 minimum surplus 0
+a 6 triple support 145 balanced coefficient 1848 minimum surplus 0
+a 7 triple support 190 balanced coefficient -6864 minimum surplus 0
+a 8 triple support 241 balanced coefficient 25740 minimum surplus 0
+a 9 triple support 298 balanced coefficient -97240 minimum surplus 0
+a 10 triple support 361 balanced coefficient 369512 minimum surplus 0
+a 11 triple support 430 balanced coefficient -1410864 minimum surplus 0
+a 12 triple support 505 balanced coefficient 5408312 minimum surplus 0
+a 13 triple support 586 balanced coefficient -20801200 minimum surplus 0
+a 14 triple support 673 balanced coefficient 80233200 minimum surplus 0
+a 15 triple support 766 balanced coefficient -310235040 minimum surplus 0
+a 16 triple support 865 balanced coefficient 1202160780 minimum surplus 0
+group bounds verified on 1953 pairs through b = 64

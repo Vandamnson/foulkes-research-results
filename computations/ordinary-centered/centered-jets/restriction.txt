@@ -1,0 +1,10 @@
+a 2 orbit count 1 ranks before and after balanced column 1 2
+a 3 orbit count 3 ranks before and after balanced column 2 3
+a 4 orbit count 11 ranks before and after balanced column 6 7
+a 5 orbit count 31 ranks before and after balanced column 14 15
+a 3 coefficient of order 2 in averaged image 2
+a 4 coefficient of order 3 in averaged image -324/25
+a 5 coefficient of order 4 in averaged image 1024/9
+a 6 coefficient of order 5 in averaged image -62500/49
+a 7 coefficient of order 6 in averaged image 17496
+a 8 coefficient of order 7 in averaged image -23059204/81
