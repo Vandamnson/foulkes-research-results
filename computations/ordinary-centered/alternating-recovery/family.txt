@@ -1,0 +1,20 @@
+n 4 a 64 g 1 top four (1969, 84, 66, 34) tail 2191 independent 5
+n 4 a 256 g 1 top four (8305, 276, 258, 226) tail 57487 independent 5
+n 5 a 80 g 1 top four (3101, 104, 82, 42) tail 3379 independent 6
+n 5 a 400 g 1 top four (16221, 424, 402, 362) tail 144179 independent 6
+n 8 a 128 g 1 top four (8033, 164, 130, 66) tail 8479 independent 9
+n 8 a 1024 g 1 top four (66273, 1060, 1026, 962) tail 983327 independent 9
+n 8 a 128 g 2 top four (8161, 164, 130, 66) tail 8479 independent 9
+n 8 a 1024 g 2 top four (67297, 1060, 1026, 962) tail 983327 independent 9
+n 10 a 160 g 1 top four (12601, 204, 162, 82) tail 13159 independent 11
+n 10 a 1600 g 1 top four (129241, 1644, 1602, 1522) tail 2432359 independent 11
+n 10 a 160 g 3 top four (12921, 204, 162, 82) tail 13159 independent 11
+n 10 a 1600 g 3 top four (132441, 1644, 1602, 1522) tail 2432359 independent 11
+n 15 a 240 g 1 top four (28501, 304, 242, 122) tail 29339 independent 16
+n 15 a 3600 g 1 top four (435061, 3664, 3602, 3482) tail 12528539 independent 16
+n 15 a 240 g 5 top four (29461, 304, 242, 122) tail 29339 independent 16
+n 15 a 3600 g 5 top four (449461, 3664, 3602, 3482) tail 12528539 independent 16
+a 8 lambda (48, 11, 8, 1, 1, 1, 1, 1) X E J and difference 7 19 1 11
+a 10 lambda (79, 14, 10, 1, 1, 1, 1, 1, 1, 1) X E J and difference 2 4 0 2
+a 12 lambda (115, 18, 14, 1, 1, 1, 1, 1, 1, 1, 1, 1) X E J and difference 7 13 0 6
+a 12 lambda (108, 24, 15, 1, 1, 1, 1, 1, 1, 1, 1, 1) X E J and difference 1627 5988 206 4155

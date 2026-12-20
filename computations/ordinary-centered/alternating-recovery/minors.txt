@@ -1,0 +1,5 @@
+one determinant 2 (2, 2) ambient 1 image 1 relations 0 corrected 1
+one determinant 3 (3, 3, 3) ambient 17 image 11 relations 6 corrected 9
+two determinants 2 (1, 1) source 1 extraction and lift 1
+two determinants 3 (2, 2, 2) source 5 extraction and lift 4
+two determinants 4 (3, 3, 3, 3) source 93 extraction and lift 93

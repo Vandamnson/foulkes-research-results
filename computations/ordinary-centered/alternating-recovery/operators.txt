@@ -1,0 +1,9 @@
+a 3 letters 2 weight (5, 4) rational J 0 X, D, B 1 D2 rank 0
+  D*B nullity 0 loss modulo J for D 0
+a 3 letters 3 weight (3, 3, 3) rational J 6 X, D, B 9 D2 rank 1
+  D*B nullity 0 loss modulo J for D 0
+a 4 letters 3 weight (6, 5, 5) rational J 36 X, D, B 43 D2 rank 13
+  D*B nullity 2 loss modulo J for D 0
+a 4 letters 4 weight (4, 4, 4, 4) mod 10009 J 708 X, D, B 386 D2 rank 149
+a 5 letters 3 weight (9, 8, 8) mod 10009 J 384 X, D, B 371 D2 rank 195
+a 4, three letters, first row below 8 {(7, 5, 4): 1, (7, 6, 3): 1}

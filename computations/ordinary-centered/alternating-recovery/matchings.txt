@@ -1,0 +1,14 @@
+pairing exponents 3 2 matchings 13 paired derivatives and fixed terms 18 6
+pairing exponents 4 2 matchings 21 paired derivatives and fixed terms 32 8
+pairing exponents 6 3 matchings 229 paired derivatives and fixed terms 558 216
+pairing exponents 8 4 matchings 3393 paired derivatives and fixed terms 11456 5472
+pairing exponents 4 5 matchings 501 paired derivatives and fixed terms 1460 2720
+labeled 3 2 3 weight (4, 4, 4) matchings 13 input 17 rank D B 17 17
+labeled 4 2 2 weight (10, 10) matchings 21 input 3 rank D B 3 3
+labeled 3 3 2 weight (8, 7) matchings 34 input 3 rank D B 3 3
+profiles 4 2 counts by single transfer nonzero or zero 15 71
+profiles 6 2 counts by single transfer nonzero or zero 202 897
+profiles 6 3 counts by single transfer nonzero or zero 210 2030
+profiles 8 2 counts by single transfer nonzero or zero 2793 12203
+profiles 8 3 counts by single transfer nonzero or zero 2993 28871
+profiles 8 4 counts by single transfer nonzero or zero 3003 56391
