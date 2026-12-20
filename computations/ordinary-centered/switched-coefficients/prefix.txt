@@ -1,0 +1,29 @@
+donors (1, 2, 3) letters 3 dominant words, excluded, nullity 50 15 0
+donors (2, 2, 3) letters 3 dominant words, excluded, nullity 87 55 0
+donors (2, 2, 2, 3) letters 3 dominant words, excluded, nullity 551 113 10
+donors (3, 3, 3, 4) letters 2 dominant words, excluded, nullity 160 160 0
+donors (2, 2, 3, 3, 4) letters 2 dominant words, excluded, nullity 417 184 10
+donors (1, 1, 2, 2, 3) letters 3 dominant words, excluded, nullity 835 33 72
+slots 2 all profiles below twice the order 5
+slots 3 all profiles below twice the order 13
+slots 4 all profiles below twice the order 31
+slots 5 all profiles below twice the order 69
+slots 6 all profiles below twice the order 143
+slots 7 all profiles below twice the order 283
+slots 8 all profiles below twice the order 534
+slots 9 all profiles below twice the order 972
+slots 10 all profiles below twice the order 1713
+slots 11 all profiles below twice the order 2938
+slots 12 all profiles below twice the order 4917
+m 2 a b 9 12 first three (66, 16, 4) tail 42 prefix 6 margin 9 independent 2
+m 2 a b 17 20 first three (154, 16, 12) tail 186 prefix 1 margin 2 independent 2
+m 4 a b 17 24 first three (246, 48, 8) tail 162 prefix 10 margin 15 independent 3
+m 4 a b 65 72 first three (1142, 64, 56) tail 3538 prefix 1 margin 2 independent 3
+m 6 a b 25 36 first three (538, 96, 12) tail 362 prefix 14 margin 21 independent 4
+m 6 a b 145 156 first three (3730, 144, 132) tail 18890 prefix 1 margin 2 independent 4
+m 10 a b 41 60 first three (1458, 240, 20) tail 1002 prefix 22 margin 33 independent 6
+m 10 a b 401 420 first three (16778, 400, 380) tail 151642 prefix 1 margin 2 independent 6
+m 16 a b 65 96 first three (3678, 576, 32) tail 2562 prefix 34 margin 51 independent 9
+m 16 a b 1025 1056 first three (67550, 1024, 992) tail 1014850 prefix 1 margin 2 independent 9
+m 30 a b 121 180 first three (12778, 1920, 60) tail 9002 prefix 62 margin 93 independent 16
+m 30 a b 3601 3660 first three (439138, 3600, 3540) tail 12740522 prefix 1 margin 2 independent 16

@@ -1,0 +1,17 @@
+a g h 2 2 2 weight (4, 4) source target average 3 3 3
+  exchanged 1 coefficient span, R, ambient 5 5 6
+  exchanged 2 coefficient span, R, ambient 6 6 6
+a g h 3 1 3 weight (4, 4, 4) source target average 23 25 18
+  exchanged 1 coefficient span, R, ambient 75 75 82
+a g h 3 2 3 weight (5, 5, 5) source target average 40 49 40
+  exchanged 1 coefficient span, R, ambient 141 141 151
+  exchanged 2 coefficient span, R, ambient 141 141 151
+a g h 3 3 2 weight (9, 9) source target average 8 8 8
+  exchanged 1 coefficient span, R, ambient 20 20 20
+  exchanged 2 coefficient span, R, ambient 20 20 20
+  exchanged 3 coefficient span, R, ambient 20 20 20
+a g h 4 1 2 weight (10, 10) source target average 12 12 11
+  exchanged 1 coefficient span, R, ambient 35 35 36
+a g h 4 2 2 weight (12, 12) source target average 18 18 18
+  exchanged 1 coefficient span, R, ambient 55 55 56
+  exchanged 2 coefficient span, R, ambient 56 56 56
