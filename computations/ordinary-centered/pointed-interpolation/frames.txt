@@ -1,0 +1,15 @@
+k 2 q 1 domain 6 translation kernel 3 squarefree rank 3
+k 2 q 2 domain 6 translation kernel 3 squarefree rank 3
+k 2 q 3 domain 6 translation kernel 3 squarefree rank 3
+k 3 q 1 domain 16 translation kernel 6 squarefree rank 3
+k 3 q 2 domain 20 translation kernel 10 squarefree rank 4
+k 3 q 3 domain 20 translation kernel 10 squarefree rank 4
+k 4 q 1 domain 45 translation kernel 15 squarefree rank 5
+k 4 q 2 domain 65 translation kernel 30 squarefree rank 5
+k 4 q 3 domain 70 translation kernel 35 squarefree rank 5
+k 5 q 1 domain 126 translation kernel 36 squarefree rank 5
+k 5 q 2 domain 216 translation kernel 96 squarefree rank 6
+k 5 q 3 domain 246 translation kernel 120 squarefree rank 6
+k 6 q 1 domain 357 translation kernel 91 squarefree rank 7
+k 6 q 2 domain 728 translation kernel 315 squarefree rank 7
+k 6 q 3 domain 875 translation kernel 420 squarefree rank 7

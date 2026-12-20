@@ -1,0 +1,12 @@
+(0, 0) (1, 0) rational tuple size 2 evaluation 1 difference 1 gap 0
+(1, 1) (2, 1) rational tuple size 4 evaluation 3 difference 1 gap 0
+(1, 1, 1) (2, 2, 1) rational tuple size 33 evaluation 18 difference 14 gap 1
+(2, 2, 2) (3, 3, 2) rational tuple size 105 evaluation 79 difference 26 gap 0
+(1, 1, 1, 1) (3, 2, 2) rational tuple size 204 evaluation 62 difference 127 gap 15
+(2, 2, 2, 2) (4, 4, 3) rational tuple size 1060 evaluation 626 difference 411 gap 23
+(3, 3, 3, 3) (8, 7) rational tuple size 280 evaluation 155 difference 125 gap 0
+(6, 4, 3, 3) (10, 9) rational tuple size 443 evaluation 270 difference 173 gap 0
+(6, 6, 6, 6) (14, 13) rational tuple size 1232 evaluation 885 difference 347 gap 0
+(3, 3, 3, 3) (5, 5, 5) mod 10009 tuple size 3972 evaluation 2950 difference 1021 gap 1
+(3, 3, 3, 3) (8, 5, 2) mod 10009 tuple size 1608 evaluation 1079 difference 529 gap 0
+(6, 4, 3, 3) (15, 2, 2) mod 10009 tuple size 398 evaluation 217 difference 181 gap 0

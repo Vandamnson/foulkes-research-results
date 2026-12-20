@@ -1,0 +1,6 @@
+3 2 3 (2, 2, 1) rational marked dimension 6 rank 5 kernel bound 1
+2 2 2 (2, 1) rational marked dimension 2 rank 2 kernel bound 0
+3 3 3 (3, 3, 2) rational marked dimension 18 rank 18 kernel bound 0
+3 4 3 (4, 4, 3) rational marked dimension 44 rank 44 kernel bound 0
+4 4 3 (5, 5, 5) rational marked dimension 182 rank 182 kernel bound 0
+4 4 4 (4, 4, 4, 3) mod 10009 marked dimension 1083 rank 1083 kernel bound 0

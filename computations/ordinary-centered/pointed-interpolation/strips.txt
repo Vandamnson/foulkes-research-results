@@ -1,0 +1,7 @@
+five-row types, strips, retained, types excluded (184, 339, 307, 6)
+(13, 6, 6, 3, 2) ordinary multiplicities 2 9
+(14, 6, 6, 2, 2) ordinary multiplicities 3 9
+(15, 6, 5, 2, 2) ordinary multiplicities 2 9
+(16, 6, 3, 3, 2) ordinary multiplicities 0 1
+(16, 6, 4, 2, 2) ordinary multiplicities 3 11
+(17, 6, 3, 2, 2) ordinary multiplicities 1 5

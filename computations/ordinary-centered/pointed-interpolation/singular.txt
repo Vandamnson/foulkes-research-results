@@ -1,0 +1,4 @@
+type (12,6,3,2,2), residual highest dimension 1, terms 5141
+scaled source value -1697486048256 scaled split value 0
+residual terms 43728 rank 63 by last coordinate [(0, 37), (1, 19), (2, 7)]
+rank after removing the first four letters as a subspace 26
