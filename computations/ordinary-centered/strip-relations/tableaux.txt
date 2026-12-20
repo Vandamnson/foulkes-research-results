@@ -1,0 +1,4 @@
+(2, 3, 3) {'endpoints': 3, 'pairs': 8, 'triples': 4, 'double': 2, 'sign': 1, 'trivial': 1}
+(3, 4, 3) {'endpoints': 12, 'pairs': 164, 'triples': 264, 'double': 51, 'sign': 42, 'trivial': 46}
+(4, 4, 3) {'endpoints': 21, 'pairs': 547, 'triples': 1102, 'double': 201, 'sign': 175, 'trivial': 193}
+(3, 4, 4) {'endpoints': 15, 'pairs': 179, 'triples': 227, 'double': 47, 'sign': 41, 'trivial': 36}
