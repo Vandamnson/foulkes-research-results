@@ -1,0 +1,6 @@
+Koszul 16102
+increments 396
+loss 396
+positive errors 4270
+second 1672
+strict 55

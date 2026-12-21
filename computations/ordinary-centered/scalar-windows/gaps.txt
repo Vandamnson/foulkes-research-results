@@ -1,0 +1,5 @@
+bounds 2835
+positive bounds 2685
+quotients 560
+unique eliminations 35404
+Recovered records at small and large maxima 1120 19040

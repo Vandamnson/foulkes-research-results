@@ -1,0 +1,6 @@
+active steps 2160
+cap steps 3240
+doubling 798120
+endpoints 108
+short numerator failures 1
+tableaux 170

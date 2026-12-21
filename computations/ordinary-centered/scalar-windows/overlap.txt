@@ -1,0 +1,4 @@
+adjoints 4565
+factorizations 1426
+several restrictions 392
+vanishing 594

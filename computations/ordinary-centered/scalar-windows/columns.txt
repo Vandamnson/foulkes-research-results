@@ -1,0 +1,3 @@
+Skew comparisons, chains mapped, strict gains: 1960 33432 924
+Failure when theta exceeds the available width: 1
+Recovered residue labels: 10000
