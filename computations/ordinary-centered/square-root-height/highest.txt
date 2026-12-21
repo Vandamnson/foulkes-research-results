@@ -1,0 +1,5 @@
+a b weight L 3 4 (8, 2, 2) 1 multiplicities 1 1 weight dimension and stacked rank 8 transfer pivots 1
+a b weight L 4 5 (12, 4, 4) 1 multiplicities 2 3 weight dimension and stacked rank 65 transfer pivots 2
+a b weight L 4 5 (14, 2, 2, 2) 1 multiplicities 1 1 weight dimension and stacked rank 58 transfer pivots 1
+a b weight L 4 6 (12, 4, 4, 4) 1 multiplicities 1 4 weight dimension and stacked rank 1585 transfer pivots 1
+a b weight L 5 6 (18, 4, 4, 4) 2 multiplicities 2 4 weight dimension and stacked rank 3370 transfer pivots 2

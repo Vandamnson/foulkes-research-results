@@ -1,0 +1,3 @@
+support [('already excluded', 155004), ('forced returns', 1785), ('tuples', 757304)]
+complete [('cost equalities', 21), ('ended', 12685), ('groups', 10693), ('projection degrees', 48761), ('returns', 10615), ('rounds', 25563), ('starts', 78), ('stopped', 12878)]
+boundary [('cost equalities', 98), ('ended', 34974), ('groups', 16803), ('projection degrees', 6427555), ('returns', 246444), ('rounds', 78519), ('starts', 16803), ('stopped', 43545)]

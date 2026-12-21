@@ -1,0 +1,7 @@
+l a g cap 1 16 15 1 columns 3 max distance before 15/16 after 0 upper 75/181
+l a g cap 2 64 7 4 columns 38 max distance before 4285/18432 after 15059/2903616 upper 35/989
+l a g cap 3 144 3 9 columns 960 max distance before 324704377/5052782592 after 224700787/172006602768 upper 5/763
+l a g cap 4 256 4 4 columns 56 max distance before 8021717555726977/124632689750835200 after 1197804893214901/1089218747136000000 upper 5/1019
+l a g cap 2 64 63 2 columns 9 max distance before 6049/2048 after 48323/1032256 upper 315/709
+l a g cap 3 144 143 2 columns 9 max distance before 30889/10368 after 82321/3953712 upper 715/1589
+additional columns with total transverse degree above a 3
