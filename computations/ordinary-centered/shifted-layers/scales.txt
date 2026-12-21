@@ -1,0 +1,8 @@
+log2(b) 131072 upper False unequal False groups 8 digits 32 min D bit length 98081
+log2(b) 131072 upper False unequal True groups 8 digits 32 min D bit length 98081
+log2(b) 131072 upper True unequal False groups 8 digits 32 min D bit length 32798
+log2(b) 131072 upper True unequal True groups 8 digits 32 min D bit length 32798
+log2(b) 135169 upper False unequal False groups 8 digits 34 min D bit length 102178
+log2(b) 135169 upper False unequal True groups 8 digits 34 min D bit length 102178
+log2(b) 135169 upper True unequal False groups 8 digits 34 min D bit length 32798
+log2(b) 135169 upper True unequal True groups 8 digits 34 min D bit length 32798

@@ -1,0 +1,3 @@
+Bit alignment pairs, anchor permutations, partial restrictions: 15012 46230 316644
+Schedules, wrapped summands: 30240 150768
+Increasing assignment comparisons including partial batches: 67457

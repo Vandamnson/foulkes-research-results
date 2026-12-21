@@ -1,0 +1,4 @@
+Large incidences and common final degrees: [14, 14, 20, 19, 25, 25] [27, 28, 27, 28, 27, 28]
+Large product orders at identity and all finite evaluations: (1, 6) 344
+Distinct vectors of small incidences: 20
+Entries, finite ties at minimum, higher secondary, higher primary, zero: 518400 720 5040 241920 270720

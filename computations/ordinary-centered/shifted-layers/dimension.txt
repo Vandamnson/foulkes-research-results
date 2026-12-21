@@ -1,0 +1,2 @@
+Shapes, extremal subsets, cutoffs: 8780 58283 58255
+Positive total weight profiles checked: 78124

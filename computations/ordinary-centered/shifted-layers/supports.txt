@@ -1,0 +1,3 @@
+Padding and earlier list peak symbol loads: 3 5 4
+Label fillings and peak load: 16 114
+Digit fillings and peak load: 4096 113
