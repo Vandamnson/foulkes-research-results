@@ -1,0 +1,2 @@
+Splits, including distances on both sides of the cutoff: 22253 21657
+Extreme exponent reserved, small retained range, larger range: 3528 382 3146

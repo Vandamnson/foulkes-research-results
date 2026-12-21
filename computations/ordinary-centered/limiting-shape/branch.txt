@@ -1,0 +1,3 @@
+Balanced labels, second-minor identities, balanced steps: 2160 2160 10516
+Tail restoration inequalities, nonconstant tail scores: 5271 315
+Ordinary path moment bounds, including q = 2: 4837 1492

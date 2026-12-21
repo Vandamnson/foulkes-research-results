@@ -1,0 +1,2 @@
+Coupled laws, positive pairs, nonzero equality cases: 2404 29933 9018
+Joint exponential inequalities, strict: 3252 3201
