@@ -1,0 +1,3 @@
+Multiset bounds, positive sources, positive with lower rows, positive above threshold: 3269 1900 1087 399
+Positive-source injections, height above one, strict gains, missing rectangles skipped: 1596 560 351 7
+Degree raises by two with positive initial multiplicity: 23

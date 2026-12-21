@@ -1,0 +1,2 @@
+Trials, restorations, net removals, overshoots: 900 116 900 98
+Final reductions, second row below a^2, second row at least a^2: 297 54 243

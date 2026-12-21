@@ -1,0 +1,11 @@
+Exact recurrence versus enumeration: 63
+u    N       log(ordinary mean of full product) / u
+ 3     27       -1.165564
+ 4     64       -1.580867
+ 6    216       -2.265708
+ 8    512       -2.805027
+10   1000       -3.238459
+12   1728       -3.593226
+16   4096       -4.137390
+20   8000       -4.533910
+The average omits minimization, the cutoff and the class logarithm.

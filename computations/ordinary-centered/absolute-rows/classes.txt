@@ -1,0 +1,2 @@
+Class scalars against hook dimensions, exact ratios after fixed factors: 87 870
+Full cycle and simplex comparisons, nonzero discarded tails: 216 216
