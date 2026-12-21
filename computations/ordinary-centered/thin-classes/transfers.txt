@@ -1,0 +1,2 @@
+Rank comparisons, reduced weight equalities, disjoint injections 55 38445 38059
+Minimum reduced starting trace / full old trace 0.428615

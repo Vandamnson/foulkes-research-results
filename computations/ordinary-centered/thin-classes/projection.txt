@@ -1,0 +1,2 @@
+Noncommuting example checked, projected weights, conditional transitions 141518 2680
+Maximum absolute log ratio vs ordinary branching 0.03185128

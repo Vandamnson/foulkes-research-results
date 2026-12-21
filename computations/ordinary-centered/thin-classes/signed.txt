@@ -1,0 +1,2 @@
+Two-upper-row multiplicities, positive, positive lower tail, positive upper tie 1597 961 814 96
+Nonzero trace terms on moved cycles, negative terms 130285 4499

@@ -1,0 +1,10 @@
+Direct binary counts, products, products with more than one binary vector 40 518 1
+a d log(multiplicity)/a-log(d/a) normalized integral / predicted constant
+8 64 -0.894854 0.623351
+12 144 -0.529699 0.704602
+18 324 -0.196713 0.790000
+24 576 0.007785 0.837205
+32 1024 0.184593 0.874779
+48 2304 0.389263 0.914349
+64 4096 0.506153 0.934922
+80 6400 0.582687 0.947527

@@ -1,0 +1,2 @@
+Hook factorizations, subgroup character tests, deletion bounds 132 2637 789
+Cycle types, permutations, weighted comparisons 66 46233 72

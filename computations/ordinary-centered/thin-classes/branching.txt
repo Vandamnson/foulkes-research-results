@@ -1,0 +1,5 @@
+Interlacing sums and variance martingales 821
+Tilted width moments 2422 largest ratio 1.480834
+Conditional point checks 175728 with nonzero comparison distance 156180
+Joint content counts 39389 one-row comparisons 636
+Exact one-row joint events through rank 1000
