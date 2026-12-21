@@ -1,0 +1,14 @@
+a p g outside q cap 3 1 1 (3, 4) 3 4
+blocks singular columns rank recovered 3 0 10 10 4
+a p g outside q cap 4 1 2 (4, 5, 5) 4 6
+blocks singular columns rank recovered 5 2 70 63 12
+a p g outside q cap 6 2 1 (6, 6, 7, 7) 6 4
+blocks singular columns rank recovered 5 0 148 148 12
+a p g outside q cap 7 2 1 (7, 7, 7, 7, 7) 6 5
+blocks singular columns rank recovered 6 0 553 553 137
+a p g outside q cap 6 2 1 (8, 8, 8, 8) 6 8
+blocks singular columns rank recovered 9 2 1896 1886 237
+a p g outside q cap 8 2 2 (8, 8, 8, 8, 8, 8) 8 4
+blocks singular columns rank recovered 5 0 367 367 6
+a p g outside q cap 10 3 1 (10, 10, 10, 10, 10, 10, 10) 10 3
+blocks singular columns rank recovered 4 0 175 175 4

@@ -1,0 +1,9 @@
+cost recurrence 12800
+p g transitions tight 1 1 7 6
+p g transitions tight 2 2 59 42
+p g transitions tight 3 1 203 134
+p g transitions tight 4 3 2484 1047
+p g transitions tight 6 1 11177 4446
+p g transitions tight 6 6 64974 13650
+p g transitions tight 7 2 70211 15835
+admissible degree tuples 145631
