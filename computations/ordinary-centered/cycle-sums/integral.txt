@@ -1,0 +1,3 @@
+Nonempty tails through size seven, positive, tied upper lengths 1064 622 121
+Nonzero power-sum terms, contributing nonsingletons 4127 2649
+Answers changed by freezing the inverse moment at 1/m 747

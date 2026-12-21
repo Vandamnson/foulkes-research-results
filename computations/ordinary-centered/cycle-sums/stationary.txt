@@ -1,0 +1,19 @@
+w 0.00  R 1.00  dust 0.00  five cutoffs agree to 3e-13
+w 0.00  R 1.00  dust 0.28  five cutoffs agree to 3e-13
+w 0.70  R 1.00  dust 0.00  five cutoffs agree to 3e-13
+w 0.70  R 1.00  dust 0.28  five cutoffs agree to 3e-13
+w 1.00  R 1.00  dust 0.00  five cutoffs agree to 3e-13
+w 1.00  R 1.00  dust 0.28  five cutoffs agree to 3e-13
+w 0.00  R 1.50  dust 0.00  five cutoffs agree to 3e-13
+w 0.00  R 1.50  dust 0.28  five cutoffs agree to 3e-13
+w 0.70  R 1.50  dust 0.00  five cutoffs agree to 3e-13
+w 0.70  R 1.50  dust 0.28  five cutoffs agree to 3e-13
+w 1.00  R 1.50  dust 0.00  five cutoffs agree to 3e-13
+w 1.00  R 1.50  dust 0.28  five cutoffs agree to 3e-13
+Unit-only equalities and strict inequalities 15 45
+Equal leading rows, dust of total mass C, gap one
+C   d0    z    limiting S/T
+0.25 0.384833992 0.442115055 0.975244679
+1 1.129532332 0.286122278 0.729721337
+2 2.038182983 0.127824824 0.344077557
+4 4.001362658 0.018284469 0.049693826
