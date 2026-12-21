@@ -1,0 +1,1 @@
+equations, collisions, attachments, mixed, group coefficients 249 412 458 200 100116

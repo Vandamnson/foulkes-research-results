@@ -1,0 +1,6 @@
+joint coefficients 862
+mixed cycle terms 622
+positive 569
+wrong both means 641
+wrong deficit mean 412
+wrong positive mean 440

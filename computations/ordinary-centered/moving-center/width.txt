@@ -1,0 +1,3 @@
+determinant ratios 3858
+outer Laurent coefficients, positive 1274 784
+increasing width shifts, profiles with shallow source holes 5400 633
