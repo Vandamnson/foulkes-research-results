@@ -1,0 +1,11 @@
+noncolumn shapes through size 10 128
+(2,) B0-a 0 difference there 1
+(3,) B0-a 0 difference there 1
+(3, 1, 1) B0-a 1 difference there 1
+(4, 4) B0-a -3 difference there 1
+(4, 3, 2, 1) B0-a -3 difference there 2
+(3, 3, 3) B0-a 0 difference there 2
+(2, 2, 2, 1, 1, 1, 1) B0-a 8 difference there 1
+profiles 250 first differences 250
+legal rows checked 111458 zeros 6179 extra zeros 4
+beyond finite formula 101375 finite coefficient comparisons 8722

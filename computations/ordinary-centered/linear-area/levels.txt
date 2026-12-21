@@ -1,0 +1,3 @@
+q 2/3 s 0 shapes and levels 1552 final strip summands 11744
+q 7/8 s 1/3 shapes and levels 1552 final strip summands 11744
+q 15/16 s 1 shapes and levels 1552 final strip summands 11744
