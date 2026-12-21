@@ -1,0 +1,4 @@
+Labels and nonidentity cycle traces: 895 5618
+Positive and negative nonidentity traces: 1780 1457
+Adaptive identities using more than one stopping rank: 620
+Ordinary comparisons, positive source, at least four parts: 169 90 64

@@ -1,0 +1,4 @@
+Labels with exact tail lifting and ordinary branching: 1021
+Conditional Capelli averages: 5366
+Two-rank events, nontrivial balanced events: 41185 18699
+Strict rectangle inequalities: 39694

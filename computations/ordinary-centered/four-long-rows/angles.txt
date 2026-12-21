@@ -1,0 +1,2 @@
+Cycle types and distinguished subsets with exponent accounting: 504 3529412
+Exact normalized Laplace expansions with signed variables: 240

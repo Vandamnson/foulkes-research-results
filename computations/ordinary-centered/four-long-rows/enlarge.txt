@@ -1,0 +1,4 @@
+Labels at nonintegral mean: 2927
+Random deletions, with unequal conditional means: 13751 11328
+Local enlargements with unchanged complementary weights: 7600
+Enlargements with extra local labels: 3715

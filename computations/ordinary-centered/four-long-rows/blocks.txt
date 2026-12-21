@@ -1,0 +1,2 @@
+Partitions, blocks and cases with all rows at the cutoff or longer: 320 8560 124
+Smallest observed share allocated at the chosen height: 5059483/45629399
