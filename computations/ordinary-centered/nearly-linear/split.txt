@@ -1,0 +1,3 @@
+integer splits with occupied indices 750
+a = 2^512, high column deletion and degree bounds pass
+hook comparisons 5517
