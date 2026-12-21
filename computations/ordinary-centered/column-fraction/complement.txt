@@ -1,0 +1,10 @@
+Full height tau (1,) both orientations 6700
+Full height tau (2,) both orientations 6656
+Full height tau (1, 1) both orientations 6678
+Full height tau (3,) both orientations 6616
+Full height tau (2, 1) both orientations 6640
+Full height tau (1, 1, 1) both orientations 6654
+L Y 1 1 both orientations 164
+L Y 0 2 both orientations 176
+L Y 2 1 both orientations 166
+Individual multiplicities matched 40450

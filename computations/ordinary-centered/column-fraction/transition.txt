@@ -1,0 +1,17 @@
+Exact before rounding. a d 100 1 central gain 0.0041257647 paired factors 0.07432160 0.24556142 0.55104080
+Exact before rounding. a d 100 2 central gain 0.0083357287 paired factors 0.07503511 0.24768271 0.55489209
+Exact before rounding. a d 100 5 central gain 0.021497405 paired factors 0.07728804 0.25437321 0.56701643
+Exact before rounding. a d 400 1 central gain 0.0010361593 paired factors 0.08862007 0.24942382 0.55967471
+Exact before rounding. a d 400 2 central gain 0.0020775254 paired factors 0.08882415 0.24994557 0.56061848
+Exact before rounding. a d 400 5 central gain 0.0052332603 paired factors 0.08944402 0.25152999 0.56348328
+Exact before rounding. a d 1600 1 central gain 0.00025855382 paired factors 0.09217914 0.24944243 0.56179608
+Exact before rounding. a d 1600 2 central gain 0.00051743124 paired factors 0.09223169 0.24957193 0.56203085
+Exact before rounding. a d 1600 5 central gain 0.0012960112 paired factors 0.09238981 0.24996162 0.56273721
+Exact before rounding. a d 6400 1 central gain 6.4705758e-05 paired factors 0.09306799 0.24988576 0.56232417
+Exact before rounding. a d 6400 2 central gain 0.00012943174 paired factors 0.09308122 0.24991812 0.56238279
+Exact before rounding. a d 6400 5 central gain 0.00032373115 paired factors 0.09312095 0.25001530 0.56255877
+Approximate. n 16 gain 1.2639934e-06 paired factor 0.2268459493
+Approximate. n 32 gain 9.8665223e-12 paired factor 0.2388056152
+Approximate. n 64 gain 1.1614731e-21 paired factor 0.2444953326
+Approximate. n 128 gain 3.1655091e-41 paired factor 0.2472702169
+Approximate. n 256 gain 4.6639946e-80 paired factor 0.2486406757

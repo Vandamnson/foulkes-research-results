@@ -1,0 +1,30 @@
+a b h tau 100 101 50 (2, 1)
+First strict 1227 previous formula through 1273 continuous certificate through 1276 last legal 5023
+M X 49 49 last lower bound 81327522
+a b h tau 100 101 80 (2, 1)
+First strict 3102 previous formula through 3178 continuous certificate through 3206 last legal 5008
+M X 19 104 last lower bound 975614546031
+a b h tau 100 101 98 (2, 1)
+First strict 4659 previous formula through 4753 continuous certificate through 4750 last legal 4999
+M X 1 91 last lower bound 106324
+a b h tau 100 101 98 (1, 1)
+First strict 4755 previous formula through 4851 continuous certificate through 4846 last legal 5000
+M X 1 91 last lower bound 6608
+a b h tau 200 201 110 (2, 1)
+First strict 5977 previous formula through 6083 continuous certificate through 6147 last legal 20043
+M X 89 170 last lower bound 10216370657573531
+a b h tau 500 501 250 (2, 2)
+First strict 30880 previous formula through 31125 continuous certificate through 31448 last legal 125123
+M X 249 568 last lower bound 476486276706524495266905556585388
+a b h tau 1000 1001 800 (3, 2, 1)
+First strict 316614 previous formula through 317406 continuous certificate through 319114 last legal 500097
+M X 199 2500 last lower bound 3077248198069281429979239037811663988405968878881325816989737840216141961093774
+a b h tau 2048 2049 1400 (3, 2, 2)
+First strict 972968 previous formula through 974359 continuous certificate through 977968 last legal 2097472
+M X 647 5000 last lower bound 19246954902519824386603143997519037879586965631868711222332979997608157147685791626597237851361726610646563578404
+a b h tau 2048 2057 1800 (4, 3, 1)
+First strict 1608578 previous formula through 1610366 continuous certificate through 1613585 last legal 2105464
+M X 254 5000 last lower bound 90344806631226841333538174485717309090467646277749569521200570536978779903628566762781046301396697010687742137807
+a b h tau 4096 4097 3000 (4, 3, 1, 1)
+First strict 4478633 previous formula through 4481620 continuous certificate through 4488633 last legal 8389151
+M X 1095 10000 last lower bound 356156547123947452158851361529532500794925848622827621504235016557889916803727254961251948687953026896834694330357834126329029723002532723897740690326128952605347

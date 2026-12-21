@@ -1,0 +1,6 @@
+tau (2,) period 6 finite 1383500 strictness exceptions below six 3 tiles 2412 positive 8502 zero 5718
+tau (1, 1) period 6 finite 1343097 strictness exceptions below six 0 tiles 2412 positive 8502 zero 5718
+tau (3,) period 12 finite 1621166 strictness exceptions below six 2 tiles 6720 positive 42036 zero 29196
+tau (2, 1) period 12 finite 1531919 strictness exceptions below six 1 tiles 6720 positive 42036 zero 29196
+tau (1, 1, 1) period 12 finite 1488650 strictness exceptions below six 0 tiles 6720 positive 42036 zero 29196
+Totals (7368332, 24984, 143112, 99024)

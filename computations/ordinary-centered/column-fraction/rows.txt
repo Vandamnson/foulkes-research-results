@@ -1,0 +1,14 @@
+Individual coefficients against ordinary alternation 448
+a b h tau 25 26 17 (2, 1) first 129 end 315 full end difference 51243816794
+a b h tau 30 31 26 (1, 1, 1, 1) first 280 end 450 full end difference 399580139
+a b h tau 32 34 24 (2, 2) first 241 end 530 full end difference 543184149195095
+a b h tau 34 35 22 (3, 1) first 205 end 582 full end difference 758922618980735756
+a b h tau 37 38 25 (2, 2, 1) first 245 end 688 full end difference 202761001404016998756
+a b h tau 48 49 22 (2, 1) first 237 end 1163 full end difference 488219633784908169391956771357
+a b h tau 64 65 52 (3, 1) first 1240 end 2052 full end difference 22853077887130656473215546
+a b h tau 100 101 98 (2, 1) first 4659 end 4999 full end difference 3225729
+a b h tau 100 101 80 (2, 1) first 3102 end 5008 full end difference 22134821771984471310832714790589180156780
+a b h tau 100 101 50 (2, 1) first 1227 end 5023 full end difference 135126822930749987002873662598633996336779602364804738068706446943
+Complete-row differences 20789
+a b h tau 200 201 110 (2, 1) first 5977 end 6144 partial end difference 312218226229972350
+a b h tau 500 501 250 (2, 2) first 30880 end 31441 partial end difference 52605705715591222794263570842713245

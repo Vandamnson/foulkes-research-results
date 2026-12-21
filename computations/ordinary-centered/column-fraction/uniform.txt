@@ -1,0 +1,7 @@
+e 1 extra hooks [] B 31 tests 640 minimum margin 3597644184
+e 2 extra hooks [] B 31 tests 672 minimum margin 1759666094
+e 3 extra hooks [] B 31 tests 704 minimum margin 837437613
+e 3 extra hooks [1, 3] B 38 tests 858 minimum margin 10088373169
+Total integer inequalities 2874
+At h=10000, 2^118 = 332306998946228968225951765070086144 and h^8 = 100000000000000000000000000000000
+Rounding checks on 10000 through 100000 inclusive
