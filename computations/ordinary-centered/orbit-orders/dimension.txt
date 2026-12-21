@@ -1,0 +1,3 @@
+all shapes with tall columns, b=3..8 43853
+distinct nonempty deletion multisets per shape, b<=7, summed 22517
+larger shape checks 84

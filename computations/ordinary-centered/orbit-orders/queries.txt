@@ -1,0 +1,9 @@
+active configurations 55440
+block sizes, schedules, orders, minimum, multiplicity (2, 3, 4) 8 288 19 1
+block sizes, schedules, orders, minimum, multiplicity (3, 3, 3, 3) 6 1296 28 1
+block sizes, schedules, orders, minimum, multiplicity (4, 4, 4) 8 13824 36 1
+block sizes, schedules, orders, minimum, multiplicity (2, 3, 4, 5) 15 34560 57 1
+b H g d ell q extra rows tests 4000000 2000000 62500 32 6 62 268 496920
+b H g d ell q extra rows tests 20000013 2000001 62500 160 8 62 276 2731040
+b H g d ell q extra rows tests 17592186044416 4000000 125000 70368744 27 125 604 3799912662000
+b H g d ell q extra rows tests 1180591620717411303424 6000000 187500 3148244321913096 52 187 952 328727079116878771680

@@ -1,0 +1,6 @@
+minors with expected leading term 112
+orders 5040 smallest, next, largest 386 387 526
+unique minimizer (3, 4, 0, 2, 6, 5, 1)
+leading coefficient at minimum -8617254333271287803654239628606118286501154859375
+least order of orbit determinant 1945440
+heights [5, 5, 5, 4, 4, 3, 3, 2, 2, 2] slot degree 5

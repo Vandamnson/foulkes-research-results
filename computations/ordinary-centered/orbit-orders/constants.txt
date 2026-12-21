@@ -1,0 +1,4 @@
+sampling, scheduling, balancing, both dimension losses and complete columns passed
+area example: b=2^4096, a=b/2, m=8*3^280*4096^2, W=0
+tall example: b=2^4096, m=3b/4, W=b/2, k = 491967185003259003023715282050401034100993486246522224356134471208134397022097397193654070018951877547960826567978959161171815
+tall sufficient and area insufficient at C=exp(280)
