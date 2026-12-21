@@ -1,0 +1,2 @@
+Single and joint inverse determinant moment checks: 580 290
+Cycle types with distinct markings, exceptional configurations: 77452 18

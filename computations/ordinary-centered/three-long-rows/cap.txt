@@ -1,0 +1,3 @@
+Labels, cycle traces, negative traces: 548 4508 1025
+Marked terms, nonzero terms, exceptional spectra: 58028 10280 548
+Ordinary-path identities for balanced traces: 6438

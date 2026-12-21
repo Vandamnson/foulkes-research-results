@@ -1,0 +1,2 @@
+Short and wide reserves: 36 36
+Blocks and balancing heights: 8136 [3, 4, 5, 6]

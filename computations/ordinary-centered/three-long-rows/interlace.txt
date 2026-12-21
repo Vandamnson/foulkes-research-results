@@ -1,0 +1,3 @@
+Interlacing sums and inverse moments: 1785 10710
+Conditional prefix laws and reference points: 2066 32463
+Parent and child samples with nonintegral middle mean: 384
