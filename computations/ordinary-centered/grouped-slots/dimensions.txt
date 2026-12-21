@@ -1,0 +1,2 @@
+Multiset inequalities, including upper rows at least a 186 49
+Weyl inequalities, leading ties, skipped lower factors 756 404 537

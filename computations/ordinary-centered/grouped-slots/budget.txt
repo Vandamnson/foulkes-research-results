@@ -1,0 +1,7 @@
+Layouts, odd slot counts 168 96
+q, log10(a), J, L, M, max singleton load, minimum decimal gain per a 1 100 298 26181831804 26181831807 12338789705593715308093 60
+q, log10(a), J, L, M, max singleton load, minimum decimal gain per a 1 120 365 17741499323 17741499326 5665694372372975537385 60
+q, log10(a), J, L, M, max singleton load, minimum decimal gain per a 1 180 564 22081124270 22081124273 8776368887951029063034 60
+q, log10(a), J, L, M, max singleton load, minimum decimal gain per a 2 100 298 26181831804 161809 406699778317496236 60
+q, log10(a), J, L, M, max singleton load, minimum decimal gain per a 2 120 365 17741499323 133198 226860693907762264 60
+q, log10(a), J, L, M, max singleton load, minimum decimal gain per a 2 180 564 22081124270 148598 314996246963485283 60

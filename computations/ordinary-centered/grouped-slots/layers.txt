@@ -1,0 +1,2 @@
+Profiles, color words, survivors 87 570810 7523
+Spurious survivors omitting adjacent edges or layer cliques 71523 282693

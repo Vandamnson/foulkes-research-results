@@ -1,0 +1,4 @@
+Slots, common degree, height-two and height-three factors 11 80 410 20
+Full surviving block over 1000003 rank 576 of 576
+Unlabeled partitions of the slots, total rank 69300 39916800
+Two-digit tall matrices with heights 4 through 6 at rank 24 81
