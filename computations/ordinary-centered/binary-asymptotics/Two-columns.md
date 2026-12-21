@@ -158,9 +158,11 @@ as in Hooks (8). Only analyticity for $|q|<1$ is needed here. The estimate is un
 
 Suppose $s/S_*$ stays bounded. The full sum is symmetric, even though individual terms can have poles on the unit circle. Work on the displaced line $\xi=t-i\theta$, $t=1/S_*$, $-\pi\le\theta\le\pi$, with $z=e^{\xi/2}$. Write $u=(s+1)/2$. Averaging the coefficient at $s$ minus that at $s+2$ with the equal expression at $-s,-s-2$, the exact integral is
 \[
-    c_\lambda=\int_{-\pi}^\pi D_{m,n}(e^{\xi/2})\,
+    c_\lambda=-\int_{-\pi}^\pi D_{m,n}(e^{\xi/2})\,
            2\sinh(u\xi)\sinh(\xi/2)\ \frac{d\theta}{2\pi}.         \tag{9}
 \]
+**Sign correction, 21 December 2026.** The two factors before averaging are $2e^{-u\xi}\sinh(\xi/2)$ and $-2e^{u\xi}\sinh(\xi/2)$. Thus (9) and the normalized factor below both require a minus sign, missing in the first version. On the imaginary axis this gives the positive sine product, in agreement with the Gaussian integral below and the uses in [Height](Height.md) and [Dense](Dense.md).
+
 All exponents match parity. This is coefficient extraction in the full Laurent polynomial, followed by substitution of (2)–(3) on a line where their denominators are nonzero.
 
 For each term $\sigma_0\asymp S_*$ and $t\sigma_t\asymp1$. On bounded $v=S_*\theta$,
@@ -173,7 +175,7 @@ In fact $z^C R(z)=e^{(D+C)\xi/2}V(e^{-\xi})F(e^{-\xi})$. Expand $\log V$ at zero
 
 After division by $u/S_*^2$, the hyperbolic factor in (9) is bounded by $C(1+|v|)^2$ throughout, since $u/S_*$ is bounded and $|\sinh z|\le |z|\cosh(\Re z)$. On compact sets this normalized factor is
 \[
-             (1-iv)\frac{\sinh((u/S_*)(1-iv))}{u/S_*}+o(1)
+            -(1-iv)\frac{\sinh((u/S_*)(1-iv))}{u/S_*}+o(1)
 \]
 with a continuous limit at $u/S_*=0$. The estimates (5)–(7) and (10) at $\theta=0$ give uniform integrability. Shifting the resulting Gaussian integral from $\Re(1-iv)=1$ to zero is permitted by Gaussian decay on the intervening strip. Equivalently differentiate the Gaussian Fourier integral as in G (17). The contribution of the term to (9) is
 \[
