@@ -1,0 +1,2 @@
+Padded/deleted shapes, omitted-letter identities: 3503 1392
+Scale inequalities, cases above sqrt(n), residual degrees: 462 154 396

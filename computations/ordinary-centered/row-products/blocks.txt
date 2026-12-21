@@ -1,0 +1,2 @@
+Balancing heights in each class: 1 2 3 4
+Blocks with large reserve, small reserve and few rows, small reserve and many rows: 36 40 40

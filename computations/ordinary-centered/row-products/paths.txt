@@ -1,0 +1,2 @@
+Labels, multi-step tests, zero complementary degrees: 704 636 18
+Balanced endpoints, excluded ordinary endpoints: 3912 24050

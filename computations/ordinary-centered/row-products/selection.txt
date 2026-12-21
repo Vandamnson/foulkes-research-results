@@ -1,0 +1,2 @@
+Rows, active maxima, interior maxima, nontrivial clippings: 1050 917 206 953
+Maximizing indices: [1, 2, 3, 4, 5, 6, 7]
