@@ -1,0 +1,3 @@
+Symmetrized shear and permutation tests 92 nonzero 77
+Independent rows in the Vandermonde minors 99
+Double polarization constants 7

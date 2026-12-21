@@ -1,0 +1,6 @@
+Two unit factors 39249 one-unit failures 13056
+Leading differences and growth tests 99000
+a L e 64 0 3 estimates 129 nonzero errors 70
+a L e 80 1 4 estimates 161 nonzero errors 89
+a L e 96 2 4 estimates 193 nonzero errors 105
+Second interval arithmetic at a 68719476736 J 868748892489

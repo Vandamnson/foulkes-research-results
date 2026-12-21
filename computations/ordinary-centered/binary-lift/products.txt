@@ -1,0 +1,3 @@
+Specializations by horizontal strips 2121
+Complete ratio checks 1848 gains ties losses 1638 160 50
+Finite loss at a=6 b=12 column of three degree-two sites 2/3

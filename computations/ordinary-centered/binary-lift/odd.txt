@@ -1,0 +1,6 @@
+Odd and mixed formulas agree at n f h e 10 20 8 6 all 87 dominant shapes, nonzero 77
+Odd and mixed formulas agree at n f h e 20 10 8 6 all 87 dominant shapes, nonzero 77
+Odd and mixed formulas agree at n f h e 20 40 18 6 all 382 dominant shapes, nonzero 282
+Odd and mixed formulas agree at n f h e 40 20 18 6 all 382 dominant shapes, nonzero 282
+Odd and mixed formulas agree at n f h e 100 200 98 6 all 9942 dominant shapes, nonzero 5562
+Odd and mixed formulas agree at n f h e 200 100 98 6 all 9942 dominant shapes, nonzero 5562

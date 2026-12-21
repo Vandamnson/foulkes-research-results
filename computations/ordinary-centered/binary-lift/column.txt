@@ -1,0 +1,10 @@
+Weyl checks of the two orientations 130
+a b tail height excess 6 12 4 6 legal 25 positive sources 25 strict 25
+a b tail height excess 8 16 6 6 legal 52 positive sources 49 strict 49
+a b tail height excess 10 20 8 6 legal 87 positive sources 77 strict 76
+a b tail height excess 20 40 18 6 legal 382 positive sources 282 strict 281
+a b tail height excess 50 100 48 6 legal 2467 positive sources 1512 strict 1511
+a b tail height excess 100 200 98 6 legal 9942 positive sources 5562 strict 5561
+At equal top rows 9948 source 13813912630770752045964765054193975029172012207788488364675438 target 373037502733763386653387991535144246665475929162953063293418127825635
+First positive source and first strict comparison 4387 4388
+Difference 373037488919850755882635945570379192471500899990940855504929763150197
