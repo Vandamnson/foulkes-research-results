@@ -1,0 +1,3 @@
+unordered counts at a fixed degree sum 40
+disjoint assignments and prefix comparisons 240
+deletion and partition budget inequalities 32
