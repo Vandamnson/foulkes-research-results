@@ -1,0 +1,6 @@
+Shapes, positive Z, D > Z > 0, D < Z, multiple positive terms with cost 983 895 631 233 869
+Ordinary comparisons against D-Z, strict inequalities 2494 2086
+7 (10, 5, 1) D, Z, actual cost, largest count contribution, count 59 25 25 22 5
+8 (12, 7, 2) D, Z, actual cost, largest count contribution, count 1130 427 425 377 6
+10 (15, 13, 2) D, Z, actual cost, largest count contribution, count 37532 13380 13098 10217 8
+11 (19, 14, 2, 1) D, Z, actual cost, largest count contribution, count 1677100 559147 551760 445313 9

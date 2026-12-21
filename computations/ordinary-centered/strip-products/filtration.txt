@@ -1,0 +1,5 @@
+Centered increment identities, positive increments 4389 2289
+Terms above the size cutoff, positive, positive with j <= height 81715 13890 2461
+Positive increments with several positive terms above cutoff 1755
+Negative terms below or at cutoff 167
+One negative term (n, lower shape, j, residual, term, increment) (3, (4, 1), 1, (2, 1), -1, 1)
