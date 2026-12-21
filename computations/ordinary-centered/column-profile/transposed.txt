@@ -1,0 +1,6 @@
+coefficients 3957
+positive 1954
+tie 363
+mixed 479
+outer 573
+outer positive 295

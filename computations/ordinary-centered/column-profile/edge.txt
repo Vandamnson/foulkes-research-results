@@ -1,0 +1,5 @@
+top shifts, strict, equal 34906 32485 2421
+q 1 paired ratios 372
+q 3/4 paired ratios 372
+q 24/25 paired ratios 372
+width-one step bounds 20200

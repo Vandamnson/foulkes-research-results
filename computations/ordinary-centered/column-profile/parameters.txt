@@ -1,0 +1,3 @@
+tests, positive threshold, odd argument above one, omitted coordinates 232 120 68 318
+v 0.25  w 3.684814989  z 0.019333998  X 5.175449638  ratio 0.021633465
+v 0.50  w 0.000000000  z 0.008895023  X 4.055688964  ratio 0.025563753
