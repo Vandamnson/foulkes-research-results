@@ -1,0 +1,7 @@
+p 1 minors 3003 least terms including ties 6006
+p 2 minors 1001 least terms including ties 24024
+p 3 minors 3 least terms including ties 10368
+total minors 4007
+equal-mean multiset tests 6102
+distinct group selection tests 160
+All tests passed.

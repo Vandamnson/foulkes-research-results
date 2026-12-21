@@ -1,0 +1,5 @@
+earlier list transitions 1664064
+normalized columns with strict diagonal dominance 1692
+admissible binary columns certified 927
+unrestricted binary columns certified 4786
+All tests passed.
