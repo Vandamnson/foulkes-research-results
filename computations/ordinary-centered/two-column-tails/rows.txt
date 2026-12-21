@@ -1,0 +1,25 @@
+(24, 27, 19, 17) first 11 strict through 131 nonnegative through 132 last 306 exceptions []
+B 10 difference 0
+B 11 difference 1
+B 131 difference 77206655143013
+B 306 difference 5190394819912554
+(30, 35, 25, 20) first 26 strict through 234 nonnegative through 238 last 502 exceptions []
+B 25 difference 0
+B 26 difference 1
+B 234 difference 60363907310188307284
+B 502 difference 41268182810403234024697
+(41, 42, 39, 1) first 782 strict through 840 nonnegative through 840 last 841 exceptions [841]
+B 781 difference 0
+B 782 difference 1
+B 840 difference 2
+B 841 difference 0
+(64, 72, 55, 46) first 64 strict through 894 nonnegative through 930 last 2253 exceptions []
+B 63 difference 0
+B 64 difference 1
+B 894 difference 133342605926967828879870153728487056700850849
+B 2253 difference 11563475565705622711781832584702747805613062766049666577
+(100, 103, 86, 83) first 24 strict through 1394 nonnegative through 1395 last 5065 exceptions []
+B 23 difference 0
+B 24 difference 1
+B 1394 difference 30989001418926077170589080202530458270043193992230765223
+B 5065 difference 7339635598456410929975589271927115598775409027088225692647683953974996711945288

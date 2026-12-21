@@ -1,0 +1,4 @@
+profiles 339 reflection signs 10612
+q 1 rational terms 4265 exact mass, mean and variance agree
+q 3/4 rational terms 4265 exact mass, mean and variance agree
+q 1/3 rational terms 4265 exact mass, mean and variance agree

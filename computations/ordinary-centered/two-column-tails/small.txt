@@ -1,0 +1,4 @@
+profiles 2548 legal pairs of top rows 210252
+strict interval tests for m >= 2 89069
+involution checks 19648 ordinary cycle checks 4017
+exceptional equalities in tested range a >= 10 6
