@@ -1,0 +1,4 @@
+Clipped lists including appended zeros: 19123
+Example log2(b) 10000 lower bound on v/H^84 508 both completions passed
+Example log2(b) 20000 lower bound on v/H^84 1024 both completions passed
+Example log2(b) 100000 lower bound on v/H^84 5144 both completions passed

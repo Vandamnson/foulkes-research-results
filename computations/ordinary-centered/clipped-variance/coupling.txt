@@ -1,0 +1,3 @@
+Horizontal strip transport problems solved: 1463
+Variance martingale identities: 441
+Joint moment upper bounds including negative tilts: 5547

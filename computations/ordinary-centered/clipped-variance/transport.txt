@@ -1,0 +1,3 @@
+Endpoint comparisons including equality: 22311
+One addition, one of each: 5815 9910
+Propagation and support exponents checked

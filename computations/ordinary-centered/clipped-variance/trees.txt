@@ -1,0 +1,3 @@
+Complete bipartite graphs and enumerated spanning trees: 16 6961
+Alternant splits and cases with width ratio above eight: 2760 605
+Net exponent per larger-group index at q = 1: -11/5

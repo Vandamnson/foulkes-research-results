@@ -1,0 +1,3 @@
+Numerical maximum-volume and Schur complement trials: 120
+Gap in exponents for the Gaussian block: 4
+Twice the smoothing margin: 7

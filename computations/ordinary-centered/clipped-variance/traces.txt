@@ -1,0 +1,3 @@
+Positive balanced dimensions: 486
+Cycle traces and fixed-slot branch identities: 2932 2015
+Small ordinary comparisons across both orientations: 28
