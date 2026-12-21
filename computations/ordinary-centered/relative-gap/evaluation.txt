@@ -1,0 +1,2 @@
+Jointly injective families checked 59 columns 3218
+Families beyond the dimension condition 33 rank losses 25

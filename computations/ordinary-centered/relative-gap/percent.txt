@@ -1,0 +1,6 @@
+a b h tau 1800 2160 360 (2, 1) paired terms 99 active terms 2
+equal through 65701 difference one at 65702 last m 65836 last gap 19509505579797798
+first strict partition 3821935 65702 3 2 and 358 ones
+a b h tau 36000 36360 360 (2, 1) paired terms 3795 active terms 2
+equal through 99901 difference one at 99902 last m 100036 last gap 19509505579797798
+first strict partition 1308859735 99902 3 2 and 358 ones

@@ -1,0 +1,8 @@
+control losses at b below B 2
+kernel bounds 72
+positive bounds with charge 8
+positive inputs 178
+rank losses 0
+strict lower bounds 68
+tested ranks 184
+Example sites b B scalar vector supply charge image (5, 8, 8, 13, 2, 4, 3, 4)

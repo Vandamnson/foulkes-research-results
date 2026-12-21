@@ -1,0 +1,10 @@
+Individual multiplicities checked against the ordinary alternant 398
+Matches to the one-letter grouped formula 1242
+Full rows a b h tau 16 24 8 (2, 1) first strict 30 last m 186 last gap 32047237710
+Full rows a b h tau 24 30 6 (2, 1) first strict 29 last m 355 last gap 1887317118289773
+Full rows a b h tau 24 32 8 (2, 1) first strict 38 last m 378 last gap 20885727803902893
+Full rows a b h tau 25 28 4 (2, 2) first strict 24 last m 346 last gap 222354696548520
+Full rows a b h tau 32 48 16 (2, 2) first strict 109 last m 758 last gap 11577030930338252880696062
+Full rows a b h tau 36 54 20 (3, 1) first strict 172 last m 960 last gap 18712273683319168750213111395
+Full rows a b h tau 50 75 25 (1, 1, 1) first strict 301 last m 1861 last gap 2896465657341582296773444383926363220028
+Full rows a b h tau 60 90 30 (2, 1) first strict 437 last m 2683 last gap 8091168345543280852695479930219461922660316863209

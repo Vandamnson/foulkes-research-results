@@ -1,0 +1,6 @@
+fixed lists 35332
+inverse records 120129
+positive capped kernels 19235
+strict cap losses 10791
+strict tied maxima 978
+unique maxima 31900

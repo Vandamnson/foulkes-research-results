@@ -1,0 +1,6 @@
+Reversal identities at every weight 1752
+Initial ratio above, equal, below one at z=1 336 8 1408
+Scale 20 ratios rounded to eight places 0.20570002 0.24680902 0.28976787
+Scale 80 ratios rounded to eight places 0.23882946 0.24921467 0.25971340
+Scale 320 ratios rounded to eight places 0.24720218 0.24980443 0.25241375
+Scale 1280 ratios rounded to eight places 0.24930023 0.24995116 0.25060252

@@ -1,0 +1,7 @@
+Differences matched to the mixed formula 45566
+Also matched to the ordinary alternant 162
+a b h 25 26 11 rows 318 first strict 80 last m 319 last difference 56710237640
+a b h 60 90 31 rows 2683 first strict 525 last m 2684 last difference 358184949322209745540029984283420371544403249
+a b h 100 101 98 rows 4999 first strict 4853 last m 5000 last difference 1
+a b h 120 180 60 rows 10768 first strict 1890 last m 10769 last difference 96527809583839647508457674797406350946444916992817988305670865341743520392749679069774491751736798
+Larger evaluations by the product alone 18768
