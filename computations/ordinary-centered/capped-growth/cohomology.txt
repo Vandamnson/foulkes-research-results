@@ -1,0 +1,6 @@
+increments 174
+loss needed 41
+nonzero H1 68
+resolution bounds 1862
+strict resolution bounds 39
+Example b n mu graded H0 sum H1 sum actual increment (4, 4, (4, 2), 2, 1, 1)

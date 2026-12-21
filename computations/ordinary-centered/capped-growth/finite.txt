@@ -1,0 +1,9 @@
+Tests, positive bounds, positive with loss, exceed cap cost 10018 4176 1640 14
+a b m p B supply loss Z lower actual increment S T gap
+11 22 12 12 8 24 0 21 3 114 1155 1387 232
+a b m p B supply loss Z lower actual increment S T gap
+14 28 15 15 10 81 0 41 40 503 11122 12163 1041
+a b m p B supply loss Z lower actual increment S T gap
+20 40 21 21 10 1464 0 165 1299 8878 875089 894086 18997
+a b m p B supply loss Z lower actual increment S T gap
+32 64 33 33 12 164388 0 1794 162594 1251585 2137322867 2140096202 2773335

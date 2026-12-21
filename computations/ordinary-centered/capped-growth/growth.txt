@@ -1,0 +1,5 @@
+batch inversions 366
+doubling comparisons 3954
+endpoints 18
+nontrivial cap losses 18
+pure step comparisons 20700

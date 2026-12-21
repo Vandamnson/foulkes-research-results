@@ -1,0 +1,5 @@
+Pair cases, nonzero lower bounds, lost ranks, strict bounds 400 250 0 201
+Controls with rank losses at b below B 250
+Control n b B d input image (4, 5, 8, 12, 2, 1)
+Linear detector columns and losses below the spanning threshold 14182 8
+Double-site joint detector columns 370

@@ -1,0 +1,10 @@
+positive cap losses 616
+positive omitted-site bounds 616
+rectangular cap active 198
+rectangular comparisons 275
+shapes 644
+sharp first bounds 192
+site omission active 263
+strict second step 415
+Four-site exterior character {(5, 1, 1, 1): 1, (4, 3, 1): 1}
+Dimension on four letters 210
