@@ -1,0 +1,5 @@
+Small hook bounds 62646
+Exact coefficient inequalities, range of marked subset sizes 10891 1 12
+Recovered large-site and strip records 200 200
+Strip records with hits, degree-zero releases 174 26
+Negative control, prefix deficit in discarded transfer 2

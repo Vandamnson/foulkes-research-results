@@ -1,0 +1,3 @@
+Three batches, one to three active, matrices of rank 72 mod 1000003 10
+Distinct minors per run [66, 66, 66, 66, 66, 66, 66, 66, 66, 66] largest squared distance 10
+Exact ratios after nonadjacent column deletions, positive tied pairs 224 289

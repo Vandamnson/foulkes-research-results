@@ -1,0 +1,4 @@
+Full ranks at sufficient dimension, total columns, largest 72 14922 5120
+One too few ordinary vectors, dimension, rank, columns 2 3 4
+One too few ordinary vectors, dimension, rank, columns 3 26 27
+One too few ordinary vectors, dimension, rank, columns 4 255 256

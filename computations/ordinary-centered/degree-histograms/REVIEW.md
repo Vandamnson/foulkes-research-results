@@ -1,0 +1,28 @@
+# Review of the single-logarithm bound
+
+21 December 2026. This is an internal self-review. Independent review and Lean verification are pending.
+
+## Dependencies and scope
+
+The [main argument](Degrees.md#2-restricting-the-possible-shapes) uses four estimates from this project. [Absolute bounds, Corollary 2](../absolute-rows/Absolute.md#1-a-product-and-a-family-of-bounds) is used at index three. [Redistribution, (1)](../redistribution/Comparison.md#1-the-proposed-bound) forces $m\ge c a^2/\log^2 a$ after removing the smaller tail. [Equal coordinates, Theorem 1](../thin-classes/Thin.md#1-the-comparison) is used with fixed positive lower bounds on $m/a^2$. [Shifted layers, Theorem 1](../shifted-layers/Layers.md#1-the-area-bound) must give a lower bound by the full Schur dimension at rank $a$ for the shortened partition. The new argument also uses the [color assignment proof](../grouped-slots/Groups.md#3-determining-the-color-of-each-slot). The earlier bounds have their own proofs and review records. The selected replays here cover only parts of those proofs.
+
+For $b\ge(1+\eta)a$, the $b-a$ zeros convert a deviation bound into an area bound with a factor depending on $\eta$. The factor cannot be kept fixed as $\eta$ tends to zero. In Section 3 the same hypothesis guarantees that the extra rank pays for the error in the dimension estimate. The comparison under (2) holds separately at every positive gap. [Peng, Lemma 2.1](https://hexagonmath.org/pdf/2612.01518v1#page=3) turns the area restriction into a degree bound.
+
+## Points to check in the new proof
+
+* The active rows of the [simultaneous minors](Degrees.md#3-reading-several-slots-with-one-minor) depend on the lengths of the lists in each batch. These lengths are fixed under internal permutations. Each pool is zero on the active rows only, so the remaining cofactor has two independent top rows and unrestricted rows below them. The ordering matrix for the two-row factors is inverted with a single taller product held fixed. The charge estimate for removing columns uses nonadjacent indices. The 72 by 72 tests evaluate actual minors with unequal list lengths. They check the internal step at one color assignment.
+* In [the packing](Degrees.md#6-encoding-a-concentrated-profile-in-two-letters), the first operation is injective on highest vectors by the common shear and separate homogeneity. It leaves a multiplicity in the remaining letters. Distinct pair multisets with the same scalar data give a direct sum at that smaller group. Restoring the top part uses branching and Pieri on their whole sum. The largest scalar exponent isolates the designated site. The proof requires $d\ge\tau_1$, and [packing.py](packing.py) finds 430 strict losses when this condition is removed. Constructions for different input profiles need not be independent.
+* In [the growth estimate](Degrees.md#7-growth-at-a-spread-list) the power of $q$ from principal specialization is unchanged. The restored weight on the reserved hook of length one is determined by the chosen subset, so an output and a subset have at most one preimage. Moving a large scalar exponent to an unused one keeps its entire $Y$ representation. The temporary scalar grades are compared in the unrestricted positive-site space.
+* The [two-site estimate](Degrees.md#4-a-scalar-grade-and-two-distinguished-sites) uses total degree strictly below $B/2$ on every free site. Before projection a constituent with first part too long can contribute to the scalar weight. Equation (10) bounds this loss. The [finite checks](compare.txt) include 936 nonzero losses and 1,135 labels where $D<Z$. Positivity of $D-Z$ at arbitrary parameters is not assumed.
+
+## A failed transfer and its correction
+
+An earlier attempt at (18) took a donor and $K$ small positive degrees into just $K$ factors. The decreasing list $(65017,9,9,6,2)$ has the right total for $(17212,16927,16520,14384,0)$ but fails dominance by two at the fourth prefix. That map could not be justified. [The regression check](growth.py) keeps this counterexample.
+
+In [the corrected argument](Degrees.md#8-redistributing-a-large-degree-in-the-remaining-letters) the donor has its own position. For a large site it stays there. For the strip term, (19) frees an ordinary site by expanding in the other $L-1$ ordinary vectors. These span generically because $\ell(\nu)\le L-1$. Taking all coefficients is jointly injective. The degree changes hit at most $H^6$ sites. Assigning distinct scalar exponents to them prevents unwanted symmetrization, and the largest eligible exponents pay the cost. The bound for records is $\exp(O(H^9))$, absorbed by the gain in the number of distinct new lists. Only $K-1$ small degrees enter (18). The suffix comparison now holds at every proper suffix.
+
+[Release](release.py) checks the full substitution on polynomial monomials modulo 1,000,003. Full column rank implies full column rank over the rationals. With one fewer vector than the dimension, determinants give a kernel, also detected by the three controls. [Growth](growth.py) checks exact record recovery at finite parameters for both branches, including zero-degree releases. Those tests concern individual operations outside the asymptotic choice of scales.
+
+## Finite example
+
+[Example](example.py) counts pairs by multiplying geometric series. It first checks a single pair contribution and then uses a different extraction with all three Weyl factors. The all-$b$ assertion uses the proof of stabilization of the source and monotonicity of the target in [Section 10](Degrees.md#10-a-finite-comparison-at-gap-one-and-above). No effective onset of the main theorem follows from this calculation.

@@ -1,0 +1,6 @@
+Parameters 5 15 4 {'D_above_positive_Z': 86, 'D_below_Z': 50, 'Pieri_loss': 1, 'labels': 171, 'pairs': 475, 'positive_pair': 166, 'site_loss': 312}
+Parameters 6 21 3 {'D_above_positive_Z': 131, 'D_below_Z': 163, 'Pieri_loss': 19, 'labels': 307, 'pairs': 1291, 'positive_pair': 646, 'site_loss': 896}
+Parameters 7 26 3 {'D_above_positive_Z': 274, 'D_below_Z': 283, 'Pieri_loss': 131, 'labels': 571, 'pairs': 3080, 'positive_pair': 1776, 'site_loss': 2205}
+Parameters 8 34 2 {'D_above_positive_Z': 38, 'D_below_Z': 210, 'Pieri_loss': 139, 'labels': 253, 'pairs': 2037, 'positive_pair': 1274, 'site_loss': 1280}
+Parameters 10 48 2 {'D_above_positive_Z': 87, 'D_below_Z': 429, 'Pieri_loss': 646, 'labels': 521, 'pairs': 6067, 'positive_pair': 4176, 'site_loss': 3947}
+Total {'D_above_positive_Z': 616, 'D_below_Z': 1135, 'Pieri_loss': 936, 'labels': 1823, 'pairs': 12950, 'positive_pair': 8038, 'site_loss': 8640}

@@ -1,0 +1,2 @@
+Two weights, pair difference, upper on Z 2206100 2041712 164388 10141
+S, T at b=33, gap, pair lower bound on gap 2137322867 2138572660 1249793 154247
