@@ -1,0 +1,5 @@
+list assignments 197274
+several donors 61724
+group sizes [1, 2, 3, 4, 5]
+excluded by prefix cost 346844
+interpolation grids 7

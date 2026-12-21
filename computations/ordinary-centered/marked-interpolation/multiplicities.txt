@@ -1,0 +1,14 @@
+ordinary multiset weights
+gap bounds 702
+positive target bounds 673
+source needs transfer 22
+strict gap bounds 210
+strict with positive source 154
+target bounds 1346
+full-column calculation
+gap bounds 1052
+positive target bounds 875
+source needs transfer 278
+strict gap bounds 453
+strict with positive source 450
+target bounds 1524
