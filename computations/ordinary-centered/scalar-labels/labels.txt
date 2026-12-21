@@ -1,0 +1,4 @@
+Capped restrictions: 552 with strict loss: 247
+Alternating bounds on excluded Specht dimensions: 2796
+Scalar label lower bounds: 5592
+Independent multiset counts after Weyl extraction: 234

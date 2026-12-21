@@ -1,0 +1,3 @@
+Permutation character inequalities at ranks 256, 384 and 512: 1365
+Sign projector traces and cycle products: 147
+All exceptional probability bounds are below 10^-12.

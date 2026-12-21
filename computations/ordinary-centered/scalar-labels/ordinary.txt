@@ -1,0 +1,7 @@
+bounds 2505
+several grades 1089
+m>a 1462
+rank four 1026
+equal to lower bound 36
+Weyl terms rechecked by the cycle containing one site: 52
+(a,b,m,y,z,n,d,grades,lower,S,T) (9, 10, 18, 2, 1, 6, 2, [(0, 1), (2, 5)], 6, 491, 510)

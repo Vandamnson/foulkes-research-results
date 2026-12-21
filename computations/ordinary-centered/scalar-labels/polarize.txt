@@ -1,0 +1,5 @@
+Symmetric inputs lifted: 73
+Nonzero averaged monomials: 18551
+Translations, shears and Y raising operators checked: 438
+Recovery coefficients: 186 including smaller marker sums: 113
+Odd-power cancellations: 3
