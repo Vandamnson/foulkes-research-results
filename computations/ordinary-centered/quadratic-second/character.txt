@@ -1,0 +1,7 @@
+coefficients 12709
+positive multiplicities 7555
+binary ties 1802
+ordinary and exterior 9604
+same-sign inverse crossings 6753
+opposite-sign inverse crossings 5930
+all four groups 99

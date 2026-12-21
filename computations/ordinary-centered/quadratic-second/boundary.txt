@@ -1,0 +1,3 @@
+energy identities 966
+nonsingleton maximum shifts 106
+paired product ratios 72

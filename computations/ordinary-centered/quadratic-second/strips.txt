@@ -1,0 +1,8 @@
+nonempty partitions 914
+strip coefficients 5992
+shapes with both signs of removable content 724
+a  atom error  marked singleton error  signed second moment error
+100 0.04444444 0.00032578 0.00095537
+500 0.00816327 0.00006499 0.00019007
+2500 0.00160643 0.00001299 0.00003797
+12500 0.00032026 0.00000260 0.00000759
