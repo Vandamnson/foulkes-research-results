@@ -1,0 +1,5 @@
+joint systems 72
+nonzero opposite blocks 160
+recovered diagonal blocks 188
+several auxiliary counts 16
+zero blocks 160

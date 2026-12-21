@@ -1,0 +1,7 @@
+comparisons 1044
+insufficient separation 1
+positive inputs 794
+splittings 163
+strict comparisons 988
+strict splittings 112
+Distinct pair layouts and layouts with repeated vector degree 400 400

@@ -1,0 +1,4 @@
+both parities 61
+input dimensions 412
+several derivative orders 72
+systems 87

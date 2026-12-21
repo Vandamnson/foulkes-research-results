@@ -1,0 +1,8 @@
+intervals 1432
+negative lower bounds 1419
+nonzero errors 634
+positive lower bounds 13
+Full interval G E W lower bound and full centered estimate 587353 102790 440591 43972 413109
+Short interval G E W lower bound and centered estimate 383722 43232 440591 -100101 251947
+At (11,20) source target and difference 611833 1026754 414921
+At (11,12) increment Z and uniform lower bound 161162 126266 34896

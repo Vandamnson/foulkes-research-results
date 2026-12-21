@@ -1,0 +1,8 @@
+active steps 3240
+derivative 53424
+doubling 3007080
+initial powers 36
+missing unit failures 1
+shift 158417
+single grade endpoints 54
+steps 3240
