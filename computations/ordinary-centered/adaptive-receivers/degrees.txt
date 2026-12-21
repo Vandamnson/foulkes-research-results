@@ -1,0 +1,6 @@
+through L 2 stages 48
+through L 3 stages 232
+through L 4 stages 1036
+through L 5 stages 4912
+through L 6 stages 22676
+counts [('one-position steps', 31330), ('projection degrees', 98952), ('repeated ceilings', 3539), ('returns', 22596), ('roots', 80), ('rounded upwards', 9713), ('rounds', 15660), ('stages', 22676)]

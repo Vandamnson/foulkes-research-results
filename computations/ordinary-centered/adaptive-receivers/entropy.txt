@@ -1,0 +1,3 @@
+distinct ratios 94 geometric comparisons 25944
+inequality (7) including tangent step 264 steps 720
+finite policy samples 114
