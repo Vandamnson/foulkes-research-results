@@ -1,0 +1,5 @@
+list transitions 626625
+L p gap cap 2 1 11 1 columns 3
+L p gap cap 2 2 7 4 columns 38
+L p gap cap 3 3 3 9 columns 960
+L p gap cap 4 4 7 4 columns 56

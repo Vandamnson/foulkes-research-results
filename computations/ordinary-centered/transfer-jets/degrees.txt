@@ -1,0 +1,3 @@
+complete trees [('protected', 52449), ('returns', 12390), ('roots', 45), ('rounds', 29181), ('stages', 12435)]
+boundary settings [('degree equalities', 40), ('protected', 5661648), ('returns', 168818), ('rounds', 24958), ('stages', 5340)]
+area settings 3576

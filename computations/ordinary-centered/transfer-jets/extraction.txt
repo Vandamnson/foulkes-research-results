@@ -1,0 +1,14 @@
+degrees width k q v order limit rank (3, 3) 2 2 1 0 1 5 13
+degrees width k q v order limit rank (4, 5, 4) 2 2 2 0 2 4 23
+degrees width k q v order limit rank (6, 6, 6) 2 3 2 0 4 9 153
+degrees width k q v order limit rank (4, 5, 4) 2 3 1 1 3 6 108
+degrees width k q v order limit rank (6, 7) 2 2 2 2 4 4 30
+degrees width k q v order limit rank (6, 6) 2 2 3 0 3 5 15
+degrees width k q v order limit rank (3, 4) 3 2 1 0 1 5 65
+degrees width k q v order limit rank (4, 4) 3 2 1 1 2 5 210
+degrees width k q v order limit rank (4, 4) 3 2 2 0 2 4 35
+degrees width k q v order limit rank (3, 3, 3) 3 2 1 1 2 3 108
+degrees width k q v order limit rank (3, 3, 3) 3 3 1 0 2 6 369
+degrees width k q v order limit rank (4, 5) 4 2 1 1 2 5 840
+full rank columns 1969
+two shorter-cutoff losses and one equality loss verified

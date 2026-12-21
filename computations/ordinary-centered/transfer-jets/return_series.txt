@@ -1,0 +1,9 @@
+L p j free fixed 2 2 1 1 0 terms varying 4 2
+L p j free fixed 2 2 1 2 4 terms varying 5 2
+L p j free fixed 3 3 1 1 5 terms varying 4 2
+L p j free fixed 3 3 2 1 1 terms varying 11 3
+L p j free fixed 3 3 2 1 4 terms varying 11 3
+L p j free fixed 4 4 2 1 6 terms varying 11 3
+L p j free fixed 4 4 3 1 1 terms varying 26 4
+L p j free fixed 4 4 3 1 5 terms varying 26 4
+totals 98 23

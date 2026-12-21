@@ -1,0 +1,2 @@
+settings 6480 with negative receiving exponent 4536
+two-variable coefficients 2178
