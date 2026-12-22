@@ -1,0 +1,4 @@
+ranks 3 0 2 3 cap 6 cost coefficients 84 nonzero labels 456 905
+ranks 2 1 2 2 cap 6 cost coefficients 84 nonzero labels 898 1165
+ranks 2 2 2 3 cap 5 cost coefficients 56 nonzero labels 847 1442
+ranks 1 3 2 2 cap 5 cost coefficients 56 nonzero labels 662 1341
