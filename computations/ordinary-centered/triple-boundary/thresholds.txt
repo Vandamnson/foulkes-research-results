@@ -1,0 +1,26 @@
+small 6 7 {'dominant': 96, 'strict': 65, 'outside predicted behavior': 16} first exception (h,B,threshold,difference) ((4, 4, 1), 4, 6, 1)
+small 7 8 {'dominant': 215, 'strict': 155, 'outside predicted behavior': 22} first exception (h,B,threshold,difference) ((5, 5, 1), 4, 6, 1)
+small 8 10 {'dominant': 487, 'strict': 408, 'outside predicted behavior': 64} first exception (h,B,threshold,difference) ((6, 6, 1), 4, 9, 2)
+small 9 10 {'dominant': 789, 'strict': 606, 'outside predicted behavior': 37} first exception (h,B,threshold,difference) ((7, 7, 1), 4, 6, 1)
+small 10 11 {'dominant': 1298, 'strict': 1040, 'outside predicted behavior': 43} first exception (h,B,threshold,difference) ((8, 8, 1), 4, 6, 1)
+c 1 a,b 24 25 h (21, 14, 1) threshold 32 checked through 51 signed terms 64 first six gains [1, 3, 9, 21, 47, 95]
+c 1 a,b 40 43 h (37, 25, 1) threshold 82 checked through 111 signed terms 64 first six gains [1, 4, 13, 33, 78, 167]
+c 1 a,b 72 74 h (69, 49, 1) threshold 214 checked through 259 signed terms 64 first six gains [1, 4, 12, 30, 69, 145]
+c 1 a,b 120 125 h (117, 86, 1) threshold 500 checked through 567 signed terms 64 first six gains [1, 4, 13, 34, 82, 179]
+c 3 a,b 24 25 h (22, 21, 9) threshold 35 checked through 54 signed terms 60 first six gains [1, 3, 8, 19, 41, 83]
+c 3 a,b 40 43 h (38, 37, 18) threshold 91 checked through 120 signed terms 162 first six gains [1, 3, 9, 23, 54, 117]
+c 3 a,b 72 74 h (70, 69, 24) threshold 220 checked through 265 signed terms 124 first six gains [1, 3, 9, 22, 51, 107]
+c 3 a,b 120 125 h (118, 117, 41) threshold 515 checked through 582 signed terms 174 first six gains [1, 3, 9, 23, 55, 121]
+family 18 19 t 4 p 36 target starts 12 source starts 18 source and target there 1 124
+family 21 22 t 5 p 43 target starts 16 source starts 24 source and target there 1 332
+family 24 25 t 6 p 50 target starts 21 source starts 31 source and target there 1 846
+family 30 31 t 8 p 64 target starts 34 source starts 48 source and target there 1 4792
+family 36 37 t 10 p 78 target starts 51 source starts 69 source and target there 1 23047
+family 66 67 t 20 p 148 target starts 196 source starts 234 source and target there 1 12682622
+family 96 97 t 30 p 218 target starts 441 source starts 499 source and target there 1 1721023736
+family 141 142 t 45 p 323 target starts 996 source starts 1084 source and target there 1 736604810604
+family 27 28 t 4 p 54 target starts 12 source starts 18 source and target there 1 124
+family 39 40 t 7 p 81 target starts 27 source starts 39 source and target there 1 2060
+family 59 60 t 12 p 126 target starts 72 source starts 94 source and target there 1 97183
+family 103 104 t 23 p 225 target starts 259 source starts 303 source and target there 1 61390158
+family indices 2437

@@ -1,0 +1,6 @@
+q 2 f 11 [8262, 2916, 48, 1296]
+q 5 f 14 [9720, 2916, 48, 1296]
+q 7 f 18 [11664, 2916, 48, 1296]
+totals (24), subset with k<0, determinant, (30) [29646, 8748, 144, 3888]
+c 3 residual digits at orders 1 through 4 [603, 714, 599, 75]
+c 2 residual digits at orders 1 through 4 [748, 569, 154, 1002]

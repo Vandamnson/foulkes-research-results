@@ -1,0 +1,7 @@
+3 4 {'nonzero strip 0': 5, 'Laurent digits': 60, 'dominant': 15, 'positive': 7, 'profiles': 4}
+4 3 {'nonzero strip 0': 14, 'Laurent digits': 160, 'dominant': 29, 'positive': 10, 'profiles': 10, 'nonzero strip 1': 2}
+5 5 {'nonzero strip 0': 51, 'Laurent digits': 600, 'dominant': 170, 'positive': 106, 'profiles': 20, 'nonzero strip 1': 11, 'nonzero strip 2': 1}
+6 4 {'nonzero strip 0': 102, 'Laurent digits': 1050, 'dominant': 252, 'positive': 126, 'profiles': 35, 'nonzero strip 1': 34, 'nonzero strip 2': 5}
+7 5 {'nonzero strip 0': 248, 'Laurent digits': 2352, 'dominant': 665, 'positive': 408, 'profiles': 56, 'nonzero strip 1': 105, 'nonzero strip 2': 17}
+8 6 {'nonzero strip 0': 532, 'Laurent digits': 4704, 'dominant': 1478, 'positive': 1008, 'profiles': 84, 'nonzero strip 1': 270, 'nonzero strip 2': 49}
+combined {'nonzero strip 0': 952, 'Laurent digits': 8926, 'dominant': 2609, 'positive': 1665, 'profiles': 209, 'nonzero strip 1': 422, 'nonzero strip 2': 72}

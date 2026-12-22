@@ -1,0 +1,10 @@
+3 5 {'lists': 7, 'negative k': 0, 'lr': 0, 'shapes': 18, 'positive': 9, 'tied': 18}
+4 4 {'lists': 33, 'negative k': 3, 'lr': 0, 'shapes': 43, 'positive': 19, 'tied': 39}
+4 5 {'lists': 33, 'negative k': 3, 'lr': 0, 'shapes': 63, 'positive': 38, 'tied': 57}
+5 4 {'lists': 119, 'negative k': 23, 'lr': 0, 'shapes': 110, 'positive': 55, 'tied': 88}
+5 5 {'lists': 119, 'negative k': 23, 'lr': 0, 'shapes': 160, 'positive': 102, 'tied': 128}
+6 3 {'lists': 363, 'negative k': 95, 'lr': 1, 'shapes': 132, 'positive': 44, 'tied': 95}
+6 4 {'lists': 363, 'negative k': 109, 'lr': 1, 'shapes': 237, 'positive': 121, 'tied': 170}
+7 3 {'lists': 973, 'negative k': 323, 'lr': 7, 'shapes': 252, 'positive': 84, 'tied': 162}
+combined {'lists': 2010, 'negative k': 579, 'lr': 9, 'shapes': 1015, 'positive': 472, 'tied': 757}
+matches under a change of the outer count 9151 nontrivial LR weights 160
