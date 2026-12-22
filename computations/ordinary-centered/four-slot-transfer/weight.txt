@@ -1,0 +1,5 @@
+d 2 four-letter weight (2, 2, 1, 1) columns 7 rank mod 10009 7
+d 3 four-letter weight (3, 3, 2, 2) columns 27 rank mod 10009 27
+d 4 four-letter weight (4, 4, 3, 3) columns 77 rank mod 10009 77
+d 5 four-letter weight (5, 5, 4, 4) columns 182 rank mod 10009 182
+d 6 four-letter weight (6, 6, 5, 5) columns 378 rank mod 10009 378

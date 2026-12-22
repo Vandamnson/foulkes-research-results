@@ -1,0 +1,11 @@
+d 2 symmetric input, two-factor coefficient -2
+d 3 alternating input, four zero coefficients
+d 4 symmetric input, two-factor coefficient 96
+d 5 alternating input, four zero coefficients
+d 6 symmetric input, two-factor coefficient -25920
+d 7 alternating input, four zero coefficients
+d 8 symmetric input, two-factor coefficient 23224320
+d 9 alternating input, four zero coefficients
+d 10 symmetric input, two-factor coefficient -52254720000
+d 11 alternating input, four zero coefficients
+d 12 symmetric input, two-factor coefficient 248314429440000

@@ -1,0 +1,9 @@
+d 2 compressed scalars by t 0 -1
+d 3 compressed scalars by t 1/6 0 1
+d 4 compressed scalars by t 0 -1/6 0 -1
+d 5 compressed scalars by t 1/15 0 1/6 0 1
+d 6 compressed scalars by t 0 -1/15 0 -1/6 0 -1
+d 7 compressed scalars by t 1/28 0 1/15 0 1/6 0 1
+d 8 compressed scalars by t 0 -1/28 0 -1/15 0 -1/6 0 -1
+d 9 compressed scalars by t 1/45 0 1/28 0 1/15 0 1/6 0 1
+d 10 compressed scalars by t 0 -1/45 0 -1/28 0 -1/15 0 -1/6 0 -1

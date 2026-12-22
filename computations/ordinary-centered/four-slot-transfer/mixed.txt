@@ -1,0 +1,2 @@
+a 3 orbit tests 35 nonzero 31 both terms active 31
+a 4 orbit tests 102 nonzero 98 both terms active 98

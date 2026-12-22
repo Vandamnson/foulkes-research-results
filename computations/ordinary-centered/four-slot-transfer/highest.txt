@@ -1,0 +1,2 @@
+degrees 2 through 32, determinant character equalities 62
+highest polynomials 5983 raising substitutions 17949 independent directional differences 11966
