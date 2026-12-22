@@ -1,0 +1,7 @@
+donors 2 indices s from 1 to 12, monomials 78
+donors 3 indices s from 1 to 12, monomials 364
+donors 4 indices s from 1 to 12, monomials 1365
+donors 5 indices s from 1 to 12, monomials 4368
+donors 6 indices s from 1 to 12, monomials 12376
+donors 7 indices s from 1 to 12, monomials 31824
+donors 8 indices s from 1 to 12, monomials 75582
