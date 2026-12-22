@@ -1,0 +1,3 @@
+q 15/16 length 48 nodes 271 edges 618 paths to empty 189079
+q 63/64 length 103 nodes 507 edges 1263 paths to empty 3148063
+odd widths 3 through 65, instances 1805 ties 272

@@ -1,0 +1,11 @@
+width 3 a 18 last height 4 singleton threshold 12 minimizers [0] strict from 12 through 22 source starts 18 T there 124
+width 3 a 30 last height 8 singleton threshold 34 minimizers [0] strict from 34 through 52 source starts 48 T there 4792
+width 5 a 26 last height 10 singleton threshold 43 minimizers [0] strict from 43 through 75 source starts 71 T there 3402560
+width 5 a 40 last height 16 singleton threshold 106 minimizers [0] strict from 106 through 162 source starts 158 T there 1646404611
+width 7 a 32 last height 12 singleton threshold 56 minimizers [1] strict from 53 through 102 source starts 98 T there 1792032043
+width 7 a 58 last height 21 singleton threshold 164 minimizers [0] strict from 164 through 264 source starts 260 T there 64968883504767
+width 9 a 38 last height 14 singleton threshold 73 minimizers [2] strict from 65 through 133 source starts 129 T there 855183750484
+width 5 a 22 last height 9 singleton threshold 36 minimizers [0, 1] strict from 36 through 64 source starts 60 T there 1051696
+width 7 a 25 last height 9 singleton threshold 38 minimizers [1, 2] strict from 32 through 66 source starts 62 T there 30429907
+width 9 a 30 last height 15 singleton threshold 81 minimizers [1, 2] strict from 75 through 149 source starts 145 T there 2122012844251
+width 11 a 41 last height 15 singleton threshold 87 minimizers [2, 3] strict from 69 through 151 source starts 147 T there 86260782940930

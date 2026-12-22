@@ -1,0 +1,12 @@
+determinants, including collisions, even and odd shifts [216, 60, 2304, 2304]
+width 4 flips 0 first residual digits [552, 279, 27]
+width 4 flips 1 first residual digits [555, 522, 848]
+width 4 flips 2 first residual digits [428, 598, 223]
+width 4 flips 3 first residual digits [343, 487, 500]
+width 4 flips 4 first residual digits [254, 786, 485]
+width 5 flips 2 first residual digits [6, 328, 660]
+width 5 flips 3 first residual digits [320, 174, 298]
+v order 0 change digit 623
+v order 1 change digit 671
+v order 2 change digit 671
+v order 3 change digit 671

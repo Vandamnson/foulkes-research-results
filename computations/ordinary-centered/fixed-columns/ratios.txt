@@ -1,0 +1,25 @@
+small direct controls 736 positive 410
+width 2 gap 1 positive () deficit ()
+a 36 B 108 T/S 36.98078 predicted 39.03960 actual/predicted 0.947263
+a 81 B 364 T/S 116.91860 predicted 122.14982 actual/predicted 0.957174
+a 144 B 864 T/S 270.98490 predicted 279.88144 actual/predicted 0.968213
+a 256 B 2048 T/S 633.59513 predicted 648.03567 actual/predicted 0.977716
+a 400 B 4000 T/S 1229.71035 predicted 1250.38830 actual/predicted 0.983463
+width 4 gap 1 positive () deficit ()
+a 36 B 108 T/S 476.14794 predicted 244.42621 actual/predicted 1.948023
+a 81 B 364 T/S 3645.04608 predicted 2460.92812 actual/predicted 1.481167
+a 144 B 864 T/S 16999.93856 predicted 12999.57790 actual/predicted 1.307730
+a 256 B 2048 T/S 83766.82767 predicted 69864.36851 actual/predicted 1.198992
+a 400 B 4000 T/S 297369.14693 predicted 260332.34182 actual/predicted 1.142267
+width 2 gap 1 positive (1,) deficit (1,)
+a 36 B 108 T/S 28.15451 predicted 26.09557 actual/predicted 1.078900
+a 81 B 364 T/S 84.29188 predicted 81.50637 actual/predicted 1.034175
+a 144 B 864 T/S 190.42973 predicted 186.64885 actual/predicted 1.020257
+a 256 B 2048 T/S 437.46918 predicted 432.06792 actual/predicted 1.012501
+a 400 B 4000 T/S 840.89987 predicted 833.62300 actual/predicted 1.008729
+width 2 gap 2 positive () deficit ()
+a 36 B 108 T/S 459.04538 predicted 503.06494 actual/predicted 0.912497
+a 81 B 364 T/S 4538.41493 predicted 4962.58663 actual/predicted 0.914526
+a 144 B 864 T/S 24360.71489 predicted 26093.51299 actual/predicted 0.933593
+a 256 B 2048 T/S 133274.63607 predicted 139957.44244 actual/predicted 0.952251
+a 400 B 4000 T/S 502423.07213 predicted 521124.70675 actual/predicted 0.964113

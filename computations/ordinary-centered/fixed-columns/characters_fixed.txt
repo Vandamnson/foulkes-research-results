@@ -1,0 +1,6 @@
+3 6 6 {'subset': 202, 'full width': 7, 'positive': 105, 'mixed': 0, 'ordinary': 202, 'ordinary mixed': 0}
+4 5 5 {'subset': 553, 'full width': 72, 'positive': 319, 'mixed': 80, 'ordinary': 517, 'ordinary mixed': 80}
+5 4 4 {'subset': 778, 'full width': 210, 'positive': 424, 'mixed': 168, 'ordinary': 675, 'ordinary mixed': 168}
+5 5 5 {'subset': 1805, 'full width': 414, 'positive': 1216, 'mixed': 462, 'ordinary': 1379, 'ordinary mixed': 435}
+6 4 4 {'subset': 1865, 'full width': 660, 'positive': 1076, 'mixed': 529, 'ordinary': 821, 'ordinary mixed': 206}
+total {'subset': 5203, 'full width': 1363, 'positive': 3140, 'mixed': 1239, 'ordinary': 3594, 'ordinary mixed': 889}

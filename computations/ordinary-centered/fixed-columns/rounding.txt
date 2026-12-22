@@ -1,0 +1,12 @@
+parity 2 {'points': 50, 'outside': 40}
+parity 3 {'points': 250, 'integral excess': 20, 'outside': 160}
+parity 4 {'points': 1250, 'integral excess': 240, 'outside': 560}
+parity 5 {'points': 6250, 'integral excess': 1844, 'outside': 1792}
+parity 6 {'points': 31250, 'integral excess': 11656, 'outside': 5376}
+rounding 3 {'arrays': 480, 'repaired': 0, 'layers removed': 0, 'ties': 105, 'multiple repairs': 0}
+rounding 4 {'arrays': 600, 'repaired': 104, 'layers removed': 107, 'ties': 205, 'multiple repairs': 3}
+rounding 5 {'arrays': 720, 'repaired': 289, 'layers removed': 324, 'ties': 376, 'multiple repairs': 34}
+rounding 6 {'arrays': 840, 'repaired': 505, 'layers removed': 581, 'ties': 545, 'multiple repairs': 74}
+rounding 7 {'arrays': 960, 'repaired': 752, 'layers removed': 909, 'ties': 776, 'multiple repairs': 151}
+rounding 8 {'arrays': 1080, 'repaired': 921, 'layers removed': 1114, 'ties': 954, 'multiple repairs': 190}
+total rounding {'arrays': 4680, 'repaired': 2571, 'layers removed': 3035, 'ties': 2961, 'multiple repairs': 452}
