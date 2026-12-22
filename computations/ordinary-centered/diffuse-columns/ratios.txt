@@ -1,0 +1,2 @@
+q 3/5 single additions 6930 forbidden 2310 complements 1274
+q 17/19 single additions 6930 forbidden 2310 complements 1274

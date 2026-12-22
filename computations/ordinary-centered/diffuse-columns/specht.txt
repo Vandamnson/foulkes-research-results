@@ -1,0 +1,9 @@
+v 2 diagonal projections 8 positive 4 nonidentity traces 2
+v 3 diagonal projections 18 positive 6 nonidentity traces 6
+v 4 diagonal projections 50 positive 10 nonidentity traces 20
+v 5 diagonal projections 98 positive 14 nonidentity traces 42
+v 6 diagonal projections 242 positive 22 nonidentity traces 110
+v 7 diagonal projections 450 positive 30 nonidentity traces 210
+v 8 diagonal projections 968 positive 44 nonidentity traces 462
+v 9 diagonal projections 1800 positive 60 nonidentity traces 870
+v 10 diagonal projections 3528 positive 84 nonidentity traces 1722

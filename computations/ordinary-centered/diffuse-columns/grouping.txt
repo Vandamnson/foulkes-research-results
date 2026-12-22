@@ -1,0 +1,4 @@
+shapes (4, 4) (0, 0) (0, 0, 0, 0) {'degrees': 121, 'lists': 239, 'repeats': 18, 'weights': 1365, 'labels': 330}
+shapes (6, 4) (2, 0) (2, 1, 0, 0) {'degrees': 121, 'lists': 1267, 'repeats': 458, 'weights': 17289, 'labels': 2292}
+shapes (5, 5) (2, 1) (2, 2, 1, 0) {'degrees': 121, 'lists': 725, 'repeats': 204, 'weights': 6846, 'labels': 1354}
+shapes (8, 6) (3, 3) (3, 2, 1, 0) {'degrees': 121, 'lists': 976, 'repeats': 100, 'weights': 18903, 'labels': 2511}

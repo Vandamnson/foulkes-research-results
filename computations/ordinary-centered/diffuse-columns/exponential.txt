@@ -1,0 +1,12 @@
+e 0 side 4 cut 12 signed 0.0192822436 prediction 0.0243162325 absolute 18.9515900315
+e 0 side 8 cut 24 signed 0.0225567235 prediction 0.0237936625 absolute 32.3797116001
+e 0 side 16 cut 24 signed 0.0233508875 prediction 0.0236589388 absolute 39.3061494296
+e 0 side 32 cut 24 signed 0.0235480516 prediction 0.0236249939 absolute 41.5425233480
+e 0 side 128 cut 24 signed 0.0236095568 prediction 0.0236143643 absolute 42.2970500867
+e 0 side 512 cut 24 signed 0.0236133991 prediction 0.0236136996 absolute 42.3451661687
+e 1 side 4 cut 12 signed 0.0538497427 prediction 0.0641444827 absolute 10.1919217366
+e 1 side 8 cut 24 signed 0.0617191545 prediction 0.0641797154 absolute 13.6181561878
+e 1 side 16 cut 24 signed 0.0635785712 prediction 0.0641865029 absolute 15.0210016154
+e 1 side 32 cut 24 signed 0.0640365353 prediction 0.0641880626 absolute 15.4344167390
+e 1 side 128 cut 24 signed 0.0641790770 prediction 0.0641885385 absolute 15.5699483836
+e 1 side 512 cut 24 signed 0.0641879768 prediction 0.0641885681 absolute 15.5785253838
