@@ -1,0 +1,9 @@
+degree and strict order checks, d = 2 through 60, both patterns
+degree 2 equal first sets False placements 12 absolute sum 73934592
+degree 2 equal first sets True placements 12 absolute sum 135898944
+degree 3 equal first sets False placements 12 absolute sum 11412424882003968
+degree 3 equal first sets True placements 12 absolute sum 835006882329216
+degree 4 equal first sets False placements 12 absolute sum 4375452121221216337920
+degree 4 equal first sets True placements 12 absolute sum 122103159827767322738688
+degree 5 equal first sets False placements 12 absolute sum 963399099415492381372416000000000
+degree 5 equal first sets True placements 12 absolute sum 92029838421480101748965376000000000

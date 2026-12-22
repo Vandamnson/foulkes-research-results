@@ -1,0 +1,2 @@
+outer 6 inner 9 lambda (14, 8, 8, 8, 8, 8) cycle classes 11 identity trace 1 multiplicity 1
+outer 9 inner 6 lambda (14, 8, 8, 8, 8, 8) cycle classes 30 identity trace 1902222 multiplicity 20

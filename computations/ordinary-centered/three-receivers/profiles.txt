@@ -1,0 +1,5 @@
+through 10 partitions without ones 41 position counts 123
+through 20 partitions without ones 626 position counts 1878
+through 30 partitions without ones 5603 position counts 16809
+through 40 partitions without ones 37337 position counts 112011
+through 42 partitions without ones 53173 position counts 159519

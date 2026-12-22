@@ -1,0 +1,7 @@
+outer 3 inner 3 shape (4, 4, 1) multiplicity 1
+outer 4 inner 3 shape (6, 6) multiplicity 1
+outer 4 inner 3 shape (4, 4, 4) multiplicity 1
+outer 6 inner 3 shape (6, 6, 6) multiplicity 1
+outer 6 inner 3 shape (8, 8, 2) multiplicity 1
+outer 4 inner 5 shape (8, 8, 4) multiplicity 1
+outer 4 inner 3 shape (8, 4) multiplicity 1
