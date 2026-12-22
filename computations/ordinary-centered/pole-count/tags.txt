@@ -1,0 +1,3 @@
+q 2 transverse 5 cap order 3 derivative monomials 873 recursion depths 4 4 cut 3 early discrepancy 0 restored entries 77 residual 1642
+q 31 transverse 6 cap order 4 derivative monomials 4188 recursion depths 5 5 cut 4 early discrepancy 0 restored entries 274 residual 6447
+q 123457 transverse 7 cap order 4 derivative monomials 8842 recursion depths 5 5 cut 5 early discrepancy 0 restored entries 429 residual 13809

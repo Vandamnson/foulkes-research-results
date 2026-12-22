@@ -1,0 +1,6 @@
+output log-ratio above 4, input exponent at most 27/500 times Z
+uniform conversion inequality true
+log2(a) log2(L) floor(U*D/N) p+w-2a
+8192 24 6750 0
+32768 27 6750 0
+65536 30 6750 2
