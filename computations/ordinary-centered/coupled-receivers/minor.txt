@@ -1,0 +1,13 @@
+gap 4 augmented rows [[0, 1, 2, 3], [0, 1, 2, 4, 5], [4, 5, 8, 9], [4, 8, 9, 10, 11]]
+gap 4 surviving differentiated terms [1, 1, 1]
+gap 4 determinant terms 8 survive 4 unnormalized coefficient 191102976
+gap 5 determinant terms 8 survive 4 unnormalized coefficient 1
+gap 6 determinant terms 48 survive 8 unnormalized coefficient 1
+gap 7 determinant terms 48 survive 8 unnormalized coefficient 1
+gap 8 determinant terms 384 survive 16 unnormalized coefficient 1
+gap 9 determinant terms 384 survive 16 unnormalized coefficient 1
+gap 10 determinant terms 3840 survive 32 unnormalized coefficient 1
+gap 11 determinant terms 3840 survive 32 unnormalized coefficient 1
+gap 12 determinant terms 46080 survive 64 unnormalized coefficient 1
+gap 13 determinant terms 46080 survive 64 unnormalized coefficient 1
+gap 14 determinant terms 645120 survive 128 unnormalized coefficient 1

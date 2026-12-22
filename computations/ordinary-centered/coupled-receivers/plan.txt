@@ -1,0 +1,24 @@
+gap 4 M 4 pairs needed 2 max support 1 height 12 last part 13 one condition 15
+gap 5 M 6 pairs needed 3 max support 2 height 18 last part 19 one condition 22
+gap 6 M 6 pairs needed 3 max support 2 height 18 last part 19 one condition 23
+gap 7 M 8 pairs needed 4 max support 3 height 24 last part 25 one condition 30
+gap 8 M 8 pairs needed 4 max support 3 height 24 last part 25 one condition 31
+gap 9 M 10 pairs needed 5 max support 4 height 30 last part 31 one condition 38
+gap 10 M 10 pairs needed 5 max support 4 height 30 last part 31 one condition 39
+gap 11 M 12 pairs needed 6 max support 5 height 36 last part 37 one condition 46
+gap 12 M 12 pairs needed 6 max support 5 height 36 last part 37 one condition 47
+gap 13 M 14 pairs needed 7 max support 6 height 42 last part 43 one condition 54
+gap 14 M 14 pairs needed 7 max support 6 height 42 last part 43 one condition 55
+gap 15 M 16 pairs needed 8 max support 7 height 48 last part 49 one condition 62
+gap 16 M 16 pairs needed 8 max support 7 height 48 last part 49 one condition 63
+gap 17 M 18 pairs needed 9 max support 8 height 54 last part 55 one condition 70
+gap 18 M 18 pairs needed 9 max support 8 height 54 last part 55 one condition 71
+gap 19 M 20 pairs needed 10 max support 9 height 60 last part 61 one condition 78
+gap 20 M 20 pairs needed 10 max support 9 height 60 last part 61 one condition 79
+gap 21 M 22 pairs needed 11 max support 10 height 66 last part 67 one condition 86
+gap 22 M 22 pairs needed 11 max support 10 height 66 last part 67 one condition 87
+gap 23 M 24 pairs needed 12 max support 11 height 72 last part 73 one condition 94
+gap 24 M 24 pairs needed 12 max support 11 height 72 last part 73 one condition 95
+gap 25 M 28 pairs needed 13 max support 12 height 84 last part 85 one condition 108
+gaps 4..300, strict steps checked 8999892
+gaps 4..18, individual patterns 1528
