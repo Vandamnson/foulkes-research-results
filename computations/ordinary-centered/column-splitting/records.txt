@@ -1,0 +1,6 @@
+path identities 1490
+v cutoff 3 2 endpoints 91 complementary 0 several columns 41 GL2 coefficients 43 positive 23
+v cutoff 4 2 endpoints 153 complementary 15 several columns 97 GL2 coefficients 53 positive 17
+v cutoff 5 2 endpoints 206 complementary 0 several columns 174 GL2 coefficients 63 positive 7
+v cutoff 4 3 endpoints 72 complementary 0 several columns 9 GL2 coefficients 53 positive 17
+v cutoff 5 3 endpoints 94 complementary 0 several columns 20 GL2 coefficients 63 positive 7

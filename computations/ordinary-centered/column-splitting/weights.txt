@@ -1,0 +1,3 @@
+q length cutoff 7/8 23 3 columns 194 tall 112 edges 423 from tall diagrams 262
+q length cutoff 15/16 32 5 columns 271 tall 75 edges 618 from tall diagrams 170
+q length cutoff 7/8 30 1 columns 372 tall 359 edges 890 from tall diagrams 877

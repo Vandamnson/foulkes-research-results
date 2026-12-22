@@ -1,0 +1,13 @@
+v p height cutoff 4 3 3 2 tuples 16 positive 7 forced zero 7 strict 16 nonempty split 6 tight 11
+v p height cutoff 5 3 3 2 tuples 31 positive 16 forced zero 13 strict 30 nonempty split 21 tight 15
+v p height cutoff 6 3 3 2 tuples 62 positive 21 forced zero 34 strict 62 nonempty split 42 tight 36
+v p height cutoff 7 3 3 2 tuples 106 positive 41 forced zero 61 strict 106 nonempty split 86 tight 62
+v p height cutoff 8 3 3 2 tuples 180 positive 40 forced zero 128 strict 180 nonempty split 145 tight 129
+v p height cutoff 9 3 3 2 tuples 305 positive 63 forced zero 218 strict 305 nonempty split 270 tight 218
+v p height cutoff 10 3 3 2 tuples 466 positive 52 forced zero 387 strict 466 nonempty split 410 tight 387
+v p height cutoff 11 3 3 2 tuples 718 positive 71 forced zero 601 strict 718 nonempty split 662 tight 601
+v p height cutoff 12 3 3 2 tuples 1071 positive 40 forced zero 978 strict 1071 nonempty split 987 tight 978
+v p height cutoff 9 4 3 2 tuples 925 positive 546 forced zero 336 strict 925 nonempty split 855 tight 345
+v p height cutoff 10 3 4 2 tuples 971 positive 166 forced zero 744 strict 971 nonempty split 915 tight 744
+v p height cutoff 10 3 3 1 tuples 20 positive 0 forced zero 20 strict 20 nonempty split 19 tight 20
+v p height cutoff 11 2 4 3 tuples 378 positive 3 forced zero 364 strict 378 nonempty split 242 tight 364
