@@ -1,0 +1,4 @@
+X Z YZ (4, 4) (0, 0) (0, 0, 0, 0) {'degrees': 70, 'labels': 259, 'strict': 185, 'repeated': 156, 'with dual': 149}
+X Z YZ (6, 4) (2, 0) (2, 1, 0, 0) {'degrees': 70, 'labels': 1344, 'strict': 1029, 'repeated': 1109, 'with dual': 935}
+X Z YZ (5, 5) (2, 1) (2, 2, 1, 0) {'degrees': 70, 'labels': 891, 'strict': 676, 'repeated': 706, 'with dual': 516}
+X Z YZ (8, 6) (3, 3) (3, 2, 1, 0) {'degrees': 70, 'labels': 1614, 'strict': 1262, 'repeated': 1347, 'with dual': 1146}
