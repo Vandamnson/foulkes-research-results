@@ -1,0 +1,3 @@
+a 2 balanced orbits 2 extra words 35 nonzero after two determinants 24 changed by sum 28
+a 3 balanced orbits 23 extra words 35 nonzero after two determinants 42 changed by sum 50
+a 4 balanced orbits 1746 extra words 35 nonzero after two determinants 1773 changed by sum 1609

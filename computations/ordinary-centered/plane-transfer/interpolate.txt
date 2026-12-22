@@ -1,0 +1,15 @@
+direct vs moment systems mod 10009 pairs 288 forced zero 230 beyond 3t <= d-4 43 equal row and column counts 4
+square test 3 d 4 t 0 full rank 3
+square test 4 d 9 t 2 full rank 6
+square test 5 d 16 t 5 full rank 10
+square test 6 d 25 t 9 full rank 15
+square test 7 d 36 t 14 full rank 21
+square test 8 d 49 t 20 full rank 28
+square test 9 d 64 t 27 full rank 36
+square test 10 d 81 t 35 full rank 45
+square test 11 d 100 t 44 full rank 55
+square test 12 d 121 t 54 full rank 66
+square test 13 d 144 t 65 full rank 78
+square test 14 d 169 t 77 full rank 91
+square test 15 d 196 t 90 full rank 105
+family parameters checked for 101 values of s from 7 through 407

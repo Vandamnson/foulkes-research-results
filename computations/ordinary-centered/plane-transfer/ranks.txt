@@ -1,0 +1,6 @@
+d 2 letters 3 weight (2, 2, 2) columns 5 rank mod 10009 4 rows met 7
+d 3 letters 3 weight (4, 4, 4) columns 25 rank mod 10009 25 rows met 69
+d 4 letters 3 weight (7, 7, 6) columns 203 rank mod 10009 203 rows met 787
+d 5 letters 3 weight (10, 10, 10) columns 2485 rank mod 10009 2485 rows met 12546
+d 3 letters 4 weight (3, 3, 3, 3) columns 93 rank mod 10009 93 rows met 269
+d 4 letters 4 weight (5, 5, 5, 5) columns 2505 rank mod 10009 2505 rows met 11080

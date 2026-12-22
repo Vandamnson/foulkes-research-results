@@ -1,0 +1,6 @@
+d 3 monomials Q 18 single and double determinant identities agree
+d 4 monomials Q 60 single and double determinant identities agree
+d 5 monomials Q 150 single and double determinant identities agree
+d 6 monomials Q 315 single and double determinant identities agree
+d 7 monomials Q 588 single and double determinant identities agree
+d 8 monomials Q 1008 single and double determinant identities agree
