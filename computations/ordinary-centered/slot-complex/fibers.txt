@@ -1,0 +1,17 @@
+type (rows,variables,colors,k,u) cochains floor(d^2 k/u) dimensions of H
+surjective (1, 2, 2, 4, 2) 315 2 (0, 5)
+surjective (1, 2, 2, 3, 2) 160 1 ()
+surjective (1, 2, 2, 2, 4) 105 0 (9,)
+surjective (1, 3, 2, 3, 4) 1890 0 (126,)
+surjective (1, 4, 1, 2, 4) 574 0 (126,)
+surjective (1, 3, 1, 4, 1) 105 4 (0, 15)
+surjective (2, 2, 2, 3, 1) 528 12 (0, 16)
+surjective (2, 2, 2, 2, 4) 291 2 (3,)
+surjective (2, 2, 2, 2, 9) 546 0 (18,)
+surjective (2, 3, 2, 2, 1) 360 8 (0, 24)
+surjective (2, 3, 2, 2, 9) 4560 0 (336,)
+surjective (2, 4, 1, 2, 2) 385 4 (0, 15)
+surjective (2, 3, 1, 3, 2) 380 6 (0, 20)
+surjective (2, 3, 2, 1, 5) 280 0 (56,)
+deficient (2, 3, 2, 1, 5) 238 0 (20, 6)
+cochains 10717
