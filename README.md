@@ -4,6 +4,8 @@ This repository collects Lean proofs and exact computations comparing the multip
 
 ## Research drafts on ordinary multiplicities
 
+[Four full columns at gap two](computations/ordinary-centered/distinct-omissions/Omissions.md) proposes the ordinary comparison at $b=a+2$ with **$\lambda_a\ge4$ for both parities**. The additional case relative to the [previous proof](computations/ordinary-centered/two-receiver-lift/Two.md) is odd $a$ and $\lambda_a=4$. At odd $a\ge5$ a fixed pair of different omissions suffices. See the [checks](computations/ordinary-centered/distinct-omissions/README.md) and [internal review](computations/ordinary-centered/distinct-omissions/REVIEW.md). Independent review is pending.
+
 [Four or five full columns at gap two](computations/ordinary-centered/two-receiver-lift/Two.md) proposes the ordinary comparison for $b=a+2$ with $\lambda_a\ge4$ for even $a$ and $\lambda_a\ge5$ for odd $a$. The [December 14 draft](computations/ordinary-centered/disjoint-transfer/README.md) required six full columns for this uniform conclusion. See the [checks](computations/ordinary-centered/two-receiver-lift/README.md) and [internal review](computations/ordinary-centered/two-receiver-lift/REVIEW.md).
 
 [The next height in the critical Foulkes transfer](computations/ordinary-centered/critical-height/Height.md) classifies the kernel with exactly $d$ rows for $d+1$ labeled donors of degree $d$. The only possible copy occurs at even $d$ and alternates in the slots, so this height is absent for symmetric inputs. See the [checks and scope](computations/ordinary-centered/critical-height/README.md).

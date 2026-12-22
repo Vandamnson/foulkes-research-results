@@ -1,0 +1,6 @@
+slots 2 degrees 1 to 7, four matrices of coefficients, differences 0 0 2 6 12 20 30
+slots 3 degrees 1 to 7, four matrices of coefficients, differences 0 0 4 12 24 40 60
+slots 4 degrees 1 to 7, four matrices of coefficients, differences 0 0 8 24 48 80 120
+slots 5 degrees 1 to 7, four matrices of coefficients, differences 0 0 16 48 96 160 240
+slots 6 degrees 1 to 7, four matrices of coefficients, differences 0 0 32 96 192 320 480
+slots 7 degrees 1 to 7, four matrices of coefficients, differences 0 0 64 192 384 640 960

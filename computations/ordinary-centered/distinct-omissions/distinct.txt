@@ -1,0 +1,11 @@
+degree 1 alternating 0 weight (2, 1) inputs 1 rank mod 10009 0
+degree 2 alternating 1 weight (2, 2, 2, 2) inputs 8 rank mod 10009 0
+degree 3 alternating 0 weight (8, 7) inputs 6 rank mod 10009 6
+degree 3 alternating 0 weight (5, 5, 5) inputs 49 rank mod 10009 49
+degree 3 alternating 0 weight (8, 4, 2, 1) inputs 54 rank mod 10009 54
+degree 4 alternating 1 weight (13, 6, 5) inputs 23 rank mod 10009 23
+degree 4 alternating 1 weight (15, 4, 3, 2) inputs 41 rank mod 10009 41
+degree 5 alternating 0 weight (18, 17) inputs 49 rank mod 10009 49
+degree 5 alternating 0 weight (30, 3, 2) inputs 16 rank mod 10009 16
+degree 6 alternating 1 weight (31, 11, 6) inputs 41 rank mod 10009 41
+degree 7 alternating 0 weight (32, 31) inputs 468 rank mod 10009 468

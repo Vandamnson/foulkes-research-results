@@ -1,0 +1,6 @@
+outer 3 inner 5 lambda (7, 4, 4) signed weights [33, -29, -25, 21, 18, -17] multiplicity 1
+outer 5 inner 3 lambda (7, 4, 4) signed weights [41, -35, -30, 23, 21, -19] multiplicity 1
+outer 3 inner 5 lambda (6, 5, 4) signed weights [38, -32, -33, 23, 25, -21] multiplicity 0
+outer 5 inner 3 lambda (6, 5, 4) signed weights [47, -39, -41, 26, 30, -23] multiplicity 0
+outer 3 inner 5 lambda (5, 5, 5) signed weights [40, -38, -38, 32, 33, -29] multiplicity 0
+outer 5 inner 3 lambda (5, 5, 5) signed weights [49, -47, -47, 39, 41, -35] multiplicity 0
