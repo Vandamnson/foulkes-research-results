@@ -2,6 +2,8 @@
 
 21 December 2026. The checks below document an internal review. The mathematical arguments, including earlier inputs, require independent review. No formal verification or numerical onset for the general comparison is claimed.
 
+**Correction to Section 8, 21 December 2026.** The pole of the factor $(1+q^{s_i}x_i)^{-1}$ in (7) is $-q^{-s_i}$. The first sentence giving this location had the opposite exponent. For positive letters the pole is $-q$, and for deficit letters it is $-q^{-1}$, as used in the example. The cancellations and the scalar levels in the proof are unchanged. The paper and hashes were rebuilt.
+
 ## Dependency boundaries
 
 * [Theorem 1](Fixed.md#1-results) uses the [relative gap](../relative-gap/Ratio.md#1-main-assertion-and-inputs), [column profile](../column-profile/Profile.md#1-statements), [linear area](../linear-area/Area.md#1-results) and [third row](../distributed-shear/Comparison.md#1-the-result) bounds. Their statements were checked against the reduction. Their full proofs were not reviewed afresh. The condition $p\le da$ is used for the column profile result, and the third row estimate supplies the logarithmic lower bound for $\sqrt B$.
