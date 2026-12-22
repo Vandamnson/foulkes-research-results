@@ -1,0 +1,4 @@
+q F k max_size max_width 1/2 7 9 6 4 {'two node differences': 145, 'single differences': 145, 'moments': 27, 'nonzero corrections': 26}
+q F k max_size max_width 4/5 9 7 8 2 {'two node differences': 155, 'single differences': 155, 'moments': 25, 'nonzero corrections': 24}
+q F k max_size max_width 12/13 10 14 7 3 {'two node differences': 184, 'single differences': 184, 'moments': 31, 'nonzero corrections': 30}
+q F k max_size max_width -2/3 8 6 7 2 {'two node differences': 110, 'single differences': 110, 'moments': 20, 'nonzero corrections': 19}
