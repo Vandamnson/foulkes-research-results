@@ -1,0 +1,8 @@
+d 2 generic sample 0
+d 3 generic sample 7957504 two equal blocks 4
+d 4 generic sample 0
+d 5 generic sample -5578597407341946432 two equal blocks -36
+d 6 generic sample 0
+d 7 generic sample 214828211448552915448294358416440508416 two equal blocks 576
+d 8 generic sample 0
+d 9 generic sample -10231694844532656658642739715408894272187766175343978220654755840 two equal blocks -14400

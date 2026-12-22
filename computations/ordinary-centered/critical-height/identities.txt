@@ -1,0 +1,7 @@
+d 2 r 1 inputs 27 nonzero partial, receiver, old 21 23 18
+d 3 r 1 inputs 10000 nonzero partial, receiver, old 7840 9010 7840
+d 4 r 1 inputs 55 nonzero partial, receiver, old 47 51 47
+d 5 r 1 inputs 12 nonzero partial, receiver, old 6 7 6
+d 3 r 2 inputs 50 nonzero partial, receiver, old 35 43 35
+d 4 r 2 inputs 30 nonzero partial, receiver, old 18 23 18
+d 4 r 3 inputs 10 nonzero partial, receiver, old 7 10 7

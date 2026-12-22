@@ -4,6 +4,8 @@
 
 Research draft of 22 December 2026, developed with OpenAI Codex. The byline is blank for review. Independent mathematical review and formal verification are pending.
 
+**Project history.** The [December 6 proof guide](../../ordinary-1015/bottom-comparison.txt) already records the range of Theorem 1, the averaged map and the odd-degree vanishing in Theorem 2. This December 22 draft revisits those conclusions with a direct four-slot argument and reproducible checks. The ordinary range is unchanged.
+
 ## Result proposed for review
 
 For every $a\ge2$, let $\lambda$ be a partition of $a(a+1)$ with exactly $a$ rows, each containing at least two boxes. [Theorem 1](Four.md#1-statements) gives

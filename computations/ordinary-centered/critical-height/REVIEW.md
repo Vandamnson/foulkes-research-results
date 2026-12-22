@@ -1,0 +1,12 @@
+# Internal review of the critical height argument
+
+22 December 2026. The proof is a research draft. This is a self-review.
+
+* **Scope.** The domain of (1) in [the proof](Height.md) consists of labeled slots. Only the corollary about equations restricts to symmetric inputs. The highest-weight argument needs one surviving maximal minor of derivatives. There is no assumption that every choice survives.
+* **Equation (3).** The derivative in the receiver hits exactly one linear coefficient. Choosing a donor already represented in the determinant gives repeated columns. The other two choices have identical orientation. The calculation does not interchange the underlying inputs.
+* **Commutators.** The reverse transfer from $A$ to $W$ uses degree difference one at $u,x$. After $E_{xy}$ acts on $A$, the degrees are equal there. The reverse direction now kills the polynomial. This proves the shear condition at both parities. The subsequent cancellation at the slots of $Z$ has strict degree differences throughout.
+* **Weight.** The maximal determinant of derivatives reduces each letter weight by one. A nonzero highest polynomial survives evaluation of its omitted slot at $e_1$, by the coordinate shears and homogeneity. The remaining slots have no first letter at that evaluation. Thus the weight after removal has size $d^2$, first part $d$ and at most $d$ parts.
+* **Exceptional line.** Each of the $d+1$ minors is needed once. Its omission sign is a fixed scalar choice and the joint product transforms by the $(d+1)$st power of the permutation sign. The permanent computation is on the highest line itself. The singular test matrix in the even-size calculation is allowed because only the directional derivative needs to be nonzero there.
+* **Checks.** The two-minor calculation uses all 27 and 10,000 labeled monomials in degrees 2 and 3 respectively, plus seeded cases in higher degree. The extra rows with $r>1$ test the Leibniz rule with $r+1$ possible donor choices. The channel calculation compares ranks modulo 10009 through degree 14 at weight $(d,d-1,d-1)$. The permanent check takes the squarefree coefficient by finite differences, valid since the product of the $n$ affine polynomials has total degree at most $n$. It compares a separate subset recurrence through $n=10$.
+
+These computations do not establish the universal statement on their own. The kernel at lower heights for general even $d$ is outside the conclusion.

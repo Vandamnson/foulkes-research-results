@@ -1,0 +1,5 @@
+a 4 overlap 3 permutations 720 mixed zeros 672 coefficient 4056288
+a 4 overlap 2 permutations 720 mixed zeros 672 coefficient 319744
+a 5 overlap 3 permutations 5040 mixed zeros 4800 coefficient 0
+a 5 overlap 2 permutations 5040 mixed zeros 4800 coefficient 0
+a 5 overlap 1 permutations 5040 mixed zeros 4800 coefficient -12924672

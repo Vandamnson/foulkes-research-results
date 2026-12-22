@@ -1,0 +1,9 @@
+a 4 d 2 weight (4, 4) inputs 3 ranks starting at least overlap 3 joint rank mod 10009 3
+a 4 d 2 weight (3, 3, 2) inputs 6 ranks starting at least overlap 6 joint rank mod 10009 6
+a 4 d 2 weight (2, 2, 2, 2) inputs 17 ranks starting at least overlap 16 joint rank mod 10009 16
+a 5 d 2 weight (4, 3, 3) inputs 1 ranks starting at least overlap 1 joint rank mod 10009 1
+a 5 d 2 weight (3, 3, 2, 2) inputs 8 ranks starting at least overlap 8 joint rank mod 10009 8
+a 5 d 2 weight (2, 2, 2, 2, 2) inputs 38 ranks starting at least overlap 38 joint rank mod 10009 38
+a 6 d 4 weight (12, 12) inputs 18 ranks starting at least overlap 18 joint rank mod 10009 18
+a 6 d 4 weight (17, 5, 2) inputs 37 ranks starting at least overlap 37 joint rank mod 10009 37
+a 7 d 4 weight (15, 8, 5) inputs 13 ranks starting at least overlap 13 joint rank mod 10009 13

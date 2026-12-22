@@ -1,0 +1,13 @@
+d 2 columns 7 null mod 10009 2 after shear condition 2
+d 3 columns 25 null mod 10009 2 after shear condition 2
+d 4 columns 65 null mod 10009 2 after shear condition 2
+d 5 columns 140 null mod 10009 2 after shear condition 2
+d 6 columns 266 null mod 10009 2 after shear condition 2
+d 7 columns 462 null mod 10009 2 after shear condition 2
+d 8 columns 750 null mod 10009 2 after shear condition 2
+d 9 columns 1155 null mod 10009 2 after shear condition 2
+d 10 columns 1705 null mod 10009 2 after shear condition 2
+d 11 columns 2431 null mod 10009 2 after shear condition 2
+d 12 columns 3367 null mod 10009 2 after shear condition 2
+d 13 columns 4550 null mod 10009 2 after shear condition 2
+d 14 columns 6020 null mod 10009 2 after shear condition 2

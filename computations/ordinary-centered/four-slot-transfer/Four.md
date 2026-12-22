@@ -2,6 +2,8 @@
 
 Research draft of 22 December 2026. Work over $\mathbb C$. We show that at odd degree $d$, a homogeneous polynomial of degree $d+1$ on forms of degree $d$ is determined by its values on forms having a linear factor. The proof works in every dimension. At even degree a second determinant identity gives a sign inequality. Together they give the adjacent ordinary Foulkes comparison for every diagram with two full columns. Independent review and formal verification are pending.
 
+**Project history.** The [December 6 proof guide](../../ordinary-1015/bottom-comparison.txt) already records the range of Theorem 1, the averaged map and the odd-degree vanishing in Theorem 2. This December 22 draft revisits those conclusions with a direct four-slot argument and reproducible checks. The ordinary range is unchanged.
+
 ## 1. Statements
 
 Use symmetric powers $S^r$ and denote Schur multiplicity by $[\,\cdot\,]_\lambda$.
