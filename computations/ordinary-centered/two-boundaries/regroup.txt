@@ -1,0 +1,4 @@
+shapes (4, 4) (0, 0) (0, 0) (0, 0, 0, 0) cut 5 {'degrees': 792, 'both_X': 120, 'three_pairs': 36, 'paths': 2081, 'repeats': 138, 'weights': 14179, 'labels': 2782, 'zero': 3}
+shapes (6, 4) (1, 0) (1, 1) (1, 0, 0, 0) cut 4 {'degrees': 330, 'both_X': 36, 'three_pairs': 8, 'paths': 2455, 'repeats': 433, 'weights': 22608, 'labels': 3273, 'zero': 0}
+shapes (5, 5) (2, 1) (2, 0) (2, 1, 0, 0) cut 4 {'degrees': 330, 'both_X': 36, 'three_pairs': 8, 'paths': 3370, 'repeats': 640, 'weights': 29408, 'labels': 5631, 'zero': 0}
+shapes (7, 5) (2, 2) (1, 0) (2, 2, 1, 0) cut 4 {'degrees': 330, 'both_X': 36, 'three_pairs': 8, 'paths': 3040, 'repeats': 511, 'weights': 44352, 'labels': 6140, 'zero': 0}

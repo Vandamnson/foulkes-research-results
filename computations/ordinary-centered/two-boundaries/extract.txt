@@ -1,0 +1,6 @@
+a l g heights 9 1 3 (6, 4, 3, 3, 1) per side 21 terms 2130 odd degree 777 at 25 S T 463157 2488854
+a l g heights 9 2 3 (7, 7, 3, 3, 3, 1) per side 20 terms 1041 odd degree 397 at 25 S T 23364 846909
+a l g heights 10 2 2 (8, 7, 4, 3, 1) per side 21 terms 2489 odd degree 1049 at 25 S T 133367 2849701
+a l g heights 10 3 1 (8, 8, 8, 4, 1) per side 21 terms 681 odd degree 283 at 25 S T 243 20523
+a l g heights 9 1 2 (6, 3, 3, 1, 1) per side 21 terms 2253 odd degree 926 at 25 S T 108102 394838
+a l g heights 9 0 3 (5, 5, 5, 2, 1) per side 21 terms 2009 odd degree 641 at 25 S T 138847 841653
