@@ -1,0 +1,6 @@
+envelope indices 286083 arithmetic ties 8276
+shuffle and row counts 175950 excluded 162273 remaining 13677
+a b A B 100 101 7743 2000 D cost 49 63
+a b A B 13 14 120 43 D cost 7 13
+transposed tail (9, 9, 1) multiplicities (1040100, 3792950)
+outer terms at U_205 [29, 40, 10, 0] alternating sum -1

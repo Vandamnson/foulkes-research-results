@@ -1,0 +1,7 @@
+a b h r excess 11 12 1 2 (1,) layers 5 Z entries 253 negative 0 layer differences 93 comparisons 31 at B 26 (6119, 28813)
+a b h r excess 13 14 2 2 (1,) layers 9 Z entries 649 negative 0 layer differences 216 comparisons 36 at B 43 (1040100, 3792950)
+first negative Z at a b s i t 15 16 15 0 205 coefficient -1 radius 0
+a b h r excess 15 16 3 2 (1,) layers 14 Z entries 1343 negative 18 layer differences 400 comparisons 40 at B 64 (143338681, 451705196)
+a b h r excess 13 15 1 2 (1,) layers 7 Z entries 548 negative 0 layer differences 225 comparisons 45 at B 43 (182250, 4627108)
+a b h r excess 14 15 2 2 (1, 1) layers 9 Z entries 746 negative 0 layer differences 276 comparisons 46 at B 46 (6521318, 29029257)
+a b h r excess 15 16 1 4 (1,) layers 5 Z entries 433 negative 0 layer differences 177 comparisons 59 at B 36 (393580, 14289815)

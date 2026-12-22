@@ -1,0 +1,2 @@
+through d 40 adjacent differences 780 weights 427180 with negative highest multiplicity 145
+string coefficients at or above largest weight through d 8 25648
