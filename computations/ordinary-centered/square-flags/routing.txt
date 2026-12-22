@@ -1,0 +1,10 @@
+block (14, 7, 2, 2) basis 4 kernel 1 primitive entries 456
+order 1 -22366037974450176
+order 2 -41910130157027328
+order 3 70673965542014976
+order 4 68705612533334016
+order 5 -76131609694175232
+sum -1028199750303744 negative singleton term 22366037974450176
+fixed shift (1, 0, 0) -22906762316218368
+fixed shift (0, 2, 0) -598039181918208
+three ratios agree with determinant derivatives

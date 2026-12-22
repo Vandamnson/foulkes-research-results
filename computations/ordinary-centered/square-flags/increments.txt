@@ -1,0 +1,2 @@
+tail size <= 39 length 1 to 3 b <= 14 {'compared': 72275, 'full_alternants': 7864, 'incomplete_square': 18253, 'past_bound': 66180, 'past_bound_source': 65032, 'past_bound_tied_positive': 3980, 'strict': 63052, 'strict_with_source': 62078}
+tail size <= 26 length 4 to 5 b <= 14 {'compared': 32747, 'full_alternants': 2456, 'incomplete_square': 4363, 'past_bound': 19319, 'past_bound_source': 18078, 'past_bound_tied_positive': 767, 'strict': 23520, 'strict_with_source': 21964}
