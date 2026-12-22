@@ -1,0 +1,8 @@
+(14, 7, 2, 2, 0) coordinates [5, -24, 0, -8] terms 456 pair order 0 leading terms 981
+(13, 7, 2, 2, 1) coordinates [1] terms 675 pair order 2 leading terms 10205
+(12, 7, 3, 2, 1) coordinates [1, -1] terms 2832 pair order 2 leading terms 33797
+(12, 6, 3, 2, 2) coordinates [1] terms 5141 pair order 2 leading terms 48637
+(12, 5, 4, 3, 1) coordinates [1] terms 3945 pair order 2 leading terms 42186
+(11, 5, 4, 4, 1) coordinates [1] terms 11139 pair order 2 leading terms 88017
+(10, 8, 4, 2, 1) coordinates [2, -7, -1] terms 6699 pair order 2 leading terms 65867
+(9, 7, 6, 3, 0) coordinates [3, 1] terms 6587 pair order 2 leading terms 55748

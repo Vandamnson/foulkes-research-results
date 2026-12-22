@@ -1,0 +1,13 @@
+a 5 d 1 direct 36 formula 36
+a 5 d 3 direct 4320 formula 4320
+a 5 d 5 direct 35100 formula 35100
+a 7 d 1 direct -576 formula -576
+a 7 d 3 direct -1463616 formula -1463616
+a 7 d 5 direct -37346400 formula -37346400
+a 9 d 1 direct 14400 formula 14400
+a 9 d 3 direct 908107200 formula 908107200
+a 9 d 5 direct 73814544000 formula 73814544000
+a 11 d 1 direct -518400 formula -518400
+a 11 d 3 direct -899804505600 formula -899804505600
+a 11 d 5 direct -234828139392000 formula -234828139392000
+candidates on linear range, weak bound [(5, 5)] strict []

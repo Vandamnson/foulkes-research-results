@@ -1,0 +1,8 @@
+(3, 3) {'last one': 1, 'multiplicity': 2, 'order 2': 2, 'types': 2}
+(3, 4) {'last one': 1, 'multiplicity': 4, 'order 2': 3, 'order 4': 1, 'types': 4}
+(3, 5) {'last one': 2, 'multiplicity': 7, 'order 2': 5, 'order 4': 2, 'types': 7}
+(3, 6) {'last one': 3, 'multiplicity': 12, 'order 2': 7, 'order 4': 4, 'order 6': 1, 'types': 12}
+(3, 7) {'last one': 5, 'multiplicity': 18, 'order 2': 9, 'order 4': 7, 'order 6': 2, 'types': 18}
+(3, 8) {'last one': 6, 'multiplicity': 26, 'order 2': 11, 'order 4': 10, 'order 6': 4, 'order 8': 1, 'types': 25}
+(4, 4) {'last one': 5, 'multiplicity': 10, 'order 2': 9, 'order 4': 1, 'types': 10}
+(4, 5) {'last one': 14, 'multiplicity': 26, 'order 2': 23, 'order 4': 3, 'types': 26}
