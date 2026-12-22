@@ -1,0 +1,15 @@
+a b l h 12 13 0 (7, 7, 2, 1) B 4 through 25
+ n j R Delta 13 1 -1 2 first gain 5 zeros 1 last S T 794371 1634334
+a b l h 12 14 0 (8, 6, 3, 2) B 4 through 25
+ n j R Delta 13 1 -1 4 first gain 5 zeros 1 last S T 3585092 9530340
+ n j R Delta 14 1 -1 4 first gain 6 zeros 2 last S T 9530340 17219249
+a b l h 12 13 1 (10, 6, 5, 1) B 4 through 25
+ n j R Delta 13 1 0 2 first gain 7 zeros 3 last S T 27648 291831
+a b l h 12 14 1 (10, 7, 5, 2) B 4 through 25
+ n j R Delta 13 3 0 3 first gain 6 zeros 2 last S T 93198 1313539
+ n j R Delta 14 1 -2 2 first gain 6 zeros 2 last S T 1313539 6896522
+a b l h 12 13 2 (10, 10, 6, 6, 1) B 5 through 24
+ n j R Delta 13 3 -1 2 first gain 5 zeros 0 last S T 37050 1450584
+a b l h 12 13 1 (10, 6, 3, 2) B 4 through 25
+ n j R Delta 13 1 1 4 first gain 7 zeros 3 last S T 102497 701240
+step comparisons 174

@@ -1,0 +1,13 @@
+1/2 empty ordinary False coefficients 700
+1/2 empty ordinary True coefficients 700
+7/9 empty ordinary False coefficients 700
+7/9 empty ordinary True coefficients 700
+positive symmetric Laurent polynomials 278
+shape (8,) z 1 mean 0.000000 variance 6.208641
+shape (8,) z 5/4 mean 1.365233 variance 5.941718
+shape (1, 1, 1, 1, 1, 1, 1, 1) z 1 mean 0.000000 variance 2.638227
+shape (1, 1, 1, 1, 1, 1, 1, 1) z 5/4 mean 0.587962 variance 2.628273
+shape (5, 2, 1) z 1 mean 0.000000 variance 4.456828
+shape (5, 2, 1) z 5/4 mean 0.988133 variance 4.371676
+shape (4, 4) z 1 mean 0.000000 variance 4.450053
+shape (4, 4) z 5/4 mean 0.987440 variance 4.375663

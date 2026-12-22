@@ -1,0 +1,5 @@
+odd positions 00000 tests 830 strict 810
+odd positions 01010 tests 970 strict 930
+odd positions 11011 tests 970 strict 912
+odd positions 11111 tests 830 strict 810
+geometric alphabet coefficients 1326
