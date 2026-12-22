@@ -1,0 +1,5 @@
+det4^4 monomials 10147 coefficient 576
+donors [[0, 1, 2, 3], [0, 1, 4, 5], [4, 5, 8, 9], [8, 9, 10, 11]]
+block 0 Taylor supports 576 survivors 1
+block 1 Taylor supports 36 survivors 1
+block 2 Taylor supports 576 survivors 1

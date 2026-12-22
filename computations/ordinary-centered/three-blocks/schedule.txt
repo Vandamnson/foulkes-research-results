@@ -1,0 +1,24 @@
+explicit prime bounds through 25
+k= 4 p= 5 3M=12 5k-5= 15 spare= 3
+k= 5 p= 7 3M=18 5k-5= 20 spare= 2
+k= 6 p= 7 3M=18 5k-5= 25 spare= 7
+k= 7 p=11 3M=30 5k-5= 30 spare= 0
+k= 8 p=11 3M=30 5k-5= 35 spare= 5
+k= 9 p=11 3M=30 5k-5= 40 spare=10
+k=10 p=11 3M=30 5k-5= 45 spare=15
+k=11 p=13 3M=36 5k-5= 50 spare=14
+k=12 p=13 3M=36 5k-5= 55 spare=19
+k=13 p=17 3M=48 5k-5= 60 spare=12
+k=14 p=17 3M=48 5k-5= 65 spare=17
+k=15 p=17 3M=48 5k-5= 70 spare=22
+k=16 p=17 3M=48 5k-5= 75 spare=27
+k=17 p=19 3M=54 5k-5= 80 spare=26
+k=18 p=19 3M=54 5k-5= 85 spare=31
+k=19 p=23 3M=66 5k-5= 90 spare=24
+k=20 p=23 3M=66 5k-5= 95 spare=29
+k=21 p=23 3M=66 5k-5=100 spare=34
+k=22 p=23 3M=66 5k-5=105 spare=39
+k=23 p=29 3M=84 5k-5=110 spare=26
+k=24 p=29 3M=84 5k-5=115 spare=31
+k=25 p=29 3M=84 5k-5=120 spare=36
+k=4..300, 9045036 donor positions, five common set sizes each

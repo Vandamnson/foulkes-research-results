@@ -1,0 +1,7 @@
+h 4 q 4 central weight 465 signed sum 1
+h 4 q 8 central weight 240481 signed sum 3
+h 4 q 10 central weight 3428138 signed sum 5
+h 5 q 6 central weight 2928876 signed sum 1
+h 5 q 10 central weight 66157864251 signed sum 6
+h 5 q 12 central weight 6384844387411 signed sum 33
+h 5 q 14 central weight 485038299365181 signed sum 370
