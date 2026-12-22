@@ -1,0 +1,8 @@
+rank 1 parity 0 cap 6 coefficients 120 nonzero labels 539 539
+rank 1 parity 1 cap 6 coefficients 120 nonzero labels 539 539
+rank 2 parity 0 cap 6 coefficients 120 nonzero labels 1526 1934
+rank 2 parity 1 cap 6 coefficients 120 nonzero labels 1526 1934
+rank 3 parity 0 cap 5 coefficients 70 nonzero labels 1407 2751
+rank 3 parity 1 cap 5 coefficients 70 nonzero labels 1407 2751
+rank 4 parity 0 cap 4 coefficients 42 nonzero labels 968 3401
+rank 4 parity 1 cap 4 coefficients 42 nonzero labels 968 3401

@@ -1,0 +1,2 @@
+q 1/2 polynomial identities 544 transpose coefficients 1483 log concavity 1880
+q 15/16 polynomial identities 544 transpose coefficients 1483 log concavity 1880

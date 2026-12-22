@@ -1,0 +1,2 @@
+q 3/7 super specializations 195 first column comparisons 1007
+q 10/11 super specializations 195 first column comparisons 1007
