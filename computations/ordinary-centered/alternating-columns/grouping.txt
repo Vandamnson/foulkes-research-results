@@ -1,0 +1,6 @@
+n f c 4 5 2 checks 96 positive 57 using 11 24 multiple lists 64 lists with repetitions 253
+n f c 5 4 2 checks 124 positive 66 using 11 66 multiple lists 97 lists with repetitions 536
+n f c 5 5 2 checks 213 positive 156 using 11 116 multiple lists 174 lists with repetitions 1053
+n f c 5 6 2 checks 301 positive 250 using 11 161 multiple lists 249 lists with repetitions 1518
+n f c 6 5 2 checks 382 positive 313 using 11 249 multiple lists 335 lists with repetitions 3366
+n f c 6 5 4 checks 171 positive 98 using 11 94 multiple lists 154 lists with repetitions 1677

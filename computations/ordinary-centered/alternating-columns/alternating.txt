@@ -1,0 +1,11 @@
+v H r 3 3 3 tuples 10 nonzero 5 row split strictly below dimension 7 forced zero 4
+v H r 4 3 3 tuples 20 nonzero 10 row split strictly below dimension 20 forced zero 7
+v H r 5 3 3 tuples 35 nonzero 20 row split strictly below dimension 35 forced zero 12
+v H r 6 3 3 tuples 84 nonzero 33 row split strictly below dimension 84 forced zero 31
+v H r 7 3 3 tuples 120 nonzero 53 row split strictly below dimension 120 forced zero 54
+v H r 8 3 3 tuples 220 nonzero 74 row split strictly below dimension 220 forced zero 119
+v H r 9 3 3 tuples 364 nonzero 107 row split strictly below dimension 364 forced zero 221
+v H r 10 3 3 tuples 560 nonzero 124 row split strictly below dimension 560 forced zero 393
+v H r 10 2 4 tuples 126 nonzero 12 row split strictly below dimension 126 forced zero 104
+v H r 11 3 2 tuples 136 nonzero 0 row split strictly below dimension 136 forced zero 136
+v H r 12 3 3 tuples 1330 nonzero 171 row split strictly below dimension 1330 forced zero 1058

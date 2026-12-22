@@ -1,0 +1,4 @@
+two-box divided difference -6305/2187
+q 2/3 alphabet 9 through size 13 ratios 1735 negative 344 zero 0
+q 7/8 alphabet 13 through size 14 ratios 2525 negative 26 zero 0
+q 63/64 alphabet 23 through size 12 ratios 1360 negative 0 zero 0
