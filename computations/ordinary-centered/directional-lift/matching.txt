@@ -1,0 +1,7 @@
+d s t samples numerator modulo 1009: 2 2 1 3 317
+d s t samples numerator modulo 1009: 2 0 2 3 544
+d s t samples numerator modulo 1009: 2 3 2 3 36
+d s t samples numerator modulo 1009: 2 2 3 3 928
+d s t samples numerator modulo 1009: 3 4 3 3 262
+d s t samples numerator modulo 1009: 3 1 4 3 11
+d s t samples numerator modulo 1009: 3 3 5 3 425

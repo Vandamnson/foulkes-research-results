@@ -1,0 +1,8 @@
+odd log threshold, lower integer safety factor in the gap bound: 1800 2996830836852869389827
+integer boundary checks, including both choices of m: 170
+gap, new threshold and old lower bound per million of b: 51 887799 169600000
+gap, new threshold and old lower bound per million of b: 61 800246 201600000
+gap, new threshold and old lower bound per million of b: 101 800000 329600000
+gap, new threshold and old lower bound per million of b: 1001 800000 3209600000
+gap, new threshold and old lower bound per million of b: 10001 800000 32009600000
+gap, new threshold and old lower bound per million of b: 100001 800000 320009600000

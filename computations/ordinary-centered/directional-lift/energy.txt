@@ -1,0 +1,8 @@
+dimension, maximum absolute Gram row sums for 1 to 4 slots: 2 [7, 22, 37, 60]
+small-site support, exceptional and baseline row/column sizes: 6 [5, 1, 2, 7]
+dimension, maximum absolute Gram row sums for 1 to 4 slots: 3 [18, 44, 78, 112]
+small-site support, exceptional and baseline row/column sizes: 36 [5, 2, 2, 7]
+dimension, maximum absolute Gram row sums for 1 to 4 slots: 4 [33, 74, 123, 180]
+small-site support, exceptional and baseline row/column sizes: 214 [5, 3, 2, 7]
+dimension, maximum absolute Gram row sums for 1 to 4 slots: 5 [52, 112, 180, 256]
+small-site support, exceptional and baseline row/column sizes: 1253 [5, 4, 2, 7]
