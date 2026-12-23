@@ -1,0 +1,6 @@
+column estimates 183497
+equality in column estimate 7839
+initial means 81904
+linear lower envelopes 654489
+prefix strictly smaller 37326
+tails 5762
