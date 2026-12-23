@@ -1,0 +1,14 @@
+log endpoint 1200 upper bound on fraction of sites lost 18182845235393/13421772800000000
+integer thresholds through rank 4096 passed
+120 finite site budgets passed
+s log4(b) bits floor(10^10 w/b) floor(4d^3 w/b)
+128 s 257 200 0
+128 s^2 32769 200 0
+132 s 265 200 0
+132 s^2 34849 200 0
+160 s 321 200 0
+160 s^2 51201 200 0
+256 s 513 200 1
+256 s^2 131073 200 1
+512 s 1025 200 10
+512 s^2 524289 200 10

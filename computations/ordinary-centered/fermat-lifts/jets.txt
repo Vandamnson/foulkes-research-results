@@ -1,0 +1,7 @@
+rank, vanishing determinants and normal derivatives
+9 9
+10 9
+12 9
+16 9
+path stabilizer checked through 9
+1600 residue assignments through dimension 512

@@ -1,0 +1,8 @@
+j u l terms after contraction lift, terms after shear lift (0 if omitted)
+2 2 2 257 913
+2 1 1 29 60
+2 2 1 5 21
+3 2 1 8 isolated odd block cancels
+3 2 2 14056 0
+4 1 2 37233 0
+5 3 3 89339 0
