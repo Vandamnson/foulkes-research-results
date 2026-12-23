@@ -1,0 +1,7 @@
+ordered absorption counts and weight bounds 246296
+possible preimage positions checked 63053
+terminal parameters 101439 with larger boundary threshold 77452
+loss comparisons at low, middle and high y 304317
+incidence characters checked three ways 140
+among them with M < 2k-1 116
+positive-degree terms excluded 448

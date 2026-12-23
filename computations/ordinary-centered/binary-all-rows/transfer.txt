@@ -1,0 +1,7 @@
+order 2 nonzero entries changing the shear degree 120
+order 3 nonzero entries changing the shear degree 120
+order 4 nonzero entries changing the shear degree 120
+original versus transferred cohomology and signed tails 184
+sum of transferred ranks from -1 to zero 764
+cutoff recurrences for full cohomology 138
+increments into nonnegative degrees, summed dimensions 2061

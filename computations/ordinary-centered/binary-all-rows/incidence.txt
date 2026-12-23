@@ -1,0 +1,4 @@
+filtered two-term diagrams 1800
+no positive incidence cohomology on initial boundaries 1459
+among these, strict rank bound 616
+diagrams with failure at a single position if positive degrees are ignored 311

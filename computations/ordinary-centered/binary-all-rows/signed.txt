@@ -1,0 +1,4 @@
+signed tails versus marked expressions 120
+coefficient comparisons 2072
+pairs of rectangles 30
+strict lower-bound coefficients 67
