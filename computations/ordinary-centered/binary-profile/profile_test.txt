@@ -1,0 +1,6 @@
+diagrams 59218 admitting some B 16763
+eligible with 2q >= L 14764
+strictly internal minimum 604
+internal minimum changes integer B bound 426
+finite degree margins 82117
+boundary family parameters through n 500

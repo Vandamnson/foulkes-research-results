@@ -1,0 +1,23 @@
+# Internal review of the column-height criterion
+
+The authoring system checked [the proof](Profile.md) against the [arbitrary-lower-rows argument](../binary-all-rows/AllRows.md) and the [repeated-root calculation](../binary-veronese/Veronese.md). The proof and its dependencies await independent mathematical review. The following are the main points to check in reading the argument.
+
+## Keeping the ordered weights
+
+* The initial shape on the ordered slots has two rows of size $q$. The added $r$ boxes occur below those rows, and the exterior sites supply zeros. For each set of $k$ chosen letters its count in semistandard tableaux is at most the sum of the first $k$ parts by column strictness. Subtracting $kd$ before maximizing gives (6), with $R_d$ counting both truncated top rows. Omitting them would change the bound.
+* The diagonal calculation must include $h=0$ when $q>s-i$. There the incidence and exterior quotient resolutions have no positive order, and positive total degree forces more than $r$ negative lines. When $h>0$ the additional shift $x=h-i-1$ in the ordered line degrees subtracts $v(x+1)$ from the bound for the excess. This pays for both the $r$ extra boxes and the quadratic in $i$. The bound $x(x+1)$ uses integer $i$.
+* The computed lower bound on the loss is strict. This allows the weak inequality in the criterion. At the two ends the relevant numbers are $L^2-2p-4q$ and $(L-q)^2$. Internal tests can be tighter. The shortcut (3) follows from a real minimum and goes in the sufficient direction only.
+
+## Auditing the uses of the old range
+
+* Section 3 of the proof handles all higher shear degrees before truncation, including the last crossing. At $m=0$ the shuffle on the zero partition cannot have first transverse entry at least three. For $m>0$ the first original part is at least $c$ by the length bound, so the first binary index is fixed. This gives the required bounds on the second offset at all twists used.
+* In the word filtration for $q\ge L/2$ the earlier payment of a negative line degree by $2i^2$ alone is unavailable. Keeping the full exterior order and completing the square gives (7). In particular $s^2-j\ge L^2-L$ and $2q\ge L$ pay the extra loss using the endpoint at zero. When $q<L/2$ the earlier argument still works. For the retained rows one can use $m\ge L$ in (7) regardless of this split.
+* After the good truncation $V=L-q\le L-3$, every retained offset is internal. The transfer, thresholds and exactness in [M, Sections 3–5](../binary-all-rows/AllRows.md#3-initial-components-and-transfer-of-the-differential) use $K+v\le L+1$, $m-K\ge V$ and the offset range. The finite comparison through exterior order $v+1$ has its smallest degree allowance at $v=V$. The second estimate for that allowance uses $p+2q\le L^2/2-B$. This matters at $2q>L$.
+* For the terminal factors $K+t$ may exceed half the cluster size. The increasing quadratic argument of M still applies since $M_0-k\ge V$. In negative line degree the exact identity with $(z+r)^2-r+(2r+1)y_0+2$ avoids any lower bound on $z/L$. At the final string endpoint the $d=0$ inequality suffices. The remaining rank, free complex and marked-part comparisons in M use no further bound on $q$.
+* For the positive family all site degrees before padding are $q+2$. The matching polynomial uses $a$ even, and the leading minor polynomials are nonzero at the same real Vandermonde columns. There are $L-4$ twos, so $p=q+2L-4$. The statement is positivity of the source with weak ordinary comparison. The computations alone cannot establish a strict inequality for every family member.
+
+## Finite checks and their scope
+
+The [profile check](profile_test.txt) tests the minimum from both descriptions, with a separate test through $n=500$ of the parameters of the positive family. The [ordered check](ordered.txt) compares divisor and diagonal Euler characters on ordered root weights satisfying the required dominance inequality. It includes terms of resolution order zero and positive order as well as added vertical strips. The [incidence test](incidence_test.txt) stresses the word estimate at maximal inversion count and checks the losses of both signs in the simultaneous resolution. The [ten ordinary examples](ordinary.txt) use capped Weyl coefficients in the range $B+\nu_1+\nu_2<3(a+1)$ with at most two excluded sites. All examples have $B>b$ and the previous $L(L-2q)$ bound is nonpositive.
+
+These finite calculations test the new bounds and specific ordinary examples. They do not independently reconstruct all the cochain maps used in M or verify the asymptotic input drafts.

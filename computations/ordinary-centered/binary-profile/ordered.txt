@@ -1,0 +1,5 @@
+full character comparisons 696
+nonzero resolution terms 10750
+order zero 256
+positive degree with r > 0 504
+positive h 729

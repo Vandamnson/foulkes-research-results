@@ -1,0 +1,4 @@
+word estimates 213318 negative line degree at most -2 1100
+terminal loss checks 38120 with 2z <= L 7179
+incidence characters agreed three ways 72
+positive-degree terms excluded 271
