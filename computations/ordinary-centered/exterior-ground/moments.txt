@@ -1,0 +1,11 @@
+j   compositions    cubic coefficient    Gaussian E[p3^2]
+2 3 2 102
+3 10 27/10 333
+4 35 16/5 780
+5 126 25/7 1515
+6 462 27/7 2610
+7 1716 49/12 4137
+8 6435 64/15 6168
+9 24310 243/55 8775
+10 92378 50/11 12030
+Hankel determinant tests through dimension 20 passed.

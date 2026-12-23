@@ -1,0 +1,13 @@
+b s sign cases positive-S positive-S-bound positive-T-bound T-bound>=S>0
+5 2 -1 17 7 4 5 3
+sample (lambda, deficit, excess, S-bound, S, T-bound, T) ((8, 8, 2, 2), (), (1, 1), 1, 1, 2, 2)
+5 3 1 9 3 3 4 3
+sample (lambda, deficit, excess, S-bound, S, T-bound, T) ((8, 6, 6), (), (), 1, 1, 2, 2)
+6 2 1 27 13 3 6 4
+sample (lambda, deficit, excess, S-bound, S, T-bound, T) ((10, 8, 8, 4), (), (2,), 0, 3, 3, 6)
+6 3 -1 22 8 2 6 1
+sample (lambda, deficit, excess, S-bound, S, T-bound, T) ((10, 9, 6, 5), (), (1,), 2, 2, 6, 6)
+7 2 -1 31 12 6 8 0
+sample (lambda, deficit, excess, S-bound, S, T-bound, T) ((10, 9, 9, 9, 3, 2), (), (1,), 0, 0, 3, 3)
+7 3 1 30 21 7 8 7
+sample (lambda, deficit, excess, S-bound, S, T-bound, T) ((11, 10, 10, 6, 5), (), (1,), 4, 4, 24, 24)
