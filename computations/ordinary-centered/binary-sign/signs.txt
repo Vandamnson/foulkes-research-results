@@ -1,0 +1,8 @@
+shape (4, 4, 4, 2, 2, 2) sites 8 w 0 cohomology [(6, 4), (7, 3)] without Koszul sign [(6, 31), (7, 34), (8, 9)]
+shape (4, 4, 4, 2, 2, 2, 2) sites 8 w 0 cohomology [(7, 1)] without Koszul sign [(7, 31), (8, 34)]
+shape (4, 4, 4, 2, 2, 2, 2) sites 9 w 0 cohomology [(7, 1)] without Koszul sign [(7, 31), (8, 34), (9, 9)]
+different dimensions 286
+forbidden degrees nonzero with wrong sign 46
+of these at width at least three 4
+projected character pairs 345
+surviving at bound 36

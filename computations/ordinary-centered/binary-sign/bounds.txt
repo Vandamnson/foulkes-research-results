@@ -1,0 +1,10 @@
+above height squared 495
+boundary estimates 353457
+centered multiplicities zero 52
+excluded offsets 3744
+finite upper endpoints 1872
+full incidence characters 16
+internal offsets 3071
+positive family parameters 495
+positive resolution terms excluded 27
+positive-degree estimates 126737
