@@ -1,0 +1,7 @@
+a 5 frame derivative for product, sign 1 digits 9
+a 7 frame derivative for product, sign -1 digits 39
+a 9 frame derivative for product, sign 1 digits 112
+a 11 frame derivative for product, sign -1 digits 252
+a 13 frame derivative for product, sign 1 digits 487
+a 5 full determinant derivative for power sum 630
+a 7 full determinant derivative for power sum 277200

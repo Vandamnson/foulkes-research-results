@@ -1,0 +1,4 @@
+n 3 frames 8 nonzero signed terms 28 sums zero
+n 5 frames 8 nonzero signed terms 38 sums zero
+n 7 frames 8 nonzero signed terms 54 sums zero
+n 9 frames 8 nonzero signed terms 68 sums zero

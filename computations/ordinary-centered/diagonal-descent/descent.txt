@@ -1,0 +1,10 @@
+n 1 determinant identities 8 nonzero 6
+n 2 determinant identities 315 nonzero 237
+n 3 determinant identities 200 nonzero 157
+n 4 determinant identities 75 nonzero 63
+n 5 determinant identities 30 nonzero 29
+a 3 letters 2 diagonal identities 4 nonzero 4
+a 3 letters 3 diagonal identities 120 nonzero 120
+a 4 letters 3 diagonal identities 160 nonzero 160
+a 5 letters 4 diagonal identities 40 nonzero 40
+a 6 letters 5 diagonal identities 5 nonzero 5
