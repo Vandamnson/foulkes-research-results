@@ -1,0 +1,6 @@
+below the branch estimate after dropping 2iu 99
+full character comparisons 288
+nonzero resolution terms 10337
+order zero 114
+positive degree with r > 0 251
+positive h 396

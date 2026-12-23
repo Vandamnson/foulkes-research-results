@@ -1,0 +1,10 @@
+absorption tests 536208
+beyond the column-height endpoint 245
+exact minima over y 15001
+explicit family 437
+finite tests 1243
+full incidence characters 24
+interval pairs using the exterior gain 1
+positive-degree terms excluded 129
+rank bound needs the second alternative 136
+terminal estimates 727638

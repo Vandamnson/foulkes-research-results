@@ -1,0 +1,6 @@
+at rounded height threshold 218
+beyond the profile endpoint 212
+q < V 558
+q >= V 694
+rejected below threshold 419
+simple implies detailed 1252

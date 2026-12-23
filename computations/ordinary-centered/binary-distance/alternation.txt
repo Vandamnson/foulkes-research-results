@@ -1,0 +1,16 @@
+absorbed 1 before 0 lower tests 0 requiring alternation 0 at equality nonzero 2
+absorbed 1 before 1 lower tests 0 requiring alternation 0 at equality nonzero 1
+absorbed 2 before 0 lower tests 6 requiring alternation 5 at equality nonzero 8
+absorbed 2 before 1 lower tests 3 requiring alternation 2 at equality nonzero 5
+absorbed 2 before 2 lower tests 1 requiring alternation 1 at equality nonzero 2
+absorbed 3 before 0 lower tests 111 requiring alternation 85 at equality nonzero 55
+absorbed 3 before 1 lower tests 65 requiring alternation 47 at equality nonzero 38
+absorbed 3 before 2 lower tests 34 requiring alternation 25 at equality nonzero 23
+absorbed 3 before 3 lower tests 15 requiring alternation 15 at equality nonzero 8
+absorbed 4 before 0 lower tests 1946 requiring alternation 1485 at equality nonzero 563
+absorbed 4 before 1 lower tests 1266 requiring alternation 938 at equality nonzero 414
+absorbed 4 before 2 lower tests 786 requiring alternation 591 at equality nonzero 288
+absorbed 4 before 3 lower tests 461 requiring alternation 367 at equality nonzero 177
+absorbed 4 before 4 lower tests 252 requiring alternation 246 at equality nonzero 55
+below predicted loss 4946 requiring alternation 3807
+nonzero at the predicted loss 1639
