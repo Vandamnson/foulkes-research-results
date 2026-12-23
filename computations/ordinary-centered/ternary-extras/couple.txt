@@ -1,0 +1,1 @@
+couplings 40 positive pairs 5720 binomial estimates 1440

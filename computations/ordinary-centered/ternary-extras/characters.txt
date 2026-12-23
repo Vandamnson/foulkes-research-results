@@ -1,0 +1,11 @@
+n c 5 5 steps 168 positive gain 142
+n c 6 6 steps 601 positive gain 544
+n c 7 6 steps 904 positive gain 774
+n c 8 7 steps 1127 positive gain 846
+deficits-and-positive 1893
+nonzero-change 1526
+positive-base 2390
+positive-gain 2306
+reversed-identities 1194
+several-positive-rows 1529
+steps 2800
