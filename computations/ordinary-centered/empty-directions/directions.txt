@@ -1,0 +1,13 @@
+Gram ranks over Q, degrees 3..17, sizes 2 through a+1: 150
+even a 4 directions 3 stacked ranks by degree 0 3 3 0
+even a 6 directions 4 stacked ranks by degree 0 4 6 4 0
+even a 8 directions 5 stacked ranks by degree 0 5 10 10 5 0
+even a 10 directions 6 stacked ranks by degree 0 6 15 20 15 6 0
+even a 12 directions 7 stacked ranks by degree 0 7 21 35 35 21 7 0
+even a 14 directions 8 stacked ranks by degree 0 8 28 56 70 56 28 8 0
+exterior degree h 2 directions 4 positive part 4 rank at three or more directions modulo 10009 4
+exterior degree h 3 directions 6 positive part 39 rank at three or more directions modulo 10009 39
+exterior degree h 4 directions 6 positive part 200 rank at three or more directions modulo 10009 200
+exterior degree h 5 directions 8 positive part 986 rank at three or more directions modulo 10009 986
+exterior degree h 6 directions 8 positive part 4312 rank at three or more directions modulo 10009 4312
+exterior degree h 7 directions 10 positive part 18536 rank at three or more directions modulo 10009 18536

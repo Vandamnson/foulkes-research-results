@@ -1,0 +1,8 @@
+a 4 sizes (1,) weight 5 columns 7 rank modulo 10009 7
+a 6 sizes (2,) weight 8 columns 13 rank modulo 10009 13
+a 6 sizes (1, 1) weight 14 columns 130 rank modulo 10009 130
+a 8 sizes (2, 1) weight 18 columns 366 rank modulo 10009 366
+a 8 sizes (1, 1, 1) weight 13 columns 270 rank modulo 10009 270
+a 10 sizes (2, 1, 1) weight 14 columns 436 rank modulo 10009 436
+at equality a 4 sizes (1, 1) weight 9 columns 26 rank over Q 23 nullity 3
+at equality a 6 sizes (1, 1, 1) weight 19 columns 710 rank over Q 707 nullity 3

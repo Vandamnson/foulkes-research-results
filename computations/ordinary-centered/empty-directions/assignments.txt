@@ -1,0 +1,11 @@
+a 5 sizes (1, 1) weight 9 single 20 union rank 36 intersection and assignment dimension 4 over Q
+a 7 sizes (1, 1, 1) weight 16 single 240 union rank 456 intersection and assignment dimension 24 over Q
+a 9 sizes (2, 1, 1) weight 20 single 431 union rank 830 intersection and assignment dimension 32 certified via 10009
+a 11 sizes (2, 2, 1) weight 25 single 704 union rank 1366 intersection and assignment dimension 42 certified via 10009
+a 9 sizes (1, 1, 1, 1) weight 25 single 4200 union rank 7992 intersection and assignment dimension 408 certified via 10009
+a 7 sizes (1, 1, 1) free index 0 truncated columns 8 rank modulo 10009 8
+a 9 sizes (2, 1, 1) free index 1 truncated columns 12 rank modulo 10009 12
+a 9 sizes (2, 1, 1) free index 0 truncated columns 8 rank modulo 10009 8
+a 9 sizes (1, 1, 1, 1) free index 0 truncated columns 48 rank modulo 10009 48
+a 11 sizes (2, 1, 1, 1) free index 1 truncated columns 72 rank modulo 10009 72
+a 11 sizes (2, 1, 1, 1) free index 0 truncated columns 48 rank modulo 10009 48

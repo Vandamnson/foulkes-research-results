@@ -1,0 +1,5 @@
+degrees 2..18, image tests over Q 153 monomial columns 15504
+b 3 d 8 columns 40 image dimension 36 cokernel 4
+b 4 d 10 columns 60 image dimension 55 cokernel 5
+b 9 d 20 columns 220 image dimension 210 cokernel 10
+b 15 d 32 columns 544 image dimension 528 cokernel 16
