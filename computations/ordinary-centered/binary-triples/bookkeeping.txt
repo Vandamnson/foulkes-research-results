@@ -1,0 +1,2 @@
+degreewise signed characters before and after the second map 88939
+rank objective extrema checked against full enumeration 1024

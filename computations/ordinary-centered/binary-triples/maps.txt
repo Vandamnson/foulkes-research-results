@@ -1,0 +1,2 @@
+full weight identities for bracket restriction 20349
+nonzero forbidden slice coefficients 357
