@@ -1,0 +1,4 @@
+matched identities 2806
+word sums and support checks 3010
+two maximum parts identities 546
+coefficients checked within the proposed theorem 112743

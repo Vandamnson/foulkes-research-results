@@ -1,0 +1,6 @@
+Euler characters matched, including negative line twists 151
+a b m B even cost first term second term paired bound
+21 23 19 46 0 852 1 853
+21 23 19 47 1 850 1 850
+21 23 19 48 0 847 0 847
+21 23 19 54 0 726 0 726

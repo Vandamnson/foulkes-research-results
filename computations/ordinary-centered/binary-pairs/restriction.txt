@@ -1,0 +1,2 @@
+alternating polynomial inputs 1080
+full exact image characters 28
