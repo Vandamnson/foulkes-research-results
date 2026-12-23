@@ -1,0 +1,15 @@
+a b r 3 4 1 matched 24 positive 9
+a b r 4 5 1 matched 192 positive 114
+a b r 5 6 1 matched 950 positive 815
+a b r 4 6 1 matched 282 positive 202
+a b r 4 5 3 matched 82 positive 40
+a b r 5 6 3 matched 336 positive 252
+a b r 6 7 1 matched 1456 positive 1290
+both-alphabets 947
+matched 3322
+positive 2722
+positive-beyond-width 53
+propagated 344
+propagated-positive 141
+sign-sensitive 1519
+source-excluded 164
