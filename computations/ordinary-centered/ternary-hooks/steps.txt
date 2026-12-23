@@ -1,0 +1,12 @@
+4 4 1 40 19 63
+5 5 2 135 89 243
+6 6 1 306 209 567
+7 6 2 451 280 819
+8 7 1 551 291 990
+9 8 2 605 261 1071
+gain-less-than-change 389
+nonzero-change 1020
+nonzero-reversed 2397
+positive-gain 1149
+reversed-identities 3753
+steps 2088
