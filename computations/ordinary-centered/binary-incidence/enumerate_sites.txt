@@ -1,0 +1,3 @@
+direct monomial comparisons 600
+nonzero second corrections 203
+of these also positive ordinary 182

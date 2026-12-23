@@ -1,0 +1,3 @@
+full Euler characters agreeing in all three calculations 708
+terms in total degree at least two before the weight test 167
+s=21 i=2 maximum total degree 1

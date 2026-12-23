@@ -1,0 +1,2 @@
+weight inequalities 191724 using first-line H1 171048
+acyclic first lines 936 minimum excess over L(L-2q) 33

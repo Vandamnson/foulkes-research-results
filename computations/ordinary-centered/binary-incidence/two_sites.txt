@@ -1,0 +1,11 @@
+shape (455, 52, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4)
+n c uncapped one two ordinary
+23 25 681683408102665 2637818641333 1843936 679045591305268
+25 23 39504365838146373 147694334594746 568546273 39356672072097900
+m matched former_bound_per_pair new_bound_per_pair
+20 2 6697 6698
+21 6 888 888
+22 10 30 30
+former polynomial lower estimate 20034
+strengthened lower estimate 20036
+ordinary difference 38677626480792632
