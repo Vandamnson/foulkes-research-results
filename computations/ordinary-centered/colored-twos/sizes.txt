@@ -1,0 +1,9 @@
+18 parameter sets passed
+q donors pieces markers fraction_twos_ppm: 120 1 9736 122000 999
+q donors pieces markers fraction_twos_ppm: 120 3 9738 122000 999
+q donors pieces markers fraction_twos_ppm: 120 100 9800 122000 999
+q donors pieces markers fraction_twos_ppm: 120 120 9840 122000 999
+q donors pieces markers fraction_twos_ppm: 10000 1 798555 10002000 1000
+equal donors q b_bits earlier_finite_test: 10000 10015 True
+equal donors q b_bits earlier_finite_test: 100000 100018 True
+equal donors q b_bits earlier_finite_test: 10000000 10000025 False

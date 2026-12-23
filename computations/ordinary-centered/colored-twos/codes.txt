@@ -1,0 +1,6 @@
+q h pair_count sample_signed min_half_L1: 10000 1024 11002200 274 2048
+q h pair_count sample_signed min_half_L1: 10001 1024 11002200 274 2048
+q h pair_count sample_signed min_half_L1: 16383 1024 18022400 274 2048
+q h pair_count sample_signed min_half_L1: 16384 2048 18024600 274 4096
+q h pair_count sample_signed min_half_L1: 20000 2048 22002200 274 4096
+equal frequencies can exchange two groups, distinct frequencies separate them

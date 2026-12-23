@@ -1,0 +1,4 @@
+cofactor coefficient terms 19
+support sizes [189, 486]
+Gram determinant 9276752574317347209216000
+separate vs pooled norm ratio 4095/2227
