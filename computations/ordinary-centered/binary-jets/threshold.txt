@@ -1,0 +1,5 @@
+all comparisons 42550 negative somewhere 12650
+comparisons W-H >= k 14950 negative somewhere 0
+nonempty comparisons W-H = k-1 2024
+comparisons also enumerated 546
+H=3 W=4 r=1 k=3 at area 4 -1

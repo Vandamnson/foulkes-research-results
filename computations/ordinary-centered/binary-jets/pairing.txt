@@ -1,0 +1,2 @@
+reversals with each shifted pair checked 4950
+recurrences with direct sign check 19800

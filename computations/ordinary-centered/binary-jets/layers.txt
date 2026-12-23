@@ -1,0 +1,4 @@
+whole comparisons 70785 negative somewhere 12272
+new layers in guaranteed range 9295
+layer identities checked against largest part formula 8525
+pairs of layers also enumerated directly 15275
