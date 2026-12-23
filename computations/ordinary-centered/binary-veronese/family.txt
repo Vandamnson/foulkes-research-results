@@ -1,0 +1,5 @@
+two families at 128 through 1024 checked
+sites 6 rows 5 ones 2 weights [13, 7, 2, 1, 1] sum of squares 20901888
+sites 7 rows 6 ones 3 weights [26, 11, 2, 1, 1, 1] sum of squares 1103619686400
+sites 8 rows 7 ones 3 weights [30, 11, 2, 2, 1, 1, 1] sum of squares 2125003940167680000
+sites 9 rows 7 ones 4 weights [50, 16, 2, 1, 1, 1, 1] sum of squares 3418600088744755200000

@@ -1,0 +1,3 @@
+diagonal at h=0 3565 at h>0 373331
+word endpoints 282585 negative degrees <= -2 5852 t=1 136299
+exterior costs 86138

@@ -1,0 +1,3 @@
+Euler comparisons 7170 zero 1573
+nonzero word terms 43872 with negative line cohomology 3030
+acyclic terms with at least two residual L roots 11684
