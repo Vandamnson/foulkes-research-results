@@ -1,0 +1,11 @@
+outer, cap, cap step 5 5 2 steps 168
+outer, cap, cap step 6 6 3 steps 492
+outer, cap, cap step 7 6 2 steps 726
+outer, cap, cap step 8 7 3 steps 907
+at least two missing rows 1532
+multiple marked rows 1251
+negative requested x degree 89
+nonzero cap change 1034
+positive gain 1803
+positive gain at negative x degree 3
+steps 2293

@@ -1,0 +1,7 @@
+cap z r shapes min b/m max b/m max normalized cap change
+9 3/2 2/3 36 0.317621 0.387163 1.595293
+13 2 5/6 36 0.298581 0.343678 1.314730
+18 1 1/4 36 0.205423 0.241637 1.270268
+24 3 19/20 36 0.238901 0.268853 1.147345
+value and log-derivative matches to direct products 88
+real sign, leading-scale and cap evaluations 144

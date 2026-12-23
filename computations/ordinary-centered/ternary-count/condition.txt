@@ -1,0 +1,3 @@
+count laws 40 unit at least half 20 unit below half 20
+monotone neighboring means 1644 central size tests 320
+largest squared displacement / unconditional variance 0.6303170

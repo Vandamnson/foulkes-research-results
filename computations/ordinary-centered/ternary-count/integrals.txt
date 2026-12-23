@@ -1,0 +1,11 @@
+k, mean, shift, unit share 13 11.51539 1.48461 0.15267
+k, mean, shift, unit share 42 39.27562 2.72438 0.84748
+k, mean, shift, unit share 110 107.40821 2.59179 0.98638
+k, mean, shift, unit share 160 157.34286 2.65714 0.99659
+k, mean, shift, unit share 20 17.87954 2.12046 0.17493
+k, mean, shift, unit share 80 77.47960 2.52040 0.92713
+quadratures 18 period samples each 4096
+coefficient error maximum below 0.0000001
+scaled freezing difference maximum 0.0080878
+scaled first moment maximum 0.2513541
+scaled second moment maximum 0.2452800
