@@ -142,4 +142,6 @@ $$
 $$
 Any lost linear combination of $F_0,F_1$ must first have zero coefficient of $F_0$ by (1), then zero coefficient of $F_1$ by this diagonal test. This proves rank at least two for the two-equation map on the indicated multiplicity space.
 
+The ordinary inequality for this example already follows from the [one-short-row comparison of December 19](../one-deficit/Comparison.md#1-moving-boxes-out-of-the-last-row), since $\lambda_{a-1}=b$. The extra information here concerns the action of the particular two-equation map on these two vectors.
+
 The calculation does not prove full rank in this family. In general the descent leaves first derivatives supported in shorter types, as well as inputs that vanish to higher order at coincidences.
