@@ -1,0 +1,5 @@
+a 4 weight (6, 5, 5) J 36 mixed 36 test 36 loss at most 0 rational
+a 5 weight (14, 10, 1) J 1 mixed 1 test 0 loss at most 1 rational
+a 5 weight (15, 6, 4) J 14 mixed 14 test 14 loss at most 0 rational
+a 5 weight (12, 9, 4) J 84 mixed 84 test 78 loss at most 6 modulo 10009
+a 5 weight (9, 8, 8) J 384 mixed 384 test 369 loss at most 15 modulo 10009

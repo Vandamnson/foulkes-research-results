@@ -1,0 +1,17 @@
+a 3 type (5, 3, 1) mixed terms 3 test zero reverse coefficient 0
+a 4 type (9, 6, 1) mixed terms 4 antisymmetric
+one z, a 4 tested 6 test nullity 0
+a 5 type (14, 10, 1) mixed terms 5 test zero reverse coefficient 1/12
+one z, a 5 tested 8 test nullity 5
+a 6 type (20, 15, 1) mixed terms 6 antisymmetric
+one z, a 6 tested 10 test nullity 0
+a 7 type (27, 21, 1) mixed terms 7 test zero reverse coefficient 1/12
+one z, a 7 tested 12 test nullity 7
+a 8 type (35, 28, 1) mixed terms 8 antisymmetric
+one z, a 8 tested 14 test nullity 0
+a 9 type (44, 36, 1) mixed terms 9 test zero reverse coefficient 3/40
+one z, a 9 tested 16 test nullity 9
+a 10 type (54, 45, 1) mixed terms 10 antisymmetric
+one z, a 10 tested 18 test nullity 0
+a 11 type (65, 55, 1) mixed terms 11 test zero reverse coefficient 1/15
+one z, a 11 tested 20 test nullity 11

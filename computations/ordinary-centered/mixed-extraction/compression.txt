@@ -1,0 +1,10 @@
+d 1 compression at t = 0 through d 0 -1
+d 2 compression at t = 0 through d 1/6 0 1
+d 3 compression at t = 0 through d 0 -1/6 0 -1
+d 4 compression at t = 0 through d 1/15 0 1/6 0 1
+d 5 compression at t = 0 through d 0 -1/15 0 -1/6 0 -1
+d 6 compression at t = 0 through d 1/28 0 1/15 0 1/6 0 1
+d 7 compression at t = 0 through d 0 -1/28 0 -1/15 0 -1/6 0 -1
+d 8 compression at t = 0 through d 1/45 0 1/28 0 1/15 0 1/6 0 1
+d 9 compression at t = 0 through d 0 -1/45 0 -1/28 0 -1/15 0 -1/6 0 -1
+d 10 compression at t = 0 through d 1/66 0 1/45 0 1/28 0 1/15 0 1/6 0 1

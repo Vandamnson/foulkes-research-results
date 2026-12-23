@@ -1,0 +1,7 @@
+a 2 weight (2, 2) source 1 diagonal mixed B stacked 0 0 1 1 rational
+a 3 weight (5, 4) source 1 diagonal mixed B stacked 0 0 1 1 rational
+a 3 weight (3, 3, 3) source 9 diagonal mixed B stacked 1 4 9 9 rational
+a 4 weight (8, 8) source 1 diagonal mixed B stacked 0 0 1 1 rational
+a 4 weight (6, 5, 5) source 43 diagonal mixed B stacked 13 38 43 43 rational
+a 5 weight (13, 12) source 1 diagonal mixed B stacked 0 0 1 1 rational
+a 5 weight (9, 8, 8) source 371 diagonal mixed B stacked 195 365 371 371 modulo 10009

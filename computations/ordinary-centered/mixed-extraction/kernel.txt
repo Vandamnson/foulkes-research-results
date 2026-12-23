@@ -1,0 +1,4 @@
+a 2 weight (2, 2) domain 3 rank 2 kernel 1 nonalternating basis vectors 0
+a 3 weight (5, 4) domain 12 rank 11 kernel 1 nonalternating basis vectors 0
+a 3 weight (3, 3, 3) domain 55 rank 50 kernel 5 nonalternating basis vectors 0
+a 4 weight (8, 8) domain 85 rank 84 kernel 1 nonalternating basis vectors 0

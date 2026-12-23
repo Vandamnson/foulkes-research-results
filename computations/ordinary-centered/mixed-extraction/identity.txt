@@ -1,0 +1,4 @@
+a 2 letters 2 labelled tests 21 nonzero remainders 0 binary alternating kernel verified
+a 3 letters 3 labelled tests 39 nonzero remainders 37 binary alternating kernel verified
+a 4 letters 3 labelled tests 24 nonzero remainders 23 binary alternating kernel verified
+a 5 letters 2 labelled tests 10 nonzero remainders 10 binary alternating kernel verified
