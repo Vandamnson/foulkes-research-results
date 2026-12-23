@@ -1,0 +1,10 @@
+threshold tests at paired parities: 5561
+L, inputs, min choices, max preimages: 12 11 34 11
+L, inputs, min choices, max preimages: 17 16 48 16
+L, inputs, min choices, max preimages: 32 31 89 31
+L, inputs, min choices, max preimages: 64 63 177 63
+family s b M: 1 1600 1602
+family s b M: 2 3200 3204
+family s b M: 10 16000 16020
+family s b M: 1000 1600000 1602000
+family s b M: 100000000 160000000000 160200000000

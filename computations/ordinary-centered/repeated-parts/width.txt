@@ -1,0 +1,10 @@
+d, wedge moments (rounded): 2 1.400000 2.744000
+d, wedge moments (rounded): 3 2.091055 4.579636
+d, wedge moments (rounded): 4 3.275790 7.543289
+d, wedge moments (rounded): 5 5.117622 11.912614
+d, wedge moments (rounded): 6 7.850903 18.179549
+d, wedge moments (rounded): 7 11.823895 27.091258
+18 nondecomposable translations passed
+SU(2) c n, low/full (rows,rank,augmented): 6 2 (35, 6, 6) (165, 6, 7)
+SU(2) c n, low/full (rows,rank,augmented): 8 2 (35, 6, 6) (455, 6, 7)
+SU(2) c n, low/full (rows,rank,augmented): 10 4 (165, 15, 15) (455, 15, 16)

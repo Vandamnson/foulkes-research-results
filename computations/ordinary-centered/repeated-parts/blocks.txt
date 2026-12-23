@@ -1,0 +1,14 @@
+d m coefficient: 2 2 2
+d m coefficient: 3 4 4
+d m coefficient: 4 4 24
+d m coefficient: 5 6 -36
+d m coefficient: 6 6 720
+d m coefficient: 7 8 576
+d m coefficient: 8 8 40320
+d m coefficient: 9 10 -14400
+d m coefficient: 10 10 3628800
+d m coefficient: 11 12 518400
+d m coefficient: 12 12 479001600
+d m coefficient: 13 14 -25401600
+d m coefficient: 14 14 87178291200
+two marks, tall minor: tests 18 monomials 12 rank 9 all cross blocks zero
