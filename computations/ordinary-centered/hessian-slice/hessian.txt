@@ -1,0 +1,9 @@
+dimension, monomials, transverse rank: 3 10 3
+dimension, monomials, transverse rank: 4 35 22
+dimension, monomials, transverse rank: 5 126 105
+dimension, monomials, transverse rank: 6 462 431
+split Hessian identity, dimension and determinant: 3 4
+split Hessian identity, dimension and determinant: 4 5
+dense evaluations, dimension and determinant: 3 -1
+dense evaluations, dimension and determinant: 4 15
+dense evaluations, dimension and determinant: 5 -222

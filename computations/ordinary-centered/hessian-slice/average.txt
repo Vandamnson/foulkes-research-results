@@ -1,0 +1,6 @@
+transformed ternary derivatives: 18
+padding, b, projected derivative coefficient: 0 4 0
+padding, b, projected derivative coefficient: 2 6 0
+padding, b, projected derivative coefficient: 4 8 4/6125
+padding, b, projected derivative coefficient: 6 10 32/121275
+padding, b, projected derivative coefficient: 12 16 1268/13936923

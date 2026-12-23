@@ -1,0 +1,8 @@
+two rows, dimension, stabilizer size: 3 2
+two rows, dimension, stabilizer size: 4 4
+two rows, dimension, stabilizer size: 5 12
+two rows, dimension, stabilizer size: 6 48
+two rows, dimension, stabilizer size: 7 240
+s, d, free variables, R, disjoint orbit representatives: 3 4 14 3 1360
+s, d, free variables, R, disjoint orbit representatives: 3 5 95 1 192
+s, d, free variables, R, disjoint orbit representatives: 4 5 95 1 192
