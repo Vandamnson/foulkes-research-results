@@ -1,0 +1,5 @@
+example at relative site count 3 and weight 6
+relation matrix rank 3 signed increment 3
+mixed powers (1, 2, 3, 1) site count 7 translation invariant rank 139 total positive and negative terms 352 60
+resolution strands 270 with negative terms 61
+matrix and Hilbert coefficient comparisons 1664

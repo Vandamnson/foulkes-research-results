@@ -1,0 +1,3 @@
+monic lifts 90 exterior homotopy tests 13842
+weight tests 182916 large orders 87258 larger twists 46128
+negative line degree 114254 minimum excess over twice B 6
