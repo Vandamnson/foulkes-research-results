@@ -1,0 +1,10 @@
+d, N, types, dimension, trace, mass at twice mean, mass at spread cutoff: 2 5 3 21 840 21 21
+d, N, types, dimension, trace, mass at twice mean, mass at spread cutoff: 3 0 1 1 0 1 1
+d, N, types, dimension, trace, mass at twice mean, mass at spread cutoff: 3 10 75 92378 20155200 87607 92378
+d, N, types, dimension, trace, mass at twice mean, mass at spread cutoff: 3 20 317 10015005 6555276000 9539013 10015005
+d, N, types, dimension, trace, mass at twice mean, mass at spread cutoff: 4 8 324 118030185 27068255760 115803690 118030185
+d, N, types, dimension, trace, mass at twice mean, mass at spread cutoff: 4 12 1010 38910617655 14630392238280 38161709865 38910617655
+d, N, types, dimension, trace, mass at twice mean, mass at spread cutoff: 4 16 2257 4923689695575 2678487194392800 4827986614586 4923679102250
+d, N, types, dimension, trace, mass at twice mean, mass at spread cutoff: 5 5 245 286243776 59051865600 285074650 286243776
+d, N, types, dimension, trace, mass at twice mean, mass at spread cutoff: 5 8 1695 1959267085776 661522619197440 1950965582809 1959267085776
+d, N, types, dimension, trace, mass at twice mean, mass at spread cutoff: 5 12 7116 55587257066498976 28992912662085765120 55325206482783693 55587256903514249

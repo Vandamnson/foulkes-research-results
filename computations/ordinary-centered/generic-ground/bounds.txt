@@ -1,0 +1,9 @@
+log endpoint and first dimension checked: 3000 32
+finite inputs, maximum cost per million: 1863 671
+s, b, modified long rows, degree cost per million, g_d >= b: 32 23595621172490797056 294396432 243 False
+s, b, modified long rows, degree cost per million, g_d >= b: 34 37780199833600000000 351232595 168 True
+s, b, modified long rows, degree cost per million, g_d >= b: 48 557556054479199010816 963781784 111 True
+s, b, modified long rows, degree cost per million, g_d >= b: 64 5345972853145600000000 2249730080 83 True
+s, b, modified long rows, degree cost per million, g_d >= b: 100 181673208473707155030016 8440230842 53 True
+s, b, modified long rows, degree cost per million, g_d >= b: 256 319289680717275581976150016 139055898752 20 True
+s, b, modified long rows, degree cost per million, g_d >= b: 1024 20441408586549760000000000000000 8821888524800 5 True

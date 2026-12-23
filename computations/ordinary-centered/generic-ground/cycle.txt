@@ -1,0 +1,7 @@
+d, parity, permutations, equal-edge rank, marked-edge rank: 5 0 120 26 126
+d, parity, permutations, equal-edge rank, marked-edge rank: 5 1 120 26 126
+d, parity, permutations, equal-edge rank, marked-edge rank: 6 0 720 80 462
+d, parity, permutations, equal-edge rank, marked-edge rank: 6 1 720 76 462
+d, parity, permutations, equal-edge rank, marked-edge rank: 7 0 5040 246 1716
+d, parity, permutations, equal-edge rank, marked-edge rank: 7 1 5040 246 1716
+additional weight vectors: 280

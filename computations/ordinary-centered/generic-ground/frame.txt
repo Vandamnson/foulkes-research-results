@@ -1,0 +1,21 @@
+degree, products in this construction, rank: 8 2 2
+degree, products in this construction, rank: 10 1 1
+degree, products in this construction, rank: 16 4 3
+degree, products in this construction, rank: 18 5 4
+degree, products in this construction, rank: 20 2 2
+degree, products in this construction, rank: 24 8 4
+degree, products in this construction, rank: 26 16 8
+degree, products in this construction, rank: 28 12 7
+degree, products in this construction, rank: 30 3 2
+degree, products in this construction, rank: 32 16 5
+degree, products in this construction, rank: 34 44 13
+degree, products in this construction, rank: 36 49 16
+degree, products in this construction, rank: 38 25 10
+degree, products in this construction, rank: 40 37 7
+degree, products in this construction, rank: 42 112 18
+degree, products in this construction, rank: 44 166 25
+selected independent products, zero-based: [0, 1, 2, 3, 4, 6, 8, 12, 13, 14, 16, 17, 18, 20, 25, 36, 49, 50, 51, 53, 54, 55, 57, 62, 65]
+frame and trace-pairing determinants modulo 1009: 559 700
+covariance verified at determinant: 1
+covariance verified at determinant: 6
+covariance verified at determinant: 1008

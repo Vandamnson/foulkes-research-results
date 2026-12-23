@@ -1,0 +1,14 @@
+small binomial comparisons: 143
+d, s, b bits, r >= b, certified lower log ratio per thousand A: 32 31 59 True 1212
+d, s, b bits, r >= b, certified lower log ratio per thousand A: 32 31 60 True 1086
+d, s, b bits, r >= b, certified lower log ratio per thousand A: 32 31 120 False 755
+d, s, b bits, r >= b, certified lower log ratio per thousand A: 40 39 61 True 1357
+d, s, b bits, r >= b, certified lower log ratio per thousand A: 40 39 76 False 1088
+d, s, b bits, r >= b, certified lower log ratio per thousand A: 40 39 152 False 754
+d, s, b bits, r >= b, certified lower log ratio per thousand A: 64 63 67 True 1339
+d, s, b bits, r >= b, certified lower log ratio per thousand A: 64 63 124 True 1092
+d, s, b bits, r >= b, certified lower log ratio per thousand A: 64 63 247 False 752
+d, s, b bits, r >= b, certified lower log ratio per thousand A: 128 127 75 True 1322
+d, s, b bits, r >= b, certified lower log ratio per thousand A: 128 127 251 True 1094
+d, s, b bits, r >= b, certified lower log ratio per thousand A: 128 127 502 False 751
+d, s, b bits, r >= b, certified lower log ratio per thousand A: 50 2 64 True 23289
