@@ -1,0 +1,5 @@
+page 2 pairs and offsets 1890 passing the weight test 24 possible labels after 11
+page 3 pairs and offsets 6224 passing the weight test 21 possible labels after 18
+page 4 pairs and offsets 16082 passing the weight test 6 possible labels after 28
+largest shift by restricted count on the final page [0, 4, 9, 9, 10]
+patterns 87380 inside the shape criterion 27700

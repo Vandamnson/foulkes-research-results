@@ -1,0 +1,2 @@
+character restrictions 21870 forbidden slices 486
+signed character comparisons for all allowed small ranks 42636
