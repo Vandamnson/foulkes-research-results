@@ -1,0 +1,7 @@
+consecutive differences 2002 with direct corner enumeration 210
+nonzero tableau coefficients 230191
+at (8,11), L=8, v=1 and B=7
+H 1 W 11 tableaux at major index 6 0
+H 2 W 10 tableaux at major index 6 2
+H 3 W 9 tableaux at major index 6 3
+total correction 5

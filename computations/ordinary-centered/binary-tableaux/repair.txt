@@ -1,0 +1,20 @@
+a b L z inputs negative_before positive_bounds B_max S_max T_max bound
+  B=7, s 8 ordinary regular correction 1 1 0
+  B=7, s 9 ordinary regular correction 19 19 0
+  B=7, s 10 ordinary regular correction 9 3 6
+  B=7, s 11 ordinary regular correction -1 0 -1
+8 11 8 1 6 2 5 8 3 62 8
+9 12 9 1 11 7 10 13 20 884 20
+10 13 9 1 11 7 10 13 183 1180 48
+11 13 9 1 11 7 9 13 538 1189 44
+12 13 9 1 11 6 8 13 918 1192 26
+12 14 9 1 11 9 8 13 918 1355 51
+13 14 9 1 11 6 7 13 1193 1356 25
+14 15 10 1 18 23 14 20 24067 30777 164
+16 17 11 1 25 38 20 27 390101 486356 776
+10 13 9 2 11 4 8 13 148 1712 28
+11 13 9 2 11 4 8 13 615 1718 28
+12 13 9 2 11 4 7 13 1238 1720 20
+11 14 10 3 18 0 12 20 1266 58153 20
+12 14 10 3 18 0 12 20 9662 59242 23
+inputs, negative coefficients before correction, positive lower bounds 184 117 138

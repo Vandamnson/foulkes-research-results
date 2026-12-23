@@ -1,0 +1,3 @@
+size and index bounds for 128 through 1024 checked
+tableaux constructed and checked 9563
+highest polynomial on 3 through 12 sites checked
