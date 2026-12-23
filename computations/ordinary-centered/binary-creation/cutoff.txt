@@ -1,0 +1,4 @@
+cutoff recurrences tested by exact ranks 180
+higher exterior tests with nonzero increment 81
+nonzero incoming, outgoing and homology 72
+sum of ranks at the lower cutoff 18119

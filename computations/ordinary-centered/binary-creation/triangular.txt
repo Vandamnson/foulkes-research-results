@@ -1,0 +1,5 @@
+contracted insertion matrices 300
+blocks with new exponent above the number of old sites 125
+full rank columns 13002
+columns with more than one diagonal contribution 4875
+nonzero entries strictly off the diagonal 10695

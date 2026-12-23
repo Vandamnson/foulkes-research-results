@@ -1,0 +1,6 @@
+largest free orders at smallest site degree 1810
+terminal parameters 31940
+signed and corrected losses tested 963750
+full characters by three incidence constructions 112
+of these below the previous condition M >= 2k-1 40
+positive-degree terms excluded by weight 258
