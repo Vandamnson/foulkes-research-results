@@ -1,0 +1,18 @@
+a 4 ranks degree 2,3,4 over Q 3 10 5 order two 5
+a 6 ranks degree 2,3,4 over Q 3 21 35 order two 6
+a 8 ranks degree 2,3,4 over Q 3 27 105 order two 6
+a 10 ranks degree 2,3,4 over Q 3 33 162 order two 6
+a 12 ranks degree 2,3,4 over Q 3 39 231 order two 6
+a 14 ranks degree 2,3,4 over Q 3 45 312 order two 6
+a 16 ranks degree 2,3,4 over Q 3 51 405 order two 6
+boundary parameters m=4..200, admissible orders checked 9899
+d 4 overlap multiplication columns 4 rank over Q 0
+d 5 overlap multiplication columns 6 rank over Q 4
+d 6 overlap multiplication columns 8 rank over Q 8
+d 7 overlap multiplication columns 10 rank over Q 10
+d 8 overlap multiplication columns 12 rank over Q 12
+d 10 overlap multiplication columns 16 rank over Q 16
+d 12 overlap multiplication columns 20 rank over Q 20
+d 16 overlap multiplication columns 28 rank over Q 28
+d 24 overlap multiplication columns 44 rank over Q 44
+d 32 overlap multiplication columns 60 rank over Q 60

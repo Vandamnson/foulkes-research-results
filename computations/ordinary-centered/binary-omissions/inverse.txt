@@ -1,0 +1,12 @@
+a 2 inverse evaluations 18 profiles 1 through 2
+a 3 inverse evaluations 56 profiles 1 through 3
+a 4 inverse evaluations 150 profiles 1 through 4
+a 5 inverse evaluations 372 profiles 1 through 5
+a 6 inverse evaluations 882 profiles 1 through 6
+a 7 inverse evaluations 2032 profiles 1 through 7
+a 8 inverse evaluations 4590 profiles 1 through 8
+a 3 checked 3 binary monomials, high z coefficients 1 -2
+a 5 checked 5 binary monomials, high z coefficients 1 -4
+a 7 checked 7 binary monomials, high z coefficients 1 -6
+a 9 checked 9 binary monomials, high z coefficients 1 -8
+a 11 checked 11 binary monomials, high z coefficients 1 -10

@@ -1,0 +1,33 @@
+a 3 weight (5, 4) D 1 j columns 0 j rank 0 joint rank 1 over Q
+a 3 weight (4, 4, 1) D 4 j columns 2 j rank 2 joint rank 6 over Q
+a 3 weight (4, 3, 2) D 6 j columns 4 j rank 4 joint rank 10 over Q
+a 3 weight (4, 3, 1, 1) D 11 j columns 10 j rank 10 joint rank 21 over Q
+a 4 weight (8, 8) D 1 j columns 0 j rank 0 joint rank 1 over Q
+a 4 weight (8, 7, 1) D 7 j columns 2 j rank 2 joint rank 9 over Q
+a 4 weight (7, 7, 2) D 16 j columns 9 j rank 9 joint rank 25 over Q
+a 4 weight (7, 7, 1, 1) D 32 j columns 20 j rank 20 joint rank 52 over Q
+a 5 weight (13, 12) D 1 j columns 0 j rank 0 joint rank 1 over Q
+a 5 weight (12, 12, 1) D 11 j columns 2 j rank 2 joint rank 13 over Q
+a 5 weight (12, 11, 2) D 35 j columns 14 j rank 14 joint rank 49 over Q
+a 5 weight (12, 11, 1, 1) D 71 j columns 31 j rank 31 joint rank 102 over Q
+a 6 weight (18, 18) D 1 j columns 0 j rank 0 joint rank 1 over Q
+a 6 weight (18, 17, 1) D 15 j columns 2 j rank 2 joint rank 17 over Q
+a 6 weight (17, 17, 2) D 70 j columns 21 j rank 21 joint rank 91 modulo 10009
+a 6 weight (17, 17, 1, 1) D 143 j columns 46 j rank 46 joint rank 189 modulo 10009
+a 7 weight (25, 24) D 1 j columns 0 j rank 0 joint rank 1 over Q
+a 7 weight (24, 24, 1) D 20 j columns 2 j rank 2 joint rank 22 over Q
+a 7 weight (24, 23, 2) D 124 j columns 29 j rank 29 joint rank 153 modulo 10009
+a 7 weight (24, 23, 1, 1) D 257 j columns 63 j rank 63 joint rank 320 modulo 10009
+a 8 weight (32, 32) D 1 j columns 0 j rank 0 joint rank 1 over Q
+a 8 weight (32, 31, 1) D 26 j columns 2 j rank 2 joint rank 28 over Q
+a 8 weight (31, 31, 2) D 208 j columns 39 j rank 39 joint rank 247 modulo 10009
+a 8 weight (31, 31, 1, 1) D 434 j columns 84 j rank 84 joint rank 518 modulo 10009
+a 9 weight (41, 40) D 1 j columns 0 j rank 0 joint rank 1 over Q
+a 9 weight (40, 40, 1) D 33 j columns 2 j rank 2 joint rank 35 over Q
+a 9 weight (40, 39, 2) D 328 j columns 50 j rank 50 joint rank 378 modulo 10009
+a 9 weight (40, 39, 1, 1) D 684 j columns 107 j rank 107 joint rank 791 modulo 10009
+a 3 weight (3, 3, 1, 1, 1) D 27 j columns 41 j rank 40 joint rank 67 over Q
+a 4 weight (7, 6, 1, 1, 1) D 114 j columns 122 j rank 122 joint rank 236 over Q
+a 5 weight (11, 11, 1, 1, 1) D 384 j columns 299 j rank 299 joint rank 683 over Q
+a 6 weight (17, 16, 1, 1, 1) D 1054 j columns 606 j rank 606 joint rank 1660 modulo 10009
+a 7 weight (23, 23, 1, 1, 1) D 2552 j columns 1135 j rank 1135 joint rank 3687 modulo 10009

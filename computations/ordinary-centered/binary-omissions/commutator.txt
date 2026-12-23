@@ -1,0 +1,8 @@
+a 4 commutators on triples 90 normalized contraction 6/5
+a 6 commutators on triples 315 normalized contraction 6/7
+a 8 commutators on triples 756 normalized contraction 2/3
+a 10 commutators on triples 1485 normalized contraction 6/11
+positive source a 26 p 4 first three rows 436 238 5
+positive source a 40 p 5 first three rows 991 606 6
+positive source a 110 p 10 first three rows 7096 4996 11
+positive source a 1370 p 100 first three rows 1066036 810766 101
