@@ -1,0 +1,4 @@
+drop sequences 87380 satisfying the local conditions 2570
+pairs of neighboring positive drops in valid sequences 1975
+weight exclusions 148008 minimum weight gap 2
+outside the criterion, drops (2,1) allow equality in (9)
