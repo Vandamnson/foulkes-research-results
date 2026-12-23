@@ -1,0 +1,4 @@
+coefficient quotients by exact rank 504
+systems after the unipotent equations 1512
+one-dimensional systems 504
+sharpness tests by another free argument 504

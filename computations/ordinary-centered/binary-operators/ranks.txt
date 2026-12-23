@@ -1,0 +1,6 @@
+example k=2 M=4 c=7 j=3
+source 340 rank 248 target 300 kernel 92 cokernel 52
+exterior degrees including the boundaries 320
+blocks with nonzero rank, kernel and cokernel 80
+total source dimension 125056
+total rank by exact elimination 80220

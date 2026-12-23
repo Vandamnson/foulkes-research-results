@@ -1,0 +1,4 @@
+minimal endpoint, predicted sign 897
+positive excess, allowed endpoint 960
+nonnegative excess, forbidden endpoint 16
+total direct compositions 1873
