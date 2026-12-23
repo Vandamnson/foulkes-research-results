@@ -1,0 +1,3 @@
+fixed-degree syzygy increments 2968
+signed tails versus marked cap increments 14840
+positive marked increments 6065

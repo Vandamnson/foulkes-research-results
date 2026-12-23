@@ -1,0 +1,4 @@
+word endpoints 22008
+negative line degrees excluded by weight 2003
+high bracket characters from three calculations 128
+positive degree terms excluded by weight 160

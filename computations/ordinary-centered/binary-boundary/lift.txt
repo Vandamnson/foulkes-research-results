@@ -1,0 +1,8 @@
+q 3 first relation multiplicities [(0, 1), (1, 1), (2, 1)]
+q 4 first relation multiplicities [(0, 1), (1, 1), (2, 2), (3, 1), (4, 1)]
+q 5 first relation multiplicities [(0, 1), (1, 1), (2, 2), (3, 2), (4, 2), (5, 1), (6, 1)]
+q 6 first relation multiplicities [(0, 1), (1, 1), (2, 2), (3, 2), (4, 3), (5, 2), (6, 2), (7, 1), (8, 1)]
+alternating lifts at every lower or equal offset 1533
+jet modules with ranks checked through the middle weight 12
+total columns through the middle 27748
+sum of exact ranks 9863
