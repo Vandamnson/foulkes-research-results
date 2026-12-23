@@ -1,0 +1,9 @@
+n and bit lengths B p m
+128 250 186 66
+192 377 254 124
+256 505 322 185
+512 1016 586 432
+1024 2039 1106 935
+large parameter checks 897
+slots 4 highest factors 4 matchings 3
+slots 6 highest factors 6 matchings 15

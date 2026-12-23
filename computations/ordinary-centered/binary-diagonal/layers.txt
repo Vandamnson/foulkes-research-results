@@ -1,0 +1,8 @@
+a b layers window entries nonzero negative entries anywhere S_maxB T_maxB
+16 17 1 14 0 684 2099
+18 19 3 2 0 10 12
+18 20 2 37 0 16938 109649
+19 20 3 14 0 1106 1692
+21 22 6 39 0 57631 80473
+22 24 9 48 0 19352218 48185842
+multiplicities matched to transposed extraction 450

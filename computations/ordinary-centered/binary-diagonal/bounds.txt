@@ -1,0 +1,4 @@
+outer indices 40704 equal to upper bound 2115
+shuffles fixing the last index 4466 moving it 462
+diagonal indices 841372 total degree one 248654 largest v 15
+extreme admissible parameters 131882

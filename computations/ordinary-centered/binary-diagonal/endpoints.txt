@@ -1,0 +1,8 @@
+a b L q old cost B_min B_max S(B_max) T(B_max) positive sources
+16 17 16 2 14 2 60 684 2099 15
+18 19 17 2 18 2 70 10 12 4
+18 20 18 3 21 40 77 16938 109649 21
+19 20 18 3 22 42 78 1106 1692 11
+21 22 19 3 24 67 86 57631 80473 19
+22 24 20 3 25 92 93 19352218 48185842 2
+comparisons 225 positive sources 72 positive outside old cost 53

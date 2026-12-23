@@ -1,0 +1,3 @@
+ordered-root comparisons 2975 nonzero 2975
+terms of positive total degree 2550
+Euler characters with negative highest coefficients 179
