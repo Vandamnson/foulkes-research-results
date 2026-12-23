@@ -1,0 +1,7 @@
+monomials with possible overflow: 720
+q, sufficient threshold per million of b: 19 855459
+q, sufficient threshold per million of b: 31 800033
+q, sufficient threshold per million of b: 101 800000
+q, sufficient threshold per million of b: 999 800000
+q, sufficient threshold per million of b: 10001 800000
+q, sufficient threshold per million of b: 100001 800000

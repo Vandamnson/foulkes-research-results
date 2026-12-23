@@ -1,0 +1,26 @@
+# Internal review of the odd-width lifting argument
+
+23 December 2026. This is the drafting system's own review. Independent mathematical review and formal verification remain outstanding.
+
+## Proof dependencies and scope
+
+The symmetric slice and final projection come from [Repeated parts, Section 9](../repeated-parts/Window.md#9-applying-the-width-estimate-for-odd-b), which uses [quadratic stabilization](https://github.com/openai/math/blob/main/preprints/Quadratic-Stabilization-of-the-Canonical-Foulkes-Howe-Map-September-25-2026/build/paper.tex). The new steps concern the powers of the two translation determinants and the width consumed by the whole polynomial lift. The [even-width estimate](../colored-twos/Labels.md) enters the corollary only. The theorem compares ordinary multiplicities. It is a sufficient bound and makes no claim that other methods fail on the displayed family.
+
+## Points checked
+
+1. **Source and reference.** The odd width $b$ gives an even reference $c=b+1$. Removing the bottom row leaves $e+v-h=d$. On the source slice, each remaining monomial determines its one-dimensional core powers from the ordered tail data. Thus the transferred monomials with different tail data stay disjoint. All target slice terms are balanced and invariant under core permutations.
+2. **Graph minors.** In a principal Cramer system every minor of the inverse uses at most one determinant denominator, by complementary minors. The central parameter in (7) handles a pair of letters by a bilinear pairing of their two graph columns with an extra scalar denominator. It is important to keep this multilinearity before contracting the alternating tensors. The two sets of wedges for the tails need not align in the brackets. Each acts on its own ordered tensor positions. The clearing powers include $R^w$, which allows slack.
+3. **Order of the operations.** The earlier approach sometimes selected low-width components of the individual wedges. A projected wedge can be nondecomposable and need not satisfy the same minors estimate. Here the normalization uses ordinary square matrices throughout. Only the completed polynomial is projected. Formula (9) uses the tensor-product inner product before multiplication and does not assume that multiplication is an isometry.
+4. **Injectivity after compression.** Setting every mode of the three bidegrees to zero while varying the ground is core equivariant. Evaluation at the single ground $F$ is performed afterwards. The identity in (10) is for arbitrary linear combinations at fixed $k$. A positive quadratic form suffices for injectivity even if the recovered vector has changed. Distinct $k$ remain separate on restriction.
+5. **Product estimates.** Polarizing the symmetric brackets permits an orthogonal decomposition by ordered tail data. It does not require a sum over all $k!$ choices for each ordered list. There are at most $d!(k+1)^{d-1}$ distinct core tensors for that list. The moment estimate allows overflow of the large first exponent and the auxiliary exponent. The rational space in (9) may have negative weights. Twisting by $\det^s$ only for the dimension ratio bounds the maximal row after twisting by $d(m_0+s)$. The actual lift in the polynomial algebra has no negative weights.
+6. **Final average.** Both the equivariant projection and the restriction preserve the determinant-one diagonal invariance and the permutation symmetry used in the exact integral. The multiplier requires $b-b_0\ge d(d-1)$, supplied by (1). Its sign cancels on the monomial subgroup since $c$ is even. No claim about injectivity on the unrestricted space of coefficients is used.
+
+## What was computed
+
+The [graph calculation](minors.py) treats two explicit core matrices over a rational function field. A repeated scalar entry can have third-order poles, whereas an alternating triple has at most a simple pole at each divisor. A separate nondecomposable two-vector gives a replacement determinant of order minus two.
+
+The [normalization test](translation.py) uses two letters in each alphabet. It implements the three actual exponential families, compares orbit representatives, and interpolates the cleared expression on one ground line with extra sample points. The nonzero values at both singular points indicate that both second powers are needed for this example. The computation illustrates the general clearing argument.
+
+The [projection test](compression.py) compares evaluation of the two ground determinants to an independent calculation in the larger tensor space for two core letters. On balanced weight in a binary representation of highest weight difference $2j$, the diagonal entry of $\exp(E)\exp(tF)$ is $\sum_i\binom ji\binom{j+i}i t^i$ by direct expansion in degree $2j$. Triangular inversion recovers the contribution of each type. The test removes a nonzero extreme component while retaining positive definite compression in all four small examples. It is a test of the identity outside the large numerical thresholds.
+
+The [numerical estimates](estimates.py) check 720 individual monomial cases in one direction per dimension and six instances of the example, using the binary digit count as an upper bound for $\log b$. None of these checks amounts to verification of the theorem in all dimensions.

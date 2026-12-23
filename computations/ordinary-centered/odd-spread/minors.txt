@@ -1,0 +1,9 @@
+nonzero graph minors by orders at 1 and 4: [((0, 0), 11), ((1, 0), 22)] [((0, 0), 7), ((0, 1), 30)]
+central minors: [((0, 1), 3), ((1, 1), 16)]
+shape (1, 1, 1) central heights product orders (1, 1)
+shape (3,) central heights product orders (0, 3)
+shape (2, 1) central heights product orders (1, 2)
+shape (2, 2, 1) central heights product orders (2, 2)
+shape (3, 2, 2) central heights product orders (2, 3)
+a repeated entry has pole orders (3,3)
+nondecomposable replacement determinant: z**(-2)

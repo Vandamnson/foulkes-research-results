@@ -1,0 +1,2 @@
+modes, translated points, samples: 108 3 18
+cleared degree and values at both poles: 4 925244996400 -187862750928
