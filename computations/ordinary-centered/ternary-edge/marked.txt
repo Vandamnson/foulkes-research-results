@@ -1,0 +1,4 @@
+scale signed-points max-relative-error max-difference-error
+8 48 0.03369996 0.03767936
+16 48 0.0001297072 0.0001449671
+32 48 1.97906e-09 2.211891e-09

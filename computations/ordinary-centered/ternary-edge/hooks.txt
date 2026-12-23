@@ -1,0 +1,4 @@
+corner ratios 3789
+column differences 486
+hook modulus identities 279
+geometric variance bounds 12

@@ -1,0 +1,17 @@
+a b r 4 5 1 finite 26 beyond-old 0 positive-beyond-old 0
+a b r 5 6 1 finite 77 beyond-old 0 positive-beyond-old 0
+a b r 6 7 1 finite 187 beyond-old 0 positive-beyond-old 0
+a b r 6 8 1 finite 187 beyond-old 0 positive-beyond-old 0
+a b r 5 6 3 finite 34 beyond-old 0 positive-beyond-old 0
+a b r 7 8 1 finite 337 beyond-old 0 positive-beyond-old 0
+a b r 8 9 1 finite 676 beyond-old 2 positive-beyond-old 2
+a b r 9 10 1 finite 1090 beyond-old 5 positive-beyond-old 5
+a b r 10 11 1 finite 1617 beyond-old 11 positive-beyond-old 11
+beyond-old 18
+changed-with-charge 1084
+diagrams 18931
+finite 4231
+positive 1992
+positive-beyond-old 18
+support-exclusions 2130
+a b r lambda slope scaled-cost old-bound extra diagonal S T (8, 9, 1, (49, 13, 3, 3, 1, 1, 1, 1), '3/2', 30, 30, 2, 9, 9, 20)
