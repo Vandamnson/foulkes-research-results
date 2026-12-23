@@ -1,0 +1,9 @@
+a b r 3 4 2 values 6
+a b r 4 5 2 values 112
+a b r 5 6 2 values 518
+a b r 4 6 2 values 128
+a b r 5 6 4 values 42
+a b r 6 7 2 values 974
+exact matches 1780 positive 1520 tied B,q 274
+both colors 434 missing rows 1026
+changed by omitting contractions 1348
