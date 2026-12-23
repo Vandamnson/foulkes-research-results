@@ -1,0 +1,8 @@
+a 7 blocks (1, 1) H columns 40 contraction rank 35 raising rank 40 combined rank 40 modulo 10009
+a 9 blocks (2, 1) H columns 60 contraction rank 54 raising rank 60 combined rank 60 modulo 10009
+a 19 blocks (2, 2) H columns 260 contraction rank 253 raising rank 260 combined rank 260 modulo 10009
+a 19 blocks (3, 1) H columns 259 contraction rank 252 raising rank 259 combined rank 259 modulo 10009
+a 7 blocks (1, 1, 1) H columns 808 contraction rank 789 raising rank 739 combined rank 808 modulo 10009
+a 7 blocks (2, 1, 1) H columns 707 contraction rank 684 raising rank 674 combined rank 707 modulo 10009
+a 9 blocks (2, 2, 1) H columns 1772 contraction rank 1742 raising rank 1720 combined rank 1772 modulo 10009
+a 11 blocks (3, 2, 1) H columns 3685 contraction rank 3649 raising rank 3611 combined rank 3685 modulo 10009

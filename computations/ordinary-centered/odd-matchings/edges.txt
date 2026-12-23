@@ -1,0 +1,12 @@
+a 7 contraction traces r=0.. 7
+a 11 contraction traces r=0.. 11
+a 19 contraction traces r=0.. 12
+a 25 contraction traces r=0.. 12
+a 31 contraction traces r=0.. 12
+a 59 contraction traces r=0.. 12
+a 9 r (1, 1) removed block None dimensions 10 10 9 9 columns 801 rank mod 10009 793 disjoint relations 8
+a 11 r (1, 1) removed block 1 dimensions 10 10 10 10 columns 900 rank mod 10009 892 disjoint relations 8
+a 13 r (2, 1) removed block 1 dimensions 12 12 11 12 columns 1524 rank mod 10009 1512 disjoint relations 12
+a 19 r (2, 1) removed block None dimensions 20 20 18 19 columns 4062 rank mod 10009 4050 disjoint relations 12
+a 19 r (1, 1) removed block 2 dimensions 17 17 18 18 columns 2772 rank mod 10009 2764 disjoint relations 8
+a 19 r (2, 1) removed block 1 dimensions 18 18 17 18 columns 3474 rank mod 10009 3462 disjoint relations 12

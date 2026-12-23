@@ -1,0 +1,23 @@
+p 4 first odd a 19 profiles up to order 5 edge rows 51
+p 5 first odd a 25 profiles up to order 7 edge rows 129
+p 6 first odd a 31 profiles up to order 11 edge rows 285
+p 7 first odd a 37 profiles up to order 15 edge rows 572
+p 8 first odd a 43 profiles up to order 22 edge rows 1075
+p 9 first odd a 51 profiles up to order 30 edge rows 1913
+p 10 first odd a 59 profiles up to order 42 edge rows 3273
+p 11 first odd a 69 profiles up to order 56 edge rows 5397
+p 12 first odd a 77 profiles up to order 77 edge rows 8668
+p 13 first odd a 87 profiles up to order 101 edge rows 13560
+p 14 first odd a 97 profiles up to order 135 edge rows 20793
+p 15 first odd a 109 profiles up to order 176 edge rows 31265
+p 16 first odd a 119 profiles up to order 231 edge rows 46288
+p 17 first odd a 131 profiles up to order 297 edge rows 67466
+p 18 first odd a 143 profiles up to order 385 edge rows 97121
+p 19 first odd a 157 profiles up to order 490 edge rows 138049
+p 20 first odd a 169 profiles up to order 627 edge rows 194198
+p 21 first odd a 183 profiles up to order 792 edge rows 270351
+p 22 first odd a 197 profiles up to order 1002 edge rows 373055
+p 23 first odd a 213 profiles up to order 1255 edge rows 510225
+p 24 first odd a 227 profiles up to order 1575 edge rows 692587
+p 25 first odd a 243 profiles up to order 1958 edge rows 932978
+edge rows 3409299
