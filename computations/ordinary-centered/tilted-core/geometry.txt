@@ -1,0 +1,8 @@
+fourth-root multisets checked 4840
+cubic moments in p dimensions
+4 2931
+9 27729
+16 184335
+25 635496
+36 1915470
+normalized fourth moments checked for 36 cases

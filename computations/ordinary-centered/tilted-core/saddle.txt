@@ -1,0 +1,13 @@
+orbital determinants agree through rank 6
+j n sign least tilt greatest tilt curvature/n
+4 10 1 nonpositive tail factor at Newton step 1
+4 11 -1 loss of convexity at Newton step 2
+4 12 1 loss of convexity at Newton step 1
+4 13 -1 -0.8305557 0.1336280 1.1348
+4 14 1 loss of convexity at Newton step 2
+5 30 1 -0.2335001 0.0469934 2.0031
+5 31 -1 -0.3151599 0.0753991 1.2963
+6 110 1 -0.0614009 0.0163119 2.1291
+6 111 -1 -0.0941404 0.0262291 1.3350
+7 400 1 -0.0185006 0.0051694 2.2229
+7 401 -1 -0.0292074 0.0082837 1.3894

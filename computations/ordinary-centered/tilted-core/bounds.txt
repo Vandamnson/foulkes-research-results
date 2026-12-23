@@ -1,0 +1,12 @@
+log endpoint and comparison margin 2000
+activity and derivative bounds passed
+saddle, matching and contour margins passed
+s parity bits(b) floor(10^152 w/b) floor(10^153 e/b)
+4096 0 8183 3 9
+4096 1 8183 3 9
+5000 0 9991 3 9
+5000 1 9991 3 9
+8192 0 16374 3 9
+8192 1 16374 3 9
+12000 0 23990 3 9
+12000 1 23990 3 9
