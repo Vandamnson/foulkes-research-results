@@ -1,0 +1,4 @@
+large log gaps 60
+remainder identities 125
+used inverse orientation 50
+within-group permutations 36

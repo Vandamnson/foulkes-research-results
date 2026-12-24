@@ -1,0 +1,6 @@
+charged bounds 20106
+forced expensive letter 11647
+full fine characters 26
+simultaneous fine weights 3990
+tight occupied bound 1468
+wide targets with spare singleton space 42

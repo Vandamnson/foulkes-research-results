@@ -1,0 +1,9 @@
+adjacent comparisons 1398
+both marked colors 403
+nonzero cap change 799
+paired base 1 1398
+paired base 3 780
+positive source 1687
+positive target with negative h0 968
+strict comparisons 1088
+top tie 301

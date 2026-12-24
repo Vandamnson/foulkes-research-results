@@ -1,0 +1,5 @@
+differences across caps 336
+negative finite differences 48
+paired ratios including zero 1188
+ratio differs from infinite prefix 1152
+two-weight prefix reconstructions 384

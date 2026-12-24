@@ -1,0 +1,19 @@
+previous ledger, including previous rank for reference
+domain x >= 100000 and y = 1/1000000000
+cut 6 strict comparisons
+transform 7 strict comparisons
+small diagrams 7 strict comparisons
+stationarity 11 strict comparisons
+alternation 6 strict comparisons
+total 37
+square exponent 1/40000000000000000000 and rank exponent with arbitrary gap and base 1/1200000000000000000000000000000000
+full rank and width exponent 1/100000000000000
+full rank and width exponent 1/3000000000000000000000000000
+large fugacity tail against log a 3
+price gap against epsilon 2
+scalar negative space 2
+reserve compared with all errors 50
+old endpoint from width 1
+relative count error 25
+unprimed partition saving 2
+absorb polynomial losses 20

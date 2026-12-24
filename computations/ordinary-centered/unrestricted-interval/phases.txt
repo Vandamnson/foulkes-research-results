@@ -1,0 +1,4 @@
+blind without symmetric lines 208
+controlled real log weights 180
+kept symmetric sites 72
+nonzero phase tests 39088

@@ -1,0 +1,4 @@
+exact bit toggles 54
+marked-axis deletions 36
+normalized cycle sums 270
+raw sums above 10^100 63

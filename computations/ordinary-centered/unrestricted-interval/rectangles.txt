@@ -1,0 +1,5 @@
+exact scalar losses 5013
+negative away from boundary 33415
+partition shifts 982098
+rectangle coefficients 67911
+strict lower bounds 2186

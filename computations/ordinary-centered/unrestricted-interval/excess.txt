@@ -1,0 +1,5 @@
+budget identities 6888
+deficit and excess 3054
+excess after retained list 1580
+negative starting count 5908
+short row inside retained list 2952
