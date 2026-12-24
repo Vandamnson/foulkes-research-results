@@ -1,0 +1,8 @@
+cap drops above one 306
+decreases 33
+paths 306
+positive gain with negative term 360
+pure outer increases 399
+steps 452
+strict endpoint 252
+decrease a b groups input n d drop G L full_source full_target (5, 7, 1, (22, 10, 3), 6, 5, 2, 8, 12, 16, 22)

@@ -1,0 +1,6 @@
+blocks 386
+merge 72
+permutation coefficients 38055
+recurrences 45
+singletons mixed with longer cycles 120
+split 51

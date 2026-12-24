@@ -1,0 +1,4 @@
+rectangles 48
+strong cancellation 16
+vertical edges above tolerance 48
+errors relative to sum of moduli below 1e-7 True

@@ -1,0 +1,4 @@
+classes 350
+noncommuting 209
+projected traces 669
+strict trace norm 195

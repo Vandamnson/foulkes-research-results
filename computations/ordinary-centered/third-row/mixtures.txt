@@ -1,0 +1,6 @@
+Schur evaluations 5586
+array derivative coefficients 91
+first sum vanishes with nonzero result 99
+free dimensions 396
+moment bounds 1764
+small first sum 2679
