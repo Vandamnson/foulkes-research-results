@@ -1,0 +1,5 @@
+old profiles with specified insertions 139092
+profiles with an occupation of at least one thousand 86549
+ordered paths 269568
+inverse counts and exact masses 154293
+largest assigned mass on the six-pair test 15

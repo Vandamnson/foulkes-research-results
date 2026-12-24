@@ -1,0 +1,10 @@
+D0 nonzero 291
+D1 nonzero 325
+G corrections nonzero 524
+G terms with opposite signs 524
+larger odd both colors 37
+larger odd new marked sites nonzero 99
+larger odd pairs 266
+larger odd source positive 167
+larger odd target corrections nonzero 236
+one-column steps 700

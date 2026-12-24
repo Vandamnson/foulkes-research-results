@@ -1,0 +1,6 @@
+both colors positive 429
+branch comparisons 1016
+multiplicities 1151
+profile comparisons 167
+strict branch with nonzero original 744
+strict with nonzero original 191

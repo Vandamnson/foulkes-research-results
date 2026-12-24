@@ -1,0 +1,7 @@
+dominant coefficients 3508
+empty multiset 627
+new diagonal comparisons 7200
+nonzero changes 1200
+positive 1760
+positive attaining a minimum 126
+support comparisons 10560
