@@ -1,0 +1,7 @@
+Schur comparisons 1276
+all cuts 16334
+at least two crossings 4535
+exhaustive minimum comparisons 1276
+odd cuts 7174
+tail imposes crossings 512
+unsorted lists 480

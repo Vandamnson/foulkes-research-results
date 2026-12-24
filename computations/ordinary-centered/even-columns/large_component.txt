@@ -1,0 +1,6 @@
+controls changed when ignoring sign 4
+filled products 522
+nontrivial starting multiplicities 399
+positive transpose matches 163
+strictly larger multiplicities 480
+initial and final multiplicity, groups, placed weight, remainder, final shape (8, 666, ((2, 1), (2, 1), (2, 1), (2, 1)), (1, 0, 3, 2, 1, 1), (2, 2, 2, 0, 0, 0), (6, 4, 2, 1, 1))

@@ -1,0 +1,5 @@
+exact packings 2116
+multiplicities above one 162
+positive Schur tests 405
+unordered residual tests 300
+no loopless realization when maximum is too large (7, 2, 1)

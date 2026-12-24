@@ -1,0 +1,5 @@
+extra top row and residual diagram 85
+odd left part 1784
+restored products 6132
+restored with a residual diagram 1872
+skew path bounds 21512

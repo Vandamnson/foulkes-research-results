@@ -1,0 +1,8 @@
+deleted all types 2
+deletion reduced bound 134
+deletion reduced bound at positive rank 132
+full rank checks 301
+positive ranks 4354
+positive ranks with odd degree 783
+rank bounds 4568
+repeated odd degree 50

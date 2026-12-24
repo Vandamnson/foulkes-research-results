@@ -1,0 +1,8 @@
+at least twice the degree 338
+at least twice the degree and strict 231
+four rows in tail 205
+independent multiplicities 1092
+inputs 546
+positive source 190
+strict 371
+largest strict gap above cutoff with positive source, a, b, diagram, S, T (372, 6, 7, (15, 14, 7, 4, 2), 112, 484)

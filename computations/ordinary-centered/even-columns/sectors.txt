@@ -1,0 +1,8 @@
+basis columns 1652
+even nonempty profiles 662
+highest spaces 219
+mixed positive images 85
+positive even images 635
+profile ranks 1450
+strict bounds with positive rank 206
+sum larger than source 296

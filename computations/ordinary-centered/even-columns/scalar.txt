@@ -1,0 +1,6 @@
+above final budget at entry 1500
+distinct assignments 480
+last exceeds small row scale 971
+nonempty removals before last 113
+reservation needed 2000
+scalar inputs 3500
