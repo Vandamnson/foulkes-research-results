@@ -1,0 +1,3 @@
+single-box normalized weight transports 4792
+reverse path sums 23701 endpoint size at least dimension 23338
+sums exceeding one 17488 largest 70576/7

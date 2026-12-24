@@ -1,0 +1,6 @@
+base three 344
+base three with both colors 48
+gain and cap pairs 251
+nontrivial signed correction to gain 128
+nonzero inner change 87
+strict total step 166

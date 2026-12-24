@@ -1,0 +1,9 @@
+different legal labels 2316
+fractional excess 802
+larger than first excess with positive gap 380
+positive source 1179
+strict 630
+three or more later coordinates 611
+examples (a,b,B,tail,S,T) [(6, 8, 11, (2, 1, 1), 10, 14), (6, 8, 15, (2, 1, 1, 1), 3, 8), (7, 8, 16, (2, 1, 1, 1), 14, 18), (7, 9, 15, (2, 1, 1, 1), 11, 15)]
+strict labels using later degrees above one 25
+outside test at equality (a,b,B,tail,S,T,formula) [(3, 4, 4, (2,), 1, 1, 1)]

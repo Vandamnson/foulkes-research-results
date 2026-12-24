@@ -1,0 +1,5 @@
+level 6 base (12, 18, 2, 2, 2) exact 293 33 exact / Gaussian 0.10814 0.06345
+level 8 base (17, 37, 3, 3, 3) exact 3694 125 exact / Gaussian 0.18329 0.10542
+level 10 base (22, 63, 4, 4, 4) exact 32353 418 exact / Gaussian 0.23877 0.14244
+level 12 base (24, 84, 4, 4, 4) exact 103216 963 exact / Gaussian 0.25717 0.15183
+level 15 base (33, 150, 6, 6, 6) exact 2050017 4942 exact / Gaussian 0.32301 0.20085

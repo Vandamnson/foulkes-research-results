@@ -1,0 +1,2 @@
+price grids by dimension [(1, 17), (2, 57), (3, 147), (4, 307), (5, 557), (6, 917)]
+grids with partial ties 1700 upper equalities 12
