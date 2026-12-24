@@ -1,0 +1,7 @@
+below cutoff 284
+different below cutoff 41
+exactly at cutoff 40
+positive stable values 2
+small labels at cutoff or above 26
+stable comparisons 71
+n c shape ordinary stable cutoff 5 4 (8, 5, 4, 3) 1 2 8

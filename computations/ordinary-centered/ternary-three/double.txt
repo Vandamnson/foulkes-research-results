@@ -1,0 +1,15 @@
+n c even 5 5 2 matches 72
+n c even 5 6 2 matches 143
+n c even 6 5 2 matches 373
+n c even 6 6 2 matches 612
+n c even 6 7 2 matches 852
+n c even 5 6 4 matches 40
+both residual colors 622
+changed with no-pairs 2043
+changed with no-root 1056
+equal column lengths 744
+matches 2092
+negative difference 913
+positive 1898
+positive difference 435
+three occupied lengths 489

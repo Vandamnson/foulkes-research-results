@@ -1,0 +1,9 @@
+n c even sign 5 5 2 1 matches 216
+n c even sign 5 5 2 -1 matches 216
+n c even sign 5 6 2 1 matches 429
+n c even sign 5 6 2 -1 matches 429
+n c even sign 6 5 2 1 matches 1119
+n c even sign 6 5 2 -1 matches 1119
+n c even sign 5 6 4 1 matches 120
+n c even sign 5 6 4 -1 matches 120
+partial fractions 3768 nonzero 3703

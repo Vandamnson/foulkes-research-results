@@ -1,0 +1,4 @@
+shared models 18 joint masses and second moments 450
+unit supplies over half of first count variance 12
+squared probability times two variances 0.0106402 0.0272450
+conditional second moment over original variance 0.4796752 1.1005041
