@@ -1,0 +1,6 @@
+area at least twice a 40
+diagrams 192
+independent coefficients 384
+positive source 170
+strict 176
+largest strict difference with p >= 2a and S positive, a, b, diagram, S, T (2000, 6, 8, (18, 17, 7, 4, 1, 1), 91, 2091)

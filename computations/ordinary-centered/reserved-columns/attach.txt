@@ -1,0 +1,8 @@
+LR equalities 2389
+at least three long columns 419
+maximal column multiplicities 138
+multiplicity above one 4
+positive 2073
+positive maximal column multiplicities 34
+unsigned controls changed 63
+example multiplicity, b, A, D, B (2, (6, 3), (2, 1), (2, 1), (3, 2, 1))

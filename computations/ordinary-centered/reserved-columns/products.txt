@@ -1,0 +1,6 @@
+full product comparisons 255
+positive and strictly larger 211
+positive odd totals 18
+positive residual contributions 211
+positive with a reservation 174
+residual contribution, actual, b, B, reserved groups, shape (24, 831, (4, 2), (2, 2, 2, 1, 1, 1), ((3, 1), (2, 1)), (8, 5, 1, 1))

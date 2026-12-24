@@ -1,0 +1,9 @@
+all initial factors released 30
+column counts 3000
+exact exchanges 1200
+ordinary cost 1000
+positive imbalance 261
+positive shortage in initial choice 960
+saturated 200
+several new levels 1000
+small pool bounds 15000

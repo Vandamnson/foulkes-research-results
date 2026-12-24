@@ -1,0 +1,9 @@
+basis columns 2592
+filtered rank bounds 4602
+joint injections 308
+nonzero kernel spaces 1876
+positive with nonempty prefix 18
+positive with support condition 1106
+proper kernels 74
+strict bounds at positive rank 578
+support improved upper bound 16
