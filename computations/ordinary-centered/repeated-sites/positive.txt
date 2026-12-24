@@ -1,0 +1,4 @@
+coefficients 1179
+negative individual fixed point terms 2735
+positive 710
+negative example shape, levels, longer-cycle count degree, fixed points, value ((1, 1), 1, 2, 0, '-1/2')

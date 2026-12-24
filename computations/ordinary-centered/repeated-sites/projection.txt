@@ -1,0 +1,7 @@
+both images nonzero 73
+both projected ranks strictly between zero and full rank 0
+distinct specialized monomials 1801
+positive beyond first bound alone 136
+positive beyond second bound alone 377
+rank comparisons 576
+sum exceeds original 73

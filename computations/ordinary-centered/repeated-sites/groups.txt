@@ -1,0 +1,7 @@
+products 48
+Weyl matches 434
+cycle cost comparisons 576
+integral Schur coefficients 1119
+product bounds 325
+strict cost comparisons 396
+vanishing coefficients 851

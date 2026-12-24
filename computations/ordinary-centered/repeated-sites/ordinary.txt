@@ -1,0 +1,8 @@
+inputs 451 independent multiplicity checks 902
+at least 2a inputs 242
+at least 2a positive source 211
+at least 2a strict 228
+below 2a inputs 209
+below 2a positive source 176
+below 2a strict 191
+example a b diagram source target (4, 5, (8, 4, 4, 4), 1, 2)

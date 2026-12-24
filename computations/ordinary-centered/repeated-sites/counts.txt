@@ -1,0 +1,4 @@
+colored counts 300 last 5306706283980
+budget inputs 540 room from T alone 195
+outside range: a, R, P, excess over X-2P 1000000000000000 10000000000 131066007702093 -868933992297907
+row cutoff tests 660 first cutoff insufficient 502

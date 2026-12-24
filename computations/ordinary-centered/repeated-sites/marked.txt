@@ -1,0 +1,6 @@
+level assignments 5815
+new sum 48691
+no initial row 3745
+old sum 8094
+splits 563
+strict 4895
