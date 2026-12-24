@@ -1,0 +1,9 @@
+columns 0 two caps, three scalar lists, three patterns
+columns 1 two caps, three scalar lists, three patterns
+columns 2 two caps, three scalar lists, three patterns
+columns 4 two caps, three scalar lists, three patterns
+columns 6 two caps, three scalar lists, three patterns
+columns 9 two caps, three scalar lists, three patterns
+singleton sums 108
+tilted column derivatives and bounds 396
+scalar derivatives and bounds 324

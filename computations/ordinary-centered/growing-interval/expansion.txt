@@ -1,0 +1,16 @@
+n f t 4 5 3 exact matches 16
+n f t 4 6 3 exact matches 27
+n f t 5 5 3 exact matches 56
+n f t 5 6 3 exact matches 70
+n f t 5 6 4 exact matches 22
+n f t 6 6 4 exact matches 18
+distinct ordinary coefficients 103
+both signs of deviation 10
+columns 3 115
+columns 4 88
+columns 5 6
+equal 209
+nonzero 83
+odd base 91
+omitting scalar root changes result 39
+tied scalar and column targets 40

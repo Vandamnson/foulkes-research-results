@@ -1,0 +1,11 @@
+columns 0 largest possible rank 1
+columns 1 largest possible rank 1
+columns 3 largest possible rank 3
+columns 5 largest possible rank 10
+columns 7 largest possible rank 35
+columns 8 largest possible rank 70
+columns 9 largest possible rank 126
+columns 10 largest possible rank 252
+summed cap comparisons 48
+one-row cap changes 2600
+changes at the empty subset including sign controls 30

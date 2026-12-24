@@ -1,0 +1,3 @@
+deletion sums 55 including 46 with invalid absorption
+individual failures of h^(-j) <= a^(1-j) 2220
+pairs of normalized scalar and column bounds 192

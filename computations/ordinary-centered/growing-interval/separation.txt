@@ -1,0 +1,8 @@
+all counts include repeated shapes at different steps
+absorbed column 240
+discarded column 300
+distance identities 11148
+dropped row 168
+most retained 50
+partitions 1152
+repeated retained heights 192

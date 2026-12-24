@@ -1,0 +1,9 @@
+columns 1 pole coefficients 140
+columns 2 pole coefficients 140
+columns 3 pole coefficients 140
+columns 5 pole coefficients 140
+columns 7 pole coefficients 140
+columns 10 pole coefficients 140
+direct vs Newton coefficients 800
+after deleting a restored scalar and its column 840
+wrong parity changes pole coefficient 672

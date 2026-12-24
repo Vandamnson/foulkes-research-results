@@ -1,0 +1,6 @@
+example ratios to peak count: smoothing, other price, distance loss
+W 2 0.644637041 2.058831410 0.740794683
+W 5 0.173954878 0.247251178 0.026791136
+W 10 0.053896387 0.041990054 0.000282501
+W 20 0.015092670 0.006199204 0.000000081
+exact tests of budget, truncation and distance identities 96

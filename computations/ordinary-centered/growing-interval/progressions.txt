@@ -1,0 +1,8 @@
+W 0 unimodular matrices 36
+W 1 unimodular matrices 36
+W 4 unimodular matrices 36
+W 15 unimodular matrices 36
+W 50 unimodular matrices 36
+lattice bases 180
+absolute column pair weight sums 870
+subset evaluations counting repeated vertices 139410

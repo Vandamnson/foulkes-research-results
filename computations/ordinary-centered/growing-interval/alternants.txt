@@ -1,0 +1,11 @@
+column rank 2 tested with scalar ranks 2, 3, 5
+column rank 3 tested with scalar ranks 2, 3, 5
+column rank 4 tested with scalar ranks 2, 3, 5
+column rank 6 tested with scalar ranks 2, 3, 5
+column rank 9 tested with scalar ranks 2, 3, 5
+column rank 12 tested with scalar ranks 2, 3, 5
+column rank 17 tested with scalar ranks 2, 3, 5
+column rank 24 tested with scalar ranks 2, 3, 5
+determinants including zero controls 359
+pairs of ranks 24
+rectangles 5076 boundary separations 460824
