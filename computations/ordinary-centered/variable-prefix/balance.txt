@@ -1,0 +1,6 @@
+count inequalities 91770
+crossings after first coordinate 6601
+factor one fails 13938
+negative preceding difference 1289
+recorded pairs 102084
+repeated and simultaneous shifts 7056

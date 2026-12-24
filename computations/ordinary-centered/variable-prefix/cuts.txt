@@ -1,0 +1,10 @@
+both excess and deficit 1911
+cut through a tie 2397
+expansions at 1 5195
+expansions at 3 1982
+labels with more than one cut 1856
+nonzero inner change 140
+ordinary adjacent pairs 628
+positive expansions 4960
+positive source 428
+strict comparisons 410

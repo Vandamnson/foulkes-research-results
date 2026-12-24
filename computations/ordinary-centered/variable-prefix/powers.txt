@@ -1,0 +1,4 @@
+main checks 14 smallest strict gap 1 / 1000 at log odds
+squares checks 14 smallest strict gap 1 / 1000 at repetitions versus cut
+price cut checks 15 smallest strict gap 1 / 1000 at large W alternative
+both rank ranges and absolute margin passed

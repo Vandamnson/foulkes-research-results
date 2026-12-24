@@ -1,0 +1,5 @@
+at least three inserted boxes 570
+more than one type at each end 810
+tied starting type 432
+two-color integer transports 864
+would lose mass without dimensions 408

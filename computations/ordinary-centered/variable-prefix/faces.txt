@@ -1,0 +1,11 @@
+twice lost scalar moment over square 1 / 2
+twice lost scalar moment over square 10 / 11
+twice lost scalar moment over square 100 / 101
+twice lost scalar moment over square 1008 / 1009
+crossing and derivative bounds 343
+exclusive discarded axes 801
+face deletions 1008
+geometric bounds for repeated units 60
+nonintegral ties 316
+strict positive space gaps 357
+telescoping bounds 5040

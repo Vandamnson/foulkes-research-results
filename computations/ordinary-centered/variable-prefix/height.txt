@@ -1,0 +1,5 @@
+cut inequalities 9450
+first row bound inconclusive 838
+partial row 2866
+positive full margin 2266
+strict truncation 2878

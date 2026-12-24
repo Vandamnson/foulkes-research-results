@@ -1,0 +1,5 @@
+clipped alternative 5184
+line inequalities 34632
+positive lower bound 18429
+rounding needed 3118
+slope recoveries 414

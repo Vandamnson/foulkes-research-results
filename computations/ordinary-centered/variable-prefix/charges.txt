@@ -1,0 +1,4 @@
+budget subtractions 2880
+failures if one exterior letter repeats 23
+mixed site selections 6000
+sharp negative sums 24
