@@ -1,0 +1,4 @@
+cutoff, corner and character inequalities 10
+d=sigma / 1000000 scale checks 22
+d=sigma / 1000000000000 scale checks 22
+d=sigma / 1000000000000000000 scale checks 22

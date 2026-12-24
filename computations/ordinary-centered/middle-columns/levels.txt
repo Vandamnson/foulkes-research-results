@@ -1,0 +1,5 @@
+diagonal identities and bounds 8100
+negative cap becoming active 1056
+shifted first powers 72
+paired counts 2232
+changed if cutoff also increases 2088

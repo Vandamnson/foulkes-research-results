@@ -1,0 +1,5 @@
+first-row deletions 4507
+first two lengths equal 1001
+more than one box 4485
+different normalizations 4485
+empty old shape 22

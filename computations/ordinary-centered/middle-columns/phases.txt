@@ -1,0 +1,5 @@
+low 1200297
+chord inequalities 6001485
+high 1200297
+invisible without mark changes 266
+invisible without bit changes 266

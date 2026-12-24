@@ -1,0 +1,9 @@
+pairs of empty bands and step sizes 61992
+one interval lost to the step 32256
+column classifications 387072
+formerly nearly full 40104
+loss larger than J 28416
+distinct size tests 11432
+attains count bound 97
+corner bound with area 11700
+sharp corner bound 2137

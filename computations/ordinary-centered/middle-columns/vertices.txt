@@ -1,0 +1,4 @@
+interior combinations 480
+even ties 147
+odd vertex identities 480
+odd vertex of size above one 169

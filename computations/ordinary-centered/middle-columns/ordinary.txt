@@ -1,0 +1,11 @@
+distinct ordinary coefficients 117
+exact extractions 568
+positive coefficients 331
+odd base 249
+two retained columns 131
+four leading rows 76
+two diagrams and a retained column 119
+both diagrams of size at least two 57
+changed omitting positive higher cycles 222
+changed omitting negative higher cycles 78
+changed omitting the contraction 63

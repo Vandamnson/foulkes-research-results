@@ -1,0 +1,5 @@
+power sum products 46656
+joint identities 1600
+different sizes 1244
+full support on both colors 1511
+changed using only the first moment integral 1600

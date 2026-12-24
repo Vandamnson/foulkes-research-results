@@ -1,0 +1,8 @@
+row deletions 5985
+both diagrams nonempty 2131
+five or more auxiliary boxes 4353
+absorbed at a, retained at n 4342
+distance identities 17536
+subset tests 36064
+positive odd widths 17952
+strict ordering losses 11235
