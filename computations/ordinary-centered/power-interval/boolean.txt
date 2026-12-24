@@ -1,0 +1,9 @@
+r s 3 2 centers (9, 9) (11,) subsets 32 nonzero mixed differences 21 joint coefficients 12
+r s 3 2 centers (7, -12) (13, 19) subsets 32 nonzero mixed differences 21 joint coefficients 12
+r s 3 2 centers (11, 17) (14, 14) subsets 32 nonzero mixed differences 21 joint coefficients 12
+r s 3 3 centers (9, 9) (11,) subsets 64 nonzero mixed differences 49 joint coefficients 36
+r s 3 3 centers (7, -12) (13, 19) subsets 64 nonzero mixed differences 49 joint coefficients 36
+r s 3 3 centers (11, 17) (14, 14) subsets 64 nonzero mixed differences 49 joint coefficients 36
+r s 4 2 centers (9, 9) (11,) subsets 64 nonzero mixed differences 45 joint coefficients 48
+r s 4 2 centers (7, -12) (13, 19) subsets 64 nonzero mixed differences 45 joint coefficients 48
+r s 4 2 centers (11, 17) (14, 14) subsets 64 nonzero mixed differences 45 joint coefficients 48

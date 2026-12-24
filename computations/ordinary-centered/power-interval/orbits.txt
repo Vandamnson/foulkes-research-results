@@ -1,0 +1,8 @@
+Cauchy shapes 27
+error without intergroup roots 20
+four-variable extractions 970
+highest lines 81
+negative entries in second weights 511
+negative second coefficients 364
+negative target 20
+positive target 52

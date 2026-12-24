@@ -1,0 +1,12 @@
+sign -1 scale 6 relative discrepancies (root product, exact roots) 0.341042 0.0636765
+sign -1 scale 12 relative discrepancies (root product, exact roots) 0.194167 0.00737694
+sign -1 scale 24 relative discrepancies (root product, exact roots) 0.106132 0.000868302
+sign -1 scale 48 relative discrepancies (root product, exact roots) 0.0557892 0.000104966
+sign -1 scale 96 relative discrepancies (root product, exact roots) 0.0286377 1.28952e-05
+sign -1 scale 192 relative discrepancies (root product, exact roots) 0.0145127 1.59779e-06
+sign 1 scale 6 relative discrepancies (root product, exact roots) 0.250613 0.0648145
+sign 1 scale 12 relative discrepancies (root product, exact roots) 0.182176 0.00739288
+sign 1 scale 24 relative discrepancies (root product, exact roots) 0.104578 0.00086853
+sign 1 scale 48 relative discrepancies (root product, exact roots) 0.0555909 0.000104969
+sign 1 scale 96 relative discrepancies (root product, exact roots) 0.0286126 1.28953e-05
+sign 1 scale 192 relative discrepancies (root product, exact roots) 0.0145096 1.59779e-06

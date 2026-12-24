@@ -1,0 +1,11 @@
+domain x >= 50000 and 0 < y <= 1/400000000
+cut 5 strict comparisons
+transform 5 strict comparisons
+small diagrams 6 strict comparisons
+stationarity 11 strict comparisons
+alternation 6 strict comparisons
+total 33
+k 3 width exponent for base zero 1/40000000000000 free base and gap 1/480000000000000000000000000
+k 4 width exponent for base zero 1/50000000000000 free base and gap 1/750000000000000000000000000
+k 16 width exponent for base zero 1/170000000000000 free base and gap 1/8670000000000000000000000000
+k 100 width exponent for base zero 1/1010000000000000 free base and gap 1/306030000000000000000000000000

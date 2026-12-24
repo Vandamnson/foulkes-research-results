@@ -1,0 +1,7 @@
+D above cut 162
+absorbed 216
+both excess and deficit, D above cut, retained columns 162
+discarded 180
+distance checks 1224
+lists 504
+most retained 512

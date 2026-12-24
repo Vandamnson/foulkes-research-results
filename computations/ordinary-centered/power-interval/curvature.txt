@@ -1,0 +1,3 @@
+direct comparisons 36
+largest dimension 69
+strict matrix bounds 63

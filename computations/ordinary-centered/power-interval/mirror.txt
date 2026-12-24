@@ -1,0 +1,9 @@
+distinct ordinary coefficients 137
+both diagrams nonempty 140
+comparisons 576
+four leading rows 72
+nontrivial transpose 300
+odd base 208
+omitting contraction changes value 86
+positive 317
+two columns 231
