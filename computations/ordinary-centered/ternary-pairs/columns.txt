@@ -1,0 +1,16 @@
+n c odd 4 5 1 values 58
+n c odd 5 5 1 values 347
+n c odd 6 5 1 values 1085
+n c odd 5 6 3 values 479
+n c odd 6 6 3 values 1063
+n c odd 6 7 3 values 1504
+both small alphabets 879
+changed with no-cross 1077
+changed with no-insertion 1271
+matched 4536
+missing 2537
+negative length shift 3104
+nonpositive distinct exponent 888
+positive 4104
+positive length shift 1432
+two small rows on a side 1772
