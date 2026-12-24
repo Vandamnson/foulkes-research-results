@@ -1,0 +1,4 @@
+count, gap and hook inequalities 5
+6 sizes=6 moments=11 weights=8 lists=13
+12 sizes=6 moments=11 weights=8 lists=13
+18 sizes=6 moments=11 weights=8 lists=13

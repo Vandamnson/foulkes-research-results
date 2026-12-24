@@ -1,0 +1,11 @@
+rectangle 128 by 3 log costs 380.1055 20.0363
+rectangle 512 by 3 log costs 1531.4125 25.557
+rectangle 2048 by 3 log costs 6138.7194 31.096
+rectangle 8192 by 3 log costs 24570.0263 36.6396
+split factorials 89077
+above half 42750
+needs a prefactor 7967
+two-stage moments 5762
+last site degree 836
+log bounds 14778
+near-end losses 527

@@ -1,0 +1,4 @@
+hook partitions 24954
+core changes 5327
+positive horizontal and vertical losses 11647
+dimension amplification 3818

@@ -1,0 +1,7 @@
+different groups 123
+earlier gap closed 13
+gap now below threshold 75
+orbit members 1833
+different members 721
+positive maximum 69
+sign-changing group 684

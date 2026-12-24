@@ -1,0 +1,2 @@
+compressed symmetric diagrams 325
+large repeated rows 940

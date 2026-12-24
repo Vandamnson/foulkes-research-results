@@ -1,0 +1,6 @@
+window choices 900
+moved by an exclusion 21
+new-degree sizes 171000
+shifted near-full columns 18199
+unshifted exclusions insufficient 8568
+tiny original deficit 2160

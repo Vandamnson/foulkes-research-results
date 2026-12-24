@@ -1,0 +1,4 @@
+independent sums 144
+relative truncations 144
+one rare frequency 48
+direct pair averages 72
