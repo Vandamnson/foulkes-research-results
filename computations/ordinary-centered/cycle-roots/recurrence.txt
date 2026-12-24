@@ -1,0 +1,11 @@
+attachments 2580
+collisions 646
+extra singleton 1713
+joins 412
+mixed 1137
+mixed singleton 173
+permutation entries 25533
+recurrences 378
+repeated lengths 1118
+splits 234
+struck singleton 1942

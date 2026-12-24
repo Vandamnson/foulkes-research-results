@@ -1,0 +1,6 @@
+Pieri vs power sums 361
+two nonempty shapes 324
+nonzero mixed terms 6534
+reconstructed Taylor coefficients 12960
+zero checks beyond degree 1780
+nonzero positive-degree logs 7554

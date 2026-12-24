@@ -1,0 +1,6 @@
+weak hit sites 13101
+height inequalities 12
+later exponent inequalities 24
+changed if inverse shift used 10
+large exterior maximum 8
+missing count inequalities 12

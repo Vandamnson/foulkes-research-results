@@ -1,0 +1,4 @@
+cutoff and two choices of exponent 5
+sigma/d 1000000 coarse=7 cycles=7 moments=9 directions=7 integrals=12
+sigma/d 1000000000000 coarse=7 cycles=7 moments=9 directions=7 integrals=12
+sigma/d 1000000000000000000 coarse=7 cycles=7 moments=9 directions=7 integrals=12

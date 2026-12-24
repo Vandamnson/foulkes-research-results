@@ -1,0 +1,9 @@
+even maxima 500
+parity changes the maximum 150
+empty set strictly suboptimal 348
+bounded maximum 491
+linear term cancellations 500
+fixed-list comparisons 2000
+even branch 500
+unconstrained branch 1500
+large odd maximum 9
