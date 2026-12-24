@@ -1,0 +1,7 @@
+hook dimensions 148
+characters 5511
+negative characters 1659
+gamma identities 444
+nonzero top coefficient 432
+changed with t fixed at mean scale D 444
+moment bounds 3831

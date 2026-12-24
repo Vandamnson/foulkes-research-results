@@ -1,0 +1,4 @@
+nonzero phase vectors 416040
+invisible without next y level 120
+numerical chord comparisons 146340
+invisible without scalar shift 120

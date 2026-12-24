@@ -1,0 +1,6 @@
+recurrences 45
+permutation entries 38055
+attachments 78
+repeated lengths 19
+collisions 123
+collisions creating fixed points 40

@@ -1,0 +1,6 @@
+diagonal identities 3600
+shifted bounds 2688
+active term above old cap 480
+count changes 504
+cap products 2340
+negative pair before size restriction 1298

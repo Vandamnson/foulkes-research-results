@@ -1,0 +1,8 @@
+exact ordinary comparisons 1571
+positive multiplicity 884
+empty lower diagram 431
+four leading letters 903
+tied later leading rows 340
+tail area at least outer degree 75
+changed by dropping longer cycles 421
+negative after dropping longer cycles 16
