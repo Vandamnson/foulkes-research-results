@@ -1,0 +1,5 @@
+fixed index comparisons 576
+formal coefficients 1216
+nonzero fixed index comparisons 576
+wrong scalar sign changes coefficient 1152
+wrong spatial orientation changes value 576

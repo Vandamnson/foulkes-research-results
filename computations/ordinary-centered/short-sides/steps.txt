@@ -1,0 +1,14 @@
+a b 5 6 steps 49
+a b 5 7 steps 134
+a b 6 7 steps 88
+a b 6 8 steps 218
+a b 7 8 steps 133
+G positive and smaller than L 3
+ordinary comparisons 446
+positive G 502
+signed profile 2260
+step decrease 3
+steps 622
+strict ordinary comparisons 366
+trace comparisons 2488
+finite decrease a b input N d S R T G L initial final (5, 7, (19, 12, 2, 2), 7, 5, 26, 8, 25, 17, 18, 11, 25)

@@ -1,0 +1,5 @@
+Schur comparisons 7200
+changed by cap 3923
+nonempty tail corrections 24
+polynomial comparisons 160
+zero scalar 20
