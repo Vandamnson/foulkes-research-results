@@ -1,0 +1,14 @@
+size 2 character matches 2
+size 3 character matches 3
+size 4 character matches 10
+size 5 character matches 14
+size 6 character matches 44
+size 7 character matches 60
+size 8 character matches 154
+size 9 character matches 240
+size 10 character matches 504
+size 11 character matches 784
+size 12 character matches 1617
+size 13 character matches 2424
+size 14 character matches 4590
+total 10446 nonzero 6046 determinant terms 26431

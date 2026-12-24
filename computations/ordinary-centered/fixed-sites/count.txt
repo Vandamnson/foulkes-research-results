@@ -1,0 +1,6 @@
+n 6 models 12 max parity ratio 0.07200877 max second difference ratio 0.4335329
+n 12 models 12 max parity ratio 0.04219476 max second difference ratio 0.2368705
+n 24 models 12 max parity ratio 0.02099229 max second difference ratio 0.1151392
+n 48 models 12 max parity ratio 0.007884673 max second difference ratio 0.04669115
+coefficient identities 2208
+model count 48

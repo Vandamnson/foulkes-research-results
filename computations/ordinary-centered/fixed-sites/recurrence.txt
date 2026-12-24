@@ -1,0 +1,8 @@
+attachments 699
+collisions 444
+collisions creating fixed points 172
+mixed 199
+mixed singleton 120
+permutation entries 96883
+recurrences 219
+repeated lengths 66

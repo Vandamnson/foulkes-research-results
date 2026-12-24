@@ -1,0 +1,14 @@
+n c base k 4 5 0 1 ordinary 105
+n c base k 5 5 0 1 ordinary 270
+n c base k 5 5 0 2 ordinary 297
+n c base k 6 5 0 2 ordinary 476
+n c base k 5 5 2 2 ordinary 250
+n c base k 6 5 2 2 ordinary 525
+n c base k 5 6 4 2 ordinary 133
+both colors 295
+ordinary 2056
+ordinary positive 1539
+positive gain 354
+signed profile 1681
+unit removed 485
+signed gain example, n c k lambda gain factorial profile 4 5 1 (16, 4) 1 (23, -12, 18, -20, 15)

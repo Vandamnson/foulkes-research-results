@@ -1,0 +1,9 @@
+decrease in grouped step 250
+decrease in ordinary adjacent step 0
+negative shifted exponent 344
+positive cap change 949
+positive gain at negative exponent 159
+positive outer gain 1130
+shift changes lookup 1308
+steps 1342
+finite decrease n c e tail S R T G L (5, 5, 3, (7, 6), 9, 3, 8, 5, 6)
