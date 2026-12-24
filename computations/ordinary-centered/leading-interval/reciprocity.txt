@@ -1,0 +1,13 @@
+outer inner base 5 4 1 matches 82
+outer inner base 5 5 1 matches 88
+outer inner base 6 4 1 matches 166
+outer inner base 5 5 3 matches 40
+outer inner base 6 5 3 matches 36
+equal last two leading rows 214
+negative residual 109
+nonzero away from first summand 733
+nonzero ordered residual 1681
+nonzero residual 1818
+two colors 31
+unit removed 106
+values 412

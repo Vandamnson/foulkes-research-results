@@ -1,0 +1,3 @@
+reverse path sums 1106
+partial trace matrix entries 3790 nonzero off diagonal 2348
+overlapping projections 28

@@ -1,0 +1,10 @@
+level 3 base (5, 3, 1, 1) counts at n and n+1 7 3
+level 4 base (7, 7, 2, 1) counts at n and n+1 49 12
+level 6 base (12, 21, 3, 3) counts at n and n+1 812 49
+level 8 base (20, 45, 10, 5) counts at n and n+1 427789 3681
+level 10 base (28, 78, 12, 12) counts at n and n+1 6741848 15240
+level 12 base (36, 125, 19, 14) counts at n and n+1 902375598 505711
+level 14 base (60, 230, 40, 40) counts at n and n+1 2512566007176 67963852
+level 16 base (60, 275, 35, 35) counts at n and n+1 3529046404233 112057945
+level 18 base (70, 365, 50, 35) counts at n and n+1 663896275388783 5952653398
+coefficients 200 tied 108 direct subset controls 18

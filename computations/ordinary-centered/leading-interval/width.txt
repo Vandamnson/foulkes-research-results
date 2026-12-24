@@ -1,0 +1,6 @@
+all positive parts in row 480
+at least one price above one 148
+centered cube bounds 812
+certificate at most R 234
+high width partitions 588 below integral lower bound 294
+prefix tests 1176 last-row sums 318570

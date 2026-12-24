@@ -1,0 +1,9 @@
+price comparisons 234 equal on restricted sum 57
+prefix products 18
+T 4 n 320 width increment 17 relative excess at most 1/16
+T 8 n 30720 width increment 175 relative excess at most 1/512
+T 12 n 1490944 width increment 1221 relative excess at most 1/12288
+T 20 n 1614807040 width increment 40184 relative excess at most 1/5242880
+T 30 n 5325759447040 width increment 2307760 relative excess at most 1/8053063680
+T 60 n 43603491304230952632320 width increment 208814490168 relative excess at most 1/17293822569102704640
+T 100 n 217655608059186988236983940363059200 width increment 466535752176815478 relative excess at most 1/31691265005705735037417580134400

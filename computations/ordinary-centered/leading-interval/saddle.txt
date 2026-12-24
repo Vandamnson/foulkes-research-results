@@ -1,0 +1,9 @@
+level 6 extra site 0 w 3.7917 exact / Gaussian 0.42823
+level 6 extra site 1 w 6.5829 exact / Gaussian 0.41188
+level 10 extra site 0 w 6.5150 exact / Gaussian 0.63817
+level 10 extra site 1 w 9.9463 exact / Gaussian 0.60895
+level 14 extra site 0 w 10.3192 exact / Gaussian 0.75955
+level 14 extra site 1 w 15.1010 exact / Gaussian 0.73085
+level 16 extra site 0 w 10.0955 exact / Gaussian 0.76274
+level 16 extra site 1 w 14.7279 exact / Gaussian 0.72568
+stationary points at shifted ties 8

@@ -1,0 +1,11 @@
+n f t 5 5 4 matches 168
+n f t 5 6 4 matches 188
+n f t 6 5 4 matches 446
+n f t 6 6 4 matches 446
+n f t 6 5 5 matches 108
+multiple ties 407
+odd base 543
+omitting within-block roots changes value 1021
+positive 498
+total 1356
+two columns 259
