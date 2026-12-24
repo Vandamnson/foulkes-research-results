@@ -1,0 +1,6 @@
+integral masses and exact LP optima 528 sharp lower bounds 100
+later prices (1, 2) H 95 exact first moment 200 center 495/2
+later prices (3, 5, 7) H 184 exact first moment 845 center 937
+later prices (2, 2, 3, 5) H 310 exact first moment 781 center 936
+later prices (4, 6, 7, 9, 9) H 495 exact first moment 2535 center 5565/2
+checked concentration factors for successive masses

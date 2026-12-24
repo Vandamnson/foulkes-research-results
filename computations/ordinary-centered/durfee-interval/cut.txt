@@ -1,0 +1,7 @@
+area above cut 252
+both dimensions above half cut 162
+changed leading rank 186
+inputs 360
+maximum retained columns 171
+maximum retained rows 257
+odd cuts 354

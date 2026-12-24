@@ -1,0 +1,8 @@
+domain x >= 100000 and y = 1/1000000000
+cut 6 strict comparisons
+transform 7 strict comparisons
+small diagrams 7 strict comparisons
+stationarity 11 strict comparisons
+alternation 6 strict comparisons
+total 37
+square exponent 1/40000000000000000000 and rank exponent with arbitrary gap and base 1/1200000000000000000000000000000000

@@ -1,0 +1,4 @@
+price and shape tests [('cutoff', 517), ('first gap', 297), ('fractional', 36), ('interior', 328), ('negative', 1035), ('positive saturated', 117), ('raw failed', 27), ('saturated', 255)]
+distinct cycle calculations 1162
+strict inequalities at E=a-H+1 134 cancelled 10
+first a b mu prices S T (3, 4, (3, 2), ('1', '1'), 0, 1)

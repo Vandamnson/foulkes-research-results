@@ -1,0 +1,12 @@
+15 enumerated examples agree with the sums
+k 4 bits of H 10 relative excess < 2^-9
+k 5 bits of H 15 relative excess < 2^-14
+k 6 bits of H 25 relative excess < 2^-24
+k 7 bits of H 43 relative excess < 2^-42
+k 8 bits of H 77 relative excess < 2^-76
+k 9 bits of H 143 relative excess < 2^-142
+k 10 bits of H 273 relative excess < 2^-272
+k 11 bits of H 531 relative excess < 2^-530
+k 12 bits of H 1045 relative excess < 2^-1044
+k 13 bits of H 2071 relative excess < 2^-2070
+k 14 bits of H 4121 relative excess < 2^-4120

@@ -1,0 +1,7 @@
+m H rows2,3 common gap_at_r=m-2 8 39 (100, 94) 2 7
+m H rows2,3 common gap_at_r=m-2 12 81 (310, 300) 2 14
+m H rows2,3 common gap_at_r=m-2 24 303 (2348, 2326) 4 52
+m H rows2,3 common gap_at_r=m-2 50 1278 (20925, 20877) 9 217
+m H rows2,3 common gap_at_r=m-2 100 5053 (166850, 166752) 17 850
+m H rows2,3 common gap_at_r=m-2 160 12883 (682960, 682802) 27 2160
+checked m=8..160 inclusive, five gap evaluations per m

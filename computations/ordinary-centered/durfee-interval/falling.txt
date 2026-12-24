@@ -1,0 +1,11 @@
+15 full determinant identities, low-degree checks 57 changed tails 57
+n 8 multipliers 2 3 relative errors content, flat 0.114078 0.120552
+n 16 multipliers 2 3 relative errors content, flat 0.0610369 0.13576
+n 32 multipliers 2 3 relative errors content, flat 0.0316092 0.143185
+n 64 multipliers 2 3 relative errors content, flat 0.01609 0.146852
+n 128 multipliers 2 3 relative errors content, flat 0.00811806 0.148674
+n 8 multipliers 2 2 relative errors content, flat 0.163296 0.161707
+n 16 multipliers 2 2 relative errors content, flat 0.0888662 0.184966
+n 32 multipliers 2 2 relative errors content, flat 0.0464426 0.196566
+n 64 multipliers 2 2 relative errors content, flat 0.0237529 0.202351
+n 128 multipliers 2 2 relative errors content, flat 0.0120133 0.20524

@@ -1,0 +1,3 @@
+projected hull versus independent box prices 405 nonintegral optima 26
+ordinary pairs 478 below threshold 173 later 170
+first feasible with zero source 20 with strict inequality 57

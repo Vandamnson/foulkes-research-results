@@ -1,0 +1,7 @@
+d 1 input and output support sizes [(3, 6), (5, 10), (2, 4), (3, 6)]
+d 2 input and output support sizes [(8, 16), (15, 30), (4, 8), (9, 18)]
+d 3 input and output support sizes [(17, 34), (35, 70), (8, 16), (27, 54)]
+d 4 input and output support sizes [(31, 62), (70, 140), (16, 32), (76, 152)]
+d 5 input and output support sizes [(51, 102), (126, 252), (32, 64), (192, 384)]
+d 6 input and output support sizes [(78, 156), (210, 420), (64, 128), (435, 870)]
+geometric identities through dimension 256

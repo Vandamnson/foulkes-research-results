@@ -1,0 +1,7 @@
+later axes 1 strict matrix bounds in dimensions [3, 6, 14, 34]
+later axes 3 strict matrix bounds in dimensions [5, 8, 16, 36]
+later axes 5 strict matrix bounds in dimensions [7, 10, 18, 38]
+later axes 7 strict matrix bounds in dimensions [9, 12, 20, 40]
+axes 64 zero vector weight fraction 2^-64 fraction below or at 3t > 999/1000
+axes 256 zero vector weight fraction 2^-256 fraction below or at 3t > 999/1000
+axes 1024 zero vector weight fraction 2^-1024 fraction below or at 3t > 999/1000

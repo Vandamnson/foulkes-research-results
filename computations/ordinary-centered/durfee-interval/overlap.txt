@@ -1,0 +1,4 @@
+sizes 3 0 coefficients 6 ordered pairs 64 overlap and site corrections both necessary
+sizes 3 1 coefficients 6 ordered pairs 256 overlap and site corrections both necessary
+sizes 4 0 coefficients 24 ordered pairs 256 overlap and site corrections both necessary
+sizes 3 2 coefficients 12 ordered pairs 1024 overlap and site corrections both necessary

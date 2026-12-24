@@ -1,0 +1,16 @@
+exact two-sided thinning bounds 900
+mean 1/4 m 10 log D - m H + (log m)/2 0.38795
+mean 1/4 m 50 log D - m H + (log m)/2 0.48184
+mean 1/4 m 100 log D - m H + (log m)/2 0.45339
+mean 1/4 m 500 log D - m H + (log m)/2 0.46313
+mean 1/4 m 1000 log D - m H + (log m)/2 0.46436
+mean 1 m 10 log D - m H + (log m)/2 0.30689
+mean 1 m 50 log D - m H + (log m)/2 0.38645
+mean 1 m 100 log D - m H + (log m)/2 0.39734
+mean 1 m 500 log D - m H + (log m)/2 0.40622
+mean 1 m 1000 log D - m H + (log m)/2 0.40734
+mean 3/2 m 10 log D - m H + (log m)/2 0.29899
+mean 3/2 m 50 log D - m H + (log m)/2 0.37731
+mean 3/2 m 100 log D - m H + (log m)/2 0.38801
+mean 3/2 m 500 log D - m H + (log m)/2 0.39674
+mean 3/2 m 1000 log D - m H + (log m)/2 0.39784

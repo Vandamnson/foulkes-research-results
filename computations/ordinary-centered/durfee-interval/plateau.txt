@@ -1,0 +1,8 @@
+below 414
+clipped by ordering 63
+equal interval 570
+nonintegral 1
+nonzero equal 510
+right endpoint 302
+strict at endpoint 224
+thresholds 112
