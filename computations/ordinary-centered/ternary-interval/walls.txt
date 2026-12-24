@@ -1,0 +1,6 @@
+rank 2 worst relative errors at 120, 480, 1920 0.040854 0.010365 0.002601
+rank 3 worst relative errors at 120, 480, 1920 0.175479 0.046857 0.011912
+rank 4 worst relative errors at 120, 480, 1920 0.407332 0.121495 0.031798
+rank 5 worst relative errors at 120, 480, 1920 0.668247 0.238114 0.065531
+rank 6 worst relative errors at 120, 480, 1920 0.865580 0.388760 0.115346
+exact alternant and hook-content matches 75

@@ -1,0 +1,5 @@
+X 4 max derivative difference 2.8165, count shift 9987.87, negative log mass 10.2103
+X 16 max derivative difference 4.8699, count shift 9962.47, negative log mass 10.2103
+X 64 max derivative difference 5.8317, count shift 9880.51, negative log mass 10.2103
+X 256 max derivative difference 5.9025, count shift 65017.66, negative log mass 12.0903
+floating point trials 252

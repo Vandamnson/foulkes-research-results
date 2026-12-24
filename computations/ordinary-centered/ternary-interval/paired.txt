@@ -1,0 +1,14 @@
+a b 4 5 representations 44
+a b 4 6 representations 44
+a b 5 6 representations 210
+a b 5 7 representations 210
+base zero 256
+decreasing first step 0
+distinct (a,b,tail) 140
+drop two 254
+equal first step 129
+growing deficit 252
+paths 508
+positive original 249
+strict final comparison 406
+strict first step 379

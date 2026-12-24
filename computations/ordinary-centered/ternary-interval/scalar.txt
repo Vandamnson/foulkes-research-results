@@ -1,0 +1,6 @@
+principal vs tableaux 468
+cap ratios 1632
+lower bounds 1632
+paired increments 234
+controls at r = F + 1 18
+controls with r > F + 1 117

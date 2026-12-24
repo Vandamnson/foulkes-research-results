@@ -1,0 +1,17 @@
+n f 4 6 matches 78
+n f 5 5 matches 229
+n f 5 6 matches 240
+n f 6 5 matches 366
+n f 6 6 matches 366
+base 0 634
+base 1 454
+base 2 191
+both small colors 129
+changed with diagonal 339
+changed with no-leading 1246
+columns 2 798
+columns 3 481
+positive 804
+three distinct heights 30
+tied heights 1028
+values 1279

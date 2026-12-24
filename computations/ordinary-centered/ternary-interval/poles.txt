@@ -1,0 +1,4 @@
+n degree 4 6 crossings 57
+n degree 5 5 crossings 150
+n degree 5 6 crossings 150
+individual crossings 357 nonzero parts 347
