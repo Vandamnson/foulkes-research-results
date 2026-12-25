@@ -1,0 +1,8 @@
+deficit 0 direction 0 terms before 43 raised 22 after 87 scalar 243
+deficit 0 direction 1 terms before 36 raised 0 after 36 scalar 243
+deficit 0 direction 2 terms before 43 raised 22 after 87 scalar 243
+deficit 1 direction 0 terms before 1019 raised 461 after 1842 scalar 243
+deficit 1 direction 1 terms before 1030 raised 599 after 2184 scalar 243
+deficit 1 direction 2 terms before 1030 raised 599 after 2184 scalar 243
+nontrivial projections 5
+two later positions, terms 606 375 0 1337 scalar 11664

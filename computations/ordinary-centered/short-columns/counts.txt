@@ -1,0 +1,5 @@
+18018 profiles and column degree checks
+d 25 i 10 bits of a 629 H/a dL/a 0.090909091 2.2727273
+d 101 i 22 bits of a 10206 H/a dL/a 0.043478261 4.3913043
+d 401 i 42 bits of a 160807 H/a dL/a 0.023255814 9.3255814
+d 1001 i 64 bits of a 1002008 H/a dL/a 0.015384615 15.4
