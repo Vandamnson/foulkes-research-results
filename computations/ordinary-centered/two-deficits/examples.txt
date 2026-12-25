@@ -1,0 +1,5 @@
+a 8 E 0 L 3 retained sites 7 independent quadratics 0 value 7413
+a 18 E 0 L 5 retained sites 17 independent quadratics 0 value 311
+a 18 E 2 L 5 retained sites 17 independent quadratics 0 value 7057
+a 18 E 0 L 5 retained sites 14 independent quadratics 3 value 9984
+a 24 E 0 L 6 retained sites 16 independent quadratics 7 value 9396

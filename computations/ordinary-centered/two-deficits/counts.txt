@@ -1,0 +1,11 @@
+a b 4 5 excess (10,) additional deficits () S T 1 1
+a b 6 7 excess (14,) additional deficits () S T 3 11
+a b 8 9 excess (18,) additional deficits () S T 6 197
+a b 10 11 excess (22,) additional deficits () S T 0 1491
+a b 5 7 excess (14,) additional deficits () S T 2 4
+a b 4 5 excess (11,) additional deficits (1,) S T 2 2
+a b 6 7 excess (15,) additional deficits (1,) S T 12 31
+a b 6 7 excess (16,) additional deficits (2,) S T 19 47
+a b 6 7 excess (10, 4) additional deficits () S T 50 146
+a b 6 7 excess (10, 5) additional deficits (1,) S T 133 359
+a b 6 7 excess (10, 6) additional deficits (2,) S T 179 470

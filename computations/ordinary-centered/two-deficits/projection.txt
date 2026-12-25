@@ -1,0 +1,5 @@
+W degree 2 input power 3 retained 2 determinant power 1 rank before quotient 2
+W degree 4 input power 5 retained 3 determinant power 2 rank before quotient 3
+W degree 6 input power 7 retained 4 determinant power 3 rank before quotient 4
+W degree 8 input power 9 retained 5 determinant power 4 rank before quotient 5
+W degree 10 input power 11 retained 6 determinant power 5 rank before quotient 6

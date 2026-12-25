@@ -1,0 +1,5 @@
+E aux additional 0 0 0 columns 40 signed 35 recovery 10 stacked 35
+E aux additional 1 0 1 columns 300 signed 290 recovery 68 stacked 290
+E aux additional 0 1 0 columns 82 signed 68 recovery 20 stacked 68
+E aux additional 1 1 0 columns 214 signed 186 recovery 40 stacked 186
+E aux additional 2 1 1 columns 998 signed 956 recovery 174 stacked 956

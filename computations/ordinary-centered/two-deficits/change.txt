@@ -1,0 +1,5 @@
+general cubic translations 96
+binary matrix 1 3 2 quartic 1176 new component zero
+binary matrix -2 2 5 quartic 4704 new component zero
+binary matrix 1 0 1 quartic 24 new component zero
+binary matrix 4 -3 0 quartic 1944 new component zero

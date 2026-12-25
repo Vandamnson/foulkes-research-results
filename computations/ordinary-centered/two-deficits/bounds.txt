@@ -1,0 +1,3 @@
+endpoints 635850 attaining H 77652 t=E=0 16434 largest gap 100
+example a 200000 L 632 E 0 required b 93075
+example a 200000 L 632 E 2 required b 93267

@@ -1,0 +1,9 @@
+sites y W excess 5 1 0 0 relations 0 restriction 5 total 5
+sites y W excess 5 1 0 1 relations 6 restriction 19 total 25
+sites y W excess 6 1 0 0 relations 0 restriction 6 total 6
+sites y W excess 6 1 0 1 relations 7 restriction 29 total 36
+sites y W excess 7 1 1 0 relations 0 restriction 49 total 49
+sites y W excess 7 1 1 1 relations 63 restriction 280 total 343
+sites y W excess 8 1 1 0 relations 0 restriction 64 total 64
+sites y W excess 8 1 1 1 relations 80 restriction 432 total 512
+two sites, one missing dimension at excess zero

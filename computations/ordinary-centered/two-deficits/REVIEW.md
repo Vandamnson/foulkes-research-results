@@ -1,0 +1,29 @@
+# Internal review
+
+This is a self-review of [the comparison](Proof.md) and [the projection lemma](Projection.md). The argument depends on the mixed character and the binary contraction proofs cited there. Independent mathematical review and formal verification remain pending.
+
+## Separation on the quotient
+
+* The ideal in Lemma 2 uses powers of the column ideals in the $X$ variables only. Equal site degrees are imposed later. The truncated Koszul argument must count exterior symbols from the extra rows in the total $W$ degree. With this grading the length is at most $2L+E$, even if there are many more relations. There are still at least $L+s+2$ unrestricted sites at the last step.
+* On extracting the largest pair, one imposes relations on the other sites while regarding each specified singleton as a coefficient. Only after writing the expression with positive multipliers of degree at least two does one restore the omitted terms. Restoring an empty site can increase the number of singletons, but it decreases the first index of the pair. This explains the order of the filtration.
+* The [ideal test](ideals.py) uses one $X$ letter. At site difference zero the variables are then the products $Y_{ji}X_i$. One can eliminate their last column directly. The two computed ranks are lower bounds over the rationals by reduction modulo 10009. The image of the relation matrix lies in the kernel of the restriction matrix. The ranks sum to the whole dimension in all eight tests and hence certify equality there. The inherited elimination routine is [here](../cubic-projection/quotient.py).
+
+## Nonzero restrictions
+
+The first proof of (7) solves for $Y$ on the pivots, charging two extra degrees for each pivot after the nonpivot degrees are divided out. The binary proof fixes $Y$ and solves for the scalings of $X$ instead. At $t=0$ it must keep a free scalar in order to keep a nonzero point with full pivot rank. This costs one additional column, accounted for in $(\Delta-1)_+$. A test on the target then uses simultaneous orders two and one at the selected singletons and quadratics. Distinct site sets cannot contribute at that order unless they give exactly the specified degrees.
+
+In the positive examples the mixed highest conditions are checked before restriction. The open condition for the independence of the powers is established by grouping equal coefficient columns in blocks of size at least three. This particular point need not make the minors in (10) nonzero. The argument uses the intersection of finitely many dense open sets. [The direct calculations](examples.py) evaluate the alternating sum on the equations modulo a prime. The values after removing columns are coefficients after division by the common product of squares. They give nonzero rational functions on a chart with nonzero pivot determinant, which also certifies nonvanishing in characteristic zero.
+
+## How the projection can lose information
+
+At gap one, alternating the same new letter in both empty sites gives zero. In (8) the sum of the degree weights in the ordinary sites is $4+E-\Delta$, which can itself be zero. Including the auxiliary term brings the sum to $4+E$. The derivative must act before column restriction. Euler's identity is then an identity on each unrestricted summand and can be evaluated on the equations.
+
+The test in (9) only needs to recover the multiplication map. The exact rational [rank calculations](recovery.py) treat the auxiliary and ordinary moves together, including the possibility of cancellation between them. A matrix for the signed average is stacked vertically with a matrix for recovery. Equality of the ranks is equivalent to inclusion of kernels. In the largest example the signed kernel has dimension 42. None of these ranks asserts injectivity of an arbitrary signed average.
+
+The proof of the projection lemma uses the opposite substitutions on **functionals**. Three details are particularly important to check independently.
+
+1. The enlargement by $j$ quadratic factors of positive $W$ degree charges $j$ to the parameter $h$. Once the total $W$ degree is fixed, the two enlarged binary degrees are exactly $2(h+j)$, regardless of where the $W$ letters occur. The signed hypothesis is needed on the enlarged domain, including arbitrary further independent quadratics.
+2. The reserved discriminant powers are obtained before extracting a multilinear part. Projection onto the substitution invariants can lower the divisibility. After ordering the Lie operators, only the leftmost raising operations can reduce the exponent, and their number is at most $E$. In [the finite check](projection.py), the input is $(ad-b^2)^m f^j$ in the upper triangular coordinates $a,b,c,d,e,f$ of a symmetric three by three matrix $S$. The test certifies the projection is proportional to $(ad-b^2)^{m-j}\det(S)^j$ by rational ranks. In particular some of the original power really is used.
+3. In (P8) the differential of the invariant gives a left inverse to the translation action on the component with one added letter. The denominator count applies to the entire list of inputs together. On the restricted products the normalizing substitution vanishes on every new $z$ letter, so it intertwines both the transfer and recovery maps. [The quartic calculation](change.py) checks the translation identity directly by differentiating the four-vertex contraction, including on nonsingular binary inputs.
+
+The [ordinary counts](counts.py) call the [Newton routine](../cubic-projection/counts.py) at small parameters. They are separate from the projection tests. Their upper and lower multiplicities do not establish an unbounded comparison. The [size tests](bounds.py) check the inequalities at selected endpoints and the numerical examples. The general proof uses the stated inequalities symbolically.
