@@ -1,0 +1,10 @@
+u 3 rectangle width 1 source 1
+u 4 rectangle width 3 source 5
+u 5 rectangle width 5 source 28
+u 6 rectangle width 7 source 190
+a b r 7 8 2 complement (9, 9, 3) source 1
+a b r 7 8 2 complement (11, 7, 2, 1) source 1
+a b r 9 10 2 complement (13, 13, 1) source 0
+a b r 10 12 2 complement (15, 15) source 0
+a b r 11 12 2 complement (15, 15, 1, 1, 1) source 0
+a b r 18 19 3 complement (23, 23, 23, 3) source 1

@@ -1,0 +1,5 @@
+full wedge, nine contractions at a frame, remaining factors 6 signed coefficient 64
+order 0 terms 43 difference terms 18 first discrepancy 1
+order 1 terms 55 difference terms 21 first discrepancy 2
+order 2 terms 43 difference terms 18 first discrepancy 3
+order 3 terms 55 difference terms 21 first discrepancy 4

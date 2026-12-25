@@ -1,0 +1,5 @@
+d 3 pivot ranks 3 3 3 3 1 9
+generators 272 operator pairs 253 nonzero commutators 1926
+d 4 pivot ranks 3 4 4 3 1 12
+d 5 pivot ranks 3 5 5 3 1 15
+d 6 pivot ranks 3 6 6 3 1 18
