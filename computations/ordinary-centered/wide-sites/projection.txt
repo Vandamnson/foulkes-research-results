@@ -1,0 +1,11 @@
+d=4 H=9 E=3 terms=944 L=512 squared errors 0.0257103 -> 5.54191e-05
+d=5 H=11 E=4 terms=1256 L=800 squared errors 0.0103445 -> 1.10477e-05
+d=6 H=13 E=5 terms=1680 L=1152 squared errors 0.0139385 -> 9.25616e-06
+d=8 H=17 E=7 terms=2688 L=2048 squared errors 0.0168396 -> 6.05206e-06
+d=10 H=21 E=9 terms=3840 L=3200 squared errors 0.0145397 -> 3.51861e-06
+d=12 H=25 E=11 terms=5184 L=4608 squared errors 0.0125638 -> 2.29038e-06
+d 4 equal column degree 1606 normalized determinant pairing 1.006260184
+d 6 equal column degree 5912 normalized determinant pairing 1.004926527
+d 8 equal column degree 14626 normalized determinant pairing 1.001780700
+d 10 equal column degree 29312 normalized determinant pairing 1.001092859
+d 12 equal column degree 51530 normalized determinant pairing 1.000737964

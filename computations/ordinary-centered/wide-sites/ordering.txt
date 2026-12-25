@@ -1,0 +1,10 @@
+k=2 d=5 projective exclusions=480 survivors=1
+k=3 d=6 projective exclusions=3600 survivors=1
+k=4 d=7 projective exclusions=30240 survivors=1
+k=5 d=8 projective exclusions=282240 survivors=1
+d=4 digit survivors=1 extra subsets checked=15
+d=5 digit survivors=1 extra subsets checked=31
+d=6 digit survivors=1 extra subsets checked=63
+d=7 digit survivors=1 extra subsets checked=127
+d=8 digit survivors=1 extra subsets checked=255
+allocation bounds and grouped completions verified on 4800 samples each

@@ -1,0 +1,6 @@
+d 2 before insertion 305 terms, replacement error killed by reserved ideal
+after insertion 78 terms
+after all first-row core contractions 3242 terms, joint kernel checked
+d 3 two later rows 540 terms, 12 operators checked
+d 3 before insertion 1524 terms, replacement error killed by reserved ideal
+623 single-letter projections checked exactly

@@ -1,0 +1,8 @@
+d ranks checked
+23 736
+32 1024
+61 1952
+128 4096
+129 4128
+1400 normal weight shifts, 2900 first-row complement identities
+13860 reservations and defect shifts, dimensions 128 through 512
