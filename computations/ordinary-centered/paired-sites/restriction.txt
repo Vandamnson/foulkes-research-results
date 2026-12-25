@@ -1,0 +1,8 @@
+W=1 empty=2 linear=2 deficit=1 basis=24 kernel=6 drop=6 residual kernel=0
+W=1 empty=3 linear=3 deficit=2 basis=44 kernel=2 drop=20 residual kernel=0
+W=1 empty=3 linear=4 deficit=3 basis=40 kernel=4 drop=16 residual kernel=0
+W=1 empty=5 linear=2 deficit=2 basis=66 kernel=0 drop=42 residual kernel=0
+W=2 empty=1 linear=1 deficit=1 basis=14 kernel=0 drop=6 residual kernel=0
+W=2 empty=2 linear=2 deficit=1 basis=48 kernel=12 drop=12 residual kernel=0
+W=2 empty=2 linear=2 deficit=2 basis=102 kernel=0 drop=57 residual kernel=0
+W=2 empty=2 linear=3 deficit=2 basis=132 kernel=11 drop=51 residual kernel=0

@@ -1,0 +1,4 @@
+n 6 core (7, 5, 4, 0) h 2 states 407 coefficient 3
+n 15 core (18, 18, 18, 0) h 12 states 37184 coefficient 11
+n 16 core (18, 18, 18, 18) h 12 states 194426 coefficient 1431
+n 19 core (22, 22, 22, 2) h 15 states 248868 coefficient 569

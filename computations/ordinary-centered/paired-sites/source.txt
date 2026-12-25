@@ -1,0 +1,10 @@
+n 6 positive (7, 5, 4, 0) transpose 2 2 mixed and transposed 3
+n 7 positive (7, 6, 5, 1) transpose 3 2 mixed and transposed 8
+n 6 positive (6, 6, 4, 0) transpose 2 2 mixed and transposed 4
+n 7 positive (8, 6, 5, 1) transpose 3 3 mixed and transposed 7
+n 7 positive (9, 5, 4, 1) transpose 3 2 mixed and transposed 19
+n 7 positive (10, 5, 3, 2) transpose 3 3 mixed and transposed 11
+outside the row-count range, n=5 < 4+3, virtual value -1
+family a g E h 15 1 0 12 S 11
+family a g E h 19 1 2 15 S 569
+a=15 b=16 target 1431

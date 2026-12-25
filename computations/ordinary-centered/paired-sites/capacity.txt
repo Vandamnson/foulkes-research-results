@@ -1,0 +1,13 @@
+dimension 3 strings 5 missed 6 orbits 5
+dimension 4 strings 21 missed 22 orbits 14
+dimension 5 strings 84 missed 80 orbits 42
+dimension 6 strings 330 missed 296 orbits 132
+dimension 7 strings 1287 missed 1106 orbits 429
+dimension 8 strings 5005 missed 4166 orbits 1430
+dimension 9 strings 19448 missed 15792 orbits 4862
+core pairs 19701 least exponent margin 5
+5000 site, two row weights and residue checks
+family parameters only, a g E h 102 2 2 58
+family parameters only, a g E h 1201 1 24 617
+family parameters only, a g E h 10000 2 200 5106
+family parameters only, a g E h 50001 1 1000 25505
