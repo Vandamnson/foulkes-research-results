@@ -1,0 +1,7 @@
+anchors 729
+centralization by type 627
+directional insertions 173
+distinguished directional insertions 70
+distinguished hits 1223
+group algebra entries 21492
+site attachments 4878

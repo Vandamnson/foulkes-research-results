@@ -1,0 +1,8 @@
+distinct ordinary multiplicities 157
+both signs present 113
+crossing degrees compared 1358
+last degree nonzero 284
+negative summands 503
+orientation pairs 386
+positive totals 234
+zero totals with terms 113

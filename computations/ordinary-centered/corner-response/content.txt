@@ -1,0 +1,7 @@
+Schur specializations 414
+edge ratios 852
+negative content 378
+opposite-sign pairs 1421
+ordered corrected row and height pairs 6370
+ordinary raw width reaches row center 4671
+positive content 378

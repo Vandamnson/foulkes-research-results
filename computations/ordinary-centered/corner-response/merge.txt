@@ -1,0 +1,5 @@
+base and toggle identities 4500
+corrected tests 3192
+finite projected caps 1125
+nontrivial change 1125
+reclassified sizes 239

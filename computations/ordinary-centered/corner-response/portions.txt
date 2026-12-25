@@ -1,0 +1,6 @@
+chains 41390
+fully deleted 1798
+long and short removals 29674
+loss from earlier opposite strip 14430
+repeated orientations with successive losses 29410
+row-column intersection counted twice 31588

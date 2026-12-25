@@ -1,0 +1,6 @@
+cancelled powers tested 53824
+failures without the parity factor 3364
+forward 2744
+reverse 3984
+site monomials 6728
+zero derivatives 6728

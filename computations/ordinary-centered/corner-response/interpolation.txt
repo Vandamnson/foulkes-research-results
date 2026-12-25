@@ -1,0 +1,11 @@
+(12, 26, 4, (4, 3), 0) final z, ell 0.699337 0.84208
+(16, 32, 13, (7, 5), 0) final z, ell 0.69272 0.88416
+(13, 16, 6, (7, 2), 8) final z, ell 0.618577 0.975098
+(12, 9, 2, (3, 1), 0) final z, ell 0.863166 0.589646
+(12, 28, 10, (6, 5), 25) final z, ell 0.053985 1.118823
+(10, 10, 4, (6, 6), 1) final z, ell 0.467021 0.837824
+excess above one percent of count 22
+final radii above one tenth 5
+final radii below one tenth 1
+stationary points 78
+symmetric weight above half 22

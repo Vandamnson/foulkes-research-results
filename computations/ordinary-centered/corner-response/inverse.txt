@@ -1,0 +1,6 @@
+Pieri endpoints 11449
+bidegrees 7744
+both exhausted nonzero 225
+character insertions 255611
+nonzero mixed 4356
+shape pairs 361
