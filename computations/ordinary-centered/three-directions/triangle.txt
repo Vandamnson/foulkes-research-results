@@ -1,0 +1,8 @@
+a 2 direct 0 factorial sum 0
+a 4 direct 288 factorial sum 24
+a 6 direct -46080 factorial sum -384
+a 8 direct 52254720 factorial sum 31104
+a 10 direct -75246796800 factorial sum -2488320
+moment signs checked to k = 40
+a 8 complement coefficient 1993 direct lift 1713 mod 10009
+a 10 complement coefficient 8868 direct lift 9357 mod 10009

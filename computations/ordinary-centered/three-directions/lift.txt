@@ -1,0 +1,5 @@
+degree 6 outside 4 nonzero two equal 12 of 12
+degree 8 outside 7 nonzero two equal 12 of 12
+degree 10 outside 10 nonzero two equal 12 of 12
+degree 12 outside 13 nonzero two equal 12 of 12
+degree 14 outside 16 nonzero two equal 12 of 12

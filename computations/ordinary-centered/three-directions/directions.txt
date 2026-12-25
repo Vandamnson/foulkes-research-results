@@ -1,0 +1,14 @@
+even 4 triple kernel by wedge degree [2, 1, 1, 2]
+even 6 triple kernel by wedge degree [4, 6, 5, 5, 6, 4]
+even 8 triple kernel by wedge degree [6, 15, 21, 21, 21, 21, 15, 6]
+odd 3 wedge two 1 without the three directions 0
+odd 5 wedge two 4 without the three directions 3
+odd 7 wedge two 11 without the three directions 10
+interpolation dimension 2 sharp cases 1
+interpolation dimension 3 sharp cases 2
+interpolation dimension 4 sharp cases 3
+interpolation dimension 5 sharp cases 4
+interpolation dimension 6 sharp cases 5
+interpolation dimension 7 sharp cases 6
+interpolation dimension 8 sharp cases 7
+interpolation dimension 9 sharp cases 8

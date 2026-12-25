@@ -1,0 +1,19 @@
+6 12 [('exterior', 8), ('large', 1), ('pair', 1), ('single', 2)]
+8 45 [('exterior', 28), ('large', 3), ('pair', 2), ('short', 1), ('single', 11)]
+10 139 [('double', 1), ('exterior', 87), ('large', 7), ('pair', 4), ('short', 3), ('single', 37)]
+12 371 [('double', 3), ('exterior', 240), ('large', 13), ('pair', 7), ('short', 6), ('single', 102)]
+14 909 [('double', 8), ('exterior', 608), ('large', 23), ('pair', 12), ('short', 11), ('single', 247)]
+16 2073 [('double', 17), ('exterior', 1432), ('large', 38), ('pair', 19), ('short', 19), ('single', 548)]
+18 4480 [('double', 34), ('exterior', 3187), ('large', 61), ('pair', 30), ('short', 31), ('single', 1137)]
+20 9244 [('double', 62), ('exterior', 6755), ('large', 94), ('pair', 45), ('short', 49), ('single', 2239)]
+22 18370 [('double', 109), ('exterior', 13753), ('large', 142), ('pair', 67), ('short', 75), ('single', 4224)]
+24 35321 [('double', 182), ('exterior', 27030), ('large', 209), ('pair', 97), ('short', 112), ('single', 7691)]
+26 66033 [('double', 296), ('exterior', 51546), ('large', 303), ('pair', 139), ('short', 164), ('single', 13585)]
+28 120396 [('double', 466), ('exterior', 95691), ('large', 431), ('pair', 195), ('short', 236), ('single', 23377)]
+30 214740 [('double', 719), ('exterior', 173493), ('large', 606), ('pair', 272), ('short', 334), ('single', 39316)]
+profiles 472133 [('double', 1897), ('exterior', 373858), ('large', 1931), ('pair', 890), ('short', 1041), ('single', 92516)]
+endpoint 2710 outside 4060 second 2656711
+endpoint 6096 outside 9139 second 14547965
+endpoint 11534 outside 17296 second 54643594
+endpoint 86514 outside 129766 second 3389034209
+endpoint 669824 outside 1004731 second 213435732889

@@ -1,0 +1,2 @@
+a 8 alpha [5, 5, 4, 2, 0, 0] lower bound 2 first nonzero 2 jets mod 10009 [0, 0, 5991, 4497, 430, 8361, 1479, 2617, 7496]
+a 10 alpha [5, 5, 5, 5, 0, 0, 0, 0] lower bound 4 first nonzero 4 jets mod 10009 [0, 0, 0, 0, 8846, 2585, 4993, 8664, 3179, 7572, 768]

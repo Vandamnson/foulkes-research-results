@@ -1,0 +1,12 @@
+move 6 columns and rank 420
+move 8 columns and rank 2016
+move 10 columns and rank 6600
+degrees (3, 3, 3, 3) singletons 4 weight 4 columns 31 nullities 0 0
+degrees (3, 3, 3, 2) singletons 3 weight 4 columns 28 nullities 0 0
+degrees (3, 3, 3, 3) singletons 4 weight 5 columns 40 nullities 0 0
+degrees (3, 3, 3, 2) singletons 3 weight 5 columns 34 nullities 1 0
+degrees (3, 3, 3, 3) singletons 4 weight 6 columns 44 nullities 1 0
+degrees (3, 3, 3, 2) singletons 3 weight 6 columns 34 nullities 1 0
+degrees (4, 4, 4, 4, 3) singletons 4 weight 9 columns 313 nullities 1 0
+degrees (4, 4, 4, 4, 4) singletons 5 weight 10 columns 381 nullities 1 0
+degrees (5, 5, 5, 5, 5, 3) singletons 5 weight 8 columns 1056 nullities 0 0
