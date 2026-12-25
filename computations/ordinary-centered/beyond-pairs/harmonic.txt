@@ -1,0 +1,8 @@
+d k sites 3 4 1 projected terms 15
+d k sites 3 3 2 projected terms 9
+d k sites 3 2 2 projected terms 4
+d k sites 3 6 1 projected terms 63
+d k sites 4 4 1 projected terms 15
+d k sites 4 3 2 projected terms 9
+d k sites 4 2 2 projected terms 4
+d k sites 4 6 1 projected terms 63

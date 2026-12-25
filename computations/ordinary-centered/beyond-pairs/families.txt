@@ -1,0 +1,6 @@
+A k h minimum nonpair rate and two coefficients 300 241 60 4 59/79 20/79
+t 50 A k h minimum nonpair rate 14372512 14325235 47278 47222
+t 100 A k h minimum nonpair rate 111454912 111270385 184528 184472
+t 1050 A k h minimum nonpair rate 125400920512 125381028235 19892278 19892222
+positive Newton coefficients at t=50 [62322, 6075, 328, 8]
+3792 all remainders for illustrative period, including zero

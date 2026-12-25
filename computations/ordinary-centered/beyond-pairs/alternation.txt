@@ -1,0 +1,5 @@
+degrees [2, 2, 4] terms 20 highest checked
+degrees [4, 4] terms 20 highest checked
+degrees [2, 6] terms 6 highest checked
+degrees [2, 2, 2, 4] terms 120 highest checked
+two-block cubic evaluation 24
