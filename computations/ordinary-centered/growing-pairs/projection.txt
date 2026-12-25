@@ -1,0 +1,10 @@
+d 6 H 7 E 11 L 1152 terms 1732 squared errors 26.9318 -> 1.037e-06
+balanced d 6 column degree 5895 determinant ratio 1.001018676
+d 7 H 8 E 13 L 1568 terms 2154 squared errors 0.00241179 -> 6.98442e-07
+d 8 H 9 E 15 L 2048 terms 2576 squared errors 62.0727 -> 3.03186e-07
+balanced d 8 column degree 14533 determinant ratio 1.000550737
+d 9 H 10 E 17 L 2592 terms 3062 squared errors 0.0018948 -> 2.27483e-07
+d 10 H 11 E 19 L 3200 terms 3548 squared errors 93.8218 -> 1.18399e-07
+balanced d 10 column degree 29067 determinant ratio 1.000344139
+d 12 H 13 E 23 L 4608 terms 4648 squared errors 120.146 -> 5.53048e-08
+balanced d 12 column degree 51033 determinant ratio 1.000235193

@@ -1,0 +1,6 @@
+d 3 later inputs 12 terms and errors before reservation 324 142
+d 4 later inputs 12 terms and errors before reservation 420 178
+d 5 later inputs 12 terms and errors before reservation 516 214
+d 7 later inputs 12 terms and errors before reservation 708 286
+d 3 deficit inputs 2 terms and errors before reservation 828 1620
+d 4 deficit inputs 2 terms and errors before reservation 4176 10944
