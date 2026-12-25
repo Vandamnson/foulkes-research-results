@@ -1,0 +1,4 @@
+symmetric evaluation at 3
+columns 220 rank 220 rows 220 weights 55 maximum block 10
+ordered multiplication at 4
+columns 10000 rank 3375 rows 3375 weights 91 maximum block 120

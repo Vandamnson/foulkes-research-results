@@ -1,0 +1,9 @@
+a b 6 7 excess (12,) short (1, 1) S T 3 20
+a b 8 9 excess (16,) short (1, 1) S T 0 181
+a b 10 11 excess (20,) short (1, 1) S T 1 1296
+a b 4 5 excess (6, 3) short (1, 0) S T 1 1
+a b 6 7 excess (8, 4) short (1, 1) S T 20 153
+a b 5 7 excess (14,) short (0, 0) S T 2 4
+a b 6 7 excess (4, 4, 4) short (1, 1) S T 2 10
+a b 8 9 excess (5, 5, 4, 2) short (1, 1) S T 129 5751
+a b 10 11 excess (5, 5, 5, 5) short (1, 1) S T 201 61505

@@ -1,0 +1,7 @@
+g 1 p 0 {'lists': 60, 'columns': 1697, 'orbits': 1697}
+g 1 p 1 {'lists': 57, 'columns': 3414, 'orbits': 12950}
+g 2 p 0 {'lists': 63, 'columns': 3465, 'orbits': 3465}
+g 2 p 1 {'lists': 45, 'columns': 4110, 'orbits': 4110}
+g 3 p 0 {'lists': 7, 'columns': 71, 'orbits': 71}
+g 3 p 1 {'lists': 2, 'columns': 30, 'orbits': 30}
+trivial auxiliary and two degree-one marks: zero as expected

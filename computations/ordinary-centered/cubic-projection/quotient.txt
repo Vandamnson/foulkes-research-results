@@ -1,0 +1,6 @@
+a 6 balanced (21, 3, 18) adjacent (18, 3, 15) determinant (3, 0, 3)
+a 7 balanced (21, 2, 19) adjacent (18, 1, 17) determinant (3, 1, 2)
+a 8 balanced (13, 0, 13) adjacent (13, 0, 13) determinant (0, 0, 0)
+a 9 balanced (5, 0, 5) adjacent (4, 0, 4) determinant (1, 0, 1)
+a 10 balanced (1, 0, 1) adjacent (0, 0, 0) determinant (1, 0, 1)
+27 further weight spaces at L=1

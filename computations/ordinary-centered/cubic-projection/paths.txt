@@ -1,0 +1,6 @@
+traceless triples 19683 nonzero volume 11808
+123 132 231 321 sign 1
+123 132 321 231 sign 1
+123 231 132 321 sign 1
+123 312 231 123 sign 1
+quartic sign counts {-1: 0, 0: 1272, 1: 24}

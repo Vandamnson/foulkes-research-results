@@ -1,0 +1,4 @@
+degree lists 250600 attaining H 41970
+positive chart, sites 5 first order 5
+positive chart, sites 9 first order 15
+a 57000 excess length 338 required b 56913 actual b 57001
