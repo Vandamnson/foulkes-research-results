@@ -1,0 +1,10 @@
+n t 5 2 positive (4, 2, 1) tau (1, 1) basis 2 rational kernel 1 mixed 1
+n t 5 2 positive (4, 3, 1) tau (2, 1) basis 19 rational kernel 1 mixed 1
+n t 5 2 positive (5, 3, 1) tau (2, 2) basis 65 rational kernel 0 mixed 0
+n t 5 2 positive (5, 2, 2) tau (2, 2) basis 91 rational kernel 1 mixed 1
+n t 5 2 positive (5, 3, 1) tau (2, 1, 1) basis 144 rational kernel 3 mixed 3
+n t 5 2 positive (3, 3, 3) tau (2, 1, 1) basis 349 rational kernel 1 mixed 1
+n t 5 2 positive (7, 2, 1) tau (2, 2, 1) basis 231 rational kernel 2 mixed 2
+n t 5 2 positive (7, 3, 1) tau (2, 2, 2) basis 950 rational kernel 4 mixed 4
+n t 6 3 positive (7, 4, 2, 1) tau (1, 1) basis 145 rational kernel 3 mixed 3
+n t 6 3 positive (7, 6, 1, 1) tau (2, 1) basis 372 rational kernel 3 mixed 3

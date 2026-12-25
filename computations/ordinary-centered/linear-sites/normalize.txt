@@ -1,0 +1,8 @@
+core dimension 3
+sample 0 generators 206 selected B A C (9, 3, 3) order-sensitive 73 all six normalized results equal
+sample 1 generators 206 selected B A C (9, 3, 3) order-sensitive 72 all six normalized results equal
+sample 2 generators 206 selected B A C (9, 3, 3) order-sensitive 73 all six normalized results equal
+core dimension 2
+sample 0 generators 60 selected B A C (6, 2, 3) order-sensitive 22 all six normalized results equal
+sample 1 generators 60 selected B A C (6, 2, 3) order-sensitive 22 all six normalized results equal
+sample 2 generators 60 selected B A C (6, 2, 3) order-sensitive 22 all six normalized results equal

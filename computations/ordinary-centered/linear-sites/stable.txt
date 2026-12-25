@@ -1,0 +1,6 @@
+even and odd variable counts 22 24
+mixed comparisons 32
+a g E m S 101 1 12 39 199064406
+a g E m S 107 1 12 41 199064406
+a g E m S 103 1 4 37 19352
+a g E m S 104 2 4 38 33312

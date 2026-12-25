@@ -1,0 +1,6 @@
+balanced planes d=3 k 2 tangent rank 8
+balanced planes d=3 k 3 tangent rank 8
+sample d k 3 2 tangent rank 8 complement 8
+sample d k 3 3 tangent rank 8 complement 13
+sample d k 4 2 tangent rank 15 complement 51
+sample d k 4 4 tangent rank 15 complement 109

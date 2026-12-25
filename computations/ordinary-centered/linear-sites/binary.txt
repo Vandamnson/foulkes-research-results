@@ -1,0 +1,5 @@
+binary degree 2 invariant degree 2 terms 2 both derivatives zero
+binary degree 4 invariant degree 2 terms 3 both derivatives zero
+binary degree 4 invariant degree 3 terms 5 both derivatives zero
+budget and size tests 15500
+a=101 g=1 E=12 first-row weight 39, cost 39
