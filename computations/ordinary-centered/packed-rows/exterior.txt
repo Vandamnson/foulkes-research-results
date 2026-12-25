@@ -1,0 +1,6 @@
+h k q t colors 4 2 2 0 4 independent 150 terms 720
+h k q t colors 5 2 2 1 3 independent 126 terms 2835
+h k q t colors 6 2 3 0 3 independent 10 terms 405
+h k q t colors 9 4 2 1 3 independent 6 terms 2835
+mixed pieces (2, 1, 1) independent 150 terms 2880
+Fermat pivot evaluations and dimensions through d=32

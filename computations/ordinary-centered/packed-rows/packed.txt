@@ -1,0 +1,18 @@
+d L 2 1 terms 3 scalar 4
+d L 2 2 terms 3 scalar -36
+d L 2 3 terms 3 scalar -576
+d L 2 4 terms 3 scalar 14400
+d L 2 5 terms 3 scalar 518400
+d L 3 1 terms 4 scalar 27
+d L 3 2 terms 4 scalar -1728
+d L 3 3 terms 4 scalar -216000
+d L 3 4 terms 4 scalar 46656000
+d L 4 1 terms 5 scalar 256
+d L 4 2 terms 5 scalar 160000
+d L 4 3 terms 5 scalar 207360000
+two-letter block, L 1 scalar -27000
+two-letter block, L 1 scalar 0
+two-letter block, L 2 scalar -17280000
+two-letter block, L 2 scalar 0
+two-letter block, L 3 scalar 21600000000
+two-letter block, L 3 scalar 0

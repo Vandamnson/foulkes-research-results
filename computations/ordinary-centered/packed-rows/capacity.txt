@@ -1,0 +1,23 @@
+r d 2 4 linear dimension 3 chosen k 4
+r d 3 4 linear dimension 10 chosen k 12
+r d 4 5 linear dimension 35 chosen k 16
+r d 5 6 linear dimension 126 chosen k 18
+r d 6 7 linear dimension 462 chosen k 22
+r d 7 8 linear dimension 1716 chosen k 26
+r d 8 9 linear dimension 6435 chosen k 30
+r d 9 10 linear dimension 24310 chosen k 34
+r d 10 11 linear dimension 92378 chosen k 38
+r d 11 12 linear dimension 352716 chosen k 42
+r d 12 13 linear dimension 1352078 chosen k 46
+r d 13 14 linear dimension 5200300 chosen k 50
+r d 14 15 linear dimension 20058300 chosen k 54
+r d 15 16 linear dimension 77558760 chosen k 58
+r d 16 17 linear dimension 300540195 chosen k 64
+r d 17 18 linear dimension 1166803110 chosen k 68
+piece size, multiplicity and disjoint capacity checks 504
+L n a 4 36 75 first four excesses over a 0.18666667
+L n a 6 48 105 first four excesses over a 0.19047619
+L n a 40 252 615 first four excesses over a 0.19837398
+L n a 100 612 1515 first four excesses over a 0.19933993
+L n a 1000 6012 15015 first four excesses over a 0.19993340
+L n a 1000000 6000012 15000015 first four excesses over a 0.19999993
