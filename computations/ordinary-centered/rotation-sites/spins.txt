@@ -1,0 +1,21 @@
+two character methods agree through 60, first invariant degrees [2, 4, 6, 8, 10, 12, 14, 15, 16, 17, 18, 19]
+l 100 tail () through spin 5 fixed 947 least scaled multiplicity 0.00071333333
+l 100 tail (1,) through spin 5 fixed 4590 least scaled multiplicity 0.0045809091
+l 100 tail (2, 1, 1) through spin 5 fixed 78492 least scaled multiplicity 0.078492
+l 100 tail (4, 3, 2, 1) through spin 5 fixed 5857239 least scaled multiplicity 5.8414763
+l 100 tail (5, 4, 3, 2, 1, 1) through spin 5 fixed 5685308 least scaled multiplicity 5.6697131
+l 201 tail () through spin 10 fixed 5304 least scaled multiplicity 0.00065315363
+l 201 tail (1,) through spin 10 fixed 35520 least scaled multiplicity 0.0043650241
+l 201 tail (2, 1, 1) through spin 10 fixed 618858 least scaled multiplicity 0.075790238
+l 201 tail (4, 3, 2, 1) through spin 10 fixed 46616072 least scaled multiplicity 5.7257545
+l 201 tail (5, 4, 3, 2, 1, 1) through spin 10 fixed 45928881 least scaled multiplicity 5.6412069
+l 400 tail () through spin 20 fixed 48202 least scaled multiplicity 0.00069953125
+l 400 tail (1,) through spin 20 fixed 273360 least scaled multiplicity 0.004260654
+l 400 tail (2, 1, 1) through spin 20 fixed 4757717 least scaled multiplicity 0.07426852
+l 400 tail (4, 3, 2, 1) through spin 20 fixed 363120159 least scaled multiplicity 5.6594081
+l 400 tail (5, 4, 3, 2, 1, 1) through spin 20 fixed 360414788 least scaled multiplicity 5.6171735
+l 801 tail () through spin 40 fixed 351549 least scaled multiplicity 0.00068405074
+l 801 tail (1,) through spin 40 fixed 2168080 least scaled multiplicity 0.0042083675
+l 801 tail (2, 1, 1) through spin 40 fixed 37900433 least scaled multiplicity 0.073506554
+l 801 tail (4, 3, 2, 1) through spin 40 fixed 2897308952 least scaled multiplicity 5.6236245
+l 801 tail (5, 4, 3, 2, 1, 1) through spin 40 fixed 2886494721 least scaled multiplicity 5.6025999

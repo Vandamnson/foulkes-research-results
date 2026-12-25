@@ -1,0 +1,12 @@
+ternary dimensions and orbits through p=4096, double preimages 433
+extra columns (0, 0, 0, 0) labels 1 max multiplicity 1
+extra columns (2, 2, 2, 2) labels 53 max multiplicity 36
+extra columns (1, 0, 3, 2) labels 22 max multiplicity 7
+extra columns (4, 2, 3, 1) labels 89 max multiplicity 43
+bottom and core degree identities and reserve inequality with clearing cost
+L n a X 4 32 64 31 binary multiplicity before Pieri 6
+L n a X 6 46 94 47 binary multiplicity before Pieri 8
+L n a X 10 74 154 79 binary multiplicity before Pieri 13
+L n a X 20 144 304 159 binary multiplicity before Pieri 25
+L n a X 60 424 904 479 binary multiplicity before Pieri 71
+L n a X 100 704 1504 799 binary multiplicity before Pieri 118

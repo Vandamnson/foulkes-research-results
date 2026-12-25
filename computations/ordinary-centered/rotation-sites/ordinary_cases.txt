@@ -1,0 +1,12 @@
+a b r h E 4 5 2 1 0 lambda (14, 6) S T 2 2
+a b r h E 4 5 2 2 0 lambda (13, 7) S T 1 1
+a b r h E 4 5 2 2 0 lambda (12, 8) S T 2 2
+a b r h E 4 5 2 2 0 lambda (11, 9) S T 0 0
+a b r h E 4 5 2 2 0 lambda (11, 7, 2) S T 2 2
+a b r h E 4 5 2 2 0 lambda (10, 7, 2, 1) S T 1 2
+a b r h E 4 5 2 1 1 lambda (12, 5, 2, 1) S T 1 2
+a b r h E 6 7 2 3 0 lambda (14, 10, 10, 8) S T 17 51
+a b r h E 6 7 2 4 0 lambda (12, 10, 10, 10) S T 2 6
+a b r h E 6 7 2 3 1 lambda (16, 10, 9, 7) S T 52 153
+a b r h E 6 7 2 3 0 lambda (12, 12, 10, 8) S T 9 29
+a b r h E 6 7 2 3 0 lambda (13, 10, 10, 8, 1) S T 15 59

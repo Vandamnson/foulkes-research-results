@@ -1,0 +1,3 @@
+frame [[-2, 8, 14], [20, 10, 152], [250, -144, 1804]] invariants (28, 338, 380, 23604, -139816)
+Jacobian by coordinate [[14, 368, 368, 50992], [12, 324, 292, 76952], [0, 24, -140, 16672], [18, 420, 808, 49664]] determinant 40267008
+degree estimates at the proposed onset through tail size 252

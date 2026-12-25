@@ -1,0 +1,3 @@
+ten cubic corrections, rank seven, trace projection and all kernels
+packed terms 9 theta-zero terms 3 after second test 1 product at first order 3
+two residual counts at one row weight, summed evaluation rank two at both orders

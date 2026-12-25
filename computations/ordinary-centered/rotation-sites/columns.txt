@@ -1,0 +1,8 @@
+d i n k q 6 1 5 1 3 input 6 threshold 3 required 6 rank 6
+d i n k q 4 2 3 1 2 input 56 threshold 3 required 6 rank 56
+d i n k q 6 2 3 2 2 input 680 threshold 5 required 1 rank 190
+d i n k q 6 2 3 1 3 input 680 threshold 5 required 1 rank 190
+d i n k q 6 3 2 1 2 input 190 threshold 4 required 190 rank 190
+d i n k q 6 3 2 2 2 input 190 threshold 5 required 1 rank 190
+d i n k q 6 3 2 3 2 input 190 threshold 6 required 1 rank 1
+d i n k q 6 4 2 1 2 input 120 threshold 5 required 15 rank 120
