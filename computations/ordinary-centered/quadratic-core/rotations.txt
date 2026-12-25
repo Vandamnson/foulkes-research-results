@@ -1,0 +1,3 @@
+spin decompositions 1681 with a fixed line 441
+complete empty characters in degrees 0 through 24
+even rectangle complements 494
