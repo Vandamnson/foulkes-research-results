@@ -1,0 +1,5 @@
+string estimates in dimensions 3 through 99
+144018 multipartite cut lower bounds
+plane dimension 3 three independent skew directions modulo the plane
+plane dimension 6 three independent skew directions modulo the plane
+plane dimension 10 three independent skew directions modulo the plane

@@ -1,0 +1,8 @@
+k 3 pairs 11 reachable 16 partitions 52
+k 4 pairs 11 reachable 69 partitions 136
+k 5 pairs 11 reachable 161 partitions 255
+k 6 pairs 11 reachable 278 partitions 391
+k 7 pairs 11 reachable 397 partitions 522
+k 8 pairs 11 reachable 506 partitions 638
+4301 reachable partitions checked by subtraction and cone splitting
+1726 large interiors and row lifts

@@ -1,0 +1,6 @@
+exchanges [(), (), (), ()] value 0
+exchanges [(0,), (), (), ()] value 0
+exchanges [(0,), (1,), (), ()] value 6
+a b c h middle s 73 74 76 28 41 1
+40664 parameter checks
+24 extensions with an auxiliary bottom row, including v=10^100

@@ -1,0 +1,2 @@
+7979 interior exponent checks, minimum 19
+37800 formal site, core and row budgets with mixed degrees

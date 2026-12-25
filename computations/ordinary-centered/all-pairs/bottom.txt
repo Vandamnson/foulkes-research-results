@@ -1,0 +1,5 @@
+paired blocks through size 8, one relative permutation
+5000 complements and remaining auxiliary sizes
+12628 cubic spectra, maxima [((1, 1, 1, 1), 5), ((2, 1, 1), 8), ((2, 2), 10), ((3, 1), 13)]
+single-form codimensions and exponent comparisons through 119
+500 degree d-1 normal weight adjustments

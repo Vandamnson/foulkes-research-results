@@ -1,0 +1,7 @@
+k, pivots, columns for trace 3 3 2 30 exact tests
+k, pivots, columns for trace 4 6 2 30 exact tests
+k, pivots, columns for trace 5 10 3 30 exact tests
+k, pivots, columns for trace 6 15 3 30 exact tests
+k, pivots, columns for trace 9 36 5 30 exact tests
+k, pivots, columns for trace 11 55 6 30 exact tests
+k, pivots, columns for trace 15 105 8 30 exact tests
