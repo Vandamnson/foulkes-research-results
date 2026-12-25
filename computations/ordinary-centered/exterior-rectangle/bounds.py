@@ -23,9 +23,25 @@ def capacities():
         if p >= 4:
             assert D(p)-D(p-1)>p**2
             assert D(p+1)-D(p)>=2*(D(p)-D(p-1))
+        strings = [comb(2*p-h-3, p-3) for h in range(p+1)]
+        missing = sum(n*((h+1)//2) for h, n in enumerate(strings))
+        assert sum(strings) == comb(2*p-2, p)
+        assert sum(n*(h+1) for h, n in enumerate(strings)) == D(p)
+        assert D(p)-sum(strings) == 2*D(p-1) <= 2*missing
+        if p <= 9:
+            # Group the actual monomials by exponents outside the pair.
+            from collections import Counter
+            from itertools import combinations_with_replacement
+            grouped = Counter(tuple(i for i in word if i >= 2)
+                              for word in combinations_with_replacement(range(p), p))
+            assert len(grouped) == sum(strings)
+            assert sum(n//2 for n in grouped.values()) == missing
+            print("p strings missed", p, len(grouped), missing)
+        if p == 3:
+            assert missing == 4
+        else:
             for k in (2, D(p-1)):
-                twice = D(p)-comb(2*p-3, p)
-                assert k*(twice-2*k+2) > 2*(p*p-1)
+                assert k*(missing-k+1) > p*p-1
         for j in range(2, p):
             L0 = G(j)+j*(p-1)
             L = G(p)+(j-1)*p

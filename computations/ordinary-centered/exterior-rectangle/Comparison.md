@@ -1,6 +1,6 @@
 # An exterior power near the long rows of a Foulkes partition
 
-Research draft of 19 December 2026. The argument and its dependencies await independent review. Work in characteristic zero and use complex representations.
+Research draft of 19 December 2026, corrected 25 December 2026 in Section 6. The argument and its dependencies await independent review. Work in characteristic zero and use complex representations.
 
 ## 1. A bound from below on the long rows
 
@@ -185,12 +185,12 @@ It is positive definite by the infinitesimal test, so the real implicit function
 
 We can choose the perturbed plane before balancing to satisfy (11) and to have no nonscalar finite-order stabilizer even under the complex general linear group on $F$. To verify the second assertion it suffices to exclude a countable collection of proper algebraic closures, one for each possible finite-order conjugacy class. Such elements are diagonalizable. If their eigenspaces on $H^*$ have dimensions $d_l$, a fixed plane splits into subspaces of dimensions $k_l$, and for this split the dimension of the fixed locus is $\sum_l k_l(d_l-k_l)$.
 
-For a nonscalar element choose two coordinates with different eigenvalues. In each string of monomials varying just those two exponents, consecutive eigenvalues differ. Thus every eigenspace misses at least
+For a nonscalar element choose two coordinates with different eigenvalues. In each string varying just those two exponents, consecutive eigenvalues differ. For total exponent $h$ in the pair the string has length $h+1$, so any eigenspace misses at least $\lfloor(h+1)/2\rfloor$ entries. It therefore misses at least
 $$
-       K_0=\tfrac12\left(D-\binom{2p-3}{p}\right)
-                    \ \ge\ \tfrac12(D-D_{p-1})
+ K_0=\sum_{h=0}^p\binom{2p-h-3}{p-3}\left\lfloor\frac{h+1}{2}\right\rfloor
+       \ \ge\ \tfrac12\left(D-\binom{2p-2}{p}\right)=D_{p-1}
 $$
-dimensions. Indeed a string of length $u$ misses at least $(u-1)/2$ entries and there are $\binom{2p-3}{p}$ strings. The fixed locus has codimension at least $k(K_0-k+1)$. For $p\ge4$ this exceeds $p^2-1$. Put $d'=D_{p-1}$. We have $K_0\ge5d'/4$, so by concavity it suffices to check $2(5d'/4-1)$ and $d'(d'/4+1)$. Both are larger than $p^2-1$ starting at $p=4$, and $d'$ grows by a factor greater than three per step.
+dimensions. Indeed the other $p-2$ exponents sum to $p-h$, and there are $\binom{2p-2}{p}$ strings in all. The fixed locus has codimension at least $k(K_0-k+1)$ since $\sum_l k_l^2\ge k$. For $p\ge5$ this is at least $D_{p-1}>p^2-1$ by concavity on $2\le k\le D_{p-1}$ and growth from $D_4=35$ by a factor greater than three. For $p=4$, $K_0=13$ gives codimension at least $24$ throughout $2\le k\le10$. For $p=3$, $K_0=4$.
 
 For $p=3$, $D=10$, each eigenspace has dimension at most six. For $k=2$ the fixed locus has dimension at most eight, whether the split is $2$ or $1+1$. For $k=3$ the splits $3,2+1,1+1+1$ give bounds $9,11,7$. In both cases the codimension exceeds the maximum conjugacy class dimension six. Thus in every case allowing conjugation still leaves a lower-dimensional set. Countably many such closures cannot contain a Euclidean open set, for instance by measure zero. Condition (11) is open dense and persists under the balancing change of variables. A finite stabilizer after balancing would conjugate to one before it. This proves Lemma 4.
 

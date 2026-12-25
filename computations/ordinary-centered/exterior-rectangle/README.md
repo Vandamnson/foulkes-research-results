@@ -4,6 +4,8 @@
 
 Research draft of 19 December 2026, developed with OpenAI Codex. The byline is blank for review. Independent mathematical review and formal verification remain pending.
 
+**Correction of 25 December 2026.** [Section 6](Comparison.md#6-balanced-planes-of-forms) now counts the strings of degree-$p$ monomials by the sum of the two varying exponents. The previous count was too small. The corrected lower bounds still exclude the finite symmetries required by Lemma 4. The statement is unchanged. The [bounds test](bounds.py) now also groups the actual monomials through degree nine.
+
 ## Proposed result
 
 Fix $q\ge1$ and $j\ge2$. Write $b=a+q$, $c=b+j-1$ and let $\lambda$ be a partition of $ab$ with zeros appended as needed. For all sufficiently large $a$ depending on $q,j$, the [draft](Comparison.md#1-a-bound-from-below-on-the-long-rows) proposes
