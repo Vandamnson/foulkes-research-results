@@ -1,0 +1,20 @@
+# Internal review
+
+25 December 2026. This is a self-review of the proposed proof. The draft has no independent referee report or formal verification.
+
+## Dependencies
+
+Theorem 1 uses the [transposed harmonic description](../linear-sites/Proof.md#2-the-transposed-model) with [even parity](../paired-sites/Proof.md#2-the-two-families), the [fixed-gap result](../paired-sites/Proof.md#1-statement), the [large-gap order criteria](../orbit-orders/Orders.md#1-two-bounds) and the [quadratic bound](https://github.com/openai/math/blob/main/preprints/Quadratic-Stabilization-of-the-Canonical-Foulkes-Howe-Map-September-25-2026/build/paper.tex#L77-L98) for $b>a^2$. The proof for increasing logarithmic gaps uses the [projective ordering polynomial](../wide-sites/Frames.md#2-ordering-projective-points). Proposition 2 uses the harmonic description independently of the uniform comparison. A flaw in an earlier input may affect statements that use it.
+
+## Points checked
+
+1. **Uniformity.** In a sequence contradicting the first line of (2), both $a$ and $g$ can be required to tend to infinity. Only $r$ and the extracted number of long rows $l\le B_r$ are fixed in the lift. Bounds linear in $M$ with coefficients growing in $d$ would not suffice. In particular the core *degree* of the lifted space can exceed the admissible cost, so the estimate on *spread* is used.
+2. **Ordered positions.** Changing the list of directions at different row slots is done before evaluating signed tensor presentations. The normalized letters satisfy the same transformation rule on each list. For $l=1$ there is no choice by individual $U$ weight. For $l\ge2$ the source dimension bound keeps all individual $Z$ counts. Without those counts the scalar in (6) of the lift could depend on the input.
+3. **Powers of the pivot.** The row coefficients are harmonic before substitution. Multiplication by any further polynomial in pairs is allowed only after allowing for the reserve (5) of the lift and passing to exact order $u$. A mixed pair corrected only on the later letter still has a first linear coordinate in the span of the $d$ directional powers. This is why the dimension bound remains independent of $\dim V$.
+4. **Restriction and projection.** The restriction is fixed while the input frame varies inside blocks. Moved deficits vanish using the untouched local columns of the paired blocks. Every nonidentity directional correction includes a low-support linear entry. A coefficient minor proves independence over the polynomial field, and the norm estimate ensures survival under the projections. Column degrees can vary across labels, so the added empty powers are chosen separately to equalize them.
+5. **Interpolation.** The modulus for the path switches is $d+1$ and the core determinant exponent is $((d+1)t+e)/d$. For a single form the signed permutation sum is necessary in the special evaluation argument. A distinguished edge weight makes only one translate survive in the first variation product. The common step for shorter rectangular heights is a multiple of $d$. These choices keep both final scalar congruences intact.
+6. **Explicit family.** The leading principal minors have total degree $E/2+3\beta_1/2$. Clearing the six dual entries costs 18 empty sites. The first feasible mixed bidegree in (12) can be four, so (11) allows for this before counting increments of six. The explicit inequality concerns positivity of the source. The comparison still needs the nonexplicit constants.
+
+## Scope of the checks
+
+The [programs](README.md#reproduction) use exact integer, rational or finite-field arithmetic for the stated identities. Squared norms are rounded only for display. Some programs use small dimensions to test local equations outside the range of the asymptotic estimates. The tests do not compute the full lifted space for unbounded $d$, prove generic interpolation or validate the earlier project inputs. The two ordinary computations use the same Weyl character extraction convention with distinct weight enumerations.

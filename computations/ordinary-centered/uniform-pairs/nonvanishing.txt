@@ -1,0 +1,3 @@
+36 duality entries and 15 quartic projections at det(P)=7
+12 distinct ratios by alternating tensor enumeration
+21450 shape, threshold and independent multiplier counts

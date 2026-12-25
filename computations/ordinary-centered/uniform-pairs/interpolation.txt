@@ -1,0 +1,10 @@
+2200 prescribed weights including minor baselines
+permutation test d M signs path 5 22 120 1
+permutation test d M signs path 5 23 120 1
+permutation test d M signs path 6 22 720 1
+permutation test d M signs path 6 23 720 1
+permutation test d M signs path 7 22 5040 1
+permutation test d M signs path 7 23 5040 1
+permutation test d M signs path 8 22 40320 1
+permutation test d M signs path 8 23 40320 1
+3600 near-threshold determinant budgets

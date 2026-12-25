@@ -1,0 +1,5 @@
+l 1 30 charts, row covariance, individual column scales, diagonal restriction
+l 2 30 charts, row covariance, individual column scales, diagonal restriction
+l 3 30 charts, row covariance, individual column scales, diagonal restriction
+l 4 30 charts, row covariance, individual column scales, diagonal restriction
+l 6 30 charts, row covariance, individual column scales, diagonal restriction

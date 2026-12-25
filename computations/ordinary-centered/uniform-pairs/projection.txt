@@ -1,0 +1,12 @@
+d 5 two off-diagonal variables, squared errors 2.00023 7.00334e-09
+d 8 two off-diagonal variables, squared errors 2 4.56213e-16
+d 13 two off-diagonal variables, squared errors 2 4.59545e-28
+d 21 two off-diagonal variables, squared errors 2 2.6567e-47
+d 32 two off-diagonal variables, squared errors 2 8.51272e-74
+d 47 two off-diagonal variables, squared errors 2 6.18992e-110
+d 64 two off-diagonal variables, squared errors 2 4.32465e-151
+100 column balancing tests, including 100-digit input degrees
+d X G trace dimension 2 7 2 168 8
+d X G trace dimension 3 9 6 64350 2002
+d X G trace dimension 4 5 20 531300 42504
+d X G trace dimension 5 3 70 441504 59640

@@ -1,0 +1,15 @@
+d 3 15 alternating pairs, harmonicity and fixed pivot checked
+d 3 10 mixed pairs in two directions, 10 nonzero
+d 3 three slots 64 terms, extended column 732
+d 4 56 alternating pairs, harmonicity and fixed pivot checked
+d 4 35 mixed pairs in two directions, 35 nonzero
+d 4 three slots 196 terms, extended column 13362
+d 5 210 alternating pairs, harmonicity and fixed pivot checked
+d 5 126 mixed pairs in two directions, 126 nonzero
+power 1 possible exterior supports 33
+power 2 possible exterior supports 261
+power 3 possible exterior supports 645
+power 4 possible exterior supports 580
+power 5 possible exterior supports 180
+power 6 possible exterior supports 16
+power 7 possible exterior supports 0
