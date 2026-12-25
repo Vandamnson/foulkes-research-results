@@ -1,0 +1,6 @@
+E aux cubic 0 0 0 columns 80 signed 70 recovered 10 stacked 70
+E aux cubic 1 0 0 columns 180 signed 160 recovered 20 stacked 160
+E aux cubic 0 1 0 columns 260 signed 220 recovered 40 stacked 220
+E aux cubic 1 1 0 columns 610 signed 530 recovered 80 stacked 530
+E aux cubic 0 1 1 columns 2562 signed 2436 recovered 446 stacked 2436
+E aux cubic 1 0 1 columns 2804 signed 2706 recovered 470 stacked 2706

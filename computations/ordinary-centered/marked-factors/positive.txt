@@ -1,0 +1,12 @@
+a b s L 12 13 3 3 lambda (38, 22, 18, 13, 13, 13, 13, 13, 13) tail 0 independent sites 0 value 29
+a b s L 12 13 3 3 lambda (38, 22, 18, 13, 13, 13, 13, 13, 13) tail 0 independent sites 4 value 1841
+a b s L 16 17 3 4 lambda (45, 28, 27, 19, 17, 17, 17, 17, 17, 17, 17, 17, 17) tail 0 independent sites 0 value 8065
+a b s L 16 17 3 4 lambda (45, 28, 27, 19, 17, 17, 17, 17, 17, 17, 17, 17, 17) tail 0 independent sites 7 value 4838
+a b s L 16 17 3 6 lambda (48, 27, 24, 18, 18, 18, 17, 17, 17, 17, 17, 17, 17) tail 3 independent sites 0 value 5483
+a b s L 16 17 3 6 lambda (48, 27, 24, 18, 18, 18, 17, 17, 17, 17, 17, 17, 17) tail 3 independent sites 5 value 2086
+a b s L 11 12 2 4 lambda (30, 18, 17, 15, 13, 13, 13, 13) tail 0 independent sites 0 value 3572
+a b s L 11 12 2 4 lambda (30, 18, 17, 15, 13, 13, 13, 13) tail 0 independent sites 3 value 7054
+a b s L 15 16 2 5 lambda (35, 23, 22, 22, 19, 17, 17, 17, 17, 17, 17, 17) tail 0 independent sites 0 value 6919
+a b s L 15 16 2 5 lambda (35, 23, 22, 22, 19, 17, 17, 17, 17, 17, 17, 17) tail 0 independent sites 6 value 247
+a b s L 15 16 2 7 lambda (37, 22, 22, 20, 18, 18, 18, 17, 17, 17, 17, 17) tail 3 independent sites 0 value 5023
+a b s L 15 16 2 7 lambda (37, 22, 22, 20, 18, 18, 18, 17, 17, 17, 17, 17) tail 3 independent sites 4 value 8911

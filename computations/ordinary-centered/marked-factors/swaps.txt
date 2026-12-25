@@ -1,0 +1,8 @@
+pair r g e j t 3 1 0 0 6 coordinates 540 fixed-mark compatible extended 90 45 45
+pair r g e j t 3 1 0 1 6 coordinates 3060 fixed-mark compatible extended 510 405 405
+pair r g e j t 3 1 0 2 2 coordinates 162 fixed-mark compatible extended 27 27 27
+pair r g e j t 3 1 0 2 6 coordinates 21960 fixed-mark compatible extended 3660 3390 3390
+power r g e j t 3 2 0 2 6 coordinates 3660 fixed-mark compatible extended 610 610 610
+product r g e j t 3 2 0 1 9 coordinates 11130 fixed-mark compatible extended 1855 1855 1855
+extra r g e j t 3 1 1 1 8 coordinates 11130 fixed-mark compatible extended 1855 1855 1855
+extra r g e j t 2 2 1 1 7 coordinates 182 fixed-mark compatible extended 91 91 91

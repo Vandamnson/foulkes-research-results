@@ -1,0 +1,4 @@
+nonzero contraction terms after grouping 10147
+restricted False translation tests 60 first invariant 16976
+restricted True translation tests 60 first invariant 170496
+new component zero on all 12 restricted lists

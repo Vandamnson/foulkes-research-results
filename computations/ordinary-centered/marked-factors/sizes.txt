@@ -1,0 +1,12 @@
+cut formula 64350
+block rank r 2 all degrees through 2 powers 2,3,4 full, power 1 deficient
+block rank r 3 all degrees through 3 powers 2,3,4 full, power 1 deficient
+block rank r 4 all degrees through 4 powers 2,3,4 full, power 1 deficient
+block rank r 5 all degrees through 5 powers 2,3,4 full, power 1 deficient
+block rank r 6 all degrees through 6 powers 2,3,4 full, power 1 deficient
+r g e a 3 1 0 1000000 u L 181 5181 cut 37761 simple power 26842761
+r g e a 3 1 1 1000001 u L 1411 6411 cut 6411 simple power 6411
+r g e a 4 1 0 1000000 u L 69 5069 cut 333509 simple power 130246743509
+r g e a 5 2 1 1000000 u L 69 5069 cut 333509 simple power 130246743509
+r g e a 6 1 2 1000000 u L 69 5069 cut 333509 simple power 130246743509
+coefficient degree identities 56000
