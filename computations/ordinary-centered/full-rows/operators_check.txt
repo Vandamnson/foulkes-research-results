@@ -1,0 +1,8 @@
+mixed term counts 1 3 69 319 all equations, restriction scalar 729
+mixed term counts 1 2 46 184 all equations, restriction scalar 729
+det 5 row dimension 1 scalar 3375
+det 5 row dimension 2 scalar 11390625
+det -7 row dimension 1 scalar -9450
+det -7 row dimension 2 scalar 89302500
+det 0 row dimension 1 scalar 0
+det 0 row dimension 2 scalar 0

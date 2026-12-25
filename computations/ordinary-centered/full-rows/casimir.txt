@@ -1,0 +1,6 @@
+d p support B 2 2 2 1 means 4 8 12
+d p support B 3 3 1 10 means 12 288/11 64/3 468/11 388/11 28
+d p support B 3 3 2 7 means 12 369/14 146/7 603/14 975/28 186/7
+d p support B 4 2 2 6 means 9 136/7 16 219/7 183/7 21
+d p support B 4 3 3 4 means 63/4 33 29 207/4 183/4 159/4
+d p support B 5 3 3 10 means 96/5 2184/55 184/5 3384/55 3144/55 264/5

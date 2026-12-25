@@ -1,0 +1,14 @@
+dimension, orbit and exponent bounds for 4 <= d <= 64
+d p 4 5 mixed full orbits 13 short monomials 0
+d p 4 6 mixed full orbits 19 short monomials 4
+d p 4 8 mixed full orbits 39 short monomials 5
+d p 5 10 mixed full orbits 199 short monomials 1
+d p 6 9 mixed full orbits 332 short monomials 4
+d p 6 12 mixed full orbits 1025 short monomials 32
+d p 8 10 mixed full orbits 2423 short monomials 56
+120 column and site degree checks, including determinant shifts
+t n 50 10 a 143725111 4L/a H11/a H1000/a height/a 0.39868426 0.99670989 0.99664108 0.0032894739
+t n 50 50 a 718625591 4L/a H11/a H1000/a height/a 0.079736849 0.99670984 0.99664103 0.0032894737
+t n 500 500 a 6792837055991 4L/a H11/a H1000/a height/a 0.0079973369 0.99966711 0.99966704 0.00033288948
+t n 5000 5000 a 67542758700559991 4L/a H11/a H1000/a height/a 0.00079997334 0.99996667 0.99996667 3.3328889e-05
+t n 1000000 100 a 10800034200034800011191 4L/a H11/a H1000/a height/a 0.039999993 0.99999983 0.99999983 1.6666656e-07
