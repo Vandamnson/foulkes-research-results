@@ -1,0 +1,4 @@
+common line and three-dimensional support give zero products
+two moments miss a rank-six point, third moment 2
+linear kernel at eight colors contains rank eight with a nonzero seven-row minor, equation rank 35
+Vandermonde ranks checked 16605

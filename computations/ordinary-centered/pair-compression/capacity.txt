@@ -1,0 +1,14 @@
+fourth-power reserve through d=120, minimum spare r d 5 4 5
+r d block size 2 5 6
+r d block size 3 5 6
+r d block size 4 5 6
+r d block size 5 6 10
+r d block size 6 7 12
+r d block size 7 8 16
+site savings across profiles 78125
+auxiliary rounding, central congruence and site identities 180
+n a previous deficit new margin 316 627 307 306
+n a previous deficit new margin 400 795 391 390
+n a previous deficit new margin 4000 7995 3991 3990
+n a previous deficit new margin 40000 79995 39991 39990
+n a previous deficit new margin 4000000 7999995 3999991 3999990

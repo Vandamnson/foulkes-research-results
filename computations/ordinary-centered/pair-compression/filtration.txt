@@ -1,0 +1,7 @@
+dim colors degree 4 3 2 old quotient enlarged 171 165 177 types 3 outside exact supports 0
+dim colors degree 4 3 3 old quotient enlarged 1140 1032 1248 types 5 outside exact supports 0
+dim colors degree 4 3 4 old quotient enlarged 5985 4974 7032 types 8 outside exact supports 0
+dim colors degree 4 8 2 old quotient enlarged 1176 1141 1188 types 3 outside exact supports 1
+dim colors degree 5 3 2 old quotient enlarged 465 435 495 types 3 outside exact supports 0
+dim colors degree 5 3 3 old quotient enlarged 4960 4110 5910 types 6 outside exact supports 0
+dim colors degree 6 3 2 old quotient enlarged 1035 945 1125 types 3 outside exact supports 0

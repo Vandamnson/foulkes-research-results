@@ -1,0 +1,8 @@
+multiplicities (4, 1) class 8 bound 24 largest seen 24 spectra 552
+multiplicities (3, 2) class 12 bound 19 largest seen 19 spectra 552
+multiplicities (3, 1, 1) class 14 bound 18 largest seen 15 spectra 6072
+multiplicities (2, 2, 1) class 16 bound 18 largest seen 13 spectra 6072
+multiplicities (2, 1, 1, 1) class 18 bound 16 largest seen 10 spectra 42504
+multiplicities (1, 1, 1, 1, 1) class 20 bound 10 largest seen 7 spectra 42504
+central congruences through d=80 2413
+binary tests and compatible extra counts 1806

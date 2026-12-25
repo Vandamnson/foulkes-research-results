@@ -1,0 +1,11 @@
+d L block 5 2 0 terms 4 scalar 3200000
+d L block 5 3 0 terms 4 scalar 24883200000
+d L block 5 4 0 terms 4 scalar 418211942400000
+d L block 6 2 0 terms 4 scalar -729000000
+d L block 6 3 0 terms 4 scalar -85766121000000
+d L block 6 4 0 terms 4 scalar 22483074023424000000
+d L block 7 2 0 terms 4 scalar -230539333248
+d L block 7 3 0 terms 4 scalar -483476023799709696
+d L block 7 4 0 terms 4 scalar 2312450834077273684967424
+d L block 6 2 1 terms 345 scalar -223074000000
+degree-two empty entries, four slice derivatives, one row projection 8
