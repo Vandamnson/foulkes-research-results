@@ -1,0 +1,2 @@
+balanced interior column lists and Casimir expectations 625
+12 exact two-degree column expansions, squared errors below f^-8

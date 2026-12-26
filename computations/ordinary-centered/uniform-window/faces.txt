@@ -1,0 +1,2 @@
+shifts 189 all subsets through 10 letters
+degree, cost parity, neighbor dimensions and slack allocation verified

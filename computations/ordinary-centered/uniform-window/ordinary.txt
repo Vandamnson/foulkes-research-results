@@ -1,0 +1,12 @@
+a b gap 3 4 1 (6, 4, 2) S T 1 1
+a b gap 3 5 2 (8, 6, 1) S T 1 1
+a b gap 3 5 2 (9, 4, 2) S T 1 2
+a b gap 3 6 3 (9, 9) S T 0 0
+a b gap 3 6 3 (10, 8) S T 1 1
+a b gap 3 4 1 (7, 4, 1) S T 1 1
+a b gap 4 5 1 (9, 8, 3) S T 1 1
+a b gap 4 6 2 (9, 8, 7) S T 0 0
+a b gap 4 6 2 (10, 10, 4) S T 2 4
+a b gap 4 5 1 (8, 7, 5) S T 0 0
+a b gap 4 6 2 (9, 9, 6) S T 0 0
+a b gap 5 6 1 (10, 10, 10) S T 1 2

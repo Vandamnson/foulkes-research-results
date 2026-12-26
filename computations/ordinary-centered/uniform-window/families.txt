@@ -1,0 +1,8 @@
+600 binary instances and 200 outlier instances checked
+dimension ratios and normalized main terms only, no large plethysm evaluations
+n logP/loga R/P h=0 h=2*6^n
+8 0.690391 0.345491 0.106967 0.159127
+32 0.665546 0.326106 0.109067 0.221455
+128 0.663970 0.319495 0.107360 0.236718
+512 0.665349 0.317690 0.106315 0.238950
+2048 0.666174 0.317228 0.105899 0.239039

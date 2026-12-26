@@ -1,0 +1,9 @@
+row degree 2 shift 2 entries 5 largest expansion 5 all contractions zero
+row degree 2 shift 5 entries 8 largest expansion 5 all contractions zero
+row degree 2 shift 11 entries 14 largest expansion 5 all contractions zero
+row degree 4 shift 2 entries 7 largest expansion 58 all contractions zero
+row degree 4 shift 5 entries 10 largest expansion 65 all contractions zero
+row degree 4 shift 11 entries 16 largest expansion 65 all contractions zero
+row degree 6 shift 2 entries 9 largest expansion 584 all contractions zero
+row degree 6 shift 5 entries 12 largest expansion 660 all contractions zero
+row degree 6 shift 11 entries 18 largest expansion 665 all contractions zero

@@ -1,0 +1,2 @@
+exterior embeddings and retractions by type occurrence 4403
+row dimensions 3 through 8, exterior degrees 1 and 2, coefficient sizes 0 through 12

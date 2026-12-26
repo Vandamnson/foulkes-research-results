@@ -1,0 +1,9 @@
+dimension 1 parity 0 vertices 1 all realized through 1 sites
+dimension 1 parity 1 vertices 1 all realized through 1 sites
+dimension 2 parity 0 vertices 2 all realized through 1 sites
+dimension 2 parity 1 vertices 2 all realized through 2 sites
+dimension 3 parity 0 vertices 4 all realized through 3 sites
+dimension 3 parity 1 vertices 4 all realized through 3 sites
+dimension 4 parity 0 vertices 6 all realized through 3 sites
+dimension 4 parity 1 vertices 8 all realized through 4 sites
+integer support values checked 39060

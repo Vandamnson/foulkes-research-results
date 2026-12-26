@@ -1,0 +1,2 @@
+156 even charts, dimensions 3 to 14
+diagonal pivot tests, later row additions and separate column scalings checked

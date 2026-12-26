@@ -1,0 +1,2 @@
+parity completions 84 matrix completions 42
+exact integral rectangles, order, free products and central congruences checked
