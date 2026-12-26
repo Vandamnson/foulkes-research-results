@@ -1,0 +1,13 @@
+n 5 alpha beta (1,) (2, 1) core (5, 3) k 0 basis kernel mixed 29 0 0
+n 5 alpha beta (1,) (2, 1) core (5, 3) k 1 basis kernel mixed 35 0 0
+n 5 alpha beta (1,) (2, 1) core (5, 3) k 2 basis kernel mixed 35 0 0
+n 5 alpha beta (2,) (2, 1) core (5, 4) k 0 basis kernel mixed 284 1 1
+n 5 alpha beta (2,) (2, 1) core (5, 4) k 1 basis kernel mixed 268 1 1
+n 5 alpha beta (2,) (2, 1) core (5, 4) k 2 basis kernel mixed 268 1 1
+n 5 alpha beta (2, 1) (2,) core (6, 5) k 0 basis kernel mixed 243 2 2
+n 5 alpha beta (2, 1) (2,) core (6, 5) k 1 basis kernel mixed 447 2 2
+n 5 alpha beta (2, 1) (2,) core (6, 5) k 2 basis kernel mixed 447 2 2
+n 5 alpha beta (2,) (3, 1) core (5, 3) k 0 basis kernel mixed 363 1 1
+n 5 alpha beta (2,) (3, 1) core (5, 3) k 1 basis kernel mixed 448 1 1
+n 5 alpha beta (2,) (3, 1) core (5, 3) k 2 basis kernel mixed 807 1 1
+n 5 alpha beta (2,) (3, 1) core (5, 3) k 3 basis kernel mixed 807 1 1

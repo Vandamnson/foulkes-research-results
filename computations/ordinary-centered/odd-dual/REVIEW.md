@@ -1,0 +1,29 @@
+# Internal review of the two-sided argument
+
+25 December 2026. This is a self-review of [the main argument](Proof.md), [fixed normalization](Fixed.md) and [the growing construction](Growing.md). Independent mathematical review and formal verification remain pending.
+
+## Area, labels and operators
+
+1. The reference is $p=b+r$, so the deficit $E$ here differs from the one in the preceding test. The absolute-deviation version implies the other sequence condition after the large-gap reduction only. At arbitrary $d$ the two costs differ by $rd$.
+2. If one bottom row tends to length $a$ relative to $a$, it is moved to the counted rows without changing $p$. The first draft of the middle formula of (4) omitted $ea$ in this case. The exact formula is $D=I+B+ea-t_0d$. In particular $D$ is then linear although $I,B=o(a)$. The comparison of $D$ with $I+B+o(a)$ is used only for $e=0$. The moved-row case leaves auxiliary degree $o(a)$ without any bottom multipliers. The [degree checks](dimensions.py) now test both area equations.
+3. The lower bound $k\ge3$ uses the preceding comparison to require a linear deficit already at $p-2$. It does not follow from $D$ alone. The second matrix may have zero rows. At $e=1$ its whole alphabet is later and all formulas omit the initial excess matrix.
+4. The final deficit label is $(\gamma,\omega')$ before undoing the block transposition. In the working algebra $W$ uses $\omega$, with ordinary symmetric multiplication inside a site, while $Z$ uses exterior multiplication. This makes $D_W$ odd. In the convention of the proof $[D_W,C_{Z,Y}]=C_{W,Y}$ on matching positions. Direct operator composition corrected an initial minus sign in the test expectation for this bracket. The commutator being in the imposed family is what the proof uses. The [kernel computation](kernels.py) includes all of $A,B,C,D_W$, with full row raising on $Y$. Its 13 comparisons use several splits with the same untransposed labels, including zero and positive kernels. These examples check the model at small ranks.
+
+## Fixed normalization
+
+1. Translation of the $ZZ$ pivots uses directional derivatives, whereas the $YZ$ pivots for core contractions use multiplication by linear forms. Injectivity for the first pair of rows in (F1) forces all directions zero and is compatible with the invariant condition on the entire frame. In the cubic source example the derivatives of the cyclic form in the target proof would no longer necessarily avoid pure powers. The example uses a separate squarefree form.
+2. The odd additions on later deficit letters are normalized with odd pivot coefficients. All changes of the two row matrices depend on singles, killed modulo the pure empty ideal. The last central translations on triples are essential. At the pair pivots and the singles their translations are zero in the quotient.
+3. There may be too few free pair variables to spend the entire defect adjustment on them. The pure $ZZZ$ coordinate is commuting, has defect two and is never used as a pivot. Using it for the even part reduces the extra pair requirement to at most one. All these costs are bounded at fixed dimension.
+4. The second matrix is filled before core interpolation on the first one. The joint independent evaluation at both frames gives independence over the second field after the first frame alone is fixed. This is needed to retain all products with the basis of small second-matrix weights.
+
+## Growing dimension
+
+1. The final product of odd operators is used only on the common kernel of all $C$ operators. On that kernel the nonzero bracket of the two odd families disappears. The leading projection counts every pure initial pair, a group-stable condition. Any contraction hitting a matrix multiplier fails to lower the pair count and cannot contribute.
+2. The paired alternating blocks only evaluate $u_1$, which is unchanged by (G4). At pure powers the $ZZ$ derivative map on the indicated columns would miss one direction per core coordinate. The additional mixed monomials of $u_2$ and the corresponding mixed pair columns return exactly these directions. The two letters of each new monomial belong to different blocks. This leaves every pure-power evaluation at a variable column in a single block unchanged.
+3. The order in (G1) refers to the required equations. The construction first handles later core contractions with the later deficit contractions at those names, then the later deficit replacements, then the remaining later deficit contractions, then the central even equations, then additions. A derivative in a later excess name on a central pivot gives a reserved $ZZ$ power. A later deficit replacement on a pivot for an odd contraction produces a reserved $UZ$ pair. The row subtractions at the last step require all empty $z_l^s x$ in the ideal. Pure powers alone would be insufficient.
+4. The mixed terms in (G4) may enter the determinant of the final derivative list. That determinant has only polynomially many entries of polynomial degree and an inverse at the identity bounded entrywise by a fixed power of the dimension. The clearings, which can occur with much higher multiplicity, involve only single-block powers of the two degrees. The two different determinant estimates in Section 4 are applied accordingly.
+5. When both initial matrices are present the first interpolation needs a core congruence at the completed second label. Here $s=f-1$, so the small free degree on the first matrix can be varied by at most $f$ to achieve it. In the case $s=f$ the second matrix is absent and (10) already gives the congruence.
+
+## Scope of the example
+
+At $n=2$ the example has $(a,b)=(92,93)$. Its nonzero source follows from the exterior products, derivative minor and the indicated rectangular invariants. The comparison in this draft only applies to sufficiently large members. The threshold is not computed by the example or finite checks.

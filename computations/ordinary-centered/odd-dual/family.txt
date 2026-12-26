@@ -1,0 +1,4 @@
+dimension width four multiplicity 2 1
+dimension width four multiplicity 4 14
+first a b p h 92 93 97 25
+sizes 10000

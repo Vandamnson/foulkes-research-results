@@ -1,0 +1,8 @@
+fixed mixed derivative tests 83
+f A rank before and after 20 120 140
+f A rank before and after 29 174 203
+f A rank before and after 37 222 259
+f A rank before and after 42 252 294
+f A rank before and after 55 330 385
+f A rank before and after 68 408 476
+f A rank before and after 75 450 525

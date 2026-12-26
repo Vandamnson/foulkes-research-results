@@ -1,0 +1,6 @@
+fixed tests 26520 minimum gain e f t k h 111 0 5 4 3 0
+fixed tests 6699 minimum gain e f t k h 48 1 4 3 3 0
+growing e h 0 0 lists and degrees 1000
+growing e h 0 1 lists and degrees 1000
+growing e h 0 5 lists and degrees 1000
+growing e h 1 0 lists and degrees 1000

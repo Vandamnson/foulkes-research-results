@@ -1,0 +1,2 @@
+operators 16 nonzero bracket pairs 16
+ordered identities on site generators 39168
