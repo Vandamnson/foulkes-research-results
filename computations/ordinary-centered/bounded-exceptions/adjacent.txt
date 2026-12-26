@@ -1,0 +1,8 @@
+pairs 28224 orders 247924 zeros 2962
+N a 6 24 balanced zero, adjusted nonzero
+N a 7 35 balanced zero, adjusted nonzero
+N a 8 48 balanced zero, adjusted nonzero
+N a 9 63 balanced zero, adjusted nonzero
+N a 12 120 balanced zero, adjusted nonzero
+N a 15 195 balanced zero, adjusted nonzero
+N a 20 360 balanced zero, adjusted nonzero

@@ -1,0 +1,6 @@
+d (5, 4, 5, 4, 4, 4, 4) tests 209 independent 205 all positive 0
+d (7, 5, 6, 7, 6, 5, 5) tests 923 independent 917 all positive 1
+d (9, 8, 7, 7, 9, 7, 6) tests 3002 independent 2994 all positive 28
+N M 8 13 additional full support tests 12
+N M 9 14 additional full support tests 12
+N M 10 15 additional full support tests 12

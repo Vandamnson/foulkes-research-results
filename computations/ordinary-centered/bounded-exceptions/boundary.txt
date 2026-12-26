@@ -1,0 +1,11 @@
+a 385 long rows 193 first two [579, 579] count at a 191
+a 387 long rows 195 first two [583, 581] count at a 191
+a 997 long rows 805 first two [1803, 1191] count at a 191
+a 2501 long rows 2309 first two [4811, 2695] count at a 191
+a 36481 long rows 36289 first two [72771, 36675] count at a 191
+a 120601 long rows 120409 first two [241011, 120795] count at a 191
+N 192 order-one repair at a 36480
+N 193 order-one repair at a 36863
+N 257 order-one repair at a 65535
+N 300 order-one repair at a 89400
+N 400 order-one repair at a 159200
