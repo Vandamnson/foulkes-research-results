@@ -1,0 +1,4 @@
+degrees 3 3 4 cutoff 4 remainder 2 test rank 3 final rank 9 mixed columns 6
+degrees 5 5 5 cutoff 5 remainder 3 test rank 4 final rank 16 mixed columns 12
+degrees 7 7 6 cutoff 6 remainder 4 test rank 5 final rank 25 mixed columns 20
+degrees 9 9 8 cutoff 8 remainder 5 test rank 7 final rank 42 mixed columns 36

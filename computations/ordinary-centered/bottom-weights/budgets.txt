@@ -1,0 +1,9 @@
+fixed capacities 6720 dimensions 96
+r d even block 2 5 6
+r d even block 3 5 6
+r d even block 4 5 28
+r d even block 5 6 26
+r d even block 6 7 28
+r d even block 7 8 32
+growing capacity tests 60
+unshifted / one / two assignments 7094 5884 252

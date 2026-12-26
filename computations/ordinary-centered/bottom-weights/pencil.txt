@@ -1,0 +1,3 @@
+determinant terms 35280 frame tests 18 quintic discriminant 7200000000
+pencil l=5, invariant degree 8, GL5 weight (40, 40, 40, 20, 20)
+mixed orbit bounds 6390 minimum excess 40

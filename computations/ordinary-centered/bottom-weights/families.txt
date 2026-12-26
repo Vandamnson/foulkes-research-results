@@ -1,0 +1,5 @@
+bottom rows 1 u 40 a b pairs empties 797 798 643 154
+bottom rows 1 u 140 a b pairs empties 2797 2798 2243 554
+bottom rows 2 u 40 a b pairs empties 797 798 483 314
+bottom rows 2 u 140 a b pairs empties 2797 2798 1683 1114
+site assignment and nonzero Vandermonde tests 202
