@@ -1,0 +1,2 @@
+growing False degree and parity checks 5000
+growing True degree and parity checks 5000

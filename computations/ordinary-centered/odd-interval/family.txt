@@ -1,0 +1,5 @@
+pair count and contraction rank 6650 80
+quintic degree eight via Newton recurrence 3
+quintic pencil width four 12
+first a b h m and number at c 6852 6853 663 152 6033
+family sizes checked per example 1000

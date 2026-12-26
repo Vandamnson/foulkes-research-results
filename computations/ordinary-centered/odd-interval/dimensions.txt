@@ -1,0 +1,9 @@
+dimension tests 53871
+minimum singles gain and d r k 149 5 4 4
+minimum boundary gain and d r k 372 5 4 4
+d and common K bound 5 20
+d and common K bound 6 70
+d and common K bound 7 252
+d and common K bound 8 924
+d and common K bound 9 3432
+d and common K bound 10 12870

@@ -1,0 +1,4 @@
+matrix substitutions 315 nonzero tests 315
+d and derivative blocks 23 391
+d and derivative blocks 41 697
+d and derivative blocks 73 1241

@@ -1,0 +1,2 @@
+cutoff cases [0, 1, 2, 3]
+exact allocations 1744 maximum vertex count 9
