@@ -1,0 +1,8 @@
+b 4 labels 3 positive second sum 3 equalities there 3 direct comparisons 9
+at g=b-1 minimum margin, alpha, gamma, C, S, second sum (0, (7,), (3,), 1, 0, 1)
+b 6 labels 51 positive second sum 47 equalities there 2 direct comparisons 196
+at g=b-1 minimum margin, alpha, gamma, C, S, second sum (1, (11,), (5,), 8, 5, 2)
+b 8 labels 415 positive second sum 367 equalities there 2 direct comparisons 1857
+at g=b-1 minimum margin, alpha, gamma, C, S, second sum (8, (15,), (7,), 53, 41, 4)
+b 10 labels 2385 positive second sum 2111 equalities there 2 direct comparisons 0
+at g=b-1 minimum margin, alpha, gamma, C, S, second sum (33, (19,), (9,), 311, 270, 8)

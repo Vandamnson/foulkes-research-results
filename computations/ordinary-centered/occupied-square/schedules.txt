@@ -1,0 +1,13 @@
+transfer bounds through 1000 249975
+b 12 ordinary {'alternating': 26, 'start at zero': 2165}
+b 12 narrow {'diagonals': 120, 'last pair': 12, 'positive binary': 12, 'pure': 1, 'small triple': 36, 'test 3': 12, 'two large': 14, 'zero and q>=3': 148}
+b 14 ordinary {'alternating': 56, 'start at zero': 6683}
+b 14 narrow {'diagonals': 240, 'last pair': 18, 'positive binary': 19, 'pure': 1, 'small triple': 78, 'test 3': 20, 'two large': 41, 'zero and q>=3': 346}
+b 16 ordinary {'alternating': 112, 'start at zero': 18969}
+b 16 narrow {'diagonals': 420, 'last pair': 25, 'positive binary': 30, 'pure': 1, 'small triple': 155, 'test 3': 30, 'two large': 99, 'zero and q>=3': 749}
+b 18 ordinary {'alternating': 213, 'start at zero': 50258}
+b 18 narrow {'diagonals': 672, 'last pair': 33, 'positive binary': 45, 'pure': 1, 'small triple': 292, 'test 3': 42, 'two large': 212, 'zero and q>=3': 1525}
+b 20 ordinary {'alternating': 389, 'start at zero': 125741}
+b 20 narrow {'diagonals': 1008, 'last pair': 42, 'positive binary': 67, 'pure': 1, 'small triple': 525, 'test 3': 56, 'two large': 420, 'zero and q>=3': 2959}
+b 22 ordinary {'alternating': 686, 'start at zero': 299649}
+b 22 narrow {'diagonals': 1440, 'last pair': 52, 'positive binary': 97, 'pure': 1, 'small triple': 911, 'test 3': 72, 'two large': 787, 'zero and q>=3': 5514}
