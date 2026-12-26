@@ -1,0 +1,2 @@
+two formal names, one core direction, tested inputs 1587
+output support counts [(1, 457), (2, 788), (3, 17), (4, 325)]

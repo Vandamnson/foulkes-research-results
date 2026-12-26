@@ -1,0 +1,3 @@
+dimension tests 7650 minimum gain d r k 11 5 4 2
+k 2 defect and degree checks 5000
+k 3 defect and degree checks 5000

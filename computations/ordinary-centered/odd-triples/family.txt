@@ -1,0 +1,5 @@
+cubic width 4 multiplicity 2
+quintic degree and invariant multiplicity 4 0
+quintic degree and invariant multiplicity 8 3
+first a b c h l 176 177 179 115 120
+positive family checks 250

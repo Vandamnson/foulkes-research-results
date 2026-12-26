@@ -1,0 +1,13 @@
+d k determinant magnitude 4 2 4096
+d k determinant magnitude 4 3 64
+d k determinant magnitude 5 2 78125
+d k determinant magnitude 5 3 125
+d k determinant magnitude 6 2 1679616
+d k determinant magnitude 6 3 216
+d k determinant magnitude 7 2 40353607
+d k determinant magnitude 7 3 343
+full minors 42
+d full partial pair counts 12 432 156
+d full partial pair counts 20 1200 420
+d full partial pair counts 32 3072 1056
+d full partial pair counts 45 6075 2070

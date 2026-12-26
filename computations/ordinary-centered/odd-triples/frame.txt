@@ -1,0 +1,2 @@
+cyclic clearings and support 2400
+exponent and binomial bounds 500
