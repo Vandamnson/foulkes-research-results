@@ -1,0 +1,7 @@
+k range families max-level tested diagonal sum-pairs sum-detected sum-rank-defects
+5 4 all max level 7 2398 650 1050 5357 778
+6 1 all max level 16 178676 1516 11413 850943 1446
+6 2 sample max level 16 948 429 549 5608 500
+7 2 sample max level 31 2386 1079 1023 30942 869
+8 2 sample max level 65 4769 2051 1080 129390 806
+9 2 sample max level 127 8651 3719 1253 471822 851
