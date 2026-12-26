@@ -1,0 +1,4 @@
+dimensions 3 to 150 and row counts 3 to 161
+least margins for even edge, even interior, odd interior, three, joint
+0 5 3 1 3
+the even edge uses little-oh at (4,1) and binary restriction at (3,1)

@@ -1,0 +1,2 @@
+binary character products 2720 peak multiplicity 17
+finite-order spectra tested 6350

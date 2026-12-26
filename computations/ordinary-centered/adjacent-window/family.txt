@@ -1,0 +1,2 @@
+members 20000 cyclic placements 30
+target and source sector dimensions 341 96 growth exponent 203

@@ -1,0 +1,2 @@
+exact row and core moments 1512
+infinitesimal stabilizer after fixing y, ranks 1 to 24, kernel zero

@@ -1,0 +1,3 @@
+simultaneous translations 108 full column ranks
+three cubic rows in dimensions 3 to 29, all ranks 3f
+smallest joint rank 9 separate ZZ positions 3
