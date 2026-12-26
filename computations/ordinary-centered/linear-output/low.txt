@@ -1,0 +1,8 @@
+m q 1 2 words 77 nonzero 77 overall factor 2
+m q 1 4 words 77 nonzero 77 overall factor 24
+m q 2 3 words 77 nonzero 72 overall factor 2
+m q 2 5 words 77 nonzero 63 overall factor 24
+m q 3 4 words 77 nonzero 56 overall factor 2
+m q 3 6 words 77 nonzero 42 overall factor 24
+m q 4 5 words 77 nonzero 46 overall factor 2
+m q 4 7 words 77 nonzero 32 overall factor 24

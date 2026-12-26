@@ -1,0 +1,19 @@
+a b 5 6 full and complement (10, 10, 10, 0, 0) S T 1 2
+a b 5 6 full and complement (11, 10, 9, 0, 0) S T 1 1
+a b 5 6 full and complement (14, 8, 4, 4, 0) S T 8 18
+a b 7 8 full and complement (10, 10, 10, 8, 8, 8, 2) S T 1 3
+a b 7 8 full and complement (10, 10, 10, 10, 8, 8, 0) S T 1 1
+a b 9 10 full and complement (12, 12, 12, 12, 10, 10, 10, 10, 2) S T 1 4
+a b 9 10 full and complement (12, 12, 12, 12, 12, 10, 10, 10, 0) S T 1 2
+a b 11 12 full and complement (14, 14, 14, 14, 14, 12, 12, 12, 12, 12, 2) S T 1 5
+a b 11 12 full and complement (14, 14, 14, 14, 14, 14, 12, 12, 12, 12, 0) S T 1 2
+a b 13 14 full and complement (16, 16, 16, 16, 16, 16, 14, 14, 14, 14, 14, 14, 2) S T 1 6
+a b 13 14 full and complement (16, 16, 16, 16, 16, 16, 16, 14, 14, 14, 14, 14, 0) S T 1 2
+a b 15 16 full and complement (18, 18, 18, 18, 18, 18, 18, 16, 16, 16, 16, 16, 16, 16, 2) S T 1 7
+a b 15 16 full and complement (18, 18, 18, 18, 18, 18, 18, 18, 16, 16, 16, 16, 16, 16, 0) S T 1 3
+a b 7 8 full and complement (9, 9, 9, 9, 9, 9, 2) S T 0 0
+a b 9 10 full and complement (12, 12, 12, 12, 11, 11, 10, 10, 0) S T 0 0
+a b 13 14 full and complement (16, 16, 16, 16, 16, 16, 16, 16, 14, 14, 13, 13, 0) S T 0 2
+a b 15 16 full and complement (18, 18, 18, 18, 18, 18, 18, 18, 16, 16, 16, 16, 15, 15, 2) S T 0 9
+a b 15 16 full and complement (18, 18, 18, 18, 18, 18, 18, 18, 18, 16, 16, 16, 16, 14, 0) S T 1 12
+a b 17 18 full and complement (20, 20, 20, 20, 20, 20, 20, 20, 20, 18, 18, 18, 18, 18, 18, 16, 2) S T 1 43

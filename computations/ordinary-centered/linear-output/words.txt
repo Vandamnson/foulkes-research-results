@@ -1,0 +1,15 @@
+e 1 higher degrees (3, 3, 3, 3, 3) terms 105 competitors 6 paired correction 0
+e 2 higher degrees (3, 3, 3, 3, 3) terms 302 competitors 19 paired correction 0
+e 3 higher degrees (3, 3, 3, 3, 3) terms 873 competitors 39 paired correction 0
+e 6 higher degrees (3, 3, 3, 3, 3) terms 307 competitors 19 paired correction 2
+e 7 higher degrees (3, 3, 3, 3, 3) terms 970 competitors 39 paired correction 2
+e 1 higher degrees (3, 4, 5, 6, 7) terms 133 competitors 32 paired correction 0
+e 2 higher degrees (3, 4, 5, 6, 7) terms 361 competitors 114 paired correction 0
+e 3 higher degrees (3, 4, 5, 6, 7) terms 972 competitors 278 paired correction 0
+e 6 higher degrees (3, 4, 5, 6, 7) terms 367 competitors 114 paired correction 2
+e 7 higher degrees (3, 4, 5, 6, 7) terms 1038 competitors 278 paired correction 2
+e 1 higher degrees (3, 3, 4, 4, 6, 7) terms 241 competitors 59 paired correction 0
+e 2 higher degrees (3, 3, 4, 4, 6, 7) terms 708 competitors 191 paired correction 0
+e 3 higher degrees (3, 3, 4, 4, 6, 7) terms 2061 competitors 440 paired correction 0
+e 6 higher degrees (3, 3, 4, 4, 6, 7) terms 724 competitors 191 paired correction 2
+e 7 higher degrees (3, 3, 4, 4, 6, 7) terms 2242 competitors 440 paired correction 2

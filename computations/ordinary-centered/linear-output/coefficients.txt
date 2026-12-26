@@ -1,0 +1,7 @@
+s M columns derivative-rows prescribed-rows combined-rank mod 101
+1 5 301 201 30 231
+1 6 1008 672 42 714
+2 5 592 416 36 452
+2 6 2010 1400 49 1449
+3 5 962 712 36 748
+3 6 3318 2423 49 2472
