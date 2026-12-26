@@ -1,0 +1,4 @@
+three groups 11698
+complete N=5 unexcluded profiles 45734
+further samples 391
+events [('direct', 36333), ('exact', 7706), ('full column', 562), ('middle direct', 285), ('middle neighbor', 18), ('neighbor', 332), ('short pair', 12587)]

@@ -1,0 +1,3 @@
+t 1 limits checked 53 positive 27
+t 2 limits checked 175 positive 91
+t 3 limits checked 493 positive 257

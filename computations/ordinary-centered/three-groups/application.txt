@@ -1,0 +1,11 @@
+t last 1 0 L 18 even minimum 792 odd minimum 19
+t last 1 1 L 17 even minimum 748 odd minimum 19
+t last 2 0 L 24 even minimum 1054 odd minimum 27
+t last 2 1 L 23 even minimum 1012 odd minimum 27
+t last 3 0 L 30 even minimum 1318 odd minimum 35
+t last 3 1 L 29 even minimum 1274 odd minimum 35
+a 25 edge groups 135 boundary functional tests 3
+a 27 edge groups 185 boundary functional tests 3
+a 31 edge groups 333 boundary functional tests 3
+a 35 edge groups 578 boundary functional tests 3
+a 41 edge groups 1253 boundary functional tests 3

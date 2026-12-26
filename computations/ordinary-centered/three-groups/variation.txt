@@ -1,0 +1,9 @@
+a N 24 5 tested 559 independent 528 full support 13
+a N 25 5 tested 525 independent 497 full support 13
+a N 26 5 tested 650 independent 617 full support 18
+a N 29 5 tested 1000 independent 961 full support 48
+a N 30 5 tested 931 independent 896 full support 47
+a N 31 5 tested 1140 independent 1099 full support 62
+a N 34 5 tested 1660 independent 1613 full support 130
+a N 25 6 tested 580 independent 555 full support 0
+a N 30 6 tested 987 independent 959 full support 2

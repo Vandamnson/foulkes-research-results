@@ -1,0 +1,4 @@
+b 11 symmetric targets checked 244
+b 13 symmetric targets checked 91
+b 15 symmetric targets checked 37
+b 17 symmetric targets checked 3
