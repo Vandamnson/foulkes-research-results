@@ -1,0 +1,6 @@
+equal counts 2 first three multiplicities 5 3 10
+equal counts 4 first three multiplicities 26 35 78
+equal counts 8 first three multiplicities 303 657 1217
+equal counts 16 first three multiplicities 7188 19377 33372
+equal counts 32 first three multiplicities 272678 793164 1334191
+equal counts 64 first three multiplicities 13391342 39842283 66566888

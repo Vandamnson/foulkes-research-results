@@ -1,0 +1,8 @@
+k h 6 3 [('directions', 335), ('max roots', 6), ('tests', 112)]
+k h 7 3 [('directions', 437), ('max roots', 3), ('pairs', 40), ('tests', 146)]
+k h 7 4 [('directions', 437), ('max roots', 3), ('pairs', 40), ('tests', 146)]
+k h 8 4 [('collision', 12), ('directions', 1910), ('max roots', 13), ('pairs', 92), ('tests', 637)]
+k h 9 3 [('collision', 7), ('directions', 1862), ('max roots', 6), ('pairs', 141), ('tests', 621)]
+k h 9 5 [('collision', 6), ('directions', 3840), ('max roots', 5), ('pairs', 134), ('tests', 1280)]
+paired four-subsets [('collision', 81), ('directions', 314), ('max roots', 15), ('pairs', 102), ('tests', 105)]
+off-diagonal cancellations [('collision', 12), ('directions', 81), ('max roots', 7), ('pairs', 24), ('tests', 27)]

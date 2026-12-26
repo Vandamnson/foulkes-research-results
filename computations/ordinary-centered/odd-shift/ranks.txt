@@ -1,0 +1,7 @@
+Gram rank 6, leading rank 8, preliminary ranks 4 2 2 4 1, moment rank 5
+k 6 sizes 2 through 4 joint ranks 6 last rank 12
+k 7 sizes 2 through 5 joint ranks 7 last rank 14
+k 8 sizes 2 through 6 joint ranks 8 last rank 16
+k 9 sizes 2 through 7 joint ranks 9 last rank 18
+k 10 sizes 2 through 8 joint ranks 10 last rank 20
+k 11 sizes 2 through 9 joint ranks 11 last rank 22

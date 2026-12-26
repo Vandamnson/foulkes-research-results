@@ -1,0 +1,9 @@
+degree identities 8400 with last part in [0,2] 861
+four-position maximum source loss 3, target gain 6
+k 6 least general gain 6
+k 7 least general gain 25
+k 8 least general gain 59
+k 10 least general gain 197
+k 30 least general gain 27372
+k 100 least general gain 3921122
+checked size pairs 4750

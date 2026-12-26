@@ -1,0 +1,5 @@
+k 6 tests 4410 minimum margins scalar and nonscalar core 6 9
+k 7 tests 4480 minimum margins scalar and nonscalar core 44 47
+k 8 tests 16370 minimum margins scalar and nonscalar core 36 28
+k 9 tests 18504 minimum margins scalar and nonscalar core 129 100
+k 10 tests 44485 minimum margins scalar and nonscalar core 93 45

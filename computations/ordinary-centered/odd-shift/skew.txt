@@ -1,0 +1,5 @@
+k 6 directions and minimum margin 1748 1
+k 8 directions and minimum margin 3498 1
+k 10 directions and minimum margin 6298 1
+k 12 directions and minimum margin 10498 1
+k 14 directions and minimum margin 16498 1
