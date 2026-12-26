@@ -1,0 +1,6 @@
+prime 1000003
+d n v max-degree 3 12 5 3 rank 132 of 132
+d n v max-degree 3 14 6 4 rank 637 of 637
+d n v max-degree 4 15 5 3 rank 210 of 210
+square products d n k 3 13 5 diagonal rank 1287
+square products d n k 4 17 6 diagonal rank 12376

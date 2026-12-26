@@ -1,0 +1,4 @@
+sites 3 dual lowering tests 60
+sites 6 dual lowering tests 60
+sites C B A 3 3 3 s t 2 2 terms at C CB CBA recovery 24 1655 7424 34
+sites C B A 6 6 6 s t 1 2 terms at C CB CBA recovery 69 6457 20453 175

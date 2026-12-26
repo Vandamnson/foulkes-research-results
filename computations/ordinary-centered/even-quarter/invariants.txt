@@ -1,0 +1,9 @@
+d p 3 2 Fermat 36 derivative 1008
+d p 3 3 Fermat 6 derivative 240
+d p 4 3 Fermat 24 derivative -2112
+d p 4 4 Fermat 24 derivative 16992
+coefficient test with two equal-type groups, rank two (95599256012234502147574348800, 405206249665536) (2701001407104000, 0)
+four products, j 0 order 0 leading coefficient 435167112076696258875
+four products, j 1 order 4 leading coefficient 33077031541646400
+four products, j 2 order 8 leading coefficient 2514183598080
+four products, j 3 order 12 leading coefficient 191102976
