@@ -1,0 +1,7 @@
+1169 small edges checked both ways, 151 ambiguous outputs
+M U 512 512 edges 42 distinct 42 large destinations 0 reverse checks 2
+M U 513 513 edges 42 distinct 42 large destinations 0 reverse checks 2
+M U 1000 800 edges 215 distinct 215 large destinations 0 reverse checks 9
+M U 4096 2048 edges 681 distinct 681 large destinations 0 reverse checks 24
+M U 32768 8192 edges 5459 distinct 5459 large destinations 4095 reverse checks 180
+M U 125000 20000 edges 18951 distinct 18951 large destinations 15623 reverse checks 613

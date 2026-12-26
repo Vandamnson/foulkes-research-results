@@ -1,0 +1,5 @@
+p r 3 2 missing 2 swapped 1 orders 0 0 with filler 2 2
+p r 4 2 missing 3 swapped 2 orders 0 0 with filler 4 4
+p r 5 2 missing 4 swapped 3 orders 0 0 with filler 6 6
+p r 6 2 missing 5 swapped 4 orders 0 0 with filler 8 8
+p r 6 3 missing 5 swapped 3 orders 0 0 with filler 6 6

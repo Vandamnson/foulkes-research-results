@@ -1,0 +1,7 @@
+p r h 5 2 3 kernel dimensions through degree h-r [0, 3]
+p r h 6 2 3 kernel dimensions through degree h-r [0, 6]
+p r h 6 2 4 kernel dimensions through degree h-r [0, 0, 4]
+p r h 7 3 4 kernel dimensions through degree h-r [0, 6]
+p r h 7 2 3 kernel dimensions through degree h-r [0, 10]
+p r h 7 2 4 kernel dimensions through degree h-r [0, 0, 10]
+p r h 7 2 5 kernel dimensions through degree h-r [0, 0, 0, 5]
