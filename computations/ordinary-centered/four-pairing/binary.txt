@@ -1,0 +1,9 @@
+binary restrictions 6561
+degree 2 central multiplicity 2
+degree 4 central multiplicity 4
+degree 8 central multiplicity 17
+degree 16 central multiplicity 105
+degree 32 central multiplicity 1017
+degree 64 central multiplicity 12529
+degree 80 central multiplicity 29057
+nonscalar finite spectra 2300
