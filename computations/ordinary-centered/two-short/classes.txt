@@ -1,0 +1,5 @@
+k 4 exhaustive on grid [('raw ties or worse', 42), ('restricted', 148), ('supports', 228), ('ties', 6)]
+k 5 exhaustive on grid [('raw ties or worse', 281), ('restricted', 3312), ('supports', 17034), ('ties', 12)]
+k 6 sampled [('restricted', 1250), ('supports', 3172)]
+k 7 sampled [('restricted', 3321), ('supports', 10888)]
+k 8 sampled [('restricted', 7242), ('supports', 30795)]

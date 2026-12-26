@@ -1,0 +1,8 @@
+f k 3 4 finite pairs and minimum margins 3266 7
+f k 3 5 finite pairs and minimum margins 5710 14
+f k 3 6 finite pairs and minimum margins 9284 28
+f k 3 7 finite pairs and minimum margins 14288 43
+f k 4 4 finite pairs and minimum margins 6321 18
+f k 4 5 finite pairs and minimum margins 11071 28
+f k 4 6 finite pairs and minimum margins 18041 50
+f k 4 7 finite pairs and minimum margins 27826 68

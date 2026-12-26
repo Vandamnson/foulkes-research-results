@@ -1,0 +1,2 @@
+1000 family area and column checks, cyclic schedules through v=100
+minimum distance, R, R0 and exponent gain 2 216 65 103

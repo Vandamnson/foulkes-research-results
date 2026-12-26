@@ -1,0 +1,6 @@
+k 4 [('crossing outputs', 16), ('supports', 37)]
+k 5 [('crossing outputs', 48), ('supports', 92)]
+k 6 [('crossing outputs', 96), ('supports', 34)]
+k 7 [('crossing outputs', 48), ('supports', 51)]
+k 8 [('crossing outputs', 128), ('supports', 48)]
+k 9 [('crossing outputs', 48), ('supports', 51)]
