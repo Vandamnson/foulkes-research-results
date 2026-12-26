@@ -1,0 +1,2 @@
+15840 counts at limiting integer thresholds
+growing family, all even K from 8 to 4000
