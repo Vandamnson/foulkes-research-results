@@ -1,0 +1,8 @@
+labels at the first possible change 534 positive changes 368
+b delta k 12 0 10 alpha beta (6, 6, 2) (12, 2) at k and k+1 281 283
+b delta k 12 1 10 alpha beta (7, 6) (11, 2) at k and k+1 151 152
+b delta k 14 0 11 alpha beta (4, 4, 4, 4, 1) (14, 3) at k and k+1 98 99
+b delta k 14 1 11 alpha beta (5, 5, 4, 2) (13, 3) at k and k+1 718 720
+b delta k 16 0 13 alpha beta (6, 6, 6, 1) (16, 3) at k and k+1 2623 2624
+b delta k 16 1 13 alpha beta (8, 2, 2, 2, 2, 2) (15, 3) at k and k+1 337 338
+odd family step two through 9, quadratic coefficient one

@@ -1,0 +1,4 @@
+N k heights 5 11 (2,) nonzero coordinates, wedge equations, terms, scalar (1, 10, 0, 13) (3, 10, 3, 13)
+N k heights 5 12 (3, 2) nonzero coordinates, wedge equations, terms, scalar (1, 150, 0, 672) (14, 150, 31, 672)
+N k heights 5 13 (3, 3, 2) nonzero coordinates, wedge equations, terms, scalar (5, 2000, 0, 110160) (249, 2000, 1032, 110160)
+N k heights 6 24 (4, 2) nonzero coordinates, wedge equations, terms, scalar (1, 390, 0, 6032) (19, 390, 44, 6032)

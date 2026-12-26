@@ -1,0 +1,7 @@
+s b k N 4 40 36 10 g 16 lower bound 2
+s b k N 5 54 49 14 g 21 lower bound 2
+s b k N 10 154 144 22 g 100 lower bound 12
+s b k N 25 754 729 64 g 601 lower bound 383
+s b k N 100 10504 10404 202 g 10000 lower bound 21339417
+s b k N 500 252504 252004 1002 g 250000 lower bound 123972517135036533402
+admissible pairs of width parameter and number of twos 62498

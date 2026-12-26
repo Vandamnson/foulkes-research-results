@@ -1,0 +1,8 @@
+k N 10 5 rank 15
+k N 11 6 rank 17
+k N 13 9 rank 22
+k N 24 5 rank 29
+k N 25 5 rank 30
+k N 36 10 rank 46
+k N 49 14 rank 63
+k N 101 5 rank 106

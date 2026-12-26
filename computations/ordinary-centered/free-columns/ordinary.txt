@@ -1,0 +1,12 @@
+b delta k N 12 0 11 8 alpha gamma (5, 4, 4) (1,) slack 4 site values [28, 28]
+target 2156
+b delta k N 12 0 10 6 alpha gamma (5, 4, 3, 2) (2,) slack 0 site values [154, 154, 154]
+target 28765
+b delta k N 12 0 10 6 alpha gamma (4, 4, 4, 2) (2,) slack 1 site values [49, 49, 49]
+target 5784
+b delta k N 12 1 10 6 alpha gamma (4, 4, 3, 3) (2, 1) slack 0 site values [41, 41, 41]
+target 20464
+b delta k N 14 1 11 7 alpha gamma (4, 4, 4, 4) (3,) slack 0 site values [52, 52, 52, 52]
+target 37503
+b delta k N 16 0 13 9 alpha gamma (5, 5, 5, 4) (3,) slack 0 site values [680, 680, 680, 680]
+target 1645148
