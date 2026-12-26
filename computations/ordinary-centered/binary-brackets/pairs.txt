@@ -1,0 +1,3 @@
+128 linear-mode contraction tests
+324 pair tests with at most a simple pole
+648 omitted or reversed corrections with a double pole

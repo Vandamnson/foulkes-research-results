@@ -1,0 +1,3 @@
+6 rational tests of the composed two-bracket operation
+All invariant under shear, triangular change of Z, and translation by contractions
+Before binary contraction, omitting (7) broke harmonicity and omitting (9) broke the degree test in all 6

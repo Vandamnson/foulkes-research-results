@@ -1,0 +1,4 @@
+Mixed character and orbit cross-checks 15
+g b 1 15 S T A B 1 351 1 360 B-T 9
+g b 2 21 S T A B 1 8402 1 8477 B-T 75
+g b 3 25 S T A B 1 139093 1 141781 B-T 2688

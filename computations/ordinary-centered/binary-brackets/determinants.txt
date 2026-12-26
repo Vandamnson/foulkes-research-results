@@ -1,0 +1,4 @@
+12528 binary contractions
+Fourth transvectant of x^2 y^2 (x+y), y degrees 0 through 2 (864, 576, 864) discriminant -2654208
+Pairing of (xy)^5 and (xy)^2 (x^3+y^3)^2 -1 / 126
+100 parameter checks for the family

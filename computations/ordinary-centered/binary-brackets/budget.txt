@@ -1,0 +1,13 @@
+g e 1 0 lists 11 largest budget 15 cutoff 15
+g e 1 1 lists 5 largest budget 11 cutoff 15
+g e 2 0 lists 43 largest budget 19 cutoff 20
+g e 2 1 lists 20 largest budget 17 cutoff 20
+g e 3 0 lists 138 largest budget 23 cutoff 25
+g e 3 1 lists 67 largest budget 21 cutoff 25
+g e 4 0 lists 400 largest budget 29 cutoff 30
+g e 4 1 lists 196 largest budget 27 cutoff 30
+g e 5 0 lists 1058 largest budget 33 cutoff 35
+g e 5 1 lists 530 largest budget 31 cutoff 35
+g e 6 0 lists 2642 largest budget 39 cutoff 40
+g e 6 1 lists 1339 largest budget 37 cutoff 40
+6449 profiles, all within the cutoff

@@ -1,0 +1,10 @@
+D t s 1 2 3 leading coefficient -1
+D t s 1 3 4 leading coefficient 4
+D t s 1 7 8 leading coefficient 1/10
+D t s 1 12 13 leading coefficient -1/239500800
+D 1 cases 99 terms 3802 two zero derivatives per case
+D t s 2 2 3 leading coefficient 3
+D t s 2 3 4 leading coefficient 120
+D t s 2 7 8 leading coefficient 3
+D t s 2 12 13 leading coefficient 1/79833600
+D 2 cases 99 terms 5803 two zero derivatives per case
