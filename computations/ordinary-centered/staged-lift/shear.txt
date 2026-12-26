@@ -1,0 +1,5 @@
+36 rank-one pole tests at column lengths 2 through 7
+negative degree 1 terms before and after shear 12 45
+negative degree 2 terms before and after shear 42 84
+negative degree 2 terms before and after shear 179 414
+negative degree 4 terms before and after shear 1756 5428

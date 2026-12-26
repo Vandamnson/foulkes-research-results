@@ -1,0 +1,12 @@
+dimension 2 Fermat value 2 derivative and 2 orders agree
+dimension 3 Fermat value 0 derivative and 24 orders agree
+dimension 4 Fermat value 24 derivative and 24 orders agree
+dimension 5 Fermat value 0 derivative and 720 orders agree
+odd 3 degrees () auxiliary 3 tags 0 positive in every order
+odd 3 degrees (6,) auxiliary 0 tags 2 positive in every order
+odd 3 degrees (2, 2, 4, 4) auxiliary 3 tags 2 positive in every order
+odd 5 degrees (4, 6, 6) auxiliary 4 tags 2 positive in every order
+even 2 degrees (1, 1, 3, 3) auxiliary 2 tags 2 squares and perturbed remainder positive
+even 4 degrees () auxiliary 4 tags 4 squares and perturbed remainder positive
+even 4 degrees (8,) auxiliary 0 tags 4 squares and perturbed remainder positive
+even 4 degrees (3, 5, 5) auxiliary 3 tags 4 squares and perturbed remainder positive

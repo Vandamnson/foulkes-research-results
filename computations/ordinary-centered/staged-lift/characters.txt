@@ -1,0 +1,26 @@
+a b h e 15 17 1 0 S T bound 2 527 2
+a b h e 23 25 1 0 S T bound 2 1237 2
+a b h e 29 31 1 0 S T bound 2 1785 2
+a b h e 41 43 1 0 S T bound 2 2883 4
+a b h e 53 55 1 0 S T bound 2 3981 6
+a b h e 15 17 1 1 S T bound 1 320 1
+a b h e 23 25 1 1 S T bound 1 672 1
+a b h e 29 31 1 1 S T bound 1 934 1
+a b h e 41 43 1 1 S T bound 1 1460 2
+a b h e 53 55 1 1 S T bound 1 1986 3
+a b h e 15 17 2 0 S T bound 6 6167 4
+a b h e 23 25 2 0 S T bound 6 18872 6
+a b h e 29 31 2 0 S T bound 6 29411 6
+a b h e 41 43 2 0 S T bound 6 50701 12
+a b h e 53 55 2 0 S T bound 6 72004 18
+a b h e 15 17 2 1 S T bound 4 4345 4
+a b h e 23 25 2 1 S T bound 4 11509 4
+a b h e 29 31 2 1 S T bound 4 17156 4
+a b h e 41 43 2 1 S T bound 4 28491 8
+a b h e 53 55 2 1 S T bound 4 39827 12
+a b h e 15 17 2 2 S T bound 2 1800 2
+a b h e 23 25 2 2 S T bound 2 4171 2
+a b h e 29 31 2 2 S T bound 2 5983 2
+a b h e 41 43 2 2 S T bound 2 9609 4
+a b h e 53 55 2 2 S T bound 2 13235 6
+10 targets compared with mixed recursion, 5 pairs by direct plethysm

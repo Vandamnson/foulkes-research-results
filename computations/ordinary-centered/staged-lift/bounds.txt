@@ -1,0 +1,9 @@
+dimension 2 lists 352 minimum margin in (13) 8
+dimension 3 lists 732 minimum margin in (13) 9
+dimension 4 lists 1440 minimum margin in (13) 14
+dimension 5 lists 2705 minimum margin in (13) 15
+dimension 6 lists 4900 minimum margin in (13) 20
+dimension 7 lists 8596 minimum margin in (13) 21
+18725 lists tested before checking highest-space occurrence
+1240 hook parameters
+1200 finite mass inequalities at the boundary

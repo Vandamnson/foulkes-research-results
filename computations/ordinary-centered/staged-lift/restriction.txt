@@ -1,0 +1,15 @@
+d v rows n 2 2 1 5 rank = size 5
+d v rows n 2 3 2 6 rank = size 24
+d v rows n 2 4 1 7 rank = size 28
+d v rows n 2 4 2 7 rank = size 224
+d 2 one column short, degree two, rank 3 of 4
+d v rows n 3 2 1 7 rank = size 7
+d v rows n 3 3 2 8 rank = size 32
+d v rows n 3 4 1 9 rank = size 45
+d v rows n 3 4 2 9 rank = size 369
+d 3 one column short, degree two, rank 5 of 6
+d v rows n 4 2 1 9 rank = size 9
+d v rows n 4 3 2 10 rank = size 40
+d v rows n 4 4 1 11 rank = size 66
+d v rows n 4 4 2 11 rank = size 550
+d 4 one column short, degree two, rank 7 of 8
