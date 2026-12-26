@@ -1,0 +1,12 @@
+a b 2 4 widths (3,) (6, 2) S T 1 1
+a b 2 5 widths (3, 4) (8, 2) S T 1 1
+a b 2 6 widths (3, 4, 5) (8, 4) S T 1 1
+a b 3 5 widths (4,) (8, 6, 1) S T 1 1
+a b 3 5 widths (4,) (7, 7, 1) S T 0 0
+a b 3 5 widths (4,) (9, 4, 2) S T 1 2
+a b 3 6 widths (4, 5) (10, 6, 2) S T 1 2
+a b 3 6 widths (4, 5) (9, 6, 3) S T 1 2
+a b 3 6 widths (4, 5) (10, 8) S T 1 1
+a b 4 6 widths (5,) (10, 8, 4, 2) S T 2 10
+a b 4 6 widths (5,) (9, 8, 7) S T 0 0
+a b 4 6 widths (5,) (10, 10, 4) S T 2 4

@@ -1,0 +1,2 @@
+300 fixed-gap and 100 growing-gap parameters checked
+fixed-gap dimensions 200 9913 gain 9624

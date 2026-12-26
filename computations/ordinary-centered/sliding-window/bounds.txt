@@ -1,0 +1,2 @@
+strict dimension pairs 9604 minimum gains 3 3
+admissible shifted matrices 11232 including the cubic endpoint

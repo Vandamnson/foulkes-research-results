@@ -1,0 +1,2 @@
+padding steps 180 including one old letter and degree zero
+norm, core moment, row moment and full sector densities verified

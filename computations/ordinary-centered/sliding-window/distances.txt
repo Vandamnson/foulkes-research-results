@@ -1,0 +1,1 @@
+subset and degree checks 104416 admissible first-matrix ranks 857
