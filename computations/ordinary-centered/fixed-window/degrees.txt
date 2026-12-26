@@ -1,0 +1,4 @@
+shift and gap lists 13204
+minimum empty, single and pair exponent margins 4 7 8
+two deficit columns 194
+least pair reserve, recording old pairs separately vs retaining them 1 -2

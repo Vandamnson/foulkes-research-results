@@ -1,0 +1,3 @@
+gap 2 members 8000 least exponent 1080
+gap 4 members 8000 least exponent 16874
+adjacent members 10000 exponent 5986

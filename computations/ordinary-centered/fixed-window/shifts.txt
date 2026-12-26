@@ -1,0 +1,3 @@
+positive lengths below one on eighth grids 38894
+cases by first tight shift [('0', 21), ('1', 44), ('2', 43), ('3', 33), ('4', 20), ('5', 10), ('6', 5), ('7', 2), ('8', 1), ('excluded', 248), ('interior', 38467)]
+shifted scalar identities 30000

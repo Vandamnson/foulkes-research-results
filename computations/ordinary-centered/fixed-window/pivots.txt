@@ -1,0 +1,3 @@
+two cubic derivative ranks, dimensions 4 to 40 8 to 80
+pure power orbit ranks at dimensions 4 to 10 checked
+contraction on two alternating forms, dimensions 3 to 241 checked

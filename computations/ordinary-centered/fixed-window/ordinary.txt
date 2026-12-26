@@ -1,0 +1,8 @@
+a b p 4 5 6 lambda (8, 8, 4) S T 1 2
+a b p 4 5 6 lambda (8, 7, 5) S T 0 0
+a b p 4 6 6 lambda (8, 8, 8) S T 1 2
+a b p 4 6 6 lambda (10, 8, 6) S T 2 4
+a b p 5 6 7 lambda (10, 10, 10) S T 1 2
+a b p 5 6 7 lambda (14, 9, 7) S T 5 8
+a b p 5 7 7 lambda (16, 12, 7) S T 17 32
+a b p 5 7 7 lambda (15, 11, 9) S T 5 13

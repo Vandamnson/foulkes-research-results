@@ -1,0 +1,7 @@
+dimension 4 normalized lists tested 322
+dimension 5 normalized lists tested 784
+dimension 6 normalized lists tested 1708
+dimension 7 normalized lists tested 3424
+dimension 8 normalized lists tested 6427
+dimension 9 normalized lists tested 11432
+interior orbit bounds tested 18426
