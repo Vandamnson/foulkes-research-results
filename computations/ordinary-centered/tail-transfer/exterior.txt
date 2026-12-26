@@ -1,0 +1,5 @@
+q 5 degree-four inputs 715 nonzero minors 210
+q 6 degree-four inputs 3060 nonzero minors 2430
+q 7 degree-four inputs 500 nonzero minors 804
+q 8 degree-four inputs 500 nonzero minors 1255
+q 11 degree-four inputs 500 nonzero minors 2346

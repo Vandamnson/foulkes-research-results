@@ -1,0 +1,5 @@
+sizes (5, 4, 3) columns 3 old terms 11 enlarged terms 276
+sizes (6, 4, 3) columns 4 old terms 6 enlarged terms 396
+sizes (7, 5) columns 5 old terms 4 enlarged terms 624
+sizes (8, 4, 3) columns 6 old terms 11 enlarged terms 2208
+sizes (10, 4) columns 8 old terms 3 enlarged terms 2112

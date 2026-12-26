@@ -1,0 +1,3 @@
+1508 different binary projection tests at cost 0..7
+contraction degree accounting through 35 positions
+linear family v=1..400
