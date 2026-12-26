@@ -1,0 +1,5 @@
+derivative columns [0, 1, 2, 3, 4, 6, 7, 9, 11, 12]
+core dimension, width, multiplicity 2 1 1
+core dimension, width, multiplicity 5 5 1
+first a b p l 152 153 157 43
+family sizes 10000

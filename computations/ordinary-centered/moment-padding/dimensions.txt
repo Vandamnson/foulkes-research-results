@@ -1,0 +1,3 @@
+dimensions and degrees 1596
+pivot and exponent comparisons 277704
+minimum gain t m f k h 132 5 4 6 2 0

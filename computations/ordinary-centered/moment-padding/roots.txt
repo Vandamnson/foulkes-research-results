@@ -1,0 +1,4 @@
+t, q 2 3 [('nonzero root costs', 30), ('smallest surplus', 2), ('tests', 385)]
+t, q 2 4 [('nonzero root costs', 0), ('smallest surplus', 2), ('tests', 875)]
+t, q 3 3 [('nonzero root costs', 2160), ('smallest surplus', 4), ('tests', 73530)]
+shared factor examples [('nonzero root costs', 1392), ('pairs requiring last count', 4898), ('smallest surplus', 11), ('tests', 1440)]
