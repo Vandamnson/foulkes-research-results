@@ -1,0 +1,6 @@
+g 2 Pieri comparisons 8 positive loss 3 strict matched 2
+g 3 Pieri comparisons 21 positive loss 4 strict matched 3
+g 4 Pieri comparisons 60 positive loss 20 strict matched 5
+g 5 Pieri comparisons 133 positive loss 36 strict matched 7
+g 6 Pieri comparisons 330 positive loss 116 strict matched 11
+g 7 Pieri comparisons 675 positive loss 234 strict matched 15

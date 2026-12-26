@@ -1,0 +1,8 @@
+g delta b 1 0 8 tail cap 3 labels 7 positive 3 positive loss 0
+g delta b 1 1 6 tail cap 1 labels 2 positive 1 positive loss 0
+g delta b 2 0 12 tail cap 6 labels 60 positive 38 positive loss 3
+g delta b 2 1 10 tail cap 4 labels 24 positive 12 positive loss 0
+g delta b 3 0 16 tail cap 9 labels 291 positive 191 positive loss 4
+g delta b 3 1 14 tail cap 7 labels 135 positive 83 positive loss 0
+g delta b 4 0 12 tail cap 4 labels 60 positive 52 positive loss 20
+g delta b 4 1 12 tail cap 4 labels 60 positive 49 positive loss 0
