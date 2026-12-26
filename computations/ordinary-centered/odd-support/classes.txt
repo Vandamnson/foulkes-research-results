@@ -1,0 +1,2 @@
+parity 0 [('full', 11721), ('large', 430), ('pairs', 1897), ('peak cost', 15), ('strict', 11629)]
+parity 1 [('full', 11838), ('large', 474), ('pairs', 1894), ('peak cost', 14), ('strict', 11734)]

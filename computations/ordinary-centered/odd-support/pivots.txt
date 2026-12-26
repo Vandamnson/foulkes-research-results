@@ -1,0 +1,5 @@
+f s 5 3 checked through 241 rows
+f s 6 4 checked through 241 rows
+f s 8 3 checked through 241 rows
+f s 9 6 checked through 241 rows
+168 columns at gap one, D B_U C_U 168 840 168

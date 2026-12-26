@@ -1,0 +1,2 @@
+reference lists 11430
+r=4 gap=1; old interval limit, single dimension, example K 20 70 168

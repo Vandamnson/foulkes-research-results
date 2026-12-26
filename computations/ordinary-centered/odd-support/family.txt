@@ -1,0 +1,4 @@
+cubic and quintic multiplicities 14 3
+triple column length 56 adjacent block transpositions 55
+first a b c h l 492030 492031 492033 5844 760
+family sizes 10000
