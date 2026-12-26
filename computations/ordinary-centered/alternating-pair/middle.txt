@@ -1,0 +1,1 @@
+5200 rational samples, 600 with t=0, diagonal stabilizer rank 6

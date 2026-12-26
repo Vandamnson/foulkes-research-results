@@ -1,0 +1,6 @@
+L 0 M 15 types 1 dimension 3876
+L 1 M 15 types 2 dimension 38760
+L 5 M 15 types 20 dimension 7759752
+L 10 M 15 types 91 dimension 358057128
+L 15 M 15 types 240 dimension 5067885504
+boundary family v=1..25, skew decomposition dimensions L,M=0..15

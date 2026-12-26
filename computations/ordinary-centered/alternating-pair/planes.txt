@@ -1,0 +1,6 @@
+range theta-nonzero theta-zero partner-singleton-obstructions-to-crude-bound
+1 13 154 4
+2 99 759 14
+4 1230 5434 74
+7 12591 33649 399
+dimension five, n = 1, transverse count = 1
