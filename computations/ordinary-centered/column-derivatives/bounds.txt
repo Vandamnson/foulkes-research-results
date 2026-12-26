@@ -1,0 +1,29 @@
+parameter tests through g=300 356712 minimum K N degree slack [12, 5, 3]
+K N 12 5 first list [2, 2, 2, 3, 3]
+K N 14 5 first list [2, 2, 3, 3, 4]
+K N 14 6 first list [2, 2, 2, 2, 3, 3]
+K N 16 5 first list [2, 3, 3, 4, 4]
+K N 16 6 first list [2, 2, 3, 3, 3, 3]
+K N 16 7 first list [2, 2, 2, 2, 2, 3, 3]
+K N 18 5 first list [3, 3, 4, 4, 4]
+K N 18 6 first list [2, 3, 3, 3, 3, 4]
+K N 18 7 first list [2, 2, 2, 3, 3, 3, 3]
+K N 18 8 first list [2, 2, 2, 2, 2, 2, 3, 3]
+K N 20 5 first list [3, 4, 4, 4, 5]
+K N 20 6 first list [3, 3, 3, 3, 4, 4]
+K N 20 7 first list [2, 2, 3, 3, 3, 3, 4]
+K N 20 8 first list [2, 2, 2, 2, 3, 3, 3, 3]
+K N 20 9 first list [2, 2, 2, 2, 2, 2, 2, 3, 3]
+K N 22 5 first list [4, 4, 4, 5, 5]
+K N 22 6 first list [3, 3, 4, 4, 4, 4]
+K N 22 7 first list [2, 3, 3, 3, 3, 4, 4]
+K N 22 8 first list [2, 2, 3, 3, 3, 3, 3, 3]
+K N 22 9 first list [2, 2, 2, 2, 2, 3, 3, 3, 3]
+K N 22 10 first list [2, 2, 2, 2, 2, 2, 2, 2, 3, 3]
+adjusted lists through 200 4560
+transfer inequalities through 1000 249470
+s b g 4 36 16 one-row source lower bound 1507
+s b g 6 64 36 one-row source lower bound 101066
+s b g 10 144 100 one-row source lower bound 802411183
+s b g 20 484 400 one-row source lower bound 16871607630614650318
+s b g 50 2704 2500 one-row source lower bound 3208927158099896368494434503797629651833321431279769

@@ -1,0 +1,4 @@
+K d 14 2 leading tests 12 higher coefficients differ True
+K d 18 4 leading tests 48 higher coefficients differ True
+K d 20 6 leading tests 192 higher coefficients differ True
+K d 24 8 leading tests 768 higher coefficients differ True

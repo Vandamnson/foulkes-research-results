@@ -1,0 +1,12 @@
+b delta K 16 0 14 alpha gamma (16, 2) (2,) value S C L 1608 1616 1620 1
+target 203883 source dimensions lost by value alone 8
+b delta K 18 0 16 alpha gamma (18, 2) (2,) value S C L 3245 3253 3257 1
+target 711694 source dimensions lost by value alone 8
+b delta K 22 0 18 alpha gamma (25,) (3,) value S C L 3291 3315 3317 1
+target 1343035 source dimensions lost by value alone 24
+b delta K 22 1 18 alpha gamma (24,) (3,) value S C L 2492 2505 2506 0
+target 1543477 source dimensions lost by value alone 13
+b delta K 24 0 22 alpha gamma (28,) (2, 2) value S C L 7872 7877 7880 1
+target 10538189 source dimensions lost by value alone 5
+b delta K 24 0 20 alpha gamma (24, 4) (4,) value S C L 535131 536229 536289 2
+target 1992681061 source dimensions lost by value alone 1098

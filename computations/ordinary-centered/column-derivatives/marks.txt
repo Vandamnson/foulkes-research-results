@@ -1,0 +1,17 @@
+extra columns 2 occupancy lists 2
+extra columns 4 occupancy lists 7
+extra columns 6 occupancy lists 19
+extra columns 8 occupancy lists 45
+extra columns 10 occupancy lists 97
+extra columns 12 occupancy lists 195
+extra columns 14 occupancy lists 373
+extra columns 16 occupancy lists 684
+all lists 1422
+paired columns 2 signed coefficient -2
+paired columns 4 signed coefficient 4
+paired columns 6 signed coefficient -8
+paired columns 8 signed coefficient 16
+paired columns 10 signed coefficient -32
+paired columns 12 signed coefficient 64
+paired columns 14 signed coefficient -128
+paired columns 16 signed coefficient 256
