@@ -1,0 +1,8 @@
+order-lowering rank 5 and triple incidence minima through e=6
+nonzero evaluations 210
+ratios by omitted singleton and omitted top position
+4 -4 4 -4 4
+-4 4 -4 4 -4
+4 -4 4 -4 4
+-4 4 -4 4 -4
+4 -4 4 -4 4

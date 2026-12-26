@@ -1,0 +1,9 @@
+M 3 singular (e,delta) [(0, 0), (1, 0)]
+M 4 singular (e,delta) [(0, 0)]
+M 5 singular (e,delta) []
+M 6 singular (e,delta) []
+M 7 singular (e,delta) []
+M 8 singular (e,delta) []
+M 9 singular (e,delta) []
+M 10 singular (e,delta) []
+general range through M=50, e=0..6, delta=0..2

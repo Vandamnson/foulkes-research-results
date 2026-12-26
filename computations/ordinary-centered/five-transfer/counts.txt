@@ -1,0 +1,3 @@
+extracted Y hits on old 2,3,4,5 and new 5 (4, 0, 0, 0, 1)
+parameter triples through a=301 [('finite', 36), ('symbolic', 1548)]
+positive-source five-column family v=1..200
