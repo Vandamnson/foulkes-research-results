@@ -1,0 +1,5 @@
+last contraction ranks in the invariant construction 8 12 16 20 24
+f 5 joint sectors 11 ranks 20 to 50
+f 6 joint sectors 11 ranks 24 to 60
+f 7 joint sectors 11 ranks 28 to 70
+mixed frame tests 84 ranks 16 to 130

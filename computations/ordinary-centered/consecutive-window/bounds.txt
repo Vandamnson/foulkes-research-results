@@ -1,0 +1,4 @@
+intermediate q 2 tests 3078 minimum gain 8
+intermediate q 3 tests 2448 minimum gain 308
+upper endpoints 6840 minimum gain 6
+tight endpoint tests 11130 minimum gain 18

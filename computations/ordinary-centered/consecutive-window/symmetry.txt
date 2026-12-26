@@ -1,0 +1,6 @@
+f 2 finite-order counts 120 moment tests 360
+f 3 finite-order counts 450 moment tests 360
+f 4 finite-order counts 1242 moment tests 360
+f 5 finite-order counts 2958 moment tests 360
+f 6 finite-order counts 6390 moment tests 360
+cubic class dimension estimates through f=100

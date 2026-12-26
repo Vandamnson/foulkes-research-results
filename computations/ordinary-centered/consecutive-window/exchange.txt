@@ -1,0 +1,8 @@
+k 3 refined budgets 8 exhaustive in the grid
+k 4 refined budgets 393 exhaustive in the grid
+k 5 refined budgets 16596 exhaustive in the grid
+k 6 refined budgets 2591 sampled
+k 7 refined budgets 7005 sampled
+k 8 refined budgets 16159 sampled
+k 9 refined budgets 32916 sampled
+pair bounds 50352

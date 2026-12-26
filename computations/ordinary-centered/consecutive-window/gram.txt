@@ -1,0 +1,6 @@
+traceless action rank 15, stabilizer dimensions 6 3 1 0 0
+f 2 Gram rank 3 sites 16 row shift 8 gain 2
+f 3 Gram rank 6 sites 28 row shift 16 gain 4
+f 4 Gram rank 10 sites 44 row shift 27 gain 8
+f 5 Gram rank 15 sites 64 row shift 41 gain 15
+f 6 Gram rank 21 sites 88 row shift 58 gain 26
