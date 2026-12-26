@@ -27,7 +27,7 @@ Their size is $\binom k2 f+3f(f-1)+hk f^2$. Take
 $$
                        t_\theta=Q-(k+h)f+g+p_0-p_2                 \tag{G3}
 $$
-empty entries of core degree $s+1$, including all $[z_l^s z_m\,;\,1]$. Complete the list on monomials of support at most two. This is possible since $p_0,p_2$ are bounded and the available count grows cubically in $f$. The products $\Omega_q,\Omega_\theta$ are killed entrywise by (G1). We can work modulo their list ideal for these equations, then multiply representatives by the products. Together with $\mathcal B$ they change defect by $-g-p_0+p_2$ as required.
+empty entries of core degree $s+1$, including all $[z_l^s z_m\,;\,1]$. Complete the list on monomials of support at most two. This is possible since $p_0,p_2$ are bounded and the available count grows cubically in $f$. Every operator in (G1) kills the empties and $ZZ$ entries. The only possibly nonzero action on the reserved $UZ$ entries is $C_{Z,U}$, which sends each to a scalar times the corresponding reserved empty $[z_l^s z_m\,;\,1]$. Hence the list ideal is stable and the **joint** exterior product $\Omega_q\Omega_\theta$ is killed by (G1), since a repeated empty factor vanishes. We can work modulo the list ideal for these equations, then multiply representatives by the joint product. Together with $\mathcal B$ they change defect by $-g-p_0+p_2$ as required.
 
 Partition the standard core letters into ten blocks as equal in size as possible. Choose $\pi(l)$ by adding $\lfloor f/2\rfloor$ to $l$ cyclically, so $l$ and $\pi(l)$ are in different blocks, taking consecutive blocks. On pure powers take the evaluations
 $$

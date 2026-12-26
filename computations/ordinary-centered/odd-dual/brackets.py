@@ -92,3 +92,25 @@ if __name__ == "__main__":
     assert seen == set(relations)
     print("operators", len(ops), "nonzero bracket pairs", len(seen))
     print("ordered identities on site generators", n)
+
+    # Reserved exterior factors in (G2) and (G3), at one core column.
+    # Matching mixed contractions give a repeated empty in the joint product.
+    pre = ["AW", "B1", "CW0", "CW1", "DV", "DW"] + [
+        "C"+str(z)+str(y) for z in (2, 3, 4) for y in (0, 1)]
+    checks, repeated = 0, 0
+    for s in range(4, 61):
+        empty = (s+1, 0, ())
+        fixed = [empty]+[(s-1, 0, a) for a in combinations((2, 3, 4), 2)]
+        mixed = [(s+1, 0, (0, z)) for z in (2, 3, 4)]
+        factors = fixed+mixed
+        assert all((1+len(m[2])) % 2 == 1 for m in factors)
+        for op in pre:
+            for j, term in enumerate(factors):
+                coeff, val = act(ops[op], term)
+                checks += 1
+                if coeff:
+                    assert term in mixed and op == "C"+str(term[2][1])+"0"
+                    assert val == empty and val in factors[:j]+factors[j+1:]
+                    repeated += 1
+    assert repeated == 57*3
+    print("reserved-factor tests", checks, "repeated empty cancellations", repeated)

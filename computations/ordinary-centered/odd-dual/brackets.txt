@@ -1,2 +1,3 @@
 operators 16 nonzero bracket pairs 16
 ordered identities on site generators 39168
+reserved-factor tests 4788 repeated empty cancellations 171

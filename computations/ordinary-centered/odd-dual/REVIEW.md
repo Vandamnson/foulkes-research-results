@@ -24,6 +24,8 @@
 4. The mixed terms in (G4) may enter the determinant of the final derivative list. That determinant has only polynomially many entries of polynomial degree and an inverse at the identity bounded entrywise by a fixed power of the dimension. The clearings, which can occur with much higher multiplicity, involve only single-block powers of the two degrees. The two different determinant estimates in Section 4 are applied accordingly.
 5. When both initial matrices are present the first interpolation needs a core congruence at the completed second label. Here $s=f-1$, so the small free degree on the first matrix can be varied by at most $f$ to achieve it. In the case $s=f$ the second matrix is absent and (10) already gives the congruence.
 
+**Correction after the first posting.** Section 2 of [the growing argument](Growing.md#2-reserved-exterior-products-and-the-frames) initially asserted that (G1) kills the reserved entries individually. In fact $C_{Z,U}$ can contract a mixed pair to its reserved empty entry. The proof needs stability of the list ideal and annihilation of the joint exterior product. Both hold with the lists as given, by the repeated exterior factor. No list size, projection or conclusion changes. The [operator check](brackets.py) now includes this action and its cancellation.
+
 ## Scope of the example
 
 At $n=2$ the example has $(a,b)=(92,93)$. Its nonzero source follows from the exterior products, derivative minor and the indicated rectangular invariants. The comparison in this draft only applies to sufficiently large members. The threshold is not computed by the example or finite checks.
