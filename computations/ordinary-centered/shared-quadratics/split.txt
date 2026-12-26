@@ -1,0 +1,4 @@
+Relaxed budgets and counts by number of reserved pairs (126859, [20159, 10088, 96612])
+10000 placements of even blocks
+Quartic contraction 1/6
+100 widths in the hook family

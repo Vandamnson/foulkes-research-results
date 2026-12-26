@@ -1,0 +1,7 @@
+g 1 lists 16 maximum 15 first odd width 15
+g 2 lists 63 maximum 19 first odd width 19
+g 3 lists 205 maximum 23 first odd width 25
+g 4 lists 596 maximum 27 first odd width 29
+g 5 lists 1588 maximum 33 first odd width 33
+g 6 lists 3981 maximum 37 first odd width 37
+6449 lists

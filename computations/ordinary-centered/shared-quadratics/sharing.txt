@@ -1,0 +1,2 @@
+4900 pair identities after clearing det Q
+225 alternating determinants, 205 attaining the predicted order
