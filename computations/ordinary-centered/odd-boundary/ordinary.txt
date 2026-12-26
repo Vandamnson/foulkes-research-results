@@ -1,0 +1,12 @@
+other and original widths tested 395 rejections with repetitions 9
+a b r 3 7 2 eligible forced-zero positive positive-tail min-slack 42 0 25 12 0
+other and original widths tested 2778 rejections with repetitions 27
+a b r 4 7 2 eligible forced-zero positive positive-tail min-slack 247 4 173 109 0
+other and original widths tested 5174 rejections with repetitions 34
+a b r 4 9 2 eligible forced-zero positive positive-tail min-slack 471 4 372 289 0
+other and original widths tested 8640 rejections with repetitions 39
+a b r 4 11 2 eligible forced-zero positive positive-tail min-slack 800 4 677 585 0
+other and original widths tested 35803 rejections with repetitions 86
+a b r 5 9 2 eligible forced-zero positive positive-tail min-slack 2609 14 2322 1996 0
+other and original widths tested 18320 rejections with repetitions 67
+a b r 5 8 3 eligible forced-zero positive positive-tail min-slack 1691 0 1442 136 10

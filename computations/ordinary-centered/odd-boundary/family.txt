@@ -1,0 +1,3 @@
+pair coordinates and derivative rank 57855 232
+first a b h l 58164 58165 1996 2280
+family sizes checked 5000

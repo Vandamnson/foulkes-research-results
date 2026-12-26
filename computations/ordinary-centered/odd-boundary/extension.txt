@@ -1,0 +1,8 @@
+room and exponent tests 176472 minimum gain d r ell 372 5 4 2
+r adjacent interval and boundary counts 4 20 58
+r adjacent interval and boundary counts 5 70 212
+r adjacent interval and boundary counts 6 252 794
+r adjacent interval and boundary counts 7 924 3005
+r adjacent interval and boundary counts 8 3432 11442
+r adjacent interval and boundary counts 9 12870 43760
+r adjacent interval and boundary counts 10 48620 167962
