@@ -1,0 +1,7 @@
+m 2 chart minors for 2,3,4 extra positions [1, 3, 6]
+m 3 chart minors for 2,3,4 extra positions [3, 10, 22]
+m 4 chart minors for 2,3,4 extra positions [6, 22, 53]
+m 5 chart minors for 2,3,4 extra positions [10, 40, 105]
+m 6 chart minors for 2,3,4 extra positions [15, 65, 185]
+m 7 chart minors for 2,3,4 extra positions [21, 98, 301]
+m 8 chart minors for 2,3,4 extra positions [28, 140, 462]

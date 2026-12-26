@@ -1,0 +1,8 @@
+m q 2 5 words 300 nonzero coefficients 119 distinct row sets 5 signs [1]
+m q 2 7 words 300 nonzero coefficients 517 distinct row sets 35 signs [1]
+m q 3 6 words 120 nonzero coefficients 1043 distinct row sets 6 signs [1]
+m q 3 8 words 120 nonzero coefficients 3883 distinct row sets 56 signs [1]
+m q 4 7 words 40 nonzero coefficients 4121 distinct row sets 7 signs [-1]
+m q 4 9 words 40 nonzero coefficients 12507 distinct row sets 84 signs [-1]
+m q 5 8 words 4 nonzero coefficients 2991 distinct row sets 8 signs [-1]
+m q 5 10 words 4 nonzero coefficients 15944 distinct row sets 120 signs [-1]

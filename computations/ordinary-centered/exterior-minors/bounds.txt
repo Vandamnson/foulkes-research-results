@@ -1,0 +1,3 @@
+aggregate bounds at least eligible odd a 254653 tests
+added site counts for m=2..23 and q-m=3..30
+297 family members for even m=4..200
