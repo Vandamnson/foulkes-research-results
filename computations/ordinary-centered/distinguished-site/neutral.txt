@@ -1,0 +1,5 @@
+a 10 direct word tests 910 equal lists 6
+a 12 direct word tests 2944 equal lists 8
+a 14 direct word tests 8181 equal lists 10
+a 16 direct word tests 21354 equal lists 12
+large equal lists exact 364 with reductions 336

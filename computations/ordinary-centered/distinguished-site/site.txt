@@ -1,0 +1,8 @@
+a 6 nonzero highest evaluations 7
+a 8 nonzero highest evaluations 9
+a 10 nonzero highest evaluations 11
+a 12 nonzero highest evaluations 13
+a 20 nonzero highest evaluations 21
+a 34 nonzero highest evaluations 35
+a 50 nonzero highest evaluations 51
+a 64 nonzero highest evaluations 65

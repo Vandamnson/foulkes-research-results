@@ -1,0 +1,19 @@
+a 2 verified ordinary coefficients 6
+a 3 verified ordinary coefficients 6
+a 4 verified ordinary coefficients 26
+a 5 verified ordinary coefficients 32
+a 6 verified ordinary coefficients 98
+a 7 verified ordinary coefficients 128
+a 8 verified ordinary coefficients 330
+a 9 verified ordinary coefficients 440
+a 10 alpha (20,) S T 12 287
+a 10 alpha (19, 1) S T 21 898
+a 10 alpha (18, 2) S T 48 2386
+a 10 alpha (17, 3) S T 73 4503
+a 10 alpha (16, 4) S T 111 7584
+a 10 alpha (15, 5) S T 137 10467
+a 10 alpha (14, 6) S T 164 13096
+a 10 alpha (13, 7) S T 160 13655
+a 10 alpha (12, 8) S T 147 12532
+a 10 alpha (11, 9) S T 93 8469
+a 10 alpha (10, 10) S T 37 3262
