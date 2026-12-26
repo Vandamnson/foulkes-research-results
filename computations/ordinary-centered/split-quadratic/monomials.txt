@@ -1,0 +1,8 @@
+a 11 N 6 to 11 profiles 1574 equal 6 oversize 20
+a 13 N 7 to 13 profiles 4477 equal 7 oversize 24
+a 13 N 6 to 6 profiles 254 equal 1 oversize 7
+a 15 N 8 to 15 profiles 11826 equal 8 oversize 28
+a 15 N 6 to 7 profiles 1394 equal 2 oversize 18
+a 17 N 9 to 17 profiles 29390 equal 9 oversize 32
+a 17 N 6 to 8 profiles 3707 equal 3 oversize 27
+local reductions 52864

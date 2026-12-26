@@ -1,0 +1,9 @@
+a 11 direct determinants 1815
+a 15 direct determinants 4745
+a 19 direct determinants 9355
+d 2 system sizes with nullity one [5]
+d 3 system sizes with nullity one [5, 15]
+d 4 system sizes with nullity one [5, 15, 35]
+d 5 system sizes with nullity one [5, 15, 35, 70]
+d 6 system sizes with nullity one [5, 15, 35, 70, 126]
+d 7 system sizes with nullity one [5, 15, 35, 70, 126, 210]

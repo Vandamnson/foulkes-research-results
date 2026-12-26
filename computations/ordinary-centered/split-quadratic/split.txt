@@ -1,0 +1,7 @@
+full alternating sum (3, 2) reduced value 121679
+full alternating sum (4, 2, 1) reduced value 544619
+a 11 shifted diagrams and nonzero evaluations 2
+a 13 shifted diagrams and nonzero evaluations 8
+a 15 shifted diagrams and nonzero evaluations 17
+a 17 shifted diagrams and nonzero evaluations 28
+a 19 shifted diagrams and nonzero evaluations 44

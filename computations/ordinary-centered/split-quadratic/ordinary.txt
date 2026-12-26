@@ -1,0 +1,9 @@
+a 5 alpha (5, 5) delta 0 S T 0 2 mixed True
+a 5 alpha (5, 4) delta 1 S T 0 4 mixed True
+a 5 alpha (5, 3) delta 2 S T 0 3 mixed True
+a 7 alpha (7, 7) delta 0 S T 1 12 mixed True
+a 7 alpha (7, 6) delta 1 S T 0 20 mixed True
+a 7 alpha (7, 5) delta 2 S T 0 14 mixed True
+a 11 alpha (6, 6, 5, 3, 2) delta 0 S T 60 35914 mixed False
+a 11 alpha (6, 6, 5, 3, 1) delta 1 S T 22 27409 mixed False
+a 11 alpha (6, 6, 5, 3) delta 2 S T 3 5200 mixed False

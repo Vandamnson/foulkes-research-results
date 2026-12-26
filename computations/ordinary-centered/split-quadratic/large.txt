@@ -1,0 +1,7 @@
+M N a 3 1029 3087 profiles 10
+M N a 5 1543 7715 profiles 10
+M N a 7 2057 14399 profiles 10
+M N a 9 2571 23139 profiles 10
+M N a 11 3085 33935 profiles 10
+M N a 15 4113 61695 profiles 10
+total 60 branches [('exact', 3), ('extra', 4), ('none', 38), ('one dominant', 10), ('one moderate', 5), ('several', 7)]
