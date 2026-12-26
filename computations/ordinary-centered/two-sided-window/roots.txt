@@ -1,0 +1,4 @@
+admissible pair changes 30105
+pair minimum vs global parity minimum 510137
+class counts checked 19412
+two-member classes 936

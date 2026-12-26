@@ -1,0 +1,8 @@
+k 3 varying supports 8 exhaustive in the grid
+k 4 varying supports 393 exhaustive in the grid
+k 5 varying supports 16596 exhaustive in the grid
+k 6 varying supports 2634 sampled
+k 7 varying supports 7006 sampled
+k 8 varying supports 16057 sampled
+k 9 varying supports 32923 sampled
+finite row losses checked in dimensions 3 through 9

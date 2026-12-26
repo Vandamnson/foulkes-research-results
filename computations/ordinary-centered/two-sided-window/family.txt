@@ -1,0 +1,3 @@
+500 parameters checked, explicit slot allocation through v=12
+dimensions 8268 1616384 gain 1607902
+gap two, 500 parameters checked, dimensions 7 52 gain 17

@@ -1,0 +1,6 @@
+f q 3 2 tuples 21 last ranks 12 to 27
+f q 3 3 tuples 15 last ranks 15 to 27
+f q 4 2 tuples 21 last ranks 16 to 36
+f q 4 3 tuples 15 last ranks 20 to 36
+f q 5 2 tuples 21 last ranks 20 to 45
+f q 5 3 tuples 15 last ranks 25 to 45
