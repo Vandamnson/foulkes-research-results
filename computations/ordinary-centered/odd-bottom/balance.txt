@@ -1,0 +1,8 @@
+m t 2 3 heights checked 6 through 6
+m t 2 6 heights checked 21 through 21
+m t 3 2 heights checked 10 through 10
+m t 3 3 heights checked 22 through 22
+m t 3 5 heights checked 67 through 70
+m t 4 2 heights checked 35 through 35
+m t 4 5 heights checked 67 through 300
+m t 5 3 heights checked 67 through 315

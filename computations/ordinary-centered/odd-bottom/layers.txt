@@ -1,0 +1,2 @@
+symmetric powers and j=1 orbit budgets 11264
+half counts and difference bounds 4848

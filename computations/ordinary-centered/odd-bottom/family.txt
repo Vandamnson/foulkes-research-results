@@ -1,0 +1,4 @@
+quaternary cubic plane width 2 invariant multiplicity 0
+quaternary cubic plane width 4 invariant multiplicity 2
+quaternary cubic plane width 6 invariant multiplicity 7
+binary alternating pairing and positive family sizes 250
