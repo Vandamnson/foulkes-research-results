@@ -1,0 +1,10 @@
+b 18 integer ranks 9360 full 9358
+b 20 integer ranks 10883 full 10883
+b 22 integer ranks 10274 full 10274
+b 24 integer ranks 8643 full 8643
+b 26 integer ranks 6427 full 6427
+b 28 integer ranks 4648 full 4648
+b 30 integer ranks 2908 full 2908
+b 32 integer ranks 1232 full 1232
+b 34 integer ranks 1446 full 1446
+b 36 integer ranks 1690 full 1690

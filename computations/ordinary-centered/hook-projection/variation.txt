@@ -1,0 +1,5 @@
+b 18 words 420 required rank two 360
+b 20 words 616 required rank two 546
+b 24 words 1170 required rank two 1080
+b 38 words 5440 required rank two 5280
+b 52 words 14904 required rank two 14674
