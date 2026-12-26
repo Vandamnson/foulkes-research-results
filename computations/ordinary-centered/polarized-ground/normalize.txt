@@ -1,0 +1,3 @@
+dimension 2 two points, three lists, four orbit changes and three scalings or shears
+dimension 3 two points, three lists, four orbit changes and three scalings or shears
+84 rational invariance and covariance tests

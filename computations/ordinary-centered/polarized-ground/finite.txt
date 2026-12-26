@@ -1,0 +1,6 @@
+4 checks against the mixed recursion, 1 also by direct plethysm
+28 ground counts compared with packed weights and the independent products
+a b 21 23 S T rectangular lower bound 1 65 1
+a b 33 35 S T rectangular lower bound 1 115 2
+a b 45 47 S T rectangular lower bound 1 165 3
+a b 57 59 S T rectangular lower bound 1 215 4
