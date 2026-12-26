@@ -1,0 +1,2 @@
+32832 character tests, m=3..40
+family v=1..1000

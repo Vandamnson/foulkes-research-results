@@ -1,0 +1,7 @@
+p E M e delta 18 0 6 0 0 old d=2 0 enlarged words 64 wrong placements at equality 6
+p E M e delta 32 0 6 13 1 old d=2 0 enlarged words 64 wrong placements at equality 6
+p E M e delta 31 1 8 4 2 old d=2 0 enlarged words 1536 wrong placements at equality 16
+p E M e delta 27 2 10 2 0 old d=2 6 enlarged words 384 wrong placements at equality 60
+p E M e delta 32 2 10 3 1 old d=2 4 enlarged words 2304 wrong placements at equality 40
+p E M e delta 31 3 12 0 0 old d=2 6 enlarged words 3456 wrong placements at equality 96
+330 further exact binary Gram tests
