@@ -1,0 +1,2 @@
+72 simultaneous matrices, all square ranks k*f
+ternary Pfaffian differential rank 10

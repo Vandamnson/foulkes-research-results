@@ -1,0 +1,2 @@
+binary frames have full rank in degrees 2 through 38
+148 integral changes of basis verified with the determinant factor

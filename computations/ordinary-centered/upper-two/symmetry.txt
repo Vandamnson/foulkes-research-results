@@ -1,0 +1,6 @@
+k 6 finite tests 1688 exceptional 56
+k 8 finite tests 4977 exceptional 0
+k 10 finite tests 12348 exceptional 0
+k 12 finite tests 27104 exceptional 0
+f 3 root tests 6157 equalities 4
+f 4 root tests 6157 equalities 0

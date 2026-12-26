@@ -1,0 +1,2 @@
+quadratic and cubic frames tested in dimensions 2 through 6
+25 determinant covariance identities verified

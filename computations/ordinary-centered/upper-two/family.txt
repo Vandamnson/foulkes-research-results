@@ -1,0 +1,3 @@
+630 parameter pairs, including large run lengths
+3150 outlier tests with repeats
+35 cyclic paired-column counts, lower offsets from 2 to 14
