@@ -1,0 +1,6 @@
+a r active = 11 5 5
+6 frames, rank 12 of 12 mod 10009
+a r active = 21 11 7
+25 frames, rank 50 of 139 mod 10009
+50 frames, rank 100 of 139 mod 10009
+70 frames, rank 139 of 139 mod 10009
