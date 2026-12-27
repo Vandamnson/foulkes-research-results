@@ -1,0 +1,3 @@
+a 5 direct coefficients 84 nonzero 75
+a 7 direct coefficients 180 nonzero 158
+a 9 direct coefficients 240 nonzero 213

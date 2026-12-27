@@ -1,0 +1,2 @@
+a 11 r 3 rank 3 determinant -936
+a 17 r 5 rank 7 determinant -613398085632000

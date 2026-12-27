@@ -1,0 +1,14 @@
+p 0 t 0 columns 5 primitive gcd low to high [0, 16, -64, 104, -88, 41, -10, 1]
+minimum coefficient after shifting by 5 is 1
+p 0 t 1 columns 2 primitive gcd low to high [-2, 5, -4, 1]
+minimum coefficient after shifting by 5 is 1
+p 0 t 2 columns 1 primitive gcd low to high [-10, 21, -12, 2]
+minimum coefficient after shifting by 5 is 2
+p 0 t 3 columns 1 primitive gcd low to high [3, -4, 1]
+minimum coefficient after shifting by 5 is 1
+p 1 t 0 columns 17 primitive gcd low to high [-102036672, 748268928, -2593432080, 5646973968, -8660441268, 9940072464, -8854666551, 6264913005, -3572810046, 1656855486, -627400917, 194002263, -48785880, 9890308, -1592913, 199179, -18646, 1230, -51, 1]
+minimum coefficient after shifting by 7 is 1
+p 1 t 1 columns 4 primitive gcd low to high [-27, 27, -9, 1]
+minimum coefficient after shifting by 7 is 1
+p 1 t 2 columns 1 primitive gcd low to high [1]
+minimum coefficient after shifting by 7 is 1

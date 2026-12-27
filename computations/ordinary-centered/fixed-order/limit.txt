@@ -1,0 +1,8 @@
+p 0 t 0 limits checked 5 nonzero 5
+p 0 t 1 limits checked 2 nonzero 2
+p 0 t 2 limits checked 1 nonzero 1
+p 0 t 3 limits checked 1 nonzero 1
+p 1 t 0 limits checked 17 nonzero 16
+p 1 t 1 limits checked 4 nonzero 4
+p 1 t 2 limits checked 1 nonzero 1
+p 1 t 3 limits checked 0 nonzero 0
