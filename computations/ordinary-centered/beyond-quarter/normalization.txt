@@ -1,0 +1,5 @@
+dimension 2 normalized orbits 6 successive translations 18
+dimension 3 normalized orbits 6 successive translations 18
+dimension 4 normalized orbits 6 successive translations 18
+dimension 5 normalized orbits 6 successive translations 18
+pencil pairing and bracket contraction tests through dimension 100

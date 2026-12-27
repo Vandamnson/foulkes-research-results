@@ -1,0 +1,21 @@
+# Internal review
+
+Status on 27 December 2026. This is a self-review of the proposed proof and local reproduction, with independent review and formal verification pending.
+
+## Scope
+
+* The result concerns ordinary Schur multiplicities. It uses no implication from injectivity of a particular map at near-equal widths.
+* The proof by contradiction keeps $d$ fixed. The high-degree coordinates, period of the negative invariant and clearing constants may depend on $d$. The estimates here supply no common positive allowance at growing gap. The use of exterior site symmetry at $b+2$ requires $b$ odd.
+* Equations (2) in the main proof include $f=0$. Both lengths then approach $2g$ along the sequences at issue. A merely maximal first deficit column with very different excess length is handled separately when the earlier determinant bound applies.
+
+## Points examined
+
+1. **Recovery in the saving.** Polarization can exchange $w$ letters among different positions. A term-by-term assertion that each initial position supplies its own $w$ under this exchange would be unjustified. The proof first fixes maximum mixed negative degree and then minimum mixed site count. All first-column brackets must carry two negatives in this component. Only then do the first slots become ordinary ground entries and force one $w$ on each appended slot.
+2. **Sizes and parity.** The even-dimensional count retains the new term $m_2$. It cancels against the number of marked sites of type $(2,2)$. The odd-dimensional count uses $k'-u'\le g-x_m-m$. The last polarization demand uses the additional saving at $(3,2)$. In the finite arithmetic test the additive allowance for the three demands before reserve costs is $9d$. The odd case bound $3g+8d$ alone need not be at most $4g-D/4+8d$ for small $g$.
+3. **Source inequality.** Removing a designated column on each side gives a Pieri upper bound. Dropping two first-letter raising conditions is another upper bound. Symmetric powers of the two leading groups are taken before dropping these conditions, which is what bounds the sizes of the tails.
+4. **Signs and equations.** The target uses the transposition on only two columns with the remaining positive letters ordinary. In the odd products the two nonzero kinds of anticommutator commute with every odd operator and kill the even kernel. The even equations act with zero trace on the odd directions. This gives both the kernel property and the shifts used in the proof. The numerical target check uses the core highest weight directly in place of adjoining the auxiliary.
+5. **Normalization.** The differential of the ground invariant gives different coefficients $4d$ and $8d$ for the two translation systems. The first-letter equations are solved after the core equations. The two first-letter selectors use only low singles. Odd factors in the normalized expression are linear combinations of odd entries over the commuting coordinates. In the minimum-count component the odd operators cannot differentiate a coefficient. Thus the restriction to normalized entries is made after applying the operators.
+6. **Nonzero polynomials.** The proof of existence of the negative-letter polynomial uses integrality of the pair algebra over the subalgebra of coefficients of the squared product. Averaging preserves a monic relation with nonzero leading term. No numerical degree bound for this invariant is inferred from the checks.
+7. **Independence.** The operator determinant uses only finitely many different degrees depending on $d$, even for arbitrarily many basis letters of the tails. The two-by-two blocks repeat on the basis indices. The extra $d$ odd factors and the residual variables use disjoint entries. The six record determinants have their own degrees, and the padding choices must avoid them. The order is to choose the finite menus of lower degrees, fix the shift for every residual generator, and use a common clearing large enough to include all bounded residue corrections.
+
+The [reproduction instructions](README.md#checks) give six checks and one extended mode. The earlier mixed model, pencil groups, coefficient construction, pure projection, shared determinant comparison and disjoint transfer enter as mathematical inputs. Reproducing checks or checking local copies of these inputs does not certify their proofs.

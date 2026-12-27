@@ -1,0 +1,2 @@
+encoding tests 250650
+balance and residue tests 38350 all four choices reached

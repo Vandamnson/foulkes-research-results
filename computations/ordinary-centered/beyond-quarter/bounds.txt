@@ -1,0 +1,2 @@
+small lists 18725
+larger compressed lists with both groups 25000

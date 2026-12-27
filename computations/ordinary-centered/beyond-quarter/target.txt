@@ -1,0 +1,8 @@
+(7, 7, 4, 2) weight dimension 44 rank 44 kernel 0 S T 0 0
+(8, 7, 4, 1) weight dimension 348 rank 346 kernel 2 S T 1 2
+(9, 7, 4, 0) weight dimension 1361 rank 1360 kernel 1 S T 1 1
+(8, 7, 3, 2) weight dimension 736 rank 735 kernel 1 S T 0 1
+(8, 6, 4, 2) weight dimension 611 rank 608 kernel 3 S T 1 3
+(7, 5, 4, 4) weight dimension 104 rank 104 kernel 0 S T 0 0
+(8, 5, 4, 3) weight dimension 838 rank 837 kernel 1 S T 0 1
+exact transposed target comparisons 7
