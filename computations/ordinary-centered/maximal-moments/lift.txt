@@ -1,0 +1,2 @@
+a 7 direct quotient rank 4 columns 4 determinant digits 122
+a 9 direct quotient rank 8 columns 8 determinant digits 426

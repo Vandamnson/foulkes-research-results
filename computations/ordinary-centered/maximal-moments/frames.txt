@@ -1,0 +1,19 @@
+transfer r 3 columns 12
+transfer r 5 columns 40
+transfer r 7 columns 109
+transfer r 9 columns 262
+transfer r 11 columns 576
+transfer r 13 columns 1186
+minor coefficients 90
+scalar operator r 3 width 7 rank 3
+scalar operator r 5 width 11 rank 7
+scalar operator r 7 width 15 rank 15
+two anchors r 3 width 9 columns 4 nonzero 4
+two anchors r 5 width 13 columns 9 nonzero 9
+a 7 onset k 2 lower bound 4 source 4
+a 9 onset k 3 lower bound 6 source 8
+a 11 onset k 3 lower bound 11 source 14
+a 17 onset k 5 lower bound 28 source 66
+a 25 onset k 7 lower bound 110 source 383
+a 41 onset k 11 lower bound 1127 source 7245
+a 101 onset k 26 lower bound 584647 source 23911834

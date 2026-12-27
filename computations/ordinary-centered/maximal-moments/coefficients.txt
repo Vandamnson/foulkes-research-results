@@ -1,0 +1,8 @@
+full expansions 3 width 7 columns 3 entries 6
+full expansions 3 width 11 columns 3 entries 6
+full expansions 3 width 25 columns 3 entries 6
+full expansions 5 width 11 columns 7 entries 31
+full expansions 5 width 17 columns 7 entries 31
+full expansions 5 width 39 columns 7 entries 31
+separate vector factors 7 entries 63 exchanges [(2, 3), (3, 3)]
+separate vector factors 9 entries 222 exchanges [(2, 3), (3, 3), (3, 4)]
