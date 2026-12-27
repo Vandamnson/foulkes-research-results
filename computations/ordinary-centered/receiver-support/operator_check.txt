@@ -1,0 +1,6 @@
+differentiation including trace term: 72 trials, 46 harmonic
+m r K p = 5 5 4 3 scalars by second row: 0 48 336 1008 1680
+m r K p = 7 7 6 5 scalars by second row: 0 0 0 4320 30240 90720 151200
+m r K p = 7 5 6 3 scalars by second row: 0 1200 10800 43200 100800
+m r K p = 5 3 4 0 scalars by second row: 120 480 1120
+m r L p = 5 5 2 3 inputs: 9 rank mod 10009: 9 evaluations: 9

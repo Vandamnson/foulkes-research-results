@@ -1,0 +1,7 @@
+a r m prime Fourier_order = 11 5 9 12289 16
+input partitions = 52 letter permutations = 120
+frames   constant_rank   shift_rank   joint_rank
+1 42 42 47
+2 47 47 49
+3 48 48 51
+4 49 49 52
