@@ -1,0 +1,7 @@
+multiplicities (2, 1) R 5 rank 3 constant eigenvalue 2
+multiplicities (2, 2) R 6 rank 6 constant eigenvalue 7/3
+multiplicities (2, 2, 1) R 7 rank 30 constant eigenvalue 8/3
+multiplicities (3, 3) R 8 rank 20 constant eigenvalue 3
+full sizes (8, 8) R 18 constant eigenvalue 19/3
+full sizes (12, 24, 12) R 52 constant eigenvalue 53/5
+full sizes (16, 16, 32) R 86 constant eigenvalue 87/23

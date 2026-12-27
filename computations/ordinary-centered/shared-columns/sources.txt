@@ -1,0 +1,20 @@
+g p tau 1 1 (1,) checks 6 positive 4
+g p tau 2 0 (2,) checks 3 positive 2
+g p tau 2 0 (1, 1) checks 3 positive 1
+g p tau 2 1 (2,) checks 8 positive 4
+g p tau 2 1 (1, 1) checks 8 positive 6
+g p tau 2 2 (2,) checks 14 positive 6
+g p tau 2 2 (1, 1) checks 14 positive 10
+g p tau 3 0 (3,) checks 3 positive 2
+g p tau 3 0 (2, 1) checks 3 positive 1
+g p tau 3 0 (1, 1, 1) checks 3 positive 0
+g p tau 3 1 (3,) checks 10 positive 2
+g p tau 3 1 (2, 1) checks 10 positive 8
+g p tau 3 1 (1, 1, 1) checks 10 positive 6
+g p tau 4 0 (4,) checks 1 positive 0
+g p tau 4 0 (2, 2) checks 1 positive 0
+g p tau 4 0 (3, 1) checks 1 positive 1
+g p tau 4 0 (2, 1, 1) checks 1 positive 0
+g p tau 4 0 (1, 1, 1, 1) checks 1 positive 0
+mixed checks 100 nonhook 55 positive 53 minimum width 45 direct 1
+maximal first degrees with p=g 18
