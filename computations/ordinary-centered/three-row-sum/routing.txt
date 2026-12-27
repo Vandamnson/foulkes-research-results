@@ -1,0 +1,1 @@
+{'degree above i': 4162, 'equal top degrees': 10223, 'extra routes': 72673, 'old path at same labels': 70721, 'old paths': 369450, 'samples': 1104, 'tied rows': 10580}

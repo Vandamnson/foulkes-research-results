@@ -1,0 +1,8 @@
+checked generator commutators 4540 diagonal coefficients 902
+cap 3 sites 3 split 2 rank 1136 of 1136
+cap 3 sites 3 split 4 rank 1136 of 1136
+cap 5 sites 2 split 2 rank 1482 of 1482
+cap 5 sites 2 split 4 rank 1482 of 1482
+cap 7 sites 1 split 2 rank 116 of 116
+cap 7 sites 1 split 4 rank 116 of 116
+both maps kill purely linear products
