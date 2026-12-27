@@ -1,0 +1,4 @@
+s 8 crossings [0, 2, 4, 6] orders [8, 6, 4, 2] rank 4
+s 9 crossings [1, 3, 5, 7] orders [8, 6, 4, 2] rank 4
+s 10 crossings [0, 2, 4, 6] orders [10, 8, 6, 4] rank 4
+s 11 crossings [1, 3, 5, 7] orders [10, 8, 6, 4] rank 4

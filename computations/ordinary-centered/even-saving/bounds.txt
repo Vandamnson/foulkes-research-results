@@ -1,0 +1,2 @@
+linear tests 49345 integer ties 8
+near finite threshold 18000 class sizes 11358 6642

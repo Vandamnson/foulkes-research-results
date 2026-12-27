@@ -1,0 +1,4 @@
+top bottom 2 2 sites 12 missing before and after 3 t order 0 predicted y factor 10 finite differences zero
+top bottom 2 3 sites 15 missing before and after 4 t order 0 predicted y factor 24 finite differences zero
+top bottom 3 3 sites 18 missing before and after 5 t order 0 predicted y factor 28 finite differences zero
+top bottom 3 4 sites 21 missing before and after 6 t order 0 predicted y factor 48 finite differences zero
