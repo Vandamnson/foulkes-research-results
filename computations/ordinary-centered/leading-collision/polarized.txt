@@ -1,0 +1,8 @@
+a 4 r 3 direct determinants 18 nonzero 12
+a 5 r 3 direct determinants 40 nonzero 28
+a 6 r 3 direct determinants 75 nonzero 55
+a 7 r 3 direct determinants 126 nonzero 96
+a 6 r 5 direct determinants 350 nonzero 80
+a 7 r 5 direct determinants 756 nonzero 186
+a 8 r 5 direct determinants 1470 nonzero 399
+a 8 r 7 direct determinants 6468 nonzero 448
