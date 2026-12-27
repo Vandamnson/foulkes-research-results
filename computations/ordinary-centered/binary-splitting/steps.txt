@@ -1,0 +1,6 @@
+Pairs 24 range of a 1 to 6, gaps 1 to 4
+All-weight polynomial identities, step characters, nonzero 365 508 335
+Example 3 4 (15, 9, 6)
+Example 4 7 (15, 27, 18)
+Example 6 7 (36, 20, 17)
+Example 6 10 (28, 64, 52)

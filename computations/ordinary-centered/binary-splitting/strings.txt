@@ -1,0 +1,5 @@
+Binary groups 6804 nonzero 5400 zero 1404
+(5, 0, 1, 0, 3) degree 16 multiplicities by second part {1: 1, 2: 1, 3: 1, 4: 1, 5: 2, 7: 1}
+(4, 1, 2, 0, 4) degree 25 multiplicities by second part {2: 1, 3: 1, 4: 3, 5: 3, 6: 4, 7: 4, 8: 5, 9: 4, 10: 4, 11: 3, 12: 1}
+(2, 2, 4, 1, 3) degree 22 multiplicities by second part {1: 1, 2: 3, 3: 6, 4: 10, 5: 15, 6: 19, 7: 20, 8: 19, 9: 16, 10: 11, 11: 4}
+Boundary beyond c=0 at u=1 gives dimension -15

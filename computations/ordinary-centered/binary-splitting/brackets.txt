@@ -1,0 +1,6 @@
+Parameters (2, 0, 1, 2) domain, range, rank (30, 15, 15)
+Parameters (2, 3, 4, 1) domain, range, rank (3024, 1680, 1680)
+Parameters (3, 2, 3, 1) domain, range, rank (1260, 672, 672)
+Parameters (4, 1, 4, 0) domain, range, rank (420, 252, 252)
+Surjections 109 largest by range ((4, 2, 4, 1), (5292, 2520, 2520))
+Cohomology index checks 698625
