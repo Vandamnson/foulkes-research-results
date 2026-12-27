@@ -1,0 +1,5 @@
+3 3 low degree <= 3 equalities 54 nonzero 48
+4 5 low degree <= 4 equalities 620 nonzero 596
+5 5 low degree <= 5 equalities 5200 nonzero 5056
+6 9 low degree <= 4 equalities 6006 nonzero 6006
+8 8 low degree <= 3 equalities 5440 nonzero 5440

@@ -1,0 +1,21 @@
+n 4 c 4 singular values 10 ratios 25
+n 4 c 5 singular values 10 ratios 25
+n 4 c 12 singular values 10 ratios 25
+n 7 c 7 singular values 28 ratios 182
+n 7 c 8 singular values 28 ratios 182
+n 7 c 21 singular values 28 ratios 182
+n 12 c 12 singular values 78 ratios 1287
+n 12 c 13 singular values 78 ratios 1287
+n 12 c 36 singular values 78 ratios 1287
+n 18 c 18 singular values 171 ratios 5814
+n 18 c 19 singular values 171 ratios 5814
+n 18 c 54 singular values 171 ratios 5814
+p 0 sufficient n by (20) 4
+p 1 sufficient n by (20) 116
+p 2 sufficient n by (20) 862
+p 3 sufficient n by (20) 5284
+p 4 sufficient n by (20) 29966
+p 5 sufficient n by (20) 161595
+p 6 sufficient n by (20) 839472
+p 7 sufficient n by (20) 4235703
+p 8 sufficient n by (20) 20878028

@@ -1,0 +1,12 @@
+4 (4, 3) U 7 threshold 8 words 16 translation kernel 3 lost 0
+4 (4, 4) U 8 threshold 8 words 26 translation kernel 3 lost 0
+4 (4, 3, 3) U 10 threshold 8 words 272 translation kernel 2 lost 2
+3 (3, 3) U 6 threshold 5 words 9 translation kernel 1 lost 1
+5 (5, 5) U 10 threshold 11 words 50 translation kernel 12 lost 0
+5 (6, 5) U 11 threshold 11 words 90 translation kernel 17 lost 0
+6 (7, 7) U 14 threshold 15 words 255 translation kernel 55 lost 0
+7 (8, 8) U 16 threshold 19 words 270 translation kernel 80 lost 0
+full cubic basis 3 n 20 U 45 outside two letters 30
+full cubic basis 4 n 35 U 84 outside two letters 63
+full cubic basis 8 n 165 U 440 outside two letters 385
+full cubic basis 12 n 455 U 1260 outside two letters 1155
