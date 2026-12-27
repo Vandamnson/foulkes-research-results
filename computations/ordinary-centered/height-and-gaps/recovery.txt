@@ -1,0 +1,7 @@
+random trials by l {1: 3000} moving equal degrees 1926
+gap 50 receivers 2 initial nonempty 1 pairs 16 blocks 100 letters moved 79300
+gap 100 receivers 2 initial nonempty 2 pairs 33 blocks 200 letters moved 634500
+gap 200 receivers 3 initial nonempty 2 pairs 66 blocks 400 letters moved 5076000
+gap 500 receivers 7 initial nonempty 4 pairs 166 blocks 1000 letters moved 79312500
+gap 1000 receivers 12 initial nonempty 7 pairs 333 blocks 2000 letters moved 634500000
+gap 2000 receivers 23 initial nonempty 12 pairs 666 blocks 4000 letters moved 5076000000

@@ -1,0 +1,15 @@
+global loads 22979690496/28720815497 12026257853/23633783046
+level and interval floors 116460 a from 144 to 20000
+boundary certificates 798 maximum load 20241/61312
+mean bounds 50000
+strict n 1 a 2304 G J 2 2 P U 16 3 simultaneous 4
+ finite load <= 57/625
+strict n 2 a 9216 G J 4 4 P U 64 18 simultaneous 16
+ finite load <= 13/125
+strict n 7 a 112896 G J 14 14 P U 788 243 simultaneous 196
+ finite load <= 119/1250
+strict n 20 a 921600 G J 40 40 P U 6433 1999 simultaneous 1600
+strict n 41 a 3873024 G J 82 82 P U 27037 8407 simultaneous 6724
+strict n 10000 a 230400000000 G J 20000 20000 P U 1608391748 500217528 simultaneous 400000000
+strict n 1000000000 a 2304000000000000000000 G J 2000000000 2000000000 P U 16083916083930069930 5002174858638538493 simultaneous 4000000000000000000
+height variant a G J 100000000 1 3200 load < 261/1250
