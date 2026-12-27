@@ -1,0 +1,22 @@
+small bounds agree
+a 20 g 1 k 3 rational U <= 60 iterated U <= 66
+a 20 g 5 k 2 rational U <= 46 iterated U <= 47
+a 20 g 15 k 1 rational U <= 37 iterated U <= 37
+a 100 g 1 k 4 rational U <= 418 iterated U <= 446
+a 100 g 5 k 3 rational U <= 338 iterated U <= 346
+a 100 g 15 k 2 rational U <= 266 iterated U <= 267
+a 1000 g 1 k 6 rational U <= 5930 iterated U <= 6179
+a 1000 g 5 k 5 rational U <= 5226 iterated U <= 5321
+a 1000 g 15 k 4 rational U <= 4411 iterated U <= 4442
+a 100000 g 1 k 10 rational U <= 958536 iterated U <= 989283
+a 100000 g 5 k 9 rational U <= 915648 iterated U <= 923773
+a 100000 g 15 k 8 rational U <= 840433 iterated U <= 843534
+a 100000000 g 1 k 15 rational U <= 1544592082 iterated U <= 1554717349
+a 100000000 g 5 k 15 rational U <= 1516888132 iterated U <= 1522874722
+a 100000000 g 15 k 14 rational U <= 1449190921 iterated U <= 1454717560
+capped wedge 287 1 1147 first useful k 4
+capped wedge 287 3 1147 first useful k 4
+capped wedge 715 1 2859 first useful k 4
+capped wedge 715 8 2859 first useful k 4
+capped wedge 2625 1 10499 first useful k 4
+capped wedge 2625 32 10499 first useful k 4

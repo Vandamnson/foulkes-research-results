@@ -1,0 +1,18 @@
+a 3 gap 1 weight (3, 3) columns 9 kernel 1 profiles 1
+ cap used 3 minima [3, 3] margins [3]
+a 3 gap 2 weight (4, 3) columns 16 kernel 1 profiles 1
+ cap used 4 minima [4, 3] margins [2]
+a 4 gap 1 weight (4, 3) columns 10 kernel 0 profiles 0
+a 4 gap 1 weight (4, 3, 3) columns 272 kernel 2 profiles 1
+ cap used 4 minima [4, 3, 3] margins [2, 4]
+a 4 gap 2 weight (6, 6) columns 119 kernel 1 profiles 2
+ cap used 5 minima [4, 4, 3] margins [5, 3]
+a 4 gap 3 weight (7, 7) columns 275 kernel 4 profiles 3
+ cap used 6 minima [5, 4, 3] margins [5, 5]
+a 5 gap 1 weight (6, 5) columns 54 kernel 0 profiles 0
+a 5 gap 2 weight (8, 8) columns 789 kernel 37 profiles 10
+ cap used 6 minima [5, 4, 2, 1] margins [2, 4, 5]
+a 5 gap 3 weight (9, 8) columns 1465 kernel 96 profiles 16
+ cap used 7 minima [5, 4, 2, 1] margins [4, 5, 5]
+a 7 gap 4 weight (39,) columns 19 kernel 0 profiles 0
+a 8 gap 3 weight (42,) columns 12 kernel 0 profiles 0
