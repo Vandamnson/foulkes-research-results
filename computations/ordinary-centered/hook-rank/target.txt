@@ -1,0 +1,13 @@
+d m r R 2 8 8 10 order 8 required for division 6 pairing 11/3
+d m r R 2 8 9 10 order 7 required for division 6 pairing 11/3
+d m r R 2 8 10 10 order 6 required for division 6 pairing 11/3
+d m r R 2 8 15 16 order 1 required for division 0 pairing 17/9
+d m r R 3 12 12 16 order 12 required for division 8 pairing 17/5
+d m r R 3 12 13 16 order 11 required for division 8 pairing 17/5
+d m r R 3 12 15 16 order 9 required for division 8 pairing 17/5
+d m r R 3 12 23 24 order 1 required for division 0 pairing 25/13
+d m r R 4 16 16 20 order 16 required for division 12 pairing 21/5
+d m r R 4 16 17 20 order 15 required for division 12 pairing 21/5
+d m r R 4 16 20 20 order 12 required for division 12 pairing 21/5
+d m r R 4 16 31 32 order 1 required for division 0 pairing 33/17
+1640 positive exchange factors

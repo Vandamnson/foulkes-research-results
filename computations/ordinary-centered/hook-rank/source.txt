@@ -1,0 +1,5 @@
+g p length 1 2 2 guaranteed power 1 observed powers [1, 1, 1] all contractions and raisings zero
+g p length 2 2 2 guaranteed power 2 observed powers [2, 2, 2] all contractions and raisings zero
+g p length 2 3 3 guaranteed power 2 observed powers [2, 2, 2] all contractions and raisings zero
+g p length 3 4 4 guaranteed power 3 observed powers [3, 4, 3] all contractions and raisings zero
+g p length 3 3 3 guaranteed power 3 observed powers [3, 3, 3] all contractions and raisings zero
