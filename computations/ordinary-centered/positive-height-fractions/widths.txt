@@ -1,0 +1,3 @@
+toy distinct records 19573 {'partial': 1140, 'partial after same full': 353, 'positive top and full': 8270, 'top': 18433, 'two possible widths': 5134, 'zero remainder': 1343}
+inverse subset counts 14949
+large records 41 with full 41 partial after same full 16

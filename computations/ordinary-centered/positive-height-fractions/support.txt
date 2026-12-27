@@ -1,0 +1,5 @@
+N 4096 width bits 601 bands 306663 support bounds 453 simultaneous bounds 252
+N 4096 width bits 697 bands 579253 support bounds 2556 simultaneous bounds 1953
+N 4201 width bits 602 bands 315480 support bounds 468 simultaneous bounds 258
+N 4201 width bits 699 bands 595908 support bounds 2628 simultaneous bounds 2007
+clipping tests 80 truncated groups 12874

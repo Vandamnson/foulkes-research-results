@@ -1,0 +1,27 @@
+N 4096 width bits 481 integer budget tests 443
+N 4096 width bits 493 integer budget tests 480
+N 4096 width bits 600 integer budget tests 480
+N 4096 width bits 601 integer budget tests 480
+N 4096 width bits 637 integer budget tests 480
+N 4096 width bits 960 integer budget tests 480
+N 4129 width bits 481 integer budget tests 444
+N 4129 width bits 493 integer budget tests 480
+N 4129 width bits 601 integer budget tests 480
+N 4129 width bits 601 integer budget tests 480
+N 4129 width bits 637 integer budget tests 480
+N 4129 width bits 961 integer budget tests 480
+N 10000 width bits 532 integer budget tests 444
+N 10000 width bits 545 integer budget tests 480
+N 10000 width bits 665 integer budget tests 480
+N 10000 width bits 665 integer budget tests 480
+N 10000 width bits 705 integer budget tests 480
+N 10000 width bits 1064 integer budget tests 480
+N 131071 width bits 680 integer budget tests 440
+N 131071 width bits 697 integer budget tests 480
+N 131071 width bits 850 integer budget tests 480
+N 131071 width bits 850 integer budget tests 480
+N 131071 width bits 901 integer budget tests 480
+N 131071 width bits 1360 integer budget tests 480
+full allocation for N 4096 small donors 11 inserting 1 recovered pairs 11
+full allocation for N 4096 small donors 18 inserting 1 recovered pairs 18
+full allocation for N 4096 small donors 50 inserting 5 recovered pairs 50

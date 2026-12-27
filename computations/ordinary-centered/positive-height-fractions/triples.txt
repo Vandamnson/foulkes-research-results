@@ -1,0 +1,14 @@
+peak 3 leading highest ranks [1, 1, 0] lifted monomials 0
+peak 4 leading highest ranks [1, 0, 1] lifted monomials 0
+peak 5 leading highest ranks [1, 1, 1] lifted monomials 18
+separate donors, v 5 full kernel products 96 leading rank 96
+peak 6 leading highest ranks [1, 1, 1] lifted monomials 21
+separate donors, v 6 full kernel products 108 leading rank 108
+peak 7 leading highest ranks [1, 1, 1] lifted monomials 24
+separate donors, v 7 full kernel products 120 leading rank 120
+peak 8 leading highest ranks [1, 1, 1] lifted monomials 27
+separate donors, v 8 full kernel products 132 leading rank 132
+peak 9 leading highest ranks [1, 1, 1] lifted monomials 0
+peak 10 leading highest ranks [1, 1, 1] lifted monomials 0
+peak 11 leading highest ranks [1, 1, 1] lifted monomials 0
+peak 12 leading highest ranks [1, 1, 1] lifted monomials 0
