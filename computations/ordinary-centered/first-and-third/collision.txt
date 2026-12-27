@@ -1,0 +1,3 @@
+a 5 coefficients 32 nonzero 30
+a 6 coefficients 40 nonzero 31
+a 7 coefficients 48 nonzero 28
