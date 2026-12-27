@@ -1,0 +1,11 @@
+n 3 donor tests 2
+n 4 donor tests 5
+n 5 donor tests 8
+n 7 donor tests 22
+n 10 donor tests 73
+n 13 donor tests 188
+n 17 donor tests 576
+n 21 donor tests 1562
+n 25 donor tests 3890
+tail divided by x at endpoint 1073086464/66961489
+recovery times error at most 7320/8191
