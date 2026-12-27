@@ -1,0 +1,26 @@
+# Internal review of the four families
+
+This is an internal audit. The argument and the results it uses await independent review and formal verification.
+
+## Proof dependencies
+
+* The [determinant quotient](../exterior-transfer/Exterior.md#2-removing-a-determinant) identifies the ordinary multiplicities. The [kernel criterion](../alternating-recovery/Recovery.md#3-two-maps-with-a-common-obstruction) and [leading coefficient calculation](../leading-collision/Proof.md#3-retaining-the-choice-of-tangent-direction) give the equation on the first nonzero order. The [first and third order proof](../first-and-third/Proof.md#1-result) applies with zero deficit. These earlier steps are imported.
+* The [half-width argument](../maximal-moments/Proof.md#4-keeping-the-vector-factors-separate) is used only for the formal moment calculation after the new length bound. The width condition in that earlier theorem cannot be applied at the high orders. Section 6 checks the count of scalar labels, the exchange bound and the exceptional moment in the recovery proof individually.
+* The [one-short-row proof](../one-deficit/Comparison.md) gives context on the ordinary comparison and the scalar multiplicity. Its projection construction is unnecessary for proving injectivity of this particular map.
+
+## Points checked
+
+1. **Cofactors and centering.** In a product of initial minors every full minor leaves out one site. Its degree at that site is replaced by one occurrence in the shorter minors, since each site has total degree $a$. This gives a polynomial on centered vectors. The lowest tail term is detected by taking the difference direction to have all tail coordinates one in a generic basis. In particular the comparison between pair order and degree on opposite variations is an equality.
+2. **Three slots.** With the other coordinates fixed, opposite variations within three entries give three different directions on a two-dimensional plane. Vanishing of a binary form at those directions gives the bound $3k$ even if the other entries are treated as parameters. Taking first-coordinate degree $2k$ in the head difference leaves at most $k$ in the chosen tail entry.
+3. **Separate uses of centering.** The signed cofactor vectors are centered. The test frame in Section 3 needs only its transverse rows centered. Those rows can be completed to a basis of the hyperplane of sum zero independently of the first row. In the short case a vanishing formal expression is proved before deleting the first-coordinate sum. Centering that row at the outset would invalidate isolation of the receiver in Section 3.
+4. **Counting.** A first-coordinate exponent $L>k$ at the receiver requires one move from every occupied first-coordinate site. The marked letters at a moving site cannot move too. Unmarked first-coordinate singletons can have marks. The separate sums on $S$ and $O$ retain both possibilities. In Section 4, $h\ge e$ and $g\ge1$, so every determinant used there is defined and nonzero. In Section 5 the monotonicity of marked degree on $B$ permits the use of the least such degree. In Section 4 the powers of $w$ select the greatest such degree first.
+5. **Short products.** The independent orbit terms are indexed by lists of nonconstant monomials of length at most $d$. The centering substitution on $U,V$ cannot split the first-coordinate letters of a single moment over two factors. This preserves the bound even at equality. A power-sum expression of the input uses at most $k$ factors involving the first coordinate, because merging blocks of a monomial never increases that count.
+6. **Finite part.** If $k\le p$ then $r\le k^2+p$, forcing the single exceptional triple. The determinant is evaluated with the two marked rows independent as variables and centered in the evaluations. The squarefree coefficient uses exactly seven donor variables. In the chosen normalization the Taylor coefficient of order two has multiplier $-6w_i$.
+
+## Reproduction and scope
+
+The [symbolic program](coefficients.py) verifies the displayed factorizations over rational functions. The [second calculation](evaluation.py) separately forms the marked products on ordinary lists and averages over every placement at five parameter choices. It replaces coefficients of products of distinct parameters by inclusion and exclusion on their subsets, followed by ordinary interpolation in a common parameter. It checks 116 rational entries. The one-mark example with $h=1$ and the two-mark example with $g=1$ test boundaries of the row identities.
+
+For the [finite certificate](moments.txt), the second calculation uses the same ten input frames with a different evaluation procedure. Scaling all selected donor perturbations by a common parameter gives degree at most $4+2\cdot5=14$. Inclusion and exclusion followed by degree-seven extraction retains exactly the squarefree term. The receiver perturbation has degree at most five. All ten by ten entries agree modulo $10009$, and a second integer determinant calculation gives the recorded value. None of these tests infer the general theorem from a finite set of widths.
+
+No assertion is made for arbitrary deficits, for more than two marked letters, or for the kernel of the canonical Foulkes–Howe map.

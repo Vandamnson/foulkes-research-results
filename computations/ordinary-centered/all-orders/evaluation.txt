@@ -1,0 +1,6 @@
+z h g e 1 1 2 1 entries 4
+z h g e 3 2 4 1 entries 4
+z h g e 1 2 1 2 entries 36
+z h g e 2 2 1 2 entries 36
+z h g e 3 3 2 2 entries 36
+10 by 10 evaluations identical modulo 10009 determinant residue 8548
