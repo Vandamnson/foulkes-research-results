@@ -1,0 +1,9 @@
+recovered pieces [1, 3, 1]
+r 3 p 0 columns 9 nonzero terms 83
+min leading ratio 13/18 max error ratio 3165472787300351/897524058588518449152
+recovered pieces [6, 4, 7]
+r 3 p 1 columns 22 nonzero terms 2195
+min leading ratio 1 max error ratio 187123776088242217025539/79228160153081025789979262976
+recovered pieces [21, 20, 11]
+r 5 p 0 columns 76 nonzero terms 23434
+min leading ratio 11/10 max error ratio 3769281144995838646/1374389467611136204800015

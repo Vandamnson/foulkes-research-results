@@ -1,0 +1,9 @@
+n 3 tag counts 100 error ratio at threshold at most 1/32
+n 4 tag counts 229 error ratio at threshold at most 1/32
+n 5 tag counts 304 error ratio at threshold at most 1/32
+n 8 tag counts 1055 error ratio at threshold at most 1/32
+n 12 tag counts 2793 error ratio at threshold at most 1/32
+n 16 tag counts 5763 error ratio at threshold at most 1/32
+n 20 tag counts 10285 error ratio at threshold at most 1/32
+n 30 tag counts 30480 error ratio at threshold at most 1/32
+recovery times error at most 15/16
