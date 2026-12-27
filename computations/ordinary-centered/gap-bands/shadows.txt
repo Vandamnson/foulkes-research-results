@@ -1,0 +1,13 @@
+forward sums 1844 inverse sums 6875
+peaks (3, 3, 5) bands 1 hidden degrees (8, 10) tail () sum 2 weighted 1 span 1
+peaks (3, 3, 5, 5) bands 1 hidden degrees (8, 10, 12) tail () sum 3 weighted 1 span 1
+peaks (3, 5, 7, 9) bands 2 hidden degrees (8, 10, 12) tail () sum 4 weighted 1 span 1
+peaks (3, 3, 5) bands 1 hidden degrees (8, 10) tail (1,) sum 5 weighted 3 span 4
+peaks (3, 3, 5, 5) bands 1 hidden degrees (8, 10, 12) tail (1,) sum 10 weighted 4 span 5
+peaks (3, 5, 7, 9) bands 2 hidden degrees (8, 10, 12) tail (1,) sum 16 weighted 6 span 7
+peaks (3, 3, 5) bands 1 hidden degrees (8, 10) tail (1, 1) sum 4 weighted 3 span 4
+peaks (3, 3, 5, 5) bands 1 hidden degrees (8, 10, 12) tail (1, 1) sum 12 weighted 6 span 10
+peaks (3, 5, 7, 9) bands 2 hidden degrees (8, 10, 12) tail (1, 1) sum 24 weighted 13 span 19
+peaks (3, 3, 5) bands 1 hidden degrees (8, 10) tail (2,) sum 10 weighted 7 span 9
+peaks (3, 3, 5, 5) bands 1 hidden degrees (8, 10, 12) tail (2,) sum 24 weighted 12 span 17
+peaks (3, 5, 7, 9) bands 2 hidden degrees (8, 10, 12) tail (2,) sum 40 weighted 19 span 26

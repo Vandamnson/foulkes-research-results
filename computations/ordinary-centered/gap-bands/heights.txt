@@ -1,0 +1,9 @@
+profile (1,) retained 2 peeled 3 types 2 highest 2 quotient ranks by height [0, 1, 0, 0]
+profile (3,) retained 2 peeled 2 types 4 highest 4 quotient ranks by height [0, 3, 0, 0]
+profile (1, 2) retained 3 peeled 3 types 6 highest 8 quotient ranks by height [0, 2, 2, 0]
+profile (1, 3) retained 3 peeled 2 types 8 highest 11 quotient ranks by height [0, 3, 3, 0]
+profile (2, 2) retained 3 peeled 2 types 7 highest 8 quotient ranks by height [0, 3, 2, 0]
+profile (3, 3) retained 3 peeled 1 types 11 highest 14 quotient ranks by height [0, 4, 6, 0]
+profile (1, 1, 2) retained 4 peeled 1 types 9 highest 14 quotient ranks by height [0, 2, 3, 0]
+profile (1, 2, 3) retained 4 peeled 1 types 21 highest 64 quotient ranks by height [0, 5, 20, 8]
+all highest dimensions 125 removed 58 retained 67

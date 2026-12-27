@@ -1,0 +1,11 @@
+n 1 height defect 75557863725914323419136 P 32 simultaneous cap sites 2
+n 3 height defect 226673591177742970257408 P 96 simultaneous cap sites 6
+n 100 height defect 7555786372591432341913600 P 3200 simultaneous cap sites 200
+n 1048576 height defect 79228162514264337593543950336 P 33554432 simultaneous cap sites 2097152
+n 1000000000000000000000000000000 height defect 75557863725914323419136000000000000000000000000000000 P 32000000000000000000000000000000 simultaneous cap sites 2000000000000000000000000000000
+scaled ordinary test: a 5 h 4 b 10 S T 31 107 C K 15 54
+scaled ordinary test: a 6 h 4 b 12 S T 291 690 C K 62 165
+scaled ordinary test: a 6 h 5 b 12 S T 155 1248 C K 38 355
+scaled ordinary test: a 7 h 5 b 14 S T 1488 6333 C K 192 982
+scaled ordinary test: a 7 h 6 b 14 S T 590 9901 C K 89 1852
+scaled ordinary test: a 8 h 6 b 16 S T 5970 43641 C K 482 4642

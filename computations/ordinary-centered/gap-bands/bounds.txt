@@ -1,0 +1,2 @@
+support intervals 273
+donor checks 2930 significant compression 182 multiple groups 180

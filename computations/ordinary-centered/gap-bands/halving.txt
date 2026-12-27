@@ -1,0 +1,3 @@
+individual inverse sums 7686
+toy reversals by full/partial flags {(False, True): 128086, (True, False): 11172, (True, True): 25758}
+large width records 6463 with full 545 partial 6463 several groups 537 maximum full steps 4321
