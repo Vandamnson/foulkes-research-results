@@ -1,0 +1,3 @@
+toy inverses by number of used boundaries {0: 4844, 1: 16040, 2: 12510, 3: 2484, 4: 81}
+actual block tests 720 multiple boundaries 672 last block overshoot 720 logarithmic block 180
+partition counts through 1200 cumulative 1286374686765251520835260021185725785

@@ -1,0 +1,17 @@
+# Review of the all-gap argument
+
+27 December 2026. Internal mathematical review. The result depends on the [previous work on height and gap](../height-and-gaps/Proof.md) and, through it, the [lifting calculation](../degree-shift/Comparison.md) and the [Veronese decomposition](../veronese-transfer/Comparison.md). Independent review and formal verification remain pending.
+
+## Specific points checked
+
+1. **Parameters.** In the nontrivial range the prefix test gives $P\ge1$ first, then $P\ge3$. This supplies the absolute lower bound on $a$ used in the logarithmic estimates. The unrestricted area assertion at full height follows because $d\ge m>a$ there. The proof makes no deduction about small values of $a$ outside the hypotheses.
+2. **Which rule applies?** The threshold for many entries is $8\max(g,H_*)$. When $H\le\sqrt a/64$ use $H_*=0$. In that case the height term cannot be the minimum in (13), and omitting $H$ from the threshold is necessary for the estimate at $M=g$ when $g$ is smaller than $H$. In the other range the additional block size is affordable by the logarithmic height bound.
+3. **Last block.** Removing more than $g$ levels can occur. The last block is accounted for separately and its letter cost is at most $a/16$. In (23) its index is charged once, with no assertion that the whole record has cost below $gF$. Multiplicities, including repeated degrees, are needed for the strictly distinct weights at the boundaries.
+4. **Products of transfers.** The preliminary receivers in (18) are ordered even if some preliminary degrees coincide. The degree that carries the $e$ linear insertions is made by the initial polarization and stays separate from (18). It is operated on last. Otherwise the estimate in (19) could fail. The inequalities on the current donor are used on the input of each transfer, allowing arbitrary final multiplicity at degree one.
+5. **Taking several inverses.** A coordinate count on a single donor bounds the sum of dimensions of spans grouped by its peak list. At fixed list a common ambient injection identifies the span with its preimage. This justifies repeating the bound even when the new decomposition is incompatible with the previous decomposition. At each step all new labels except $x_l$ have already been fixed. The latter is never a donor. It belongs to the spectator space until the sum of costs determines its degree.
+6. **Final estimates.** Partition estimates bound records at fixed $\Delta$, and the sum explicitly pays for all possible $\Delta$ and supports $j$. The two compression rules are charged to the same output, so their bounds are added. The last term of (26) comes from the cap-increment sum; it is not a factor-two assertion about $T/S$.
+7. **Witness.** In the stated family both determinant and difference powers are even, the pair endpoints fit and one can select one endpoint of each pair for the simultaneous coefficient. This gives a nonzero cost and hence strictness. It is not necessary to compute the whole multiplicity for that family.
+
+## Limits of the checks
+
+The small matrix examples use ordered donors and separate peak choices, including repeats and actual intersections. They do not prove the bounds for arbitrary profiles. The examples with large parameters check the inequalities and the arithmetic of the transformations. The source and target dimensions used in the comparison come from the character arguments in the proof.

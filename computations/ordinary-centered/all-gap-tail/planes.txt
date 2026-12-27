@@ -1,0 +1,10 @@
+donors (4, 5) output peaks (3, 5, 7) shape (26,) sum then successive span ranks 6 3 1
+donors (4, 5) output peaks (3, 5, 7) shape (24, 2) sum then successive span ranks 18 15 9
+donors (4, 5) output peaks (3, 5, 7) shape (24, 1, 1) sum then successive span ranks 6 6 6
+donors (4, 5) output peaks (3, 5, 7) shape (23, 2, 1) sum then successive span ranks 12 12 12
+donors (4, 5) output peaks (3, 3, 5) shape (22,) sum then successive span ranks 3 2 1
+donors (4, 5) output peaks (3, 3, 5) shape (20, 2) sum then successive span ranks 9 8 6
+donors (4, 5) output peaks (3, 3, 5) shape (20, 1, 1) sum then successive span ranks 3 3 3
+donors (4, 5) output peaks (3, 3, 5) shape (19, 2, 1) sum then successive span ranks 6 6 6
+donors (5, 6, 7) output peaks (3, 3, 3, 5) shape (35,) sum then successive span ranks 4 3 2 1
+donors (5, 6, 7) output peaks (3, 3, 3, 5) shape (32, 1, 1, 1) sum then successive span ranks 4 4 4 4
