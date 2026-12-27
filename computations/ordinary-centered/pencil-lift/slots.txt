@@ -1,0 +1,7 @@
+explicit assignments 1600
+dimension 2 squares 6 smallest absolute determinant 6 derivative powers 5
+dimension 3 squares 12 smallest absolute determinant 6 derivative powers 2
+dimension 4 squares 12 smallest absolute determinant 559872 derivative powers 5
+dimension 5 squares 19 smallest absolute determinant 746928 derivative powers 2
+dimension 6 squares 18 smallest absolute determinant 16249593066946560 derivative powers 5
+dimension 7 squares 26 smallest absolute determinant 2242263514982400 derivative powers 2

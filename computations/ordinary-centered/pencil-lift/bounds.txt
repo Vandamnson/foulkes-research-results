@@ -1,0 +1,16 @@
+dimension 2 small lists 352 minimum slack 20
+dimension 3 small lists 732 minimum slack 21
+dimension 4 small lists 1440 minimum slack 40
+dimension 5 small lists 2705 minimum slack 35
+dimension 6 small lists 4900 minimum slack 60
+dimension 7 small lists 8596 minimum slack 49
+total small lists before highest-space extraction 18725
+12000 lists with pure variants, multiple groups 10435 largest group count 3966594
+hook d 2 g 200000000 b 800180041 M 1000180041
+hook d 3 g 300000000 b 1200270061 M 1500270061
+hook d 4 g 400000000 b 1600360081 M 2000360081
+hook d 7 g 700000000 b 2800630141 M 3500630141
+hook d 17 g 1700000000 b 6801530341 M 8501530341
+hook d 201 g 20100000000 b 80418094021 M 100518094021
+3000 cube widths verified for the finite mass implication
+numerical exponential lower bounds verified

@@ -1,0 +1,13 @@
+prime 1000003 using small cutoffs to test both parts of the decomposition
+letters positions cutoff 2 5 1 rank 32 of 32
+letters positions cutoff 2 5 2 rank 32 of 32
+letters positions cutoff 2 5 3 rank 32 of 32
+letters positions cutoff 2 7 1 rank 128 of 128
+letters positions cutoff 2 7 2 rank 128 of 128
+letters positions cutoff 2 7 3 rank 128 of 128
+letters positions cutoff 3 4 1 rank 81 of 81
+letters positions cutoff 3 4 2 rank 81 of 81
+letters positions cutoff 3 4 3 rank 81 of 81
+letters positions cutoff 3 5 1 rank 243 of 243
+letters positions cutoff 3 5 2 rank 243 of 243
+letters positions cutoff 3 5 3 rank 243 of 243

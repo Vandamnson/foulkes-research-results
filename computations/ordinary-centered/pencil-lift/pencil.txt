@@ -1,0 +1,5 @@
+cubic admissible vertical placements 1104
+dimension 2 balanced coefficients [0, 0, 6, 8, 1]
+average 2/35 pencil changes 417 including singular pairs
+dimension 3 balanced coefficients [48, -480, 2064, -3552, 3048, -1296, 216]
+average 132982016/5005 pencil changes 417 including singular pairs

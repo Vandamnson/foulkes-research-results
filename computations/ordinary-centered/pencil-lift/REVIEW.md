@@ -1,0 +1,21 @@
+# Internal review of the pencil argument
+
+This is a self-review of [the comparison](Proof.md) and [the group lift](Pencil.md). They and the earlier arguments used here await independent review. The finite checks do not certify the general proof.
+
+## Algebra of the pencil
+
+* The two systems of determinants for $d\ge3$ both use $2d$ slots. Appending a different slot of the second system to each determinant of the first raises its degree from $d-1$ to $d$. The letter $w$ is forced to those appended positions on the special pencil. This gives a product of two separately nonzero evaluations. At $d=2$ a linear form cannot supply the second invariant in this manner, and the ternary determinant computation replaces the construction.
+* The compact average uses an ordinary square. This keeps the polynomial holomorphic. Its positivity needs an argument since the compact group has complex entries. At the special real pair the separate $w$ degree forces a balanced choice of the two forms after every change. The two counts within each off-diagonal pair are equal, making the scalar real. The [pencil check](pencil.txt) computes the integral using the moments $i!j!/(i+j+1)!$ of $|a|^{2i}|b|^{2j}$ on the complex unit sphere in dimension two. It also tests the determinant character under changes of the input pair.
+* The pencil polarization is symmetric in the inserted functionals. After first-column alternation the negative positions also alternate. The reading identity uses the same alternation, and no assertion is needed that all labelled tensors survive the map to formal products.
+* The extra letter $w$ participates in the core contractions. A dual construction restricted to the line of the chosen ground polynomial would lack the required stability. The full orbit span on $K$ supplies the missing row operators. The zero-order term uses the original polynomial on $H$ and carries no $w$. Every higher correction leaves a $Z'$ letter in a bracket without a negative letter. The [dual check](dual.txt) includes raising from the extra letter and two powers of one pencil minor. It does not expand a full group of $4d$ sites of type $(2,1)$.
+
+## Combining the groups
+
+* Projecting the residual positive positions to highest weight too early could destroy the original alternating tensor. The section in Section 3 uses the final highest projection in its definition and delays it in the construction. The small [tensor ranks](patterns.txt) check the span of the row and column symmetries before combining with negative letters.
+* The number of positions in complete groups depends only on a chosen mixed pattern. The remaining core needs the shift $m/d$ in its exponent. This is even by the group size. At odd $d$, the tags of a common color occupy one consecutive run together. Since the run has length at most the number of determinant squares, no determinant repeats that color. The [placement check](slots.txt) tests both parities.
+* A preliminary count used $x_m+y\le g$, which need not hold. For instance at $g=1$, one can have $x_m=1$ and $n=0$. The needed inequality is $m+x_m+y\le2g$, following from $m\le n$ and $x_m\le g$. This correction preserves the stated threshold. Both bounds in (10) have been tested independently in [the count checks](bounds.txt), including $g=0$.
+* A common nonzero ground multiplier can be cancelled in the polynomial ring. This must happen separately in each mixed direct summand and before undoing the pure projection. The count of projected sites and the multiplier are fixed on a summand, even when the pure sites can have different original lists. Changes of pure list have no effect on the group assignments. The multiplicity comparison uses arbitrary core functionals, including at repeated bidegrees.
+
+## Scope of the result
+
+The finite odd-width statement uses the one-letter estimate, mixed model, ground invariants, restriction lemma and correction identities linked in the argument. Corollary 2 additionally uses the even-width comparison and the large-gap results cited there. The alternative numerical condition (12) uses [the order bounds](../orbit-orders/Orders.md). This review checks the applications and does not give independent proofs of those inputs. The unrestricted ordinary conjecture remains open in this work.

@@ -1,0 +1,6 @@
+order 0 basis size 15 largest weight block 1
+order 1 basis size 45 largest weight block 3
+order 2 basis size 90 largest weight block 6
+dual lowering relations 450
+pencil minor power 1 terms 29 recovered 3
+pencil minor power 2 terms 216 recovered 3
