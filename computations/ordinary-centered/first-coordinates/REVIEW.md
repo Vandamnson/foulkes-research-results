@@ -1,0 +1,18 @@
+# Internal review
+
+The [proof](Proof.md) uses the [previous construction](../uniform-quarter/Proof.md), its [even equations](../uniform-quarter/Equations.md) and [two list estimates](../uniform-quarter/Counts.md). The review is a self-check. Independent mathematical review and formal verification remain pending.
+
+## Main checks
+
+1. The evaluation intertwines the tail groups. The covectors with value one on the first letters represent the orbit needed for the injectivity argument, and homogeneity handles rescaling. One must evaluate before dropping the raisings from the tail letters into the first letters. The first-coordinate degrees afterwards determine the powers removed from each pattern.
+2. The two exterior powers in Section 2 come from distinct generating summands of the free algebra. Applying exterior Cauchy before any specialization of tensor factors would require checking which factors are left. Here the bound applies directly to the evaluated space. One may restrict its representations to the tail groups using the usual branching rule, under which lengths cannot increase.
+3. At the smaller shift, a residual single at negative degree five would be one of the removed types. Exterior degree zero at that negative degree would require positive degree seven. The auxiliary positions removed in the odd test therefore miss all residual variables. The first group still has distinct large negative indices.
+4. The core slots at $(4,4)$ can share the functional used for the first negative basis group. Both first components of the two chosen vectors are nonzero. The common-functional test of [the core construction](../uniform-quarter/Proof.md#core-coefficients-for-the-remaining-slots) permits this equality. The second overlap uses a free functional at $M_5$ in the binary core. The residue tensor and adjustment determinant give two nonzero polynomial factors on the common variables.
+5. The ground contributions at $(0,0)$ must be included in the site count even though they carry zero ordinary degrees. They are killed by the even operators, and the least odd count prevents the odd product from hitting them. The extra term $N_G+f$ in the site bound pays for all of them. The multiplicity argument cancels common polynomial factors before using independence of the projected family.
+6. The two explicit width thresholds use the same [even criterion](../even-saving/Proof.md#1-results) and odd list estimates as before. Uniformity still invokes [large-gap interpolation](../even-quarter/Proof.md#passage-to-all-gaps). The target ratio with denominator $256d$ in Section 5 applies only to the specified final branch.
+
+## Scope of the computation
+
+The [tests](README.md#reproduction) use exact arithmetic. Evaluation was injective on a total highest dimension of 2,340 over 500 small tensor products. The independent Weyl calculation checked the lengths through two alphabets of dimension four. An initial difference calculation had the permutation shift reversed and returned impossible empty weights. The corrected test also requires each exterior degree to be present and the total to count the partitions in the square.
+
+The residual counts were checked on 91,389 patterns. The coordinate checks use seven core dimensions including two and 250, with five explicit odd determinants. The 3,200 compressed examples test arithmetic inputs, which can include data with no contributing source representation. The 3,000 numerical examples check the parameter formulas in the final section. These do not compute large plethysms. The computational tests do not establish the general assertion.

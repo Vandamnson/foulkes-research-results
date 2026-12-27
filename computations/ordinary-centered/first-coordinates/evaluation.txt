@@ -1,0 +1,1 @@
+tensor products 500 dominant weights 2840 total highest dimension 2340
