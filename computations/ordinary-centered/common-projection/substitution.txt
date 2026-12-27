@@ -1,0 +1,4 @@
+a r g h = 7 5 0 0 receivers = 6 matches = 36
+a r g h = 7 5 10 5 receivers = 6 matches = 36
+a r g h = 7 5 4 2 receivers = 6 matches = 36
+a r g h = 6 3 3 2 receivers = 5 matches = 20

@@ -1,0 +1,6 @@
+a = 5 heights = (0, 0, 0, 0, 0) multiplier = 120 top product = retained
+a = 5 heights = (1, 1, 1, 0, 0) multiplier = 240 top product = killed
+a = 5 heights = (3, 2, 2, 1, 0) multiplier = 720 top product = killed
+a = 6 heights = (3, 3, 2, 2, 2, 1) multiplier = 17280 top product = killed
+a = 7 heights = (5, 5, 1, 1, 1, 1, 1) multiplier = 95040 top product = killed
+a = 7 heights = (3, 2, 1, 1, 1, 0, 0) multiplier = 19200 top product = killed
