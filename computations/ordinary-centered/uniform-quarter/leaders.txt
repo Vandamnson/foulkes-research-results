@@ -1,0 +1,8 @@
+weight 1 independent restrictions for d = 2,3,7 1
+weight 2 independent restrictions for d = 2,3,7 2
+weight 3 independent restrictions for d = 2,3,7 3
+weight 4 independent restrictions for d = 2,3,7 5
+weight 5 independent restrictions for d = 2,3,7 7
+weight 6 independent restrictions for d = 2,3,7 11
+weight 7 independent restrictions for d = 2,3,7 15
+weight 8 independent restrictions for d = 2,3,7 22

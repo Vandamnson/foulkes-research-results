@@ -1,0 +1,5 @@
+leading costs 120 28 11 overhead constants 20000 224
+odd bounds 241490000013/1000000000000 768300000019/1000000000000
+even bound 18891260000247/19000000000000
+uniform coefficient 25001/20000
+positive-family parameter checks 3000

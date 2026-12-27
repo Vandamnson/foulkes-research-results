@@ -1,0 +1,2 @@
+exhaustive column patterns 91389
+compressed large patterns 12000

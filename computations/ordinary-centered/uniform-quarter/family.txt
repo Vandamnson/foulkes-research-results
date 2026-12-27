@@ -1,0 +1,5 @@
+dimension 2 multiplicity one 6
+dimension 3 multiplicity one 15
+dimension 4 multiplicity one 22
+dimension 5 multiplicity one 26
+total checks 69

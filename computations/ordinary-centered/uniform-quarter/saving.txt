@@ -1,0 +1,7 @@
+small counts 125698
+d 2 nonempty selections 200
+d 3 nonempty selections 200
+d 4 nonempty selections 200
+d 7 nonempty selections 200
+d 13 nonempty selections 200
+d 42 nonempty selections 162

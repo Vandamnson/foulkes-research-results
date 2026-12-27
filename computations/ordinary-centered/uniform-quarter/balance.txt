@@ -1,0 +1,8 @@
+d 2 tests 400 max cost per million 87913 min unused per million 1007449
+d 3 tests 400 max cost per million 89547 min unused per million 1007669
+d 4 tests 400 max cost per million 111998 min unused per million 1006644
+d 7 tests 400 max cost per million 88147 min unused per million 1005573
+d 16 tests 400 max cost per million 103984 min unused per million 1004698
+d 39 tests 400 max cost per million 114287 min unused per million 1005012
+d 80 tests 400 max cost per million 81939 min unused per million 1005304
+d 161 tests 400 max cost per million 88633 min unused per million 1005569

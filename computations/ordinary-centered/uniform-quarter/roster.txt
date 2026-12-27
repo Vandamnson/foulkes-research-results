@@ -1,0 +1,8 @@
+decoded tuples 52140
+d 2 separate marker coordinates 94
+d 3 separate marker coordinates 134
+d 4 separate marker coordinates 174
+d 7 separate marker coordinates 294
+d 12 separate marker coordinates 494
+d 41 separate marker coordinates 1654
+d 130 separate marker coordinates 5214

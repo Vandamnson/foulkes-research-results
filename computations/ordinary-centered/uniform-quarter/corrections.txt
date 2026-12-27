@@ -1,0 +1,5 @@
+initial ((1, 3, 3),) terms 26 large losses at one site 20
+initial ((2, 3, 4),) terms 46 large losses at one site 39
+initial ((0, 4, 3),) terms 30 large losses at one site 25
+initial ((2, 4, 5),) terms 80 large losses at one site 73
+initial ((1, 3, 3), (2, 3, 4)) terms 1117 large losses at one site 1072
