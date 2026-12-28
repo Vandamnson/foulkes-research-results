@@ -1,0 +1,6 @@
+various widths padded tails with empty list 176
+width 3 eligible configurations 11064
+width 3 tails checked against the complete shuffle list 3150
+width 3 top obstructions killed by a transposition 233
+width 4 eligible configurations 2831
+width 4 top obstructions killed by a transposition 309

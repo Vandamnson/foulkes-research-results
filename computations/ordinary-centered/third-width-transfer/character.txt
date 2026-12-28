@@ -1,0 +1,7 @@
+above the area 1281
+characters 3036
+full Weyl comparisons 646
+nonzero corrections 1022
+tail (4, 1, 1, 1, 1) row data through 14 ((6, 2, 3, 1),)
+tail (4, 2, 1, 1, 1) row data through 14 ()
+tail (5, 2, 1, 1, 1, 1, 1) row data through 14 ((8, 2, 3, 1),)

@@ -1,0 +1,25 @@
+C(6,9,5), trivial multiplicity -1 product with [12] genuine
+bare hook failures corrected by the string 43
+corrections 744
+even inner gap terms 475
+legal ordinary coefficients 39864
+occupied terms 3081
+other odd inner gap terms 228
+strict ordinary coefficients 36151
+string at least the hook degree 177
+string in the closed interval 31
+tails and pairs of orders 744
+example 9 13 (3, 2, 2)
+correction  source 272129 target 2807199 largest weight 96
+occupied 5 source 15079680 target 18548530 largest weight 84
+occupied 6 source 60540480 target 129729600 largest weight 94
+occupied 7 source 24594570 target 83243160 largest weight 92
+example 10 12 (3, 3, 1, 1)
+correction  source 1957692 target 5235967 largest weight 84
+occupied 6 source 67867800 target 84084000 largest weight 90
+occupied 7 source 157442285 target 264414150 largest weight 94
+occupied 8 source 42630588 target 101741640 largest weight 90
+example 11 15 (4, 1, 1, 1, 1)
+correction  source 24624600 target 135517368 largest weight 119
+occupied 7 source 1925829360 target 2993047200 largest weight 127
+occupied 8 source 1144359216 target 2889078192 largest weight 125
