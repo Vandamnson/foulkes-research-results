@@ -1,0 +1,15 @@
+spin restrictions h through 6
+0 {0: 1}
+1 {1: 1}
+2 {3: 1}
+3 {6: 1, 0: 1}
+4 {10: 1, 4: 1}
+5 {15: 1, 9: 1, 5: 1}
+6 {21: 1, 15: 1, 11: 1, 9: 1, 3: 1}
+C(4,7,3) bare {14: 1, 12: 1, 10: 2, 8: 1, 6: 3, 4: 1, 2: 2, 0: -1} after spin {17: 1, 15: 2, 13: 4, 11: 5, 9: 7, 7: 7, 5: 7, 3: 5, 1: 3}
+Veronese quotient bounds 4480
+common factors 136
+free twists 6160
+free twists with a negative bare coefficient 120
+spinor primitive parts 120
+two hook identities 576

@@ -1,0 +1,13 @@
+('distinct spin indices per comparison', 0) 519
+('distinct spin indices per comparison', 1) 495
+('distinct spin indices per comparison', 2) 263
+('distinct spin indices per comparison', 3) 145
+('distinct spin indices per comparison', 4) 54
+('distinct spin indices per comparison', 5) 9
+occupied terms 4189
+pairs with even gap 594
+pairs with odd gap 891
+shear correction terms 862
+top two row differences 63213
+two-column hooks 420
+weighted inequalities with positive value 58815
