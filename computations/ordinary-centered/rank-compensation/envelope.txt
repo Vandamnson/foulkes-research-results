@@ -1,0 +1,16 @@
+degree 6 sector 0 nonnegative differences 50
+degree 6 sector 1 nonnegative differences 30
+degree 6 sector 2 nonnegative differences 30
+degree 7 sector 0 nonnegative differences 60
+degree 7 sector 1 nonnegative differences 42
+degree 7 sector 2 nonnegative differences 42
+degree 7 sector 3 nonnegative differences 42
+degree 8 sector 0 nonnegative differences 70
+degree 8 sector 1 nonnegative differences 56
+degree 8 sector 2 nonnegative differences 56
+degree 8 sector 3 nonnegative differences 56
+degree 9 sector 0 nonnegative differences 80
+degree 9 sector 1 nonnegative differences 72
+degree 9 sector 2 nonnegative differences 72
+degree 9 sector 3 nonnegative differences 72
+degree 9 sector 4 nonnegative differences 72

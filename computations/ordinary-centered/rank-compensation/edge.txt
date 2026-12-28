@@ -1,0 +1,19 @@
+candidate finite cases 945 rays 14
+rays [(2, 0, 0, 0), (2, 0, 0, 1), (2, 0, 1, 0), (2, 1, 0, 0), (2, 1, 1, 0), (2, 2, 0, 0), (2, 3, 0, 0), (3, 0, 0, 0), (3, 0, 1, 0), (3, 1, 0, 0), (3, 2, 0, 0), (4, 0, 0, 0), (4, 1, 0, 0), (5, 0, 0, 0)]
+finite below threshold 154
+all finite 166
+finite scalar gains by extraction 9677567 10328
+(2, 0, 0, 0) short checks 26 progressions 12
+(2, 0, 0, 1) short checks 27 progressions 12
+(2, 0, 1, 0) short checks 27 progressions 12
+(2, 1, 0, 0) short checks 27 progressions 12
+(2, 1, 1, 0) short checks 28 progressions 12
+(2, 2, 0, 0) short checks 27 progressions 12
+(2, 3, 0, 0) short checks 28 progressions 12
+(3, 0, 0, 0) short checks 27 progressions 12
+(3, 0, 1, 0) short checks 28 progressions 12
+(3, 1, 0, 0) short checks 27 progressions 12
+(3, 2, 0, 0) short checks 28 progressions 12
+(4, 0, 0, 0) short checks 0 progressions 12
+(4, 1, 0, 0) short checks 28 progressions 12
+(5, 0, 0, 0) short checks 0 progressions 12

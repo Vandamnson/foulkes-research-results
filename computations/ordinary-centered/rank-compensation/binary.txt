@@ -1,0 +1,13 @@
+quartic initial values 4 through 39 agree
+fixed degree 6 tests 325211
+fixed degree 7 tests 405311
+fixed degree 8 tests 485611
+fixed degree 9 tests 565711
+through 25 tests 19613
+through 50 tests 258759
+through 75 tests 1115410
+through 100 tests 3114771
+through 125 tests 6882173
+through 150 tests 13129055
+through 175 tests 22643240
+through 200 tests 36282405

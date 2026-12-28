@@ -1,0 +1,8 @@
+a 4 tails 3 of which u=1 2 scalar gain 2
+a 5 tails 9 of which u=1 6 scalar gain 22
+a 6 tails 19 of which u=1 10 scalar gain 329
+a 7 tails 38 of which u=1 19 scalar gain 5824
+a 8 tails 66 of which u=1 28 scalar gain 105189
+a 9 tails 110 of which u=1 44 scalar gain 2027501
+a 10 tails 170 of which u=1 60 scalar gain 41666540
+a 11 tails 255 of which u=1 85 scalar gain 906289637
