@@ -1,0 +1,7 @@
+Weyl below old bound 2405
+Weyl comparisons 6115
+below old bound 3550
+characters 4560
+nonzero below old bound 1796
+nonzero lengths above c+1 1666
+width three at n=3, c=5, upper and actual dimensions 35 1

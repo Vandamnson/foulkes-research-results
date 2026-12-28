@@ -1,0 +1,4 @@
+m=2 d=1 before the mark factor, negative coefficients {0: -1}
+both orientations by involution and by clusters 42
+pairs 837
+strict rows 147200

@@ -1,0 +1,2 @@
+coefficient identities in x,y 620
+nonzero monomial coefficients 135869
