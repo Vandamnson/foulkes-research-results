@@ -4,6 +4,8 @@ This repository collects Lean proofs and exact computations comparing the multip
 
 ## Research drafts on ordinary multiplicities
 
+[One four followed by twos](computations/ordinary-centered/even-four/Proof.md) gives a proposed ordinary comparison for $\lambda=(A,B,4,2^w)$ at all $w\ge1$ and every gap. A [binary inequality](computations/ordinary-centered/even-four/Neighbor.md) combines two consecutive site counts. See [checks](computations/ordinary-centered/even-four/README.md) and [internal review](computations/ordinary-centered/even-four/REVIEW.md). Independent review is pending. The unrestricted conjecture remains open.
+
 [One four followed by threes and twos](computations/ordinary-centered/four-twos/Proof.md) gives a proposed ordinary comparison for $\lambda=(A,B,4,3^v,2^w)$ with $v,w\ge1$ at every gap. A determinant calculation supplies the generators needed to recombine two alternating sums. See [checks](computations/ordinary-centered/four-twos/README.md) and [internal review](computations/ordinary-centered/four-twos/REVIEW.md). Independent review is pending. The unrestricted conjecture remains open.
 
 [One four with trailing ones](computations/ordinary-centered/single-four/Proof.md) gives a proposed ordinary comparison for all $\lambda=(A,B,4,3^v,2^w,1^f)$ with $f\ge1$. It verifies the low-degree transition by an explicit primitive on the coordinate divisors. See [checks](computations/ordinary-centered/single-four/README.md) and [internal review](computations/ordinary-centered/single-four/REVIEW.md). Independent review is pending. The unrestricted conjecture remains open.

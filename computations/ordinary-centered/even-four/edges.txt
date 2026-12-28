@@ -1,0 +1,4 @@
+C2 degree 3 period 6 cones 17 character 26469 increasing 999 maxima 62 52 231
+C3 degree 5 period 12 cones 356 character 2128670 increasing 36425 maxima 948 353 2879
+P3 degree 3 period 6 cones 157 character 179355 increasing 1099 maxima 303 97 610
+P4 degree 5 period 12 cones 356 character 2010322 increasing 38201 maxima 951 353 2879

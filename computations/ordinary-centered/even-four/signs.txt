@@ -1,0 +1,3 @@
+quintic progressions 480
+ideal tests 2079 direct products 10
+first C 1848 first P 210 last C 1140

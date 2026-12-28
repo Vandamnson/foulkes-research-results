@@ -1,0 +1,6 @@
+J 2 period 6 progressions 1728
+J 3 period 12 progressions 4896
+J 4 period 60 progressions 45000
+J 5 period 60 progressions 54000
+J 6 period 420 progressions 1499400
+J 7 period 840 progressions 6249600

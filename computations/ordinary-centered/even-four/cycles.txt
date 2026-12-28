@@ -1,0 +1,5 @@
+w 1 orders 6 7 scalar gain 19 dimension gain 7896
+w 1 orders 6 9 scalar gain 128 dimension gain 120294
+w 2 orders 6 7 scalar gain 21 dimension gain 10458
+w 2 orders 6 9 scalar gain 277 dimension gain 239088
+degree three through four twos

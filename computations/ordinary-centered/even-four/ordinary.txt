@@ -1,0 +1,7 @@
+twos 1 sites through 7 positive numerator rank 21 ordinary comparisons 16 gain 4182730
+twos 2 sites through 9 positive numerator rank 202 ordinary comparisons 20 gain 881974257
+twos 3 sites through 11 positive numerator rank 1570 ordinary comparisons 24 gain 151795307099
+twos 4 sites through 12 positive numerator rank 11175 ordinary comparisons 24 gain 2775217930522
+twos 5 sites through 12 positive numerator rank 46886 ordinary comparisons 20 gain 4289383104681
+twos 6 sites through 12 positive numerator rank 60396 ordinary comparisons 16 gain 4556588367976
+twist one, offsets one and two
