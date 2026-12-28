@@ -1,0 +1,6 @@
+twist one, (x,n) with a loss at zero [(1, 4), (2, 4)]
+larger twists, (j,n) with a loss at zero and a positive partner [((1, 2), 63), ((1, 4), 1), ((2, 2), 63)]
+s>=5, 1<=j<=x, 1<=x<=128, 2<=n<=4
+weight two multiplicity at x=2,t=1,s= 5 is 7
+weight two multiplicity at x=2,t=1,s= 7 is 13
+weight two multiplicity at x=2,t=1,s= 9 is 22

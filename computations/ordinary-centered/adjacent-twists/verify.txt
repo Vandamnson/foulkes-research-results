@@ -1,0 +1,2 @@
+exterior lower bounds {'univariate': 336, 'bivariate': 16716}
+small Gaussian indices {'univariate': 672, 'bivariate': 16740}
