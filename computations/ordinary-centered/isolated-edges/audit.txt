@@ -1,0 +1,11 @@
+receiver -1 identical monomials 2245
+receiver 0 identical monomials 1220
+receiver 1 identical monomials 2006
+receiver 2 identical monomials 1982
+receiver 3 identical monomials 2214
+receiver 4 identical monomials 2264
+receiver 5 identical monomials 1511
+receiver 6 identical monomials 1511
+receiver 7 identical monomials 1511
+eight triples, identical monomials after mandatory marks 1931
+strict prefixes verified for D from 2 through 999

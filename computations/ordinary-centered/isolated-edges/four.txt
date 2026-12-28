@@ -1,0 +1,6 @@
+internal four marks give twice the sum of the three pairings
+fourth marks 4 and 5 have no assignments
+fourth mark 6 degrees (2, 2, 2, 2, 2, 2, 2, 1, 1) factor 0 zero remainder
+fourth mark 7 degrees (2, 2, 2, 2, 2, 2, 2, 1, 1) factor 0 zero remainder
+fourth mark 8 degrees (2, 2, 2, 2, 2, 2, 2, 1, 1) factor 0 zero remainder
+fourth mark 9 degrees (2, 2, 2, 2, 2, 2, 2, 2) factor -1 zero remainder

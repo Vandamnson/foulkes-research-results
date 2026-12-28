@@ -1,0 +1,11 @@
+receiver -1 nonempty lists 28 degree patterns 8 all remainders zero
+receiver 0 nonempty lists 15 degree patterns 3 all remainders zero
+receiver 1 marks (0, 2, 3, 4) factor -48
+receiver 1 nonempty lists 35 degree patterns 7 all remainders zero
+receiver 2 nonempty lists 34 degree patterns 10 all remainders zero
+receiver 3 nonempty lists 31 degree patterns 10 all remainders zero
+receiver 4 nonempty lists 31 degree patterns 10 all remainders zero
+receiver 5 nonempty lists 21 degree patterns 8 all remainders zero
+receiver 6 nonempty lists 21 degree patterns 8 all remainders zero
+receiver 7 nonempty lists 21 degree patterns 8 all remainders zero
+middle swap (3, 2, 2, 2, 2, 1) zero remainder
