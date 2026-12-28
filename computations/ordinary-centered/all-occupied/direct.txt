@@ -1,0 +1,2 @@
+by rho [(4, 2600), (5, 1532), (6, 808), (7, 295), (8, 45)]
+full relation comparisons 5280

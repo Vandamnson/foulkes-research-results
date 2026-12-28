@@ -1,0 +1,2 @@
+two groupings agree 15
+paired terms by method [('large', 102), ('one step', 19), ('residual', 21), ('two steps', 4)]
