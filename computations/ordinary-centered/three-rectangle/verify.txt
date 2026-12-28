@@ -1,0 +1,12 @@
+base for the one-prefix differences 2522
+through 698 reflections 6125326 moves 4000297 tests 26344495 comparisons 163478730953 failures 0
+through 700 tests 28758 comparisons 166436011 failures 0
+through 52 short prefix 1174344 short sum 36624 comparisons 2619608072 suffix 84002616 failures 0
+distinct formal products by smaller sum 20504
+endpoint families 2200
+formal samples 19
+endpoint samples 24
+large n products 609
+sample finite through 70 reflections 53434 moves 34486 tests 227304 comparisons 110027977 failures 0
+sample single through 155 tests 3782 comparisons 5418180 failures 0
+sample bounded through 52 short prefix 82824 short sum 36624 comparisons 42979622 suffix 240382 failures 0

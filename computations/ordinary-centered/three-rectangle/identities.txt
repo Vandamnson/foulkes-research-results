@@ -1,0 +1,6 @@
+alternating and marked identities 1848
+interior pairs 10584
+one-sided products 2177
+orders including zero coefficients 194670
+outer pairs 4746
+quadratic identities at 0,1,2 24

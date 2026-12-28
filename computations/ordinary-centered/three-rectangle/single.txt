@@ -1,0 +1,7 @@
+through 100 tests 1156 comparisons 803216 failures 0
+through 200 tests 7056 comparisons 15692341 failures 0
+through 300 tests 14358 comparisons 51474811 failures 0
+through 400 tests 17958 comparisons 70900111 failures 0
+through 500 tests 21558 comparisons 96535411 failures 0
+through 600 tests 25158 comparisons 128380711 failures 0
+through 700 tests 28758 comparisons 166436011 failures 0

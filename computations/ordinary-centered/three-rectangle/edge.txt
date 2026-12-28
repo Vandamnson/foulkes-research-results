@@ -1,0 +1,5 @@
+through coefficient 600, both prefix types
+auxiliary bounds passed
+central lower bound in thousandths 242
+small s upper bound in thousandths 31
+remaining intervals 57 upper bound in thousandths 12
