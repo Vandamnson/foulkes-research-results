@@ -1,0 +1,4 @@
+principal arc above 13/4 minus 27/10
+outer bounds below 1/10 for B and 1/4 for the first term (large indices)
+mixed tails below 1/25 for 50 choices of t,u,j
+combined scaled integral above 1/5

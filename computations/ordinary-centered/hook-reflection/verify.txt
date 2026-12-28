@@ -1,0 +1,5 @@
+full comparisons, by parity of t and sign of k [((0, -1), 189), ((0, 0), 54), ((0, 1), 243), ((1, -1), 243), ((1, 1), 243)]
+large full comparisons 7
+ordinary strengthened comparisons 45
+source and target by transverse extraction at (9,12) and three twos
+finite samples by independent Gaussian products 21
