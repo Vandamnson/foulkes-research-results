@@ -1,0 +1,10 @@
+products using only the orders in the proof 3374
+R 108 n 112 degree 0 independent columns over all weights 516
+R 108 n 112 degree 1 independent columns over all weights 1038
+R 108 n 112 degree 2 independent columns over all weights 1548
+R 108 n 665 degree 0 independent columns over all weights 687
+R 108 n 665 degree 1 independent columns over all weights 1384
+R 108 n 665 degree 2 independent columns over all weights 2061
+R 108 n 666 degree 0 independent columns over all weights 687
+R 108 n 666 degree 1 independent columns over all weights 1384
+R 108 n 666 degree 2 independent columns over all weights 2061

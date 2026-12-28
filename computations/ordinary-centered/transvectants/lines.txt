@@ -1,0 +1,9 @@
+X 10 through 21 verified exterior tests for e >= 4, coverage intervals and top seven multiplicities
+X 2 width parameters [5] partial fractions from 160, finite points 75
+X 3 width parameters [9, 10, 11] partial fractions from 160, finite points 218
+X 4 width parameters [5, 6, 7, 17, 18, 19] partial fractions from 160, finite points 430
+X 5 width parameters [5, 7, 8, 9, 15, 16, 17, 27, 28, 29] finite points 531 central differences 7965
+X 6 width parameters [7, 8, 9, 15, 16, 17, 39, 40, 41] finite points 639 central differences 13419
+X 7 width parameters [7, 53, 54, 55] finite points 494 central differences 13832
+X 8 width parameters [9, 10, 11, 69, 70, 71] finite points 838 central differences 30168
+X 9 width parameters [87, 88, 89] finite points 671 central differences 30195
