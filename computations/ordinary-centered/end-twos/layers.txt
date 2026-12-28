@@ -1,0 +1,2 @@
+triples 1540 strings 6254 blocks 4350
+exception for the additional inequality (h,x,M,value) [(6, 5, 5, -1)]

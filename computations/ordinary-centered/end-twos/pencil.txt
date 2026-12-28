@@ -1,0 +1,2 @@
+instances 180 nonzero joint kernels 60
+total dimension 48355 joint kernel dimensions 1467

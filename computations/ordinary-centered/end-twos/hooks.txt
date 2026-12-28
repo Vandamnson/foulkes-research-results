@@ -1,0 +1,12 @@
+hook leg 0 evaluations 37
+hook leg 1 evaluations 36
+hook leg 2 evaluations 36
+hook leg 3 evaluations 35
+quartic at four 87
+odd quartic at six 43
+quintic 316
+auxiliary product from zero to twelve [1, 1, 3, 2, 2, 1, 1]
+scalar at x=2 (7, 2, 2, 0) 36
+scalar at x=2 (9, 2, 3, 0) 62
+scalar at x=2 (9, 4, 1, 2) 78
+scalar at x=2 (9, 4, 2, 0) 132

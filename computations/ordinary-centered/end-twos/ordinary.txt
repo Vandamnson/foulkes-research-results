@@ -1,0 +1,9 @@
+v,w 1 1 sites through 5 ordinary tests 3
+v,w 1 2 sites through 7 ordinary tests 6
+v,w 2 1 sites through 8 ordinary tests 10
+v,w 2 2 sites through 9 ordinary tests 10
+v,w 2 3 sites through 10 ordinary tests 10
+v,w 3 1 sites through 10 ordinary tests 15
+v,w 3 2 sites through 11 ordinary tests 15
+v,w 4 1 sites through 12 ordinary tests 21
+v,w 4 2 sites through 13 ordinary tests 21
