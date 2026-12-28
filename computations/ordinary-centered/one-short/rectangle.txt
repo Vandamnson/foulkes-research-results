@@ -1,0 +1,11 @@
+character identities 182
+direct Weyl character pairs 30
+s 4 projected coefficient modulo 1000003 288
+s 5 projected coefficient modulo 1000003 576
+s 6 projected coefficient modulo 1000003 1728
+s 7 projected coefficient modulo 1000003 13824
+s 8 projected coefficient modulo 1000003 414720
+s 9 projected coefficient modulo 1000003 719503
+s 10 projected coefficient modulo 1000003 380708
+s 11 projected coefficient modulo 1000003 871504
+s 12 projected coefficient modulo 1000003 302847

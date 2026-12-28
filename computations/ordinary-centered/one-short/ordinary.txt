@@ -1,0 +1,22 @@
+s 4 last part 3 done
+s 4 last part 2 done
+s 4 last part 1 done
+s 5 last part 3 done
+s 5 last part 2 done
+s 5 last part 1 done
+s 6 last part 3 done
+s 6 last part 2 done
+s 6 last part 1 done
+s 7 last part 3 done
+s 7 last part 2 done
+s 7 last part 1 done
+s 8 last part 3 done
+s 8 last part 2 done
+s 8 last part 1 done
+('inputs by final part', 1) 80
+('inputs by final part', 2) 80
+('inputs by final part', 3) 44
+covered ordinary inputs 102
+covered top-row choices 3614
+site indices 724
+tested negative unrepaired base terms 124

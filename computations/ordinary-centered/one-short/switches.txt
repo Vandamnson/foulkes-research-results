@@ -1,0 +1,4 @@
+free identities 4320
+identities crossing the shorter side 2160
+individual costs 16560
+paired cancellations 672

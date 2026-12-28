@@ -1,0 +1,7 @@
+direct projected ranks modulo 1000003
+4 4 241553
+5 5 629557
+6 6 865206
+7 7 959171
+8 8 444374
+base checks by transverse Weyl extraction 72
