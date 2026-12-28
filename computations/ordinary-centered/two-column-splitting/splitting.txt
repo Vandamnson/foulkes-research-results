@@ -1,0 +1,5 @@
+full Weyl comparisons 1998
+multipliers 330
+nonzero below site count 656
+occupied characters 1800
+transverse involution 1190

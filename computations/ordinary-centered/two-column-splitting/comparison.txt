@@ -1,0 +1,7 @@
+differences at one shift 2970
+individual common-root terms 14354
+invariant inequalities 1054
+ordinary by transverse involution 64
+ordinary comparisons 280
+raw differences requiring correction 1877
+trace values for interpolation 18

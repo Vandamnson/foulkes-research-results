@@ -1,0 +1,8 @@
+Odd L through 257
+comparisons from index 9 13924
+comparisons from indices below 9 7590
+extra factor needed at i=1 128
+offset at two and four 11
+raw differences with a negative coefficient 343
+Offset using weights two and eight 63
+First and last (L,x,i,t) (9, 3, 3, 3) (257, 127, 127, 127)
