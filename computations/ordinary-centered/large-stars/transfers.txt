@@ -1,0 +1,3 @@
+transfer parameters 22568
+labels 5 hit-block masks 600
+labels 6 hit-block masks 27960
