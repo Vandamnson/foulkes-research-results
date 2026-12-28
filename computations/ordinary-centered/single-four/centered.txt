@@ -1,0 +1,1 @@
+3 followed by r twos, 0 <= r <= 80, one new copy at r+3

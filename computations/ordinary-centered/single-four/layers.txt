@@ -1,0 +1,7 @@
+small exterior products 1072 additional strings 727
+ordinary at 6,9 (4, 1) gain 50598
+ordinary at 6,9 (4, 3, 1) gain 309509
+ordinary at 6,9 (4, 1, 1) gain 53605
+ordinary at 6,9 (4, 2) gain 120294
+ordinary at 6,9 (4, 3) gain 156084
+ordinary at 6,9 (4, 3, 3) gain 238581

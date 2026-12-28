@@ -1,0 +1,6 @@
+f,k 1 0 summands 38 numerator 20 progressions 6
+f,k 1 1 summands 80 numerator 50 progressions 6
+f,k 1 2 summands 113 numerator 54 progressions 6
+f,k 2 0 summands 13 numerator 42 progressions 6
+f,k 2 1 summands 63 numerator 54 progressions 6
+f,k 2 2 summands 79 numerator 58 progressions 6
