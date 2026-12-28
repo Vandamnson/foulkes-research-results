@@ -1,0 +1,7 @@
+exterior triples 1540 odd multipliers 194810
+first index tests 40950 lengths with a loss 59
+invariant 5 18 1
+invariant 5 4 1
+invariant 6 15 1
+invariant 10 9 5
+invariant 14 7 4

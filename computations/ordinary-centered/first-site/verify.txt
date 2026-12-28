@@ -1,0 +1,6 @@
+through 502 singles 10354250 steps 5115124 reflections 5177125 narrow 304503 shifts 40631156 comparisons 290052052718 exceptions 0
+through 502 singles 154967 steps 71694 reflections 77382 differences 445778132 centers 9735870 Z 171283176 exceptions 1
+inequalities with one unbounded part 6969
+small finite range reproduced
+large finite sweep sample through 111 singles 42150 steps 20238 reflections 21075 narrow 7523 shifts 151340 comparisons 76554538 exceptions 0
+partial fraction samples 210

@@ -1,0 +1,8 @@
+exception 8 5 0 0 -1 check 1 position 1
+through 95 singles 62790 steps 29370 reflections 31395 differences 87184122 centers 1425930 Z 38422956 exceptions 1
+through 100 singles 63914 steps 29886 reflections 31956 differences 88480934 centers 1466127 Z 38902164 exceptions 1
+through 200 singles 86564 steps 40286 reflections 43256 differences 130784884 centers 2496477 Z 54558364 exceptions 1
+through 300 singles 109214 steps 50686 reflections 54556 differences 203933834 centers 4206827 Z 81654564 exceptions 1
+through 400 singles 131864 steps 61086 reflections 65856 differences 307927784 centers 6597177 Z 120190764 exceptions 1
+through 500 singles 154514 steps 71486 reflections 77156 differences 442766734 centers 9667527 Z 170166964 exceptions 1
+through 502 singles 154967 steps 71694 reflections 77382 differences 445778132 centers 9735870 Z 171283176 exceptions 1

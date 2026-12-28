@@ -1,0 +1,3 @@
+tilted Z >= 2 416
+tilted Z < 2 710
+unit circle 248

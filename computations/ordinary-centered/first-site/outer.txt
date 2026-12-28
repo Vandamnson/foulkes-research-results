@@ -1,0 +1,13 @@
+verified boxes 14918
+(False, 32, 'prefix') 4982
+(False, 32, 'sines') 8923
+(False, 96, 'prefix') 131
+(False, 96, 'sines') 49
+(False, 192, 'prefix') 6
+(False, 192, 'sines') 13
+(True, 32, 'prefix') 298
+(True, 32, 'sines') 461
+(True, 96, 'prefix') 20
+(True, 96, 'sines') 24
+(True, 192, 'prefix') 1
+(True, 192, 'sines') 10

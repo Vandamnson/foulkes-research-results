@@ -1,0 +1,4 @@
+auxiliary bounds passed
+central lower bound in thousandths 146
+small s upper bound in thousandths 115
+remaining intervals 121 upper bound in thousandths 61
