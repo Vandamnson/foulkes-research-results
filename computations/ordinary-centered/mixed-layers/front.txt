@@ -1,0 +1,11 @@
+size 2 noncolumns 1 examples (shape, shift, value) [((2,), -4, 1)]
+size 3 noncolumns 2 examples (shape, shift, value) [((3,), -6, 1), ((2, 1), -5, 1)]
+size 4 noncolumns 4 examples (shape, shift, value) [((4,), -8, 1), ((2, 2), -6, 2), ((2, 1, 1), -5, 1)]
+size 5 noncolumns 6 examples (shape, shift, value) [((5,), -10, 1), ((2, 2, 1), -7, 1), ((2, 1, 1, 1), -4, 1)]
+size 6 noncolumns 10 examples (shape, shift, value) [((6,), -12, 1), ((2, 2, 2), -8, 2), ((2, 1, 1, 1, 1), -2, 1)]
+size 7 noncolumns 14 examples (shape, shift, value) [((7,), -14, 1), ((2, 2, 2, 1), -9, 1), ((2, 1, 1, 1, 1, 1), 1, 1)]
+size 8 noncolumns 21 examples (shape, shift, value) [((8,), -16, 1), ((2, 2, 2, 2), -10, 2), ((2, 1, 1, 1, 1, 1, 1), 5, 1)]
+size 9 noncolumns 29 examples (shape, shift, value) [((9,), -18, 1), ((2, 2, 2, 2, 1), -11, 1), ((2, 1, 1, 1, 1, 1, 1, 1), 10, 1)]
+size 10 noncolumns 41 examples (shape, shift, value) [((10,), -20, 1), ((2, 2, 2, 2, 2), -12, 2), ((2, 1, 1, 1, 1, 1, 1, 1, 1), 16, 1)]
+size 11 noncolumns 55 examples (shape, shift, value) [((11,), -22, 1), ((2, 2, 2, 2, 2, 1), -13, 1), ((2, 1, 1, 1, 1, 1, 1, 1, 1, 1), 23, 1)]
+noncolumn checks 183

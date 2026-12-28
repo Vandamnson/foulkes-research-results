@@ -1,0 +1,10 @@
+fixed h at (14,15), B=86, nu=(2,) [(1, -44), (2, 2709)] total 2665
+(4, 6, 5) checked 16 positive 2 after first correction 10 contributing pairs [(2, 1), (3, 1), (4, 1)]
+(5, 6, 6) checked 38 positive 11 after first correction 31 contributing pairs [(2, 1), (3, 1), (4, 1), (5, 1)]
+(5, 9, 6) checked 86 positive 35 after first correction 56 contributing pairs [(2, 1), (3, 1), (4, 1), (5, 1), (6, 1)]
+(6, 8, 6) checked 103 positive 45 after first correction 54 contributing pairs [(2, 1), (3, 1), (3, 2), (4, 1), (5, 1)]
+(8, 11, 4) checked 158 positive 58 after first correction 50 contributing pairs [(2, 1), (3, 1), (3, 2), (4, 1)]
+(11, 13, 3) checked 171 positive 61 after first correction 63 contributing pairs [(2, 1), (3, 1), (3, 2), (4, 1), (4, 2), (5, 1)]
+(13, 17, 4) checked 463 positive 238 after first correction 250 contributing pairs [(2, 1), (3, 1), (3, 2), (4, 1), (4, 2), (4, 3), (5, 1), (5, 2), (5, 3), (6, 1), (6, 2), (7, 1)]
+(14, 27, 3) checked 498 positive 239 after first correction 321 contributing pairs [(2, 1), (3, 1), (3, 2), (4, 1), (4, 2), (4, 3), (5, 1), (5, 2), (5, 3), (5, 4), (6, 1), (6, 2), (6, 3), (7, 1), (7, 2), (7, 3), (8, 1), (8, 2), (9, 1)]
+(16, 22, 5) checked 917 positive 663 after first correction 600 contributing pairs [(2, 1), (3, 1), (3, 2), (4, 1), (4, 2), (4, 3), (5, 1), (5, 2), (5, 3), (5, 4), (6, 1), (6, 2), (6, 3), (6, 4), (7, 1), (7, 2), (7, 3), (8, 1), (8, 2), (9, 1)]

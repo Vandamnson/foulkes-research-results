@@ -1,0 +1,11 @@
+index 2 positive graded relation spaces through degree 8 127
+index 3 positive graded relation spaces through degree 8 519
+index 4 positive graded relation spaces through degree 8 846
+index 5 positive graded relation spaces through degree 8 1195
+index 6 positive graded relation spaces through degree 8 1551
+index 7 positive graded relation spaces through degree 8 1913
+total 6151 strict cumulative samples 4391 in pair bounds 25881
+first generator level 3 q^-4 s_22 coefficient -1
+first generator level 2 q^-4 s_22 coefficient -1
+first generator level 1 q^-4 s_22 coefficient -1
+two boxes at 3 versus 2 [((2,), 4, -1), ((2,), 5, 1), ((2,), 6, 1)]

@@ -1,0 +1,3 @@
+q 2 transverse through 4 parameter through 3 monomials after removal 305
+q 17 transverse through 6 parameter through 4 monomials after removal 2624
+q 10007 transverse through 8 parameter through 4 monomials after removal 9651
