@@ -1,0 +1,9 @@
+# Internal review
+
+This is a proposed argument awaiting independent review. Its dependence on earlier drafts is explicit in the statement of the family.
+
+* The output equation is used on the original kernel vector. The fixed product of differences or triangles is realized by separate blocks on the output. A receiver in one of those blocks is excluded by the three active groups and the six-label block before any use of the fixed product on the input.
+* A receiver in the six-label block leaves precisely two labels of degree three and three of degree two within that block. The corresponding vanishing holds after enough extra doubled edges and the fixed product. There are finitely many such internal products. The required number of extra edges can therefore be fixed before choosing the sequence index. The proof never cancels a determinant derivative.
+* The squarefree calculation has full rank at both five and six labels. The five-label case realizes an isolated triangle with an extra doubled edge, so either parity of the fixed product is allowed. The rank calculation uses an integer evaluation matrix reduced modulo a checked prime. Its row count is bounded by the dimension of the binary invariant space over characteristic zero.
+* The active-label enumeration uses all 15 six-label pivots with 17 receiver choices per pivot. It checks the 513 internal masks left by receivers in the block and counts eight extensions per internal assignment at the desired receiver. Equal signs for the two orders on each doubled triple follow by the Laplace rule. Extra private blocks are handled in the proof by their forced mark sets.
+* The transfer calculation retains the cofactor sign power even when the number of derivatives is odd. The checks cover 546 parameter pairs and the size arithmetic on 5,460 lists of even cycles. The proof of the uniform graph bound uses the all-orders residual argument, independently of these sample sizes.

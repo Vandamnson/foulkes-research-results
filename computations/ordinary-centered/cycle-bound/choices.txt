@@ -1,0 +1,4 @@
+pivot and receiver tests 255
+internal block masks at receivers in A 513
+transfer and parity parameter pairs 546
+cycle length lists 5460
