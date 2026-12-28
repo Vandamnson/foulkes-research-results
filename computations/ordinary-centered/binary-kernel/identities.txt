@@ -1,0 +1,2 @@
+exterior identities at odd lengths through 47
+kernel identities and comparisons 550

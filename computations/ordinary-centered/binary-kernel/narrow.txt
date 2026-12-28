@@ -1,0 +1,6 @@
+index 3 progressions 6 least initial surplus 41
+index 4 progressions 12 least initial surplus 1535
+index 5 progressions 60 least initial surplus 60999
+index 6 progressions 60 least initial surplus 1880084
+index 7 progressions 420 least initial surplus 49048789
+index 8 progressions 840 least initial surplus 1043518779

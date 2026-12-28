@@ -1,0 +1,5 @@
+short widths, direct products 269 losses [(5, 1, [(0, -1)])]
+quartic inequalities, residue checks 24
+(4, 4) ordinary dimension gain at 6,9 148554
+(4, 4, 2) ordinary dimension gain at 6,9 468307
+(4, 4, 4) ordinary dimension gain at 6,9 232708

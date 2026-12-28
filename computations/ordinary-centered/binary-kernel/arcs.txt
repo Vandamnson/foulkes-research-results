@@ -1,0 +1,3 @@
+principal lower bound from 8 317/100
+principal lower bound from 64 138/25
+tail, common upper bound and dimension estimates verified
