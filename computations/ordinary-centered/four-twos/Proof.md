@@ -315,7 +315,7 @@ $$
 
 ### The sign
 
-At even $r$ the weights are odd, so both multiplicities in (16) vanish. At odd $r\ge3$ take $2m-s=r-l$ with $0\le l\le5$. Outside this range (18) vanishes. The [hook test](hooks.py) uses
+At even $r$ the weights are odd, so both multiplicities in (16) vanish. At odd $r\ge3$ write $2m-s=r-l$. The possible offsets in (18) are $0\le l\le6$. At $l=6$ only the factor $z_0^{-1}U_2$ multiplying the hook of leg three in $H_{r-1}$ can contribute. Removing the full column gives $U_2G(3,r-5)$, zero for $r<5$. Its product with $U_2-1$ is genuine since $(U_2-1)U_2=U_4+1$. This proves (16) at that offset. For $0\le l\le5$ proceed as follows. The [hook test](hooks.py) uses
 $$
          \mathbf S_{(i-j,1^j)}U_3
                 =\sum_{h=0}^j(-1)^{j-h}E_h^4 G(3,i-h)

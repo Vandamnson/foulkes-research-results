@@ -1,3 +1,4 @@
+hook endpoint at offset six through r = 64
 hook offset 0 checks 43
 hook offset 1 checks 44
 hook offset 2 checks 44

@@ -38,6 +38,10 @@ def quartic(d):
     return v
 
 if __name__=="__main__":
+    for r in range(2,65):
+        assert not any(add(V(r,r-6),mul(B(3),G(3,r-5)),-1))
+        assert not any(V(r,r-7))
+    print("hook endpoint at offset six through r = 64")
     for l in range(6):
         print("hook offset",l,"checks",certify(lambda r:sign(V(r,r-l)),3 if not l else 1,2))
     print("one two",certify(lambda r:sign(W(r)),1,2))

@@ -14,4 +14,6 @@ The [draft](Proof.md) assumes at least one three and at least one two after the 
 * The polynomial part in the second transverse variable can affect the answer at one two. Its two terms were checked against ordinary extraction before separating the hook contribution.
 * The sign in the remaining relation comparison uses $K=\rho J-2M+1$. Its parity excludes zero exactly in the case where a scalar loss can matter.
 
+An earlier version of Section 5 omitted the endpoint $l=6$ in the support bound for (18). The expression in (18) itself already included this endpoint. Its value is $U_2 G(3,r-5)$, for example $U_2$ at $r=5$. The added argument treats its sign directly and the hook test checks the identity. No comparison statement changes.
+
 The [reproduction commands](README.md#reproduction) test the finite calculations used here. They are independent of the project’s exploratory files. The geometric statements and earlier dependencies still need independent review.
