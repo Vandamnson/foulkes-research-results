@@ -1,0 +1,4 @@
+(32, 41, 41) q 2/3 weights 81 branching sums 1072
+(32, 41, 36) q 7/8 weights 81 branching sums 1072
+(32, 41, 33) q 13/14 weights 81 branching sums 1072
+p=a full Weyl extractions 413 at boundary 59 nonzero corrections 9 negative at boundary 0

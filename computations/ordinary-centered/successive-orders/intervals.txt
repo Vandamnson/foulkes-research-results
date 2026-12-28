@@ -1,0 +1,8 @@
+exponent identities 131040
+direct and rational costs agree for 11 delays and indices 0 through 180
+a 512 p 64 A 383 certificate through 907 common B-b through 875 simple bound 165
+a 1024 p 128 A 767 certificate through 2544 common B-b through 2480 simple bound 533
+a 2048 p 256 A 1535 certificate through 7491 common B-b through 7363 simple bound 1751
+a 4096 p 512 A 3071 certificate through 22974 common B-b through 22718 simple bound 5850
+a 4096 p 1024 A 2047 certificate through 11875 common B-b through 11363 simple bound 2883
+a 4096 p 64 A 3967 certificate through 35049 common B-b through 35017 simple bound 9168

@@ -1,0 +1,6 @@
+q 2 transverse 4 parameter order through 3 side 0 residual monomials 365
+q 2 transverse 4 parameter order through 3 side 1 residual monomials 381
+q 17 transverse 6 parameter order through 4 side 0 residual monomials 2876
+q 17 transverse 6 parameter order through 4 side 1 residual monomials 2970
+q 10007 transverse 8 parameter order through 4 side 0 residual monomials 10090
+q 10007 transverse 8 parameter order through 4 side 1 residual monomials 10390
