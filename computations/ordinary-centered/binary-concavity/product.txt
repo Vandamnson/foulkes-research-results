@@ -1,0 +1,2 @@
+Product verification passed.
+4735 rectangles, 220751 comparisons, 61 nonpositive.

@@ -1,0 +1,4 @@
+n=5, threshold x or y >= 128, sufficient to check p <= 380
+n=6, threshold x or y >= 256, sufficient to check p <= 763
+n=7, threshold x or y >= 64, sufficient to check p <= 186
+n=8, threshold x or y >= 64, sufficient to check p <= 185

@@ -1,0 +1,10 @@
+# Internal review of the central concavity argument
+
+This is a self-review of a research draft. Independent mathematical review is pending.
+
+- **Index and sign.** At $K=(np-j)/2$, the change $c_{j+2}-c_j$ equals $2a_{K-1}-a_{K-2}-a_K$. In particular the direct product calculation must reverse the sign of the coefficient of $(1-q)^2g$. The cosine frequency in the integral is $j+2$ after the change of variable. The endpoint $2j+4=n+p$ is allowed.
+- **Two tail estimates.** The bound using the binomial probability controls the integrand with the squared sine retained. It uses the exact integral of that weight. The cycle estimate bounds the larger error with the squared sine replaced by the square of its argument. The two tests can be used separately. Neither requires the two sides of the rectangle to grow at the same rate.
+- **Uniformity.** In the cycle estimate a nontrivial cycle of length $s$ costs $N^{1-s}$. In particular the low fixed-point terms absorb the powers of $N$ from the interval of integration. This verifies the direction of monotonicity when reusing an endpoint for all larger $N$. The large-width tail also checks the ratio for passing from $n$ to $n+1$.
+- **Narrow widths.** The pole at one is removed before interpolation. The degree bound at each remaining pole follows from its order. An extra sample on every residue tests the interpolation. The polynomial lower bound is evaluated only in translated quadrants where every included index is nonnegative. Its forward differences use the entire total degree. The constant at each translated origin is strictly positive.
+- **Finite range.** The recurrence and the truncated product agree on all 220,751 signs. The second calculation loops over coefficient positions and tests the interval directly. Both calculations use the same cutoffs, so they do not independently establish the analytic estimates.
+- **Application.** The character division test requires an even weight Gaussian, an even positive length and an odd positive length. An equality among the listed comparisons is sufficient for pairing. The theorem alone makes no assertion about arbitrary plethysm differences.
