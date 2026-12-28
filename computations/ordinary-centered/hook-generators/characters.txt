@@ -1,0 +1,9 @@
+(3, 2, 1) dimensions 0 8 adjacent comparisons 2
+(3, 2, 2, 1) dimensions 0 8 adjacent comparisons 3
+(3, 2, 1, 1) dimensions 0 12 adjacent comparisons 2
+(3, 3, 2, 1) dimensions 0 32 adjacent comparisons 4
+(3, 3, 3, 2, 1) dimensions 0 88 adjacent comparisons 6
+(4, 3, 2, 1, 1) dimensions 10 270 adjacent comparisons 5
+(4, 2, 2, 1, 1, 1) dimensions 0 96 adjacent comparisons 4
+(4, 3, 2, 2, 1, 1) dimensions 0 444 adjacent comparisons 6
+(5, 2, 2, 2, 1, 1, 1, 1, 1) dimensions 0 708 adjacent comparisons 6

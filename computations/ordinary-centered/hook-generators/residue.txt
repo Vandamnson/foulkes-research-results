@@ -1,0 +1,6 @@
+two identities by width [(3, 45), (4, 8), (5, 4), (6, 2)]
+(5, 3, 2, 1) zero and first dimensions 10 352
+(5, 3, 2) zero and first dimensions 0 48
+(6, 4, 2, 1) zero and first dimensions 0 444
+(6, 4, 1, 1, 1) zero and first dimensions 0 354
+boundary failure confirmed

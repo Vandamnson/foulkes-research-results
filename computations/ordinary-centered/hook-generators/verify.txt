@@ -1,0 +1,2 @@
+hook alternants 820
+nonnegative products at twist one 144
