@@ -1,0 +1,12 @@
+(4, 2, 1) sites 5 7 all generators and last two 100 3 18
+(4, 4, 2, 1) sites 6 8 all generators and last two 3560 21 310
+(4, 4, 3, 2, 1) sites 7 9 all generators and last two 49448 70 1932
+(4, 4, 4, 2, 1, 1) sites 8 10 all generators and last two 281190 95 4533
+(4, 3, 2, 1) sites 6 8 all generators and last two 2304 10 160
+(4, 3, 2, 1, 1, 1) sites 8 10 all generators and last two 22400 10 380
+(4, 4, 2, 1, 1, 1) sites 8 10 all generators and last two 47040 21 818
+(4, 4, 2, 1, 1, 1, 1) sites 9 11 all generators and last two 125328 21 1072
+(5, 2, 2, 1, 1, 1) sites 8 10 all generators and last two 18144 5 357
+(5, 2, 2, 1, 1, 1, 1) sites 9 11 all generators and last two 41400 5 456
+(6, 2, 2, 1, 1, 1, 1) sites 9 11 all generators and last two 141900 21 1516
+(7, 2, 2, 1, 1, 1, 1, 1) sites 10 10 all generators and last two 27027 36 1347
