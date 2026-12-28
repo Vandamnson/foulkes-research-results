@@ -1,0 +1,7 @@
+case 1 order parity 0 checked 96
+case 1 order parity 1 checked 48
+case 2 order parity 0 checked 48
+case 2 order parity 1 checked 24
+case 3 order parity 0 checked 96
+case 3 order parity 1 checked 48
+orders [128, 129, 130, 131, 132, 133, 134, 144, 145, 146, 147, 148, 149, 150]

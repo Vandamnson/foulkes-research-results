@@ -1,0 +1,2 @@
+two paths, signed summands 29 monomials 64
+graphs 90689 with m>0 after deletion test 5389 odd after test 3257
