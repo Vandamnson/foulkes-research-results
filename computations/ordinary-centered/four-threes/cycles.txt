@@ -1,0 +1,4 @@
+r 1 pairs 9 total dimension gain 4432
+r 2 pairs 9 total dimension gain 226645
+r 3 pairs 9 total dimension gain 5606328
+r 4 pairs 9 total dimension gain 98573131

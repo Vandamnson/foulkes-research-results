@@ -1,0 +1,6 @@
+transvectants 88 sum of ranks 55508 prime 1000003
+alternating and marked identities 1590
+interior pairs 7110
+one-sided products 1980
+orders including zero coefficients 179718
+outer pairs 4500

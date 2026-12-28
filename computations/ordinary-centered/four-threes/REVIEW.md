@@ -1,0 +1,17 @@
+# Internal review
+
+## Scope and dependencies
+
+The [main draft](Proof.md) gives a proposed comparison for $\lambda_3\le4$ in characteristic zero. The proof for a four followed entirely by threes uses the earlier shear calculations and several binary inequalities, in particular the [formal product checks](../three-rectangle/Formal.md), [exterior classifications](../exterior-drops/Proof.md), [Koszul sums](../end-twos/Syzygies.md) and [three-color determinants](../occupied-threes/Generators.md). Each of the other possible tails has a separate reference in Section 1 of the draft. The earlier [single four with twos and threes](../four-twos/Proof.md#the-sign) includes the corrected last hook offset. Independent mathematical review of the drafts and proof assistant verification are pending.
+
+## Checks on the argument
+
+* In the highest coefficient pairing the extra marked slot changes the linear expression multiplying each determinant square. The adjoint of the first raising equation gives $cS_2-2S_1$, which determines the pairing on both terms. The proof of nonzero mixing only uses $c\ge3$. At degree two the inner calculation uses the subquotient actions, and at $J=r+1$ the source of the connecting map is zero in that degree.
+* The kernel and cokernel formulas are needed from exterior index $M-1$. The initial order is $M(c-1)+1$, so the same lifting inequalities used for the two determinants hold at this extra index. The lower cutoffs in the marked terms come from the negative degrees in the quotient, leaving the degree-zero cokernel for (12).
+* The two possible line degrees in Section 3 give the same internal threshold $r+1$ for both modules. At $J=2$ the second module has first cohomology at module degree one. We retained both groups of its truncated line sequence. The proof at $g=M$ uses the absence of higher Tor and does not assign a rank to the map between the groups.
+* In the determinant construction, the coefficient of the fourth power at the single surviving quadruple reduces the transverse determinant calculation to three colors. The two lost quadruples must become triples. Their two contractions give an alternating minor, so we use multiplication of highest vectors by a nonzero minor and keep track of the resulting shift. The lower bound is in the quotient by multilinears.
+* At the pole at infinity the first variable can reach the desired exponent. Its site power is then too low. The next variable contributes one extra term at $s=r+4$. The last possible offset in the moving pair is six, including the case $r=5$.
+* The marked comparison uses all lengths starting at the tested endpoint for the interior and the image, and a single exact length at positive outer offsets. The degree parameter $W$ reaches 37. The signs in the seven-site estimate were tested also at $a=7$ and at even gaps.
+* The [ordinary calculation](ordinary.py) starts from the plethysms and checks the full Euler character before the occupied inversion. The [cycle calculation](cycles.py) independently verifies 36 sample comparisons. The [map tests](maps.py) include the extra exterior index and verify the proposed ranks modulo a prime. The mathematical justification of the ranks is (3).
+
+See [reproduction](README.md#reproduction) for the exact tests. The new comparison still depends on the validity of the earlier drafts. This is a research argument for a restricted family. The unrestricted conjecture remains open in this work.

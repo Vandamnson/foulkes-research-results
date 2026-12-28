@@ -1,0 +1,5 @@
+17 interpolation points, five binary degrees and three relation identities
+site offset 2 sign checks 43
+site offset 3 sign checks 43
+site offset 4 sign checks 43
+six-site comparison and exterior coefficients through total offset 44

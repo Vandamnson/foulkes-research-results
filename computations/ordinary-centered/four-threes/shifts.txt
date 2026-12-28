@@ -1,0 +1,36 @@
+minor seed 2 2
+minor seed 3 3
+minor seed 4 0
+minor seed 5 3
+through J 8 parameters 6 multiplicities 708
+through J 9 parameters 13 multiplicities 6301
+through J 10 parameters 20 multiplicities 7944
+through J 11 parameters 28 multiplicities 18900
+through J 12 parameters 36 multiplicities 22184
+through J 13 parameters 45 multiplicities 41201
+through J 14 parameters 54 multiplicities 47116
+through J 15 parameters 64 multiplicities 77531
+through J 16 parameters 74 multiplicities 87401
+through J 17 parameters 85 multiplicities 133238
+through J 18 parameters 96 multiplicities 148767
+through J 19 parameters 108 multiplicities 214785
+through J 20 parameters 120 multiplicities 238107
+through J 21 parameters 133 multiplicities 329848
+through J 22 parameters 146 multiplicities 363573
+through J 23 parameters 160 multiplicities 487410
+through J 24 parameters 174 multiplicities 534674
+through J 25 parameters 189 multiplicities 697859
+through J 26 parameters 204 multiplicities 762370
+through J 27 parameters 220 multiplicities 973082
+through J 28 parameters 236 multiplicities 1059170
+through J 29 parameters 253 multiplicities 1326563
+through J 30 parameters 270 multiplicities 1439226
+through J 31 parameters 288 multiplicities 1773477
+through J 32 parameters 306 multiplicities 1918431
+through J 33 parameters 325 multiplicities 2330788
+through J 34 parameters 344 multiplicities 2514513
+through J 35 parameters 364 multiplicities 3017343
+through J 36 parameters 384 multiplicities 3247133
+through J 37 parameters 405 multiplicities 3853970
+through J 38 parameters 426 multiplicities 4137979
+through J 39 parameters 448 multiplicities 4863572

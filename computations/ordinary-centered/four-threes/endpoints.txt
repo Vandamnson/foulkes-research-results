@@ -1,0 +1,11 @@
+through 5 short prefix 380265 short sum 0 comparisons 626307484 suffix 97450612 failures 0
+through 10 short prefix 996505 short sum 9 comparisons 2034979909 suffix 205680749 failures 0
+through 15 short prefix 1348195 short sum 1274 comparisons 3098293475 suffix 250858793 failures 0
+through 20 short prefix 1362115 short sum 6132 comparisons 3150307331 suffix 251998493 failures 0
+through 25 short prefix 1362115 short sum 11172 comparisons 3151882191 suffix 251998493 failures 0
+through 30 short prefix 1362115 short sum 16212 comparisons 3153756651 suffix 251998493 failures 0
+through 35 short prefix 1362115 short sum 21252 comparisons 3155930711 suffix 251998493 failures 0
+through 40 short prefix 1362115 short sum 26292 comparisons 3158404371 suffix 251998493 failures 0
+through 45 short prefix 1362115 short sum 31332 comparisons 3161177631 suffix 251998493 failures 0
+through 50 short prefix 1362115 short sum 36120 comparisons 3164087923 suffix 251998493 failures 0
+through 51 short prefix 1362115 short sum 36624 comparisons 3164408691 suffix 251998493 failures 0

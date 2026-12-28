@@ -1,0 +1,2 @@
+partition bounds on 60 progressions and four sets of 120 progressions
+finite cost comparisons 506
