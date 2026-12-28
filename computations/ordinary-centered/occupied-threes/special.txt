@@ -1,0 +1,13 @@
+short ray direct starts 3..35, period 12
+quartic progressions 12
+exception at n=8, scalar counts 42 -1
+three short early sums checked
+n=7, coefficients {13: 1, 11: 2, 9: 3, 7: 4, 5: 5, 3: 4, 1: 3} {13: 1, 11: 1, 9: 1, 7: 2, 5: 2, 3: 1, 1: 1}
+diagonal 3 [-36, 108]
+diagonal 5 [-360, 504, 288]
+diagonal 7 [-1260, 900, 1260, 540]
+diagonal 9 [-3024, 1008, 2520, 2232, 864]
+diagonal 11 [-5940, 540, 3780, 4500, 3420, 1260]
+diagonal 13 [-10296, -792, 4752, 7056, 6840, 4824, 1728]
+M=5 exception, scalar coefficient 48543
+short exterior ranges 231

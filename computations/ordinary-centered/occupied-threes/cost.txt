@@ -1,0 +1,2 @@
+four degree-four tests, 60 residue classes each
+finite cost comparisons 231

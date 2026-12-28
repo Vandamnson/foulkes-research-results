@@ -1,0 +1,35 @@
+seeds 5 [1, 2, 1, 0]
+seeds 6 [2, 0, 2, 0]
+seeds 7 [1, 2, 1, 0]
+seeds 8 [0, 0, 0, 0]
+through J 9 parameters 6 multiplicities 816
+through J 10 parameters 12 multiplicities 5634
+through J 11 parameters 19 multiplicities 7470
+through J 12 parameters 26 multiplicities 17116
+through J 13 parameters 34 multiplicities 20712
+through J 14 parameters 42 multiplicities 37736
+through J 15 parameters 51 multiplicities 44124
+through J 16 parameters 60 multiplicities 71709
+through J 17 parameters 70 multiplicities 82259
+through J 18 parameters 80 multiplicities 124269
+through J 19 parameters 91 multiplicities 140739
+through J 20 parameters 102 multiplicities 201767
+through J 21 parameters 114 multiplicities 226349
+through J 22 parameters 126 multiplicities 311765
+through J 23 parameters 139 multiplicities 347135
+through J 24 parameters 152 multiplicities 463134
+through J 25 parameters 166 multiplicities 512498
+through J 26 parameters 180 multiplicities 666148
+through J 27 parameters 195 multiplicities 733292
+through J 28 parameters 210 multiplicities 932582
+through J 29 parameters 226 multiplicities 1021918
+through J 30 parameters 242 multiplicities 1275806
+through J 31 parameters 259 multiplicities 1392422
+through J 32 parameters 276 multiplicities 1710883
+through J 33 parameters 294 multiplicities 1860589
+through J 34 parameters 312 multiplicities 2254663
+through J 35 parameters 331 multiplicities 2444041
+through J 36 parameters 350 multiplicities 2925881
+through J 37 parameters 370 multiplicities 3162331
+through J 38 parameters 390 multiplicities 3745251
+through J 39 parameters 411 multiplicities 4037041

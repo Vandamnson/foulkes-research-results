@@ -1,0 +1,15 @@
+through 3 products 42 failures 0
+through 4 products 81 failures 0
+through 5 products 117 failures 0
+through 6 products 150 failures 0
+through 7 products 180 failures 0
+through 8 products 207 failures 0
+through 9 products 231 failures 0
+through 10 products 252 failures 0
+through 11 products 270 failures 0
+through 12 products 285 failures 0
+through 13 products 297 failures 0
+through 14 products 306 failures 0
+through 15 products 312 failures 0
+through 16 products 315 failures 0
+through 17 products 316 failures 0

@@ -1,0 +1,6 @@
+through 700 tests 1090168 comparisons 6820201752 failures 0
+sample through 70 tests 11968 comparisons 4912864 failures 0
+through 17 short prefix 108589 comparisons 198586874 suffix 196513787 failures 0
+sample through 17 short prefix 11261 comparisons 3164262 suffix 2949339 failures 0
+profiles 1452 316
+unbounded samples 12 11

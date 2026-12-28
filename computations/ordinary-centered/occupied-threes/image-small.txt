@@ -1,0 +1,4 @@
+through 5 short prefix 40008 comparisons 54043264 suffix 53486842 failures 0
+through 10 short prefix 86428 comparisons 141438896 suffix 139968644 failures 0
+through 15 short prefix 107198 comparisons 194278802 suffix 192251270 failures 0
+through 17 short prefix 108589 comparisons 198586874 suffix 196513787 failures 0
