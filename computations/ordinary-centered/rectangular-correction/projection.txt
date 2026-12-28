@@ -1,0 +1,9 @@
+r 3 through 12 in the inner degree
+r 4 through 12 in the inner degree
+r 5 through 12 in the inner degree
+r 6 through 12 in the inner degree
+r 7 through 12 in the inner degree
+changed at the boundary 35
+full characters 330
+outer numerators without occupied terms 105
+zero above area 105

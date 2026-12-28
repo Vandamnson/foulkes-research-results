@@ -1,0 +1,4 @@
+coefficient identities 61100
+full ordinary checks 474
+head inequalities 18300
+tagged inputs requiring the injection 7983

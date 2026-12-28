@@ -1,0 +1,6 @@
+four terms versus subtraction and cycles 504
+individual corner comparisons 800
+r n c 3 6 6 before 280 image 209 after 71
+r n c 4 8 8 before 1820 image 1310 after 510
+r n c 5 10 10 before 10584 image 7427 after 3157
+r n c 6 12 12 before 57288 image 39480 after 17808

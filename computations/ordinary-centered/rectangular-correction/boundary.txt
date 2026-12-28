@@ -1,0 +1,21 @@
+prime 1000003
+r 3 c 4 ranks for j from r to c+1 [32, 7, 0]
+r 3 c 5 ranks for j from r to c+1 [96, 50, 9, 0]
+r 3 c 6 ranks for j from r to c+1 [209, 181, 72, 11, 0]
+r 3 c 7 ranks for j from r to c+1 [383, 468, 301, 98, 13, 0]
+r 3 c 8 ranks for j from r to c+1 [630, 995, 895, 462, 128, 15, 0]
+r 3 c 9 ranks for j from r to c+1 [962, 1862, 2160, 1546, 670, 162, 17, 0]
+r 4 c 5 ranks for j from r to c+1 [70, 13, 0]
+r 4 c 6 ranks for j from r to c+1 [246, 102, 16, 0]
+r 4 c 7 ranks for j from r to c+1 [624, 415, 140, 19, 0]
+r 4 c 8 ranks for j from r to c+1 [1310, 1210, 644, 184, 22, 0]
+r 4 c 9 ranks for j from r to c+1 [2430, 2880, 2114, 942, 234, 25, 0]
+r 5 c 6 ranks for j from r to c+1 [132, 21, 0]
+r 5 c 7 ranks for j from r to c+1 [529, 182, 25, 0]
+r 5 c 8 ranks for j from r to c+1 [1525, 826, 240, 29, 0]
+r 5 c 9 ranks for j from r to c+1 [3600, 2682, 1214, 306, 33, 0]
+r 6 c 7 ranks for j from r to c+1 [224, 31, 0]
+r 6 c 8 ranks for j from r to c+1 [1008, 296, 36, 0]
+r 6 c 9 ranks for j from r to c+1 [3250, 1486, 378, 41, 0]
+maps 88 sum of ranks 44168
+kernel and cokernel identities 2200

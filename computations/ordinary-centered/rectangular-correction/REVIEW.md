@@ -1,0 +1,10 @@
+# Internal review
+
+This is a self-review of the calculation and checks. Independent review and formal verification are pending.
+
+* **Nonzero extension.** Binary weights identify the possible multiplication from $A'_r$ into the smaller type at $r+1$. The determinant pairing with a closed cochain orthogonal to boundaries proves that this component actually occurs. Assuming a split module would overcount from site count $2r$ onward.
+* **Boundary calculation.** The affine transvectant uses the degrees $c,N$ before dividing by the Vandermonde. Differentiating the specialization $P(x;T,x)$ contributes both partial derivatives. After one divisibility the coefficient along a simple collision is $-3(c-1)$, forcing the second. The two restrictions use $N-j\ge j-1$ and, for a nonempty change of lifts, $N-2j\ge j-1$. The case $j=c$ has no changes and the case $j=c+1$ has zero source.
+* **Homological signs.** The kernel of $\delta_j$ contributes at index $j$ and its cokernel at $j-1$. Images for $j>r$ cancel, while the image at $r$ must be subtracted. The formula with four terms uses the distinct lower indices $r,r-1,r-2,r-2$.
+* **Projection checks.** The [ordinary calculation](projection.txt) gives zero residual occupied character at 105 inputs above the area. Reconstructing a positive character below the area only checks a necessary condition there. Above the area the actual ordinary numerator can be compared directly to the correction since the occupied contribution is identically zero.
+* **Sign range.** In the injection the largest source part is removed and unmarked by convention. On the target the smallest eligible part is excluded instead. The height separates these images from the unchanged partitions. The second-part condition and the bound excluding reflection are both needed. The rank and coefficient calculations support a wider sign range, but the draft does not claim it.
+* **Dependencies.** The comparison of the occupied contributions is taken from the earlier argument for tails of threes, including its separate proof for the rectangular tail. The single-row dual finite rank calculation for a tail ending in two is not needed here.
