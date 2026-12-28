@@ -1,0 +1,10 @@
+two degrees 3 quadratic labels 2 full rank 3
+two degrees 3 quadratic labels 3 full rank 7
+two degrees 3 quadratic labels 4 full rank 18
+two degrees 3 quadratic labels 5 full rank 46
+two degrees 3 quadratic labels 6 full rank 120
+two degrees 4 quadratic labels 2 full rank 3
+two degrees 4 quadratic labels 3 full rank 7
+two degrees 4 quadratic labels 4 full rank 19
+two degrees 4 quadratic labels 5 full rank 50
+two degrees 4 quadratic labels 6 full rank 135

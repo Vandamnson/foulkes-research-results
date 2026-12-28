@@ -1,0 +1,2 @@
+60 column expansions at each degree, nonzero [(2, 45), (3, 45)]
+alternation interpolation grid 1296

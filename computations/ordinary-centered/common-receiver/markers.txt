@@ -1,0 +1,6 @@
+ordered triple and choice signs 21762
+cubics, minimum a, order, support, internal donors, matching
+0 33 12 15 9 12
+1 62 18 28 17 25
+2 91 24 41 25 38
+3 120 30 54 33 51

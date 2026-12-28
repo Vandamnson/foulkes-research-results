@@ -1,0 +1,3 @@
+slots 6 donor subsets 6
+slots 9 donor subsets 14
+slots 12 donor subsets 30
