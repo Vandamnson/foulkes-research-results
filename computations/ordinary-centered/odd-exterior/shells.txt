@@ -1,0 +1,5 @@
+5 2 forward differences 40 finite multiplicities 50310
+5 3 forward differences 60 finite multiplicities 75205
+5 4 forward differences 80 finite multiplicities 99970
+6 5 forward differences 150 finite multiplicities 124605
+7 6 forward differences 252 finite multiplicities 149110
