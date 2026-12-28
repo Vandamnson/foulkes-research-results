@@ -1,0 +1,8 @@
+characters 360
+characters with even weights 180
+full Weyl comparisons 1169
+full height 72
+legal top pairs 18840
+odd gap formulas 180
+example a=4, b=7, k=2, dimensions of the two terms 140 40
+multiplicities from the first nonzero row to the middle [1, 2, 3, 3, 4, 4, 3, 1]

@@ -1,0 +1,7 @@
+bare failures at odd gaps 70
+even gaps 720
+leg identities 1260
+other identities 4320
+quotients 1440
+bare coefficients (4,7,3) (1, 2, 4, 5, 8, 9, 11, 10, 11, 9, 8, 5, 4, 2, 1)
+after multiplying by [2] (1, 3, 6, 9, 13, 17, 20, 21, 21, 20, 17, 13, 9, 6, 3, 1)

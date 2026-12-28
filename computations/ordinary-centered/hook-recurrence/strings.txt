@@ -1,0 +1,3 @@
+intermediate string lengths 2548
+orthogonal restrictions with string 196
+symplectic restrictions 196
