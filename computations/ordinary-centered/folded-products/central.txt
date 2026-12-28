@@ -1,0 +1,4 @@
+width 5 quadrants 256 finite pairs 61948
+width 6 quadrants 384 finite pairs 144058
+width 7 quadrants 128 finite pairs 12791
+width 8 quadrants 128 finite pairs 12852

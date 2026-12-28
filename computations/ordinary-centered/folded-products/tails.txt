@@ -1,0 +1,5 @@
+Gaussian integral bound 1/3 at m=9..95
+remaining m at N<258 verified
+outer multiplier bound 11/2
+principal lower bound 13/5
+negative part below 11/20 and total positive
