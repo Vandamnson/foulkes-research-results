@@ -1,0 +1,6 @@
+modulus 1000003
+degree weight pure-rank tested-products combined-rank target
+4 12 33 19 49 49
+5 16 156 38 172 172
+6 19 444 30 460 460
+7 23 1044 54 1060 1060
