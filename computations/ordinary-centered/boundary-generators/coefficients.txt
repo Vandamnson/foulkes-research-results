@@ -1,0 +1,3 @@
+Laurent identity verified
+direct pairs of residues 144
+free terms 6536 cubic comparisons 280

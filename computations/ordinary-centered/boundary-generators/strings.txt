@@ -1,0 +1,2 @@
+translated Schur formulas 1980
+short-gap cutoffs 324536 correction terms 2309624

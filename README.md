@@ -4,6 +4,8 @@ This repository collects Lean proofs and exact computations comparing the multip
 
 ## Research drafts on ordinary multiplicities
 
+[Boundary generators and a shifted Schur formula](computations/ordinary-centered/boundary-generators/Proof.md) proposes the occupied comparison for $(3^v,1^f)$ at every gap if $2v\le3f+7$ or if $f\ge5$ and $v\le2f+6$. A separate two-row expansion extends the correction test at either parity. Theorem 1 gives the combined ordinary ranges. See the [checks](computations/ordinary-centered/boundary-generators/README.md) and [internal review](computations/ordinary-centered/boundary-generators/REVIEW.md). Independent review is pending. The unrestricted conjecture remains open.
+
 [Occupied relations for threes followed by ones](computations/ordinary-centered/shared-row/Proof.md) proposes the ordinary comparison for tails $(3^v,1^f)$ with $v\ge2$, $f\ge2v-1$ when $a<2v+f+2$ or $b-a\equiv v\bmod2$. The occupied comparison holds at all gaps. See the [checks](computations/ordinary-centered/shared-row/README.md) and [internal review](computations/ordinary-centered/shared-row/REVIEW.md). Independent review is pending. The unrestricted conjecture remains open.
 
 [Shifting the number of ones](computations/ordinary-centered/neighboring-tails/Proof.md) proposes the ordinary comparison at all gaps for the three families of [free occupied-site modules](computations/ordinary-centered/occupied-splitting/Proof.md), including equal leading rows. Theorem 1 gives further ranges of width four and above. See the [checks](computations/ordinary-centered/neighboring-tails/README.md) and [internal review](computations/ordinary-centered/neighboring-tails/REVIEW.md). Independent review is pending. The unrestricted conjecture remains open.
