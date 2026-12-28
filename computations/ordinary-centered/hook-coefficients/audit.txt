@@ -1,0 +1,4 @@
+tableau comparisons through size 24 308
+partial fraction comparisons 31545
+boundary samples 8 coefficients 100545
+rational function samples 14

@@ -1,0 +1,3 @@
+normalized logarithmic bounds 16000
+normalized scale boxes 5400
+tilted and untilted lower bounds in thousandths 409 374
