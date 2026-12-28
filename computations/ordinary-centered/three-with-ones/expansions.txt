@@ -1,0 +1,12 @@
+y, common Laurent terms 151
+y^2, table 1 common Laurent terms 1355
+Table 1 vs 2 common Laurent terms 212
+Table 1 vs 3 common Laurent terms 212
+Table 1 vs 4 common Laurent terms 212
+Table 1 vs 5 common Laurent terms 212
+Table 1 vs 6 common Laurent terms 212
+Table 1 vs 7 common Laurent terms 212
+Table 1 vs 8 common Laurent terms 212
+Table 1 vs 9 common Laurent terms 70
+Table 1 vs 10 common Laurent terms 148
+Boundary X=2, d=2 common Laurent terms 22

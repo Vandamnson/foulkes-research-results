@@ -1,0 +1,11 @@
+printed rows checked on affine domains 91
+table and row (1, 2) X k d (4, 4, 5) (6, 4, 5) (6, 4, 7) (6, 6, 7)
+table and row (1, 4) X k d (3, 4, 5) (3, 6, 3) (3, 6, 5) (3, 10, 3)
+table and row (7, 1) X k d (4, 5, 4) (4, 7, 4) (4, 7, 6) (4, 9, 4) (6, 5, 4)
+table and row (7, 7) X k d (2, 6, 6) (2, 7, 6) (2, 9, 6)
+central concavity 3211
+direct 16
+extra string 66
+short string 111
+simple 85522
+triples 13248

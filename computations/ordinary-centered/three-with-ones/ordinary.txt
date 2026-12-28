@@ -1,0 +1,15 @@
+dominant top pairs by involution 15440
+full Weyl comparisons 712
+general expansions 1792
+selected formula and first difference 605
+table 01 selected 195
+table 02 selected 60
+table 03 selected 40
+table 04 selected 35
+table 05 selected 45
+table 06 selected 20
+table 07 selected 60
+table 08 selected 40
+table 09 selected 55
+table 10 selected 55
+transverse involution 288
