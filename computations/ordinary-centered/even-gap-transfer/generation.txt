@@ -1,0 +1,3 @@
+full ordered ranks 48
+all uses equal two, before averaging 26 of 27
+admissible positive shuffles checked 2420

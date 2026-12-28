@@ -1,0 +1,4 @@
+characters 7425
+full Weyl comparisons 3211
+nonzero with p < n 1716
+nonzero with p >= n 924

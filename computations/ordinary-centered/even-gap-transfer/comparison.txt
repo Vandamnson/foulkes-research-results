@@ -1,0 +1,9 @@
+below earlier area bound 500
+legal rows 60258
+pairs of orders and column heights 880
+pieces 2752
+strict rows 50264
+example a=9 b=13 m=4 l=2
+hook  source 960960 target 1552320 largest weight in difference 71
+s 6 source 16816800 target 31711680 largest weight in difference 89
+a=4 b=7 p=3, negative bare hook multiplicities {0: -1}
