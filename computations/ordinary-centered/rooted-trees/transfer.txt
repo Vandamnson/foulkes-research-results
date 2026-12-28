@@ -1,0 +1,3 @@
+plain assignments 27648 wanted 512 signed 512
+extra assignments 20992 wanted 256 signed 256
+redirect assignments 10240 wanted 512 signed -512

@@ -1,0 +1,10 @@
+degrees (3, 2, 2, 2, 1) rank 4 factor -1/2 remainder zero
+degrees (3, 2, 3, 1, 1, 2, 2) rank 24 factor 1 remainder zero
+edges 1 trees 1 max steps 0
+edges 2 trees 2 max steps 0
+edges 3 trees 6 max steps 1
+edges 4 trees 24 max steps 1
+edges 5 trees 120 max steps 2
+edges 6 trees 720 max steps 2
+edges 7 trees 5040 max steps 3
+edges 8 trees 40320 max steps 3
