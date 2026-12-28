@@ -1,0 +1,13 @@
+hook offset 0 checks 43
+hook offset 1 checks 44
+hook offset 2 checks 44
+hook offset 3 checks 44
+hook offset 4 checks 44
+hook offset 5 checks 44
+one two 44
+even quartic 42
+second offset at 5 sites
+second offset at 7 sites
+second offset at 9 sites
+ordinary at 6,9 (4, 2) gain 120294
+ordinary at 6,9 (4, 2, 2) gain 239088

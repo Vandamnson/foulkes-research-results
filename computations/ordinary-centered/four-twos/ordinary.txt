@@ -1,0 +1,13 @@
+r,w 2 1 slot checks 4 last site 9 free rank 933 adjacent gain 37470798
+r,w 2 2 slot checks 4 last site 11 free rank 10942 adjacent gain 2423837926
+r,w 2 3 slot checks 4 last site 11 free rank 66589 adjacent gain 29765084574
+r,w 2 4 slot checks 4 last site 10 free rank 23465 adjacent gain 4997300218
+r,w 3 1 slot checks 6 last site 11 free rank 33401 adjacent gain 12618441485
+r,w 3 2 slot checks 6 last site 11 free rank 199142 adjacent gain 98501899139
+r,w 3 3 slot checks 6 last site 10 free rank 51919 adjacent gain 7744151494
+r,w 3 4 slot checks 6 last site 10 free rank 9640 adjacent gain 1425799715
+r,w 4 1 slot checks 8 last site 11 free rank 301674 adjacent gain 145831547340
+r,w 4 2 slot checks 8 last site 10 free rank 63917 adjacent gain 6187971070
+r,w 4 3 slot checks 8 last site 10 free rank 12348 adjacent gain 858853592
+r,w 5 1 slot checks 10 last site 10 free rank 43645 adjacent gain 2551247223
+r,w 5 2 slot checks 10 last site 10 free rank 9506 adjacent gain 278882940

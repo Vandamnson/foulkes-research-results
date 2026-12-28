@@ -1,0 +1,13 @@
+site offset 1 l 0 terms 13 degree bound 5
+site offset 1 l 1 terms 4 degree bound 6
+site offset 2 l 0 terms 181 degree bound 8
+site offset 2 l 1 terms 76 degree bound 9
+site offset 2 l 2 terms 24 degree bound 10
+site offset 2 l 3 terms 6 degree bound 11
+one and two checked, direct reductions through seven
+5 76 [-5, -3, -1, 1, 3, 5] -25 9
+highest 5 -1 slope 31
+sign cells 9230
+4 61 [-4, -2, 0, 2, 4] -23 9
+highest 4 -3 slope 29
+sign cells 6712
