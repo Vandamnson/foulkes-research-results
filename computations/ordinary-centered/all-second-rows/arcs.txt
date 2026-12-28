@@ -1,0 +1,7 @@
+exact q=-1 evaluations 90 including widths up to 10^90
+a 8 relative centered step at b=a^4, units a/(a+b) 1.0007322
+a 16 relative centered step at b=a^4, units a/(a+b) 1.0000458
+a 32 relative centered step at b=a^4, units a/(a+b) 1.0000029
+a 64 relative centered step at b=a^4, units a/(a+b) 1.0000002
+a 128 relative centered step at b=a^4, units a/(a+b) 1.0000000
+exact normalized centered steps at order 10^140 4

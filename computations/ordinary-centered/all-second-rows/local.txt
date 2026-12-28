@@ -1,0 +1,11 @@
+exact cycle identities (6, 7, Fraction(3, 4)) through 4
+exact cycle identities (8, 12, Fraction(5, 6)) through 5
+exact cycle identities (9, 18, Fraction(7, 8)) through 4
+exact cycle identities (24, 51, Fraction(15, 16)) through 4
+exact cycle identities (40, 41, Fraction(40, 41)) through 4
+Weyl triples 37 column cancellations 64 positive consecutive ratios 41
+normalized ratio 20 60 1.3337076
+normalized ratio 40 120 1.1606207
+normalized ratio 80 240 1.0788688
+normalized ratio 80 800 1.0728428
+normalized ratio 80 1600 1.0728381
