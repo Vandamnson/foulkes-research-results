@@ -1,0 +1,8 @@
+additional positive twists 816
+failures before the matrix factor 39
+four-form twists 1120
+hook transpositions 112
+ordinary comparisons 1120
+ordinary with one or two sites beyond the area 275
+skew twists with matrix factor 5376
+transverse involution comparisons 128

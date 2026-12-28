@@ -1,0 +1,18 @@
+rank tests modulo 1000003
+n, parameter, rank, dimension 4 9 0 10
+n, parameter, rank, dimension 6 1 21 21
+n, parameter, rank, dimension 8 1 36 36
+n, parameter, rank, dimension 10 1 55 55
+n, parameter, rank, dimension 12 1 78 78
+n, parameter, rank, dimension 14 1 105 105
+n, parameter, rank, dimension 16 1 136 136
+n, parameter, rank, dimension 18 1 171 171
+n, parameter, rank, dimension 20 1 210 210
+n, parameter, rank, dimension 22 1 253 253
+n, parameter, rank, dimension 24 1 300 300
+n, parameter, rank, dimension 26 1 351 351
+n, parameter, rank, dimension 28 1 406 406
+n, parameter, rank, dimension 30 1 465 465
+n, parameter, rank, dimension 32 1 528 528
+invertible four-form maps 14
+skew matrices 224

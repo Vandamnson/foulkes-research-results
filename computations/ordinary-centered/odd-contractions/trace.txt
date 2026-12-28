@@ -1,0 +1,6 @@
+second test n, j, value 24 3 49/512072
+second test n, j, value 60 5 121/23420168
+second test n, j, value 112 7 1/1325192
+first test 2077
+second test 3
+values for the degree-six identity 7
