@@ -1,0 +1,5 @@
+sinc, principal arc, upper bounds and reserves verified
+index 5 hundredths through t=64 exceed 2
+index 6 hundredths through t=64 exceed 16
+index 7 hundredths through t=64 exceed 43
+index 8 hundredths through t=64 exceed 33

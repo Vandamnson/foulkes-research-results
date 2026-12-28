@@ -1,0 +1,4 @@
+index 5 bounds (105, 90, 157) finite 1485757 differences 1440
+index 6 bounds (80, 77, 134) finite 1779836 differences 2592
+index 7 bounds (78, 55, 93) finite 2072429 differences 4200
+index 8 bounds (64, 45, 82) finite 2364526 differences 6336

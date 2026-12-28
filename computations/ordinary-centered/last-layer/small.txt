@@ -1,0 +1,3 @@
+exterior multipliers 388080
+central Gaussian comparison for 23 through 54
+triples 51808 central differences 763173 scalar outputs 19329

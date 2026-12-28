@@ -1,0 +1,4 @@
+D 3 from 220 inequalities 5
+D 5 from 220 inequalities 14
+D 7 from 220 inequalities 29
+D 9 from 220 inequalities 48

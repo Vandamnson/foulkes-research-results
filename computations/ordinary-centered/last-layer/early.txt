@@ -1,0 +1,2 @@
+fixed D profiles 36 tests 54 points 2741 direct products needed 72
+fixed n profiles 11 additional points 3569
