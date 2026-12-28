@@ -1,0 +1,4 @@
+Gaussian tails times n^(3/2) below 3 for 5..95 and 1/30 for 9..95
+From 96 on the bound is 1/(30n) by both large-width estimates
+Adjacent differences pass the pointwise outer bound
+Adjacent tails times j^(3/2) below 3/20 for every j >= 8

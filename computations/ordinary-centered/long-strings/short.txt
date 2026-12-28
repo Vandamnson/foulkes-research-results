@@ -1,0 +1,10 @@
+n=5, two polynomial checks and 48636 finite comparisons
+n=6, two polynomial checks and 48636 finite comparisons
+n=7, two polynomial checks and 48636 finite comparisons
+n=8, two polynomial checks and 48636 finite comparisons
+j=2, 8 diagonal polynomial checks
+j=3, 24 diagonal polynomial checks
+j=4, 48 diagonal polynomial checks
+j=5, 240 diagonal polynomial checks
+j=6, 240 diagonal polynomial checks
+j=7, 1680 diagonal polynomial checks

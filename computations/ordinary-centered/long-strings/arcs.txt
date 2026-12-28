@@ -1,0 +1,3 @@
+Principal interval exceeds 1/2 before the negative parts
+Negative bounds 6/25 for Gaussians and (19/50)/(157/100) for adjacent differences
+Principal lower bound for the product exceeds 4

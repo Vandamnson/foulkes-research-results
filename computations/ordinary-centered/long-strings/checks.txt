@@ -1,0 +1,9 @@
+highest weights 4 3 [0, 4, 6, 8, 12]
+highest weights 4 2 [0, 4, 8]
+highest weights 3 4 [0, 4, 6, 8, 12]
+highest weights 3 6 [2, 6, 8, 10, 12, 14, 18]
+L=259 long endpoints 724034, central steps 31720, full products 30
+L=261 long endpoints 740935, central steps 32226, full products 30
+L=319 long endpoints 1352719, central steps 48640, full products 30
+both characters by transverse extraction 108
+ordinary comparisons by splitting 208
