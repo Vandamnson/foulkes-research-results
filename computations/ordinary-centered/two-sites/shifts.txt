@@ -1,0 +1,2 @@
+principal gain > 3/2, cost < 7/5, outer cost < 1/30
+Gaussian shift tests, 130 <= N < 350 23210
