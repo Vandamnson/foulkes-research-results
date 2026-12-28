@@ -1,0 +1,2 @@
+small s upper bound in thousandths 186
+remaining intervals 72 upper bound in thousandths 130

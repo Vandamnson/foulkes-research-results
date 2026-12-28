@@ -1,0 +1,2 @@
+through 400 triples 117020 coefficients 809836472 ties 40993
+verified losses 988 at weights [0, 2]

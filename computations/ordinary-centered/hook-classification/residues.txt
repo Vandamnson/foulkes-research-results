@@ -1,0 +1,8 @@
+x 1 direct through t=79, residue checks 204
+x 2 direct through t=79, residue checks 204
+(2, 3, 4) multiplicities at 0,2,4 3 -1 4
+(2, 4, 5) multiplicities at 0,2,4 5 -1 9
+(2, 5, 6) multiplicities at 0,2,4 -5 15 5
+(2, 6, 7) multiplicities at 0,2,4 -6 32 18
+(4, 1, 6) multiplicities at 0,2,4 -1 7 7
+(4, 5, 6) multiplicities at 0,2,4 -1 73 69

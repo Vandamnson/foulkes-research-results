@@ -1,0 +1,1 @@
+parameter pairs for L=y and L=t 74 22
