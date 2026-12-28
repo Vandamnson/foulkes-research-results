@@ -1,0 +1,6 @@
+(2, 3) sites 7 9 free dimensions, all and last two 313 1 16
+(2, 4) sites 8 10 free dimensions, all and last two 622 1 21
+(2, 6) sites 10 12 free dimensions, all and last two 1841 1 31
+(3, 5) sites 10 14 free dimensions, all and last two 53693 3 104
+(3, 6) sites 11 15 free dimensions, all and last two 103202 3 124
+(4, 7) sites 13 19 free dimensions, all and last two 10494560 6 368

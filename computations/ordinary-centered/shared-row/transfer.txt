@@ -1,0 +1,2 @@
+string identities 7704
+[('instances', 600), ('summands', 3396)]
