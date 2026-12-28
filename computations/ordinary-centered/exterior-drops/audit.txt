@@ -1,0 +1,4 @@
+signed numerator groups 26
+string tests versus direct tensor products 5425
+quotient versus two Gaussians 415 1198642
+extra coefficients at h above 200 727922

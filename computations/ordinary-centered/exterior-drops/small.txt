@@ -1,0 +1,4 @@
+exterior index 3 residue tests 1272
+exterior index 4 residue tests 1920
+initial values -1 1 0 1 0 2 0 2 1 3 1 5 1 6 3 7 4 10 5 12 8 14 10 19
+single-prefix initial check passed
