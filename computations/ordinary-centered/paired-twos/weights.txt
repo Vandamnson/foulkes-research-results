@@ -1,0 +1,7 @@
+derivative triples 336
+first derivative checks 7590
+invariant checks 660
+largest derivative order 13
+low pairs 10920
+monotonicity steps 2240
+string checks 4440

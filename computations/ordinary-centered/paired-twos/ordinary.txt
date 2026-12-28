@@ -1,0 +1,13 @@
+alternate expansion 19
+characters 499
+derivative range 10
+exceptional expansion 10
+full Weyl comparisons 749
+genuine pieces 876
+involution comparisons 288
+odd gap decompositions 224
+top pairs by involution 15728
+X m d 2 2 3 dimensions [63, 189]
+X m d 3 6 7 dimensions [11571560, 20420400, 3403400, 2722720]
+X m d 3 8 7 dimensions [155195040, 12471030, 56535336, 169606008]
+X m d 5 5 7 dimensions [141086400, 46558512, 253955520, 338607360]

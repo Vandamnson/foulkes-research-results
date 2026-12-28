@@ -1,0 +1,6 @@
+subtraction of the single two bracket length 5 common terms 46
+four terms bracket length 4 common terms 24
+large gap bracket length 5 common terms 32
+exceptional multiplier bracket length 5 common terms 32
+occupied term bracket length 2 common terms 4
+two transfers bracket length 4 common terms 20
