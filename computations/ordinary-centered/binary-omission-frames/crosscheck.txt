@@ -1,0 +1,5 @@
+tableau check 102 lists 22144 columns 1868 pivots
+uniform control 4 (3, 1, 1)
+uniform control 5 (6, 6, 6)
+uniform control 7 (36, 36, 116)
+odd mixed control (9, 8, 14)

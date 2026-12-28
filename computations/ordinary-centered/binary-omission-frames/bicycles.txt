@@ -1,0 +1,3 @@
+groups 349 largest 24 before a last choice 16
+path reductions 1800
+block and receiver checks 196

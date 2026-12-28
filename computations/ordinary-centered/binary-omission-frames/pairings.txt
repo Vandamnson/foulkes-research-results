@@ -1,0 +1,3 @@
+six positions 15 matchings; fixed-edge rank 10 rank with determinant differences 10
+eight positions 105 matchings; exchange checks 105 abstract relation rank 91
+last branch 23 lists 9400 strict decreases 1462 end cases

@@ -1,0 +1,3 @@
+a 3 triple-input-receiver tests 272 nonzero 113 assignments 632
+a 4 triple-input-receiver tests 5000 nonzero 1137 assignments 23030
+a 5 triple-input-receiver tests 12 nonzero 1 assignments 35
