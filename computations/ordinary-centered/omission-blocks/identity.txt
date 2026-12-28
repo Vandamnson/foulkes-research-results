@@ -1,0 +1,3 @@
+a 2 graph-input-receiver tests 81 nonzero 60 assignments 117
+a 3 graph-input-receiver tests 996 nonzero 514 assignments 1836
+a 4 graph-input-receiver tests 30 nonzero 10 assignments 78

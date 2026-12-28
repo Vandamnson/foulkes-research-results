@@ -1,0 +1,1 @@
+profiles at first allowed k 15442 compression bounds 6958 even-shape examples 100

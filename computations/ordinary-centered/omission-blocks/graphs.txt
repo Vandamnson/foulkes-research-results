@@ -1,0 +1,2 @@
+twelve-edge graphs 112
+star graphs 108 states 9222 kept 2151 removed 150195

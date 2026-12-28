@@ -1,0 +1,7 @@
+singletons 1 others 3 cap 4 types 1225 equalities 165
+singletons 2 others 3 cap 4 types 2893 equalities 165
+singletons 3 others 2 cap 5 types 812 equalities 66
+singletons 3 others 4 cap 3 types 4186 equalities 210
+singletons 4 others 4 cap 3 types 4709 equalities 210
+singletons 5 others 3 cap 3 types 940 equalities 84
+singletons 6 others 2 cap 3 types 146 equalities 28
