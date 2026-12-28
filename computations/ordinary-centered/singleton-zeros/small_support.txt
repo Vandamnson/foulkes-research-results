@@ -1,0 +1,2 @@
+profiles 198 trials 594
+{'more occupied': 18795, 'more repeated': 11937, 'surviving': 1188}

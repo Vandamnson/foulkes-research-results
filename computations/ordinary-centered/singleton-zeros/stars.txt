@@ -1,0 +1,3 @@
+17 {'excluded assignments': 362315, 'ordinary': 174, 'redirected': 378, 'winning assignments': 10734}
+18 {'excluded assignments': 607683, 'ordinary': 225, 'redirected': 525, 'winning assignments': 17514}
+19 {'excluded assignments': 998257, 'ordinary': 288, 'redirected': 711, 'winning assignments': 28086}

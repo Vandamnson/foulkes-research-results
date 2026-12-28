@@ -1,0 +1,11 @@
+b 28 last three (18, 18, 0) S 1 T 219
+b 30 last three (20, 18, 0) S 1 T 825
+b 32 last three (22, 18, 0) S 1 T 1779
+b 34 last three (24, 18, 0) S 1 T 3073
+b 36 last three (26, 18, 0) S 1 T 4701
+b 38 last three (28, 18, 0) S 1 T 6654
+b 40 last three (30, 18, 0) S 1 T 8864
+b 42 last three (32, 18, 0) S 1 T 11304
+b 44 last three (34, 18, 0) S 1 T 13952
+positive comparisons at the last-row threshold 9
+even-part examples at the two boundaries 84

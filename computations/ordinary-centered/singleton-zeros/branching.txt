@@ -1,0 +1,3 @@
+all profiles {'one label': 1, 'small': 145, 'star': 75, 'twelve': 164}
+two deletions 1622 nonzero fixed spaces 1427
+finite inequalities 3068
