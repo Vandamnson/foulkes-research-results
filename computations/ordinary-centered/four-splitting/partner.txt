@@ -1,0 +1,12 @@
+k,w,v (0, 1, 0) dimension 54 multiplicity 2
+k,w,v (0, 1, 1) dimension 258 multiplicity 9
+k,w,v (0, 1, 4) dimension 2820 multiplicity 57
+k,w,v (0, 2, 0) dimension 461 multiplicity 7
+k,w,v (0, 2, 3) dimension 7596 multiplicity 125
+k,w,v (1, 0, 0) dimension 86 multiplicity 1
+k,w,v (1, 0, 3) dimension 4988 multiplicity 121
+k,w,v (1, 1, 0) dimension 1942 multiplicity 17
+k,w,v (1, 1, 1) dimension 8398 multiplicity 135
+k,w,v (1, 1, 4) dimension 82690 multiplicity 1157
+k,w,v (1, 2, 0) dimension 12129 multiplicity 76
+k,w,v (1, 2, 3) dimension 182028 multiplicity 2092

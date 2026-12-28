@@ -1,0 +1,14 @@
+(2, 0, 0, 0) sites 4 8 checks 40 generators 83 late 0 correction 1
+(2, 0, 0, 1) sites 5 8 checks 34 generators 524 late 0 correction 0
+(2, 1, 0, 0) sites 5 8 checks 34 generators 1924 late 0 correction 0
+(2, 0, 1, 0) sites 5 9 checks 45 generators 2104 late 1 correction 1
+(2, 1, 1, 0) sites 6 8 checks 27 generators 5620 late 2 correction 0
+(2, 1, 0, 1) sites 6 8 checks 27 generators 4980 late 0 correction 0
+(2, 0, 1, 1) sites 6 8 checks 27 generators 3560 late 0 correction 0
+(2, 1, 1, 1) sites 7 8 checks 19 generators 6104 late 0 correction 0
+(3, 0, 0, 0) sites 5 10 checks 57 generators 6867 late 1 correction 1
+(3, 1, 0, 0) sites 6 8 checks 27 generators 3224 late 2 correction 0
+(3, 0, 1, 0) sites 6 10 checks 50 generators 88242 late 0 correction 1
+(3, 0, 2, 0) sites 7 9 checks 30 generators 31690 late 1 correction 0
+(4, 0, 1, 0) sites 7 8 checks 19 generators 1029 late 1 correction 0
+(4, 1, 1, 0) sites 8 9 checks 21 generators 6790 late 2 correction 0

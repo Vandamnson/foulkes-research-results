@@ -1,0 +1,4 @@
+k 0 test 0 charts by dimension [(0, 288), (1, 288), (2, 72)] minimum 2
+k 0 test 1 charts by dimension [(0, 288), (1, 288), (2, 72)] minimum 1
+k 1 test 0 charts by dimension [(0, 288), (1, 288), (2, 72)] minimum 1
+k 1 test 1 charts by dimension [(0, 288), (1, 288), (2, 72)] minimum 4
