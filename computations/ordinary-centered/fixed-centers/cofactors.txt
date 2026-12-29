@@ -1,0 +1,5 @@
+gap instances candidate_patterns
+1 24 88
+2 24 424
+3 24 2248
+4 24 12424

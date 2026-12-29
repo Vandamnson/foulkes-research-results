@@ -1,0 +1,4 @@
+all orderings, a up to 3 and g up to 3: 334025
+further orientation cases: 1056243
+integer differential tests (total, nonzero, nonzero by gap): (444, 378, {1: 101, 2: 91, 3: 99, 4: 87})
+private and common donor counts: 2800

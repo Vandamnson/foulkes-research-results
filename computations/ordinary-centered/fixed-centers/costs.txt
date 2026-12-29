@@ -1,0 +1,5 @@
+g cases base_contractions changed_contractions cubic_inputs
+1 12 778 1792 780
+2 12 1484 6568 1595
+3 12 2410 15612 2930
+receiver budgets 176700
