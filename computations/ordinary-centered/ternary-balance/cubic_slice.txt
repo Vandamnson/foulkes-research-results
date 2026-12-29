@@ -1,0 +1,4 @@
+discriminant line checks 6561
+binary pairing coefficient -2 order 4
+binary pairing coefficient 1 order 6
+monomial contraction witnesses 1175

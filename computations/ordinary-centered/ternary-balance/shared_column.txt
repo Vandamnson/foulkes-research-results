@@ -1,0 +1,10 @@
+base and pair signed coefficients 16 -2
+n 1 full coefficient -32
+n 2 full coefficient 6144
+n 3 full coefficient -2949120
+n 4 full coefficient 2642411520
+n 5 full coefficient -3805072588800
+n 6 full coefficient 8036313307545600
+n 7 full coefficient -23401744351572787200
+common-column expansion checks 500
+induced binary bracket identities 2500

@@ -1,0 +1,15 @@
+old excess 0 aggregated choices 70
+donor [0]
+external [1]
+main [0]
+marked [0]
+u [0]
+old excess 1 aggregated choices 19214
+donor [-2, -1, 0]
+external [-1, 0]
+high [-2, -1, 0, 1]
+main [-2, -1, 0, 1]
+marked [-2, -1, 0, 1]
+u [-2, -1, 0, 1]
+all 31 steps force the singleton lower bound 33
+strict transfers verified for both profiles, base degrees 4 through 144
