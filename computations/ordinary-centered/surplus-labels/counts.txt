@@ -1,0 +1,8 @@
+mark assignments across attachment partitions (s = 0..10)
+  attached    177964
+  bridge       48672
+  donor        48678
+  h            24339
+  outside      48678
+  z            25388
+threshold and donor checks (s = 0..49) 159000

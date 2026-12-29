@@ -1,0 +1,18 @@
+rank 2
+  bridge in residual 482
+  center 95974
+  desired expansion terms 412
+  even with singleton 4700
+  groups 96
+  marked donor 3138
+  nonzero evaluated residual coefficient 96
+  other 599512
+rank 3
+  bridge in residual 2668
+  center 47164
+  desired expansion terms 1356
+  even with singleton 2736
+  groups 96
+  marked donor 11628
+  nonzero evaluated residual coefficient 96
+  other 2475266
