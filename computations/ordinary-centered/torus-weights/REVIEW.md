@@ -1,0 +1,10 @@
+# Internal review of the cubic argument
+
+Independent mathematical review and formal verification are pending.
+
+* **Large thresholds.** A carrier of the maximum weight in an axis need not exceed a variable threshold in total degree. The proof includes a separate heavy label when needed. In the finite-type case the flag for that threshold is part of the type.
+* **Why the maximum appears.** With $u$ copies of $(2,-1,0)$, $2u$ copies of $(-1,0,0)$ and one $(-1,u-1,-1)$, the sum is $(-1,-1,-1)$. At threshold three and $u\ge4$ there are $u+1$ heavy labels and the largest degree is $u$. The last weight is the sole positive supplier in the second coordinate and cannot be used in a nonnegative sum. There is no good subset. This is an obstruction to the weight test only.
+* **Stabilizer and parity.** The extra sign in the group makes the corrected permutations act without signs on each tensor variable. It forces even order in the invariant factors. A single positive coordinate leaves two possible permutations. Two distinct helper directions or the six-factor identity address this ambiguity.
+* **Higher derivatives.** Vanishing of a fiber quotient at one point would not suffice. Normal monomials are additional cubic labels, and the weight lemma applies to them with the same bound. The explicit Hessian covariant has invertible derivative on the four-dimensional normal space. Combined with closed-orbit restriction this gives all required Taylor orders. The passage back to the ambient local module uses stability and the semi-invariance of the entire bracket polynomial.
+* **Long lists.** The last ideal inclusion concerns the span of products of positive invariants. Truncation and linear mixing precede extraction of degree one in each cubic entry. This keeps the selected heavy input intact and makes the helper labels distinct, even when some were the same cubic variable in the single-cubic calculation.
+* **Application.** The private maximum includes the second class only under the corresponding nonrepetition assumption. Nonviability is used before any transfers. The argument does not settle general ordinary multiplicities.

@@ -1,0 +1,11 @@
+(0, 0, 3) derivative multiplier -8
+(0, 1, 2) derivative multiplier 0
+(0, 2, 1) derivative multiplier 0
+(0, 3, 0) derivative multiplier -8
+(1, 0, 2) derivative multiplier 0
+(1, 1, 1) derivative multiplier 4
+(1, 2, 0) derivative multiplier 0
+(2, 0, 1) derivative multiplier 0
+(2, 1, 0) derivative multiplier 0
+(3, 0, 0) derivative multiplier -8
+integer changes of basis verified: 100

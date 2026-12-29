@@ -1,0 +1,10 @@
+six disjoint pairs and threshold checks passed
+planar pairs 4455 two-coordinate witnesses 3645
+obstruction: H 5 D 4 good subsets 0
+obstruction: H 6 D 5 good subsets 0
+obstruction: H 9 D 8 good subsets 0
+obstruction: H 13 D 12 good subsets 0
+obstruction: H 25 D 24 good subsets 0
+obstruction: H 49 D 48 good subsets 0
+obstruction: H 97 D 96 good subsets 0
+normal cubic weights verified

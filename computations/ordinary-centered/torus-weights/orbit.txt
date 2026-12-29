@@ -1,0 +1,10 @@
+specified distinct helpers 0 surviving permutations 6
+specified distinct helpers 1 surviving permutations 2
+specified distinct helpers 2 surviving permutations 1
+group size 1 terms 1 coefficient 1
+group size 2 terms 6 coefficient 2
+group size 3 terms 33 coefficient 6
+group size 4 terms 208 coefficient 24
+group size 5 terms 1545 coefficient 120
+group size 6 terms 13326 coefficient 720
+invariance checks 36
