@@ -1,0 +1,3 @@
+exact optimal vertices 144
+compressed versus direct box slices 81
+threshold comparisons 360

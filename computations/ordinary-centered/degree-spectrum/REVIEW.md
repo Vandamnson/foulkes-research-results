@@ -1,0 +1,11 @@
+# Internal review of the finite tests
+
+Two Codex reviews covered the joint criterion, center linkage, generic field argument, and single-threshold calculation. The formula and examples were also reviewed in the preceding derivation and in the complete draft. No blocking issue was identified. External review and formal verification are pending.
+
+* **Quantifiers.** A candidate must pass all the tests at a single point. The packing at that point can vary with the basis, and in general a realization needs a multiple of the order clearing the rational data. It need not exist at that first order.
+* **Field and support.** After passing to one of finitely many stable primes, the countable coordinate field suffices for bracket products and coordinate contractions. No preservation of the whole complex ideal under a field embedding is assumed. Finite lists of minimal downsets suffice since larger downsets ease feasibility.
+* **Norm.** The positive singular values multiply to one. In the limiting right unitary basis a convex combination of finitely many supported weights is balanced. Their nonzero coefficients persist along the sequence. This prevents convergence of the norm to zero. Polarization retains the same vector at every occurrence of each center, including in the argument with free places.
+* **Thresholds.** The single-threshold packing is a lower requirement on ordinary slots when extra singleton fillers are used. The comparison at two thresholds uses the basis optimal at the smaller threshold on a point attaining the larger one. Its available packing at the larger threshold can exceed the point's minimum, which only strengthens the bound.
+* **Formula.** Removing weights outside the unbounded directions and the tight-equation perturbation both save positive cost when $t>(r+1)B$. Equal-cost finite letters can be discarded in a tight equation. In the converse construction the transpose equations give positive frequencies for large $t$. The example at the end has two nonintegral partial fraction coefficients.
+
+Finite exact checks were reproduced separately. They test the linear systems and the common-multiple issue. They do not test the original Foulkes inequality directly.

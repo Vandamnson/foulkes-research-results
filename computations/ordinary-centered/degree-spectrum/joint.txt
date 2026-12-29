@@ -1,0 +1,3 @@
+joint tests 488 feasible 448 needing scaling for weight assignment 17
+one quadratic input per determinant requires a larger order
+linked x and y centers yield different feasibility

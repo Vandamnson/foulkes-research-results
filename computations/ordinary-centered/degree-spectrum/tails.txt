@@ -1,0 +1,3 @@
+enumerated optimal covers with matching packings 80
+three-weight feasible dual pairs 486
+two-pole example, thresholds 9 through 100
