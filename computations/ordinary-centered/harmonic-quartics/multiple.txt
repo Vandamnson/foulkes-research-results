@@ -1,0 +1,2 @@
+width 4 upper partitions checked by direct ordinary extraction 9
+width 6 upper partitions checked by direct ordinary extraction 27

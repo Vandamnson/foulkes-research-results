@@ -1,0 +1,4 @@
+Jacobian and paired ranks at one specialization for i=1..24
+numbers at costs 4,6,...,50: [1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 11, 11, 12, 12]
+F(t)F(-t) unchanged through degree 20 at three translations
+seven-site invariant evaluation: 691200

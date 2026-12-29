@@ -1,0 +1,6 @@
+A_m >= 2 B_(m+3) verified from 180 through 500
+A_180, B_183: 9742867815766509902 2610785698680353504
+floor of B_363 / (364 sum_{i<183} B_i): 116370
+logarithmic derivative deficit through 60: 167
+A_m >= 2 p_{>=2}(d) for d=2m,2m+7 from m=96 through 179
+two-quotient identity and bound verified through 369
