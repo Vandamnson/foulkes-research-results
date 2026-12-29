@@ -1,0 +1,2 @@
+Checked both ranks and all 12 pair counts for 21 <= g <= 50000
+First improvement on 225(g+1)^2 in this range occurs at g=35

@@ -1,0 +1,3 @@
+ordinary allocations 40
+two anchors allocations 57
+two paired allocations 43

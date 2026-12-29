@@ -1,0 +1,4 @@
+(3, 2, 2, 2) rank 15 required 15
+(4, 2, 2, 3) rank 105 required 105
+(3, 3, 4, 2) rank 280 required 280
+(2, 4, 4, 2) rank 35 required 35
