@@ -1,0 +1,13 @@
+core 1 quadratic tests 3 full rank False
+core 2 quadratic tests 6 full rank True
+core 3 quadratic tests 10 full rank True
+core 4 quadratic tests 15 full rank True
+core 5 quadratic tests 21 full rank True
+core 6 quadratic tests 28 full rank True
+core 7 quadratic tests 36 full rank True
+core 8 quadratic tests 45 full rank True
+core 9 quadratic tests 55 full rank True
+rank 3 polarizations, nonzero 12 12
+rank 4 polarizations, nonzero 12 11
+rank 5 polarizations, nonzero 12 12
+rank 6 polarizations, nonzero 12 12
