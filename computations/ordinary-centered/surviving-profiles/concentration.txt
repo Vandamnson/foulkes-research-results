@@ -1,0 +1,2 @@
+determinant witnesses 2200 odd unpaired counts 1050
+excess bounds 156408
