@@ -1,0 +1,8 @@
+receivers, tested, pass necessary inequalities
+center 11922 3092
+exterior 55747 601
+high 92267 24540
+inside 55747 589
+special 10876 93
+u 8644 2280
+exterior degree checks 1021074
