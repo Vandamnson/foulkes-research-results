@@ -1,0 +1,3 @@
+rows 1 shapes 9 source monomials 267
+rows 2 shapes 9 source monomials 11775
+rows 3 shapes 8 source monomials 195537

@@ -1,0 +1,5 @@
+bordered 6732
+expressions 280
+groups 700
+nonsingular 934
+singular 452
