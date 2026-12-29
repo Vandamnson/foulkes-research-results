@@ -1,0 +1,2 @@
+Checked 468 boundary examples including exact ties and d=1
+Checked 4,000 sampled pairs of shapes using integer arithmetic

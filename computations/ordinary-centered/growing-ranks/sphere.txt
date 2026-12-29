@@ -1,0 +1,8 @@
+sphere 2 1 2 120 rank 4 required 4
+sphere 2 2 2 120 rank 4 required 4
+sphere 3 1 4 120 rank 81 required 81
+sphere 3 2 4 120 rank 81 required 81
+sphere 3 3 4 120 rank 81 required 81
+sphere 4 3 2 120 rank 16 required 16
+sphere 4 4 2 120 rank 16 required 16
+sphere 2 2 6 120 rank 64 required 64

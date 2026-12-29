@@ -1,0 +1,2 @@
+Packet and congruence tests for 1 <= n <= 60 and 0 <= g < n
+Checked height triples 37820
