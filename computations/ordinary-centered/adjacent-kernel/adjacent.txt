@@ -1,0 +1,8 @@
+a 3 b 4 seed 11 source 13122 sum before averaging 0
+a 3 b 4 seed 19 source 1401138 sum before averaging 0
+a 5 b 6 seed 11 source 213006948858 sum before averaging 0
+a 5 b 6 seed 19 source 208666624 sum before averaging 0
+a 7 b 8 seed 11 source 200773872405588516522722181632 sum before averaging 0
+a 7 b 8 seed 19 source 25215655603586468399057974397090 sum before averaging 0
+a 4 b 6 seed 11 source 382205952 sum before averaging -3901761404928000
+a 4 b 6 seed 19 source 539634 sum before averaging -395174764800
