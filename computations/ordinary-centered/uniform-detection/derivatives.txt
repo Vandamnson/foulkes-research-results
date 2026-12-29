@@ -1,0 +1,7 @@
+centers 0 derivative orders [(0, 1), (1, 24), (2, 105)]
+centers 1 derivative orders [(0, 5), (1, 55), (2, 70)]
+centers 2 derivative orders [(0, 9), (1, 79), (2, 42)]
+disjoint factors 1 premise holds 6297
+disjoint factors 2 premise holds 3433
+disjoint factors 3 premise holds 521
+disjoint factors 4 premise holds 9

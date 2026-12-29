@@ -1,0 +1,6 @@
+order 2 tested 55 survived 55 two labels set aside 25
+order 3 tested 220 survived 220 two labels set aside 160
+order 4 tested 715 survived 585 two labels set aside 450
+order 5 tested 2002 survived 1140 two labels set aside 900
+order 6 tested 5005 survived 1910 two labels set aside 1530
+order 7 tested 11440 survived 2930 two labels set aside 2370
