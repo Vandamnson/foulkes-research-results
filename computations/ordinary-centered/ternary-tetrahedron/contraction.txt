@@ -1,0 +1,3 @@
+forms checked, singular spans, mixed tests needed 29686 210 24
+equal-weight support lists checked 92377
+marked power scalings checked 3825

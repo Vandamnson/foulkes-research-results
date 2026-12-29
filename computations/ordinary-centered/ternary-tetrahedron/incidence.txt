@@ -1,0 +1,8 @@
+expansion terms 1296
+all exponents one, positive and negative 24 0
+distinct nonzero monomials 415
+all 24 permutations of the arguments verified
+diagonal restriction to y(Ax^2 + Bxz + Cz^2)
+  (0, 4, 0) 1/54
+  (1, 2, 1) -4/27
+  (2, 0, 2) 8/27
