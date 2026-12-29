@@ -1,0 +1,18 @@
+r 2 k 3 degrees (2, 2, 2) dimension 1 ranks [0, 0] first kernel 1
+r 2 k 4 degrees (2, 2, 2, 2) dimension 3 ranks [1, 1] first kernel 2
+r 2 k 5 degrees (2, 2, 2, 2, 2) dimension 6 ranks [0, 0] first kernel 6
+r 2 k 4 degrees (1, 1, 1, 1, 1, 1, 1, 1) dimension 14 ranks [14, 14] first kernel 0
+r 2 k 5 degrees (3, 3, 1, 1, 1, 1) dimension 6 ranks [4, 0] first kernel 2
+r 2 k 5 degrees (3, 2, 2, 1, 1, 1) dimension 7 ranks [5, 0] first kernel 2
+r 2 k 4 degrees (2, 2, 2, 1, 1) dimension 4 ranks [3, 1] first kernel 1
+r 2 k 5 degrees (2, 2, 2, 2, 1, 1) dimension 9 ranks [4, 1] first kernel 5
+r 3 k 3 degrees (3, 3, 3) dimension 1 ranks [1, 0, 0] first kernel 0
+r 3 k 4 degrees (3, 3, 3, 3) dimension 1 ranks [1, 1, 1] first kernel 0
+r 3 k 4 degrees (4, 3, 2, 2, 1) dimension 2 ranks [2, 2, 0] first kernel 0
+r 3 k 4 degrees (3, 3, 2, 2, 2) dimension 4 ranks [4, 3, 1] first kernel 0
+r 3 k 4 degrees (3, 3, 3, 1, 1, 1) dimension 6 ranks [6, 5, 1] first kernel 0
+r 3 k 5 degrees (3, 3, 3, 3, 3) dimension 6 ranks [6, 0, 0] first kernel 0
+r 3 k 6 degrees (3, 3, 3, 3, 3, 3) dimension 40 ranks [15, 1, 1] first kernel 25
+r 3 k 6 degrees (4, 3, 3, 3, 2, 2, 1) dimension 62 ranks [54, 6, 0] first kernel 8
+r 4 k 4 degrees (4, 4, 4, 4) dimension 1 ranks [1, 1, 1, 1] first kernel 0
+r 4 k 4 degrees (4, 4, 4, 3, 1) dimension 1 ranks [1, 1, 1, 1] first kernel 0

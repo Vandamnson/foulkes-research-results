@@ -1,0 +1,6 @@
+old rank 2 coranks from q=2 [2, 1] direction (1, 1, 2)
+old rank 3 coranks from q=2 [4, 2, 1] direction (1, 1, 2, 3)
+old rank 4 coranks from q=2 [7, 5, 2, 1] direction (1, 1, 2, 3, 4)
+three directions coranks from q=2 [3, 3, 3, 3, 3, 3]
+one double point coranks from q=2 [3, 2, 2, 2, 2, 2]
+one simple point coranks from q=2 [1, 1, 1, 1, 1, 1]
