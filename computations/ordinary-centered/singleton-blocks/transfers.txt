@@ -1,0 +1,4 @@
+all sums omitting one, exact inversion for D=2 through 64
+l 2 m=0 through 10 compressed scalars 1 1 1 1 1 1 1 1 1 1 1
+l 3 m=0 through 6 compressed scalars 1 2/3 1/2 2/5 1/3 2/7 1/4
+l 4 m=0 through 3 compressed scalars 1 1/2 3/10 1/5

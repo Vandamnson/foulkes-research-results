@@ -1,0 +1,6 @@
+local configurations with required five y labels 76
+r 2 k 8 choices 356 support drop 312 no representatives 35 wanted 9
+r 3 k 8 choices 585 support drop 526 no representatives 35 wanted 24
+r 3 k 10 choices 3271 support drop 2752 no representatives 439 wanted 80
+r 4 k 10 choices 6630 support drop 5931 no representatives 434 wanted 265
+r 5 k 10 choices 15949 support drop 15145 no representatives 84 wanted 720
