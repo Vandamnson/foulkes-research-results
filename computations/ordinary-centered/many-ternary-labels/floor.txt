@@ -1,0 +1,17 @@
+row 1 center floor 31050
+row 1 feasible 382191
+row 1 internal tie 3750
+row 2 center floor 46200
+row 2 feasible 481191
+row 2 internal tie 14947
+row 3 center floor 10472
+row 3 feasible 71115
+row 3 internal tie 10588
+row 4 center floor 264
+row 4 feasible 3723
+row 4 internal tie 1696
+row 4 remaining auxiliary 3
+row 5 center floor 432
+row 5 feasible 5058
+row 5 internal tie 2294
+All surviving local changes meet the required conditions.

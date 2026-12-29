@@ -1,0 +1,3 @@
+Pairs of last slots checked 4774
+Restrictions to a constant type passing interlacing 9726
+The bound of twice the omitted slot count passed.

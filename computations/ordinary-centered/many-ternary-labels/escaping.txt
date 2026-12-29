@@ -1,0 +1,14 @@
+row 1 center exclusion 195
+row 1 remaining 3510
+row 1 square exclusion 16770
+row 1 support exclusion 2580
+row 1 tau exclusion 5550
+row 2 center exclusion 270
+row 2 remaining 4590
+row 2 square exclusion 19260
+row 2 support exclusion 4860
+row 2 tau exclusion 8370
+row 3 remaining 990
+row 3 support exclusion 630
+row 3 tau exclusion 954
+The square-sum threshold and ending donor comparisons passed.
