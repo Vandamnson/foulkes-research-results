@@ -1,0 +1,7 @@
+order 1 tested 15 survived 15
+order 2 tested 120 survived 120
+order 3 tested 680 survived 645
+order 4 tested 3060 survived 2475
+order 5 tested 11628 survived 6426
+order 6 tested 38760 survived 8760
+sharp profiles and coefficients, thresholds 2 through 80

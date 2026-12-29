@@ -1,0 +1,4 @@
+one-factor identities 189
+rational mixtures 54
+ordinary degree 3 to 2, common center, coefficients -3 4
+joint products 12
