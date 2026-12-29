@@ -1,0 +1,6 @@
+combined lifts verified 540
+disagreements with multiplying two truncated-list evaluations 470
+power 1 monomial survivors tested 216 largest minimum derivative order 0
+power 2 monomial survivors tested 1728 largest minimum derivative order 3
+power 3 monomial survivors tested 7344 largest minimum derivative order 6
+power 4 monomial survivors tested 21924 largest minimum derivative order 9
