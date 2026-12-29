@@ -1,0 +1,4 @@
+degree 4 receiver identities 8 nonzero after averaging 0
+degree 6 receiver identities 18 nonzero after averaging 2
+degree 8 receiver identities 32 nonzero after averaging 3
+degree 10 receiver identities 50 nonzero after averaging 4

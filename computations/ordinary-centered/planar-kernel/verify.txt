@@ -1,0 +1,19 @@
+moduli 1000003 1000033
+b  variables  split-rank  added-graphs  total-rank  nullity
+ 4          2           0             0           0        2
+ 6          4           0             2           2        2
+ 8          7           0             5           5        2
+10         12           0            10          10        2
+12         21           0            19          19        2
+14         34           1            31          32        2
+16         55           7            46          53        2
+18         88          24            62          86        2
+20        137          55            80         135        2
+22        210         106           102         208        2
+24        320         189           129         318        2
+26        478         317           159         476        2
+28        708         512           194         706        2
+832 selected triangle equations and 7 small graph equations checked
+Two null directions before imposing the centered relation.
+After removing that relation the kernel multiplicity is one.
+All selected graph rows agree with the companion modulo 1000003

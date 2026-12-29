@@ -1,0 +1,5 @@
+axis polynomial agrees at seven points
+lower-bound polynomial in n-2, ascending order ['44940', '63040', '18889', '2358', '131', '2']
+moment 1 denominator minus numerator ['436/9', '418/9', '4', '0']
+moment 2 denominator minus numerator ['928/9', '712/9', '6', '0']
+full and truncated series agree on the difference for even n=2,...,80

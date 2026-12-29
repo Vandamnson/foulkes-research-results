@@ -1,0 +1,13 @@
+b = 4 columns = 2 rank = 0
+b = 6 columns = 4 rank = 2
+b = 8 columns = 7 rank = 5
+b = 10 columns = 12 rank = 10
+b = 12 columns = 21 rank = 19
+b = 14 columns = 34 rank = 32
+b = 16 columns = 55 rank = 53
+b = 18 columns = 88 rank = 86
+b = 20 columns = 137 rank = 135
+b = 22 columns = 210 rank = 208
+b = 24 columns = 320 rank = 318
+b = 26 columns = 478 rank = 476
+b = 28 columns = 708 rank = 706

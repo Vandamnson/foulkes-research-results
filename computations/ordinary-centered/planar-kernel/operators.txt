@@ -1,0 +1,4 @@
+k 4 constant contribution and both alternating derivatives verified
+k 6 constant contribution and both alternating derivatives verified
+k 8 constant contribution and both alternating derivatives verified
+support-three shapes connected over even b=30..150: 44659
