@@ -1,0 +1,3 @@
+single-level changes 159880
+profile comparisons, protected gains, other exterior gains 9041 7580 105
+bounded receiver patterns 166824

@@ -1,0 +1,3 @@
+vanishing tests 2884
+nonzero tests with t-1 exceptions 72
+individual polarized terms 101971
