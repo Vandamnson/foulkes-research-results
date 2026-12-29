@@ -1,0 +1,12 @@
+rank 2: 6 states, maximum excess 1
+rank 3: 33 states, maximum excess 2
+rank 3 states at excess 2 (donor counts, spare degree or 0):
+(3, 2, 1) 0
+(3, 2, 1) 2
+(4, 0, 2) 0
+(4, 0, 2) 1
+(4, 1, 1) 0
+(4, 1, 1) 1
+(4, 1, 1) 2
+rank 4: 205 states, maximum excess 4
+rank 5: 1380 states, maximum excess 7

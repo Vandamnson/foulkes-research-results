@@ -1,0 +1,5 @@
+rank 2: both implementations agree on 6 states and 20 directed transitions
+rank 3: both implementations agree on 33 states and 330 directed transitions
+rank 4: both implementations agree on 205 states and 7221 directed transitions
+rank 5: both implementations agree on 1380 states and 176752 directed transitions
+staircase estimate: 3101860 compatible count tuples
