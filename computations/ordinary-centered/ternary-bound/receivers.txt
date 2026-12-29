@@ -1,0 +1,9 @@
+no centers [('enumerated', 883816), ('mixed', 4544), ('short', 2600), ('target', 148), ('wrong target', 24)]
+A [('center eliminated', 1700), ('enumerated', 4034898), ('mixed', 1900), ('short', 1570), ('square sum', 11650), ('target', 300), ('wrong target', 40)]
+B [('center eliminated', 800), ('enumerated', 614518), ('mixed', 870), ('short', 720), ('square sum', 5370), ('target', 40), ('wrong target', 80)]
+C [('center eliminated', 1620), ('enumerated', 5367703), ('mixed', 1746), ('short', 1422), ('square sum', 10872), ('target', 288)]
+D [('center eliminated', 230), ('enumerated', 123142), ('mixed', 598), ('short', 275), ('square sum', 1423), ('target', 32)]
+E [('center eliminated', 1492), ('enumerated', 209576), ('mixed', 2329), ('short', 2024), ('square sum', 10272), ('target', 84), ('wrong target', 132)]
+F [('center eliminated', 1155), ('enumerated', 343651), ('mixed', 1767), ('short', 1535), ('square sum', 7910), ('target', 176)]
+Local patterns 11577304
+Main mixed derivatives [('cases at m>=d', 1442), ('max m minus d', 1)]

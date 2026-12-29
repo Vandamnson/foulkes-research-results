@@ -1,0 +1,4 @@
+singleton 6222
+strict 6718
+zero 2352
+All final donor and square-sum tests passed.

@@ -1,0 +1,6 @@
+at least d misses 48
+data operations 1526
+mixed 180
+nontrivial lower terms 3634
+short 299
+All product, filtration and deletion tests passed.
