@@ -1,0 +1,9 @@
+r 1 degrees (2, 1) bad values 4 negative 1 positive 2 negative tangent arrows 2 positive tangent conflicts 1
+r 2 degrees (3, 3, 2) bad values 12 negative 1 positive 3 negative tangent arrows 2 positive tangent conflicts 0
+r 3 degrees (4, 4, 4, 3) bad values 38 negative 1 positive 4 negative tangent arrows 2 positive tangent conflicts 0
+r 4 degrees (5, 5, 5, 5, 4) bad values 130 negative 1 positive 5 negative tangent arrows 2 positive tangent conflicts 0
+r 5 degrees (6, 6, 6, 6, 6, 5) bad values 467 negative 1 positive 6 negative tangent arrows 2 positive tangent conflicts 0
+r 6 degrees (7, 7, 7, 7, 7, 7, 6) bad values 1722 negative 1 positive 7 negative tangent arrows 2 positive tangent conflicts 0
+r 2 degrees (3, 3, 2, 2) bad values 42 negative 6 positive 10 negative tangent arrows 18 positive tangent conflicts 0
+r 3 degrees (4, 4, 4, 3, 3) bad values 137 negative 8 positive 15 negative tangent arrows 24 positive tangent conflicts 0
+direct expansions agreeing 9 nonzero 3
