@@ -1,0 +1,7 @@
+quadratic endpoint 44
+remaining A 10676
+remaining B 977
+remaining C 1281
+remaining D 1145
+single protected endpoint 132
+threshold comparisons 356866
