@@ -1,0 +1,7 @@
+six doubled edges, desired coefficient -8, other receivers excluded
+passive groups, 18 products, all coefficients and counts agree
+size 1 row sets 1 all coefficient differences zero
+size 2 row sets 3 all coefficient differences zero
+size 3 row sets 7 all coefficient differences zero
+size 4 row sets 15 all coefficient differences zero
+size 5 row sets 31 all coefficient differences zero

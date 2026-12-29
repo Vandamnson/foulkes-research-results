@@ -1,0 +1,16 @@
+products including repetitions 576
+receiver -1 cap 30 plain 3 padded 3 all remainders zero
+receiver 0 cap 70 plain 0 padded 0 all remainders zero
+receiver 1 marks (2, 3, 4, 5) factor 288
+receiver 1 cap 34 plain 0 padded 1 all remainders zero
+receiver 2 cap 34 plain 0 padded 1 all remainders zero
+receiver 3 cap 34 plain 0 padded 1 all remainders zero
+receiver 4 cap 34 plain 0 padded 1 all remainders zero
+receiver 5 cap 34 plain 0 padded 1 all remainders zero
+receiver 6 cap 5 plain 0 padded 2 all remainders zero
+receiver 7 cap 5 plain 0 padded 2 all remainders zero
+receiver 8 cap 5 plain 0 padded 2 all remainders zero
+degrees (3, 2, 2, 2, 2, 2, 1) allow squares at 0 False cases 3
+degrees (3, 2, 2, 2, 2, 2, 1, 1, 1) allow squares at 0 True cases 3
+degrees (4, 2, 2, 2, 2, 1, 1, 1, 1) allow squares at 0 True cases 5
+degrees (4, 2, 2, 2, 2, 2, 1, 1) allow squares at 0 True cases 6
