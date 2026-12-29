@@ -1,0 +1,2 @@
+PASS: 125742 (g,M) dimension and capacity checks for 3 <= g <= 500.
+PASS: 960 equality cases for 1 <= j <= 60 force a full probe on a list of cost two.

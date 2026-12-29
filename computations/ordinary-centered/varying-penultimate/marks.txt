@@ -1,0 +1,4 @@
+a 3 g 3 tests 75 nonzero 73 nonzero mark coefficients 304
+a 4 g 3 tests 75 nonzero 74 nonzero mark coefficients 943
+a 5 g 3 tests 75 nonzero 75 nonzero mark coefficients 1497
+a 4 g 4 tests 75 nonzero 75 nonzero mark coefficients 1363

@@ -1,0 +1,5 @@
+rank 3 invariant monomials 25 clean projection verified
+rank 3 corrected first variations verified
+rank 4 invariant monomials 465 clean projection verified
+rank 4 corrected first variations verified
+rank 4 mixed variations 48 nonzero before correction 12 after correction 0

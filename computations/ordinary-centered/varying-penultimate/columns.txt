@@ -1,0 +1,6 @@
+single-column assignments checked 26144
+rank-4 block, full hits 0 coefficients [(4095, '331776')]
+rank-4 block, full hits 1 coefficients []
+rank-4 block, full hits 2 coefficients []
+rank-4 block, full hits 3 coefficients [(0, '576')]
+paired blocks, 3 <= g <= 80 verified
