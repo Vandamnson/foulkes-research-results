@@ -1,0 +1,5 @@
+Negative tangent tests 54 positive tangent tests 684
+Main derivative profiles 819
+Negative corrections 2736 positive corrections 36
+The second positive tangent can reach the full cubic.
+At m=d the derivative weights admit a zero sum.

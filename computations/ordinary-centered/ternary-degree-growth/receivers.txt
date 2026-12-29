@@ -1,0 +1,10 @@
+support 7 profiles
+  counts [('extremum', 136500), ('main', 217), ('target', 7)]
+  possible receivers before interpolation ['main', 'u']
+one auxiliary mark 2 profiles
+  counts [('auxiliary', 2), ('extremum', 18256), ('main', 144), ('other', 4), ('target', 2)]
+  possible receivers before interpolation ['i', 'j', 'main', 'one', 'out', 'u']
+no auxiliary mark 16 profiles
+  counts [('auxiliary', 1), ('extremum', 311742), ('main', 527), ('other', 63), ('target', 16)]
+  possible receivers before interpolation ['i', 'main', 'one', 'out', 'u']
+Selection inequalities and the required coefficient conditions passed.

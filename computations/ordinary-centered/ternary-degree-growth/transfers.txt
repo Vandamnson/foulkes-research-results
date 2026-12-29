@@ -1,0 +1,4 @@
+Donor orders 176253 strict, 4851 with one final equality
+Commutator monomials 729
+Compression trace terms 31806
+Boundary with one determinant slot fails at m=1: True
