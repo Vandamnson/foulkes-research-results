@@ -1,0 +1,11 @@
+# Internal review
+
+29 December 2026. Independent mathematical review and formal verification are pending, including for earlier project drafts.
+
+* The signed denominator in interpolation is the product of the two missing maximal minors times the sign of moving the evaluated labels into increasing order. Clearing it by the full frame product gives a polynomial identity. Degenerate frames are therefore allowed in the final substitution.
+* The two bracket factors selected for a quadratic can share other labels. Each term of polarization retains their total incidences at every other chosen label. Later substitutions use only the factors still under consideration. Each new squared bracket uses one previous label and a separate set of fresh labels.
+* When applying interpolation to several heavy labels at once, the copies of the frame used for these substitutions are extra copies. Further reserve copies stay untouched. The multipliers can be dropped since all determinant differentials commute.
+* In Proposition 3 the unmarked auxiliary regular labels need not form whole copies of the regular product. The full auxiliary list contains whole copies. Its chosen marks number exactly the auxiliary order minus $r+1$. All output degrees are at least $r$, giving the exact support count at both internal and external receivers.
+* A receiver at a heavy label can remove it. To handle this loss the simultaneous coefficient statement supplies a vanishing condition with one missed main mark, as well as value conditions. At a main receiver the exceptional full main exponent uses the other derivative condition. These arguments keep the original transfer equation on $F$.
+* If the desired growth were impossible only nonpersistent alternatives would remain. There are finitely many once the active polynomial is fixed. An arbitrary receiver can disturb at most one reserve group, and the remaining groups can impose all those exclusions simultaneously.
+* The degree count of the three-row application gives two fresh pairs at every selected label. It gives no bound or growth assertion for the degree at one fixed label. The result is conditional on repeating balanced groups and does not resolve the ordinary conjecture.

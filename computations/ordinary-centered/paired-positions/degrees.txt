@@ -1,0 +1,8 @@
+growth inside 100570
+growth outside 480
+prescribed 70
+zero 1 921
+zero 2 11739
+zero 3 316
+zero 4 316
+zero 5 6257

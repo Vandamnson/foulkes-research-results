@@ -1,0 +1,7 @@
+rank 2 singular and nonsingular frames 3 12
+rank 3 singular and nonsingular frames 2 13
+rank 4 singular and nonsingular frames 1 14
+rank 5 singular and nonsingular frames 2 13
+rank 6 singular and nonsingular frames 1 14
+rank 7 singular and nonsingular frames 1 14
+overlap tests, nonzero examples 35 31
