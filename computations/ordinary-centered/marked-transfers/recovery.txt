@@ -1,0 +1,8 @@
+d large-threshold sites weights columns harmonic-dimension nonzero-coefficients
+4 2 2 10 10 10 16
+5 2 2 80 160 25 705
+5 2 3 431 1905 154 20370
+5 3 3 35 35 35 125
+6 3 2 71 111 41 1500
+6 3 3 683 3676 421 102110
+6 4 4 126 126 126 1296

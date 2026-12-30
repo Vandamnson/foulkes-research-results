@@ -1,0 +1,5 @@
+marked volumes 462 large harmonic terms 3
+primitive quotient witness (383, 764, 923, 1255) 12
+reading 1 tags (5,) large output and coefficient (239, 510, 983, 1629, 1979) -4
+reading 2 tags (5, 6) large output and coefficient (767, 894, 979, 1213, 1423) 8
+reading 3 tags (5, 6, 7) large output and coefficient (639, 799, 949, 1274, 1487) -4
