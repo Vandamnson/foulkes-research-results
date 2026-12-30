@@ -1,0 +1,5 @@
+sites 2 quadratic shifts 6
+sites 3 quadratic shifts 16
+sites 4 quadratic shifts 20
+sites 5 quadratic shifts 20
+planar complement tests 24

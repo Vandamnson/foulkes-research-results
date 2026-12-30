@@ -1,0 +1,8 @@
+b 3 cumulative shapes checked 12
+b 4 cumulative shapes checked 31
+b 5 cumulative shapes checked 58
+b 6 cumulative shapes checked 95
+b 7 cumulative shapes checked 143
+b 8 cumulative shapes checked 204
+b 9 cumulative shapes checked 279
+b 10 cumulative shapes checked 370

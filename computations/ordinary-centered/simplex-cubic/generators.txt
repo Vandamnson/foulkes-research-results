@@ -1,0 +1,7 @@
+u weight (2, 0) sites 2 order 1
+v weight (3, 0) sites 3 order 1
+J weight (6, 0) sites 4 order 3
+H weight (4, 1) sites 3 order 2
+P weight (2, 2) sites 3 order 2
+R weight (4, 2) sites 4 order 3
+S weight (5, 2) sites 5 order 3

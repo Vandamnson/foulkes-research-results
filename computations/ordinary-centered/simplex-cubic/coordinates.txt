@@ -1,0 +1,10 @@
+two polarized determinant identities verified
+b 3 nonzero shapes 5 by dimension [(1, 5)]
+b 4 nonzero shapes 9 by dimension [(1, 9)]
+b 5 nonzero shapes 13 by dimension [(1, 13)]
+b 6 nonzero shapes 19 by dimension [(1, 18), (2, 1)]
+b 7 nonzero shapes 27 by dimension [(1, 26), (2, 1)]
+b 8 nonzero shapes 36 by dimension [(1, 33), (2, 3)]
+b 9 nonzero shapes 46 by dimension [(1, 41), (2, 5)]
+b 10 nonzero shapes 58 by dimension [(1, 49), (2, 9)]
+checked all orders for 213 nonzero shapes

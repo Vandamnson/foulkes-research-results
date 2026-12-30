@@ -1,0 +1,5 @@
+sites 2 3 nonzero tests 19 strict increases 5 raised cap 7
+sites 3 4 nonzero tests 28 strict increases 8 raised cap 11
+sites 3 5 nonzero tests 28 strict increases 8 raised cap 11
+sites 4 5 nonzero tests 31 strict increases 9 raised cap 13
+sites 4 6 nonzero tests 31 strict increases 9 raised cap 13

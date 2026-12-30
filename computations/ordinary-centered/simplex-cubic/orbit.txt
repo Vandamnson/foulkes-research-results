@@ -1,0 +1,6 @@
+sites 2 recursions 10 networks 72 with loops 32 edges >= vertices 32
+sites 3 recursions 10 networks 72 with loops 33 edges >= vertices 32
+sites 4 recursions 10 networks 72 with loops 33 edges >= vertices 32
+sites 5 recursions 10 networks 72 with loops 23 edges >= vertices 32
+sites 6 recursions 10 networks 72 with loops 31 edges >= vertices 32
+sites 7 recursions 10 networks 72 with loops 23 edges >= vertices 32

@@ -1,0 +1,14 @@
+b 3 nonzero sources 5
+b 4 nonzero sources 9
+b 5 nonzero sources 13
+b 6 nonzero sources 19
+b 7 nonzero sources 27
+b 8 nonzero sources 36
+b 9 nonzero sources 46
+b 10 nonzero sources 58
+b 11 nonzero sources 72
+b 12 nonzero sources 87
+b 13 nonzero sources 103
+b 14 nonzero sources 121
+b 15 nonzero sources 141
+verified target multiplicity one in the exceptional case and first ten shifts
