@@ -1,0 +1,5 @@
+7 doubles: three-sets 680 four-sets 2380
+8 doubles: three-sets 560 four-sets 1820
+9 doubles: three-sets 455 four-sets 1365
+10 doubles: three-sets 364 four-sets 1001
+forbidden doubles at cost 20 [3, 4, 5, 6, 7, 8, 9, 10]

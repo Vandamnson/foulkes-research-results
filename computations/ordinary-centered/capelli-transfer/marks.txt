@@ -1,0 +1,4 @@
+initial patterns 8 signed coefficient magnitudes [8]
+repeats (2, 2) order 11 internal donors 4 base singles 7 patterns 142 survive 1
+repeats (2,) order 10 internal donors 5 base singles 8 patterns 316 survive 1
+repeats () order 9 internal donors 6 base singles 9 patterns 696 survive 1

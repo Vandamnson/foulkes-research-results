@@ -1,0 +1,11 @@
+4 cases 337 one side longer than half 106 third moment 49 both moments 13
+5 cases 919 one side longer than half 688 third moment 51 both moments 13
+6 cases 1922 one side longer than half 696 third moment 104 both moments 13
+7 cases 3294 one side longer than half 2068 third moment 108 both moments 13
+8 cases 4889 one side longer than half 1648 third moment 165 both moments 13
+9 cases 6511 one side longer than half 3270 third moment 169 both moments 13
+10 cases 8011 one side longer than half 2322 third moment 213 both moments 13
+11 cases 9287 one side longer than half 3598 third moment 215 both moments 13
+12 cases 10315 one side longer than half 2308 third moment 247 both moments 13
+13 cases 11093 one side longer than half 3086 third moment 245 both moments 13
+14 cases 11662 one side longer than half 1932 third moment 268 both moments 13

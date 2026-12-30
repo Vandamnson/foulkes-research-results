@@ -1,0 +1,5 @@
+4 ordered operators agree, nonzero control at [4]
+5 ordered operators agree, nonzero control at [4]
+6 ordered operators agree, nonzero control at [4]
+7 ordered operators agree, nonzero control at [4]
+8 ordered operators agree, nonzero control at [4]
