@@ -1,0 +1,5 @@
+a terms-of-K replacement-tests L-coefficient P_c-coefficient undivided-output
+7 1716 13 -24 -24 -60
+8 6435 15 60 60 120
+9 24310 17 -120 -120 -210
+10 92378 19 210 210 336
