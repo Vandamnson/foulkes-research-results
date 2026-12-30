@@ -1,0 +1,5 @@
+b = 4, power-sum image = -27
+b = 6 power-sum image = -900 two-block values = 0 180
+b = 8 power-sum image = -52920 two-block values = 0 1140
+b = 10 power-sum image = -4898880 two-block values = 0 6300
+b = 12 power-sum image = -658627200 two-block values = 0 34980

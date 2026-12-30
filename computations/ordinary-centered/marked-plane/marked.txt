@@ -1,0 +1,15 @@
+t = 3 columns = 1 rank = 0
+t = 5 columns = 2 rank = 0
+marked t=7 [(7,), (2, 5), (3, 4), (2, 2, 3)] [0, 250560, -279936, 29376]
+t = 7 columns = 4 rank = 2
+t = 9 columns = 8 rank = 6
+t = 11 columns = 14 rank = 12
+t = 13 columns = 24 rank = 22
+t = 15 columns = 41 rank = 39
+t = 17 columns = 66 rank = 64
+t = 19 columns = 105 rank = 103
+t = 21 columns = 165 rank = 163
+t = 23 columns = 253 rank = 251
+t = 25 columns = 383 rank = 381
+t = 27 columns = 574 rank = 572
+t = 29 columns = 847 rank = 845
