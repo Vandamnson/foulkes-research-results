@@ -105,7 +105,7 @@ def rank_mod(rows,p=1000003):
     for raw in rows:
         v={k:a%p for k,a in raw.items() if a%p}
         while v:
-            lead=next(iter(v))
+            lead=max(v)
             if lead not in pivot:
                 inv=pow(v[lead],-1,p)
                 pivot[lead]={k:(a*inv)%p for k,a in v.items()}

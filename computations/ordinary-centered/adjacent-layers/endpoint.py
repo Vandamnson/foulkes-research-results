@@ -111,7 +111,7 @@ def rank(cols,prime=1000003):
     for orig in cols:
         cur = {r:c%prime for r,c in orig.items() if c%prime}
         while cur:
-            z = next(iter(cur))
+            z = min(cur)
             if z not in pivots:
                 inv = pow(cur[z],-1,prime)
                 pivots[z] = {r:c*inv%prime for r,c in cur.items()}

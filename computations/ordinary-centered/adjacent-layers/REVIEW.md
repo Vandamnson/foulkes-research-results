@@ -13,3 +13,7 @@ The [main draft](Proof.md) and [endpoint argument](Endpoint.md) were checked in 
 ## Checks
 
 Both reviews checked the tighter parameters $J=32D$ and $q\ge10D^*$. The [reproduction guide](README.md) links to the finite tests, including direct small exterior maps. The tests do not establish the general cohomology or multiplicity claims.
+
+## Rank check correction, 30 December 2026
+
+The modular elimination in [endpoint.py](endpoint.py) now uses a fixed total order on coordinates. Taking the first entry of a changing dictionary could select a new pivot while an earlier pivot still occurred in the vector. The original implementation did not guarantee a valid rank calculation. Rerunning with ordered pivots reproduced the saved output exactly. This correction affects the finite check only.

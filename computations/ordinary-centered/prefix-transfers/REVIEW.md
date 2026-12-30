@@ -17,3 +17,7 @@ The proposed argument underwent an internal review by separate Codex workers. Al
 [The linear algebra tests](ranks.py) build the insertion columns with commutative high factors together with the simple raising equations. Full column rank modulo the prime 1,000,003 proves injectivity in characteristic zero for the tested matrices. The 57 allowed samples have 359 highest vectors by an independent Weyl character count. Ten controls outside the row bound have nonzero kernels by exact elimination. These are tests of the local independence assertion only.
 
 [The numerical tests](middle.py) check 13,712 sizes starting at $2^{36}$ and 54,848 profile samples with integer arithmetic. They test both overlap ranges and the changed bounds in cases A, B and C. All samples are reproducible. None of the finite tests establishes an infinite inequality by itself.
+
+## Rank check correction, 30 December 2026
+
+The modular elimination in [ranks.py](ranks.py) now uses a fixed total order on coordinates. Taking the first entry of a changing dictionary could select a new pivot while an earlier pivot still occurred in the vector. The original implementation did not guarantee a valid rank calculation. Rerunning with ordered pivots reproduced the saved output exactly. This correction affects the finite check only.

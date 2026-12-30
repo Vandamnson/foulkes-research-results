@@ -23,3 +23,7 @@
 ## Scope
 
 The asymptotic assertion also uses the earlier large-gap and stabilization inputs indicated in the proof. The checks do not reprove those results. The finite inequality has deliberately large constants. The [examples](Proof.md#6-two-families-at-the-limiting-ratio) verify nonzero source by explicit polynomials. The general odd-width improvement and the unrestricted comparison remain open in this draft.
+
+## Rank check correction, 30 December 2026
+
+The modular elimination in [restriction.py](restriction.py) now uses a fixed total order on coordinates. Taking the first entry of a changing dictionary could select a new pivot while an earlier pivot still occurred in the vector. The original implementation did not guarantee a valid rank calculation. Rerunning with ordered pivots reproduced the saved output exactly. This correction affects the finite check only.

@@ -47,7 +47,7 @@ def rank_test(d,v,T):
     for m in lists:
         row=expand(m)
         while row:
-            pivot=next(iter(row))
+            pivot=min(row)
             z=row[pivot]
             if pivot not in matrix:
                 inv=pow(z,-1,P)
