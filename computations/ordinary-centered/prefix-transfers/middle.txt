@@ -1,0 +1,4 @@
+area, prefix, lifting and counting thresholds 13712
+small and large profile samples 54848
+labelled transfer inequalities 137120
+All integer checks passed.

@@ -1,0 +1,14 @@
+one-marker endpoint checks 56700
+prefix and area endpoints 296664
+including p=1 28432
+repeated inserted y 12952
+receiver excluded 12396
+staircase assignments 397008
+input profiles 2338
+threshold excluded 662
+shifted nonempty 162410
+simultaneous distinct y groups 4800
+common primitive pairs 6400
+random tails meeting criterion 182
+original assignments 13644
+All integer and profile checks passed.

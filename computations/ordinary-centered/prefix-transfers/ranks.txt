@@ -1,0 +1,12 @@
+input=(6, 2, 2, (2, 3), (2, 3)) allowed=4, nonzero=4, one-row nullity=1
+input=(7, 3, 2, (2, 2, 3), (2, 3)) allowed=6, nonzero=6, one-row nullity=1
+input=(7, 3, 2, (2, 3, 3), (2, 3)) allowed=7, nonzero=7, one-row nullity=1
+input=(8, 4, 2, (2, 3, 4), (2, 3, 4)) allowed=8, nonzero=8, one-row nullity=2
+input=(9, 4, 3, (2, 2, 3, 3), (2, 3)) allowed=9, nonzero=9, one-row nullity=1
+input=(9, 4, 2, (3, 3, 4), (3, 4)) allowed=11, nonzero=11, one-row nullity=1
+input=(10, 4, 3, (3, 4, 5), (3, 4, 5)) allowed=6, nonzero=6, one-row nullity=2
+input=(12, 5, 4, (3, 3, 4, 5), (3, 4, 5)) allowed=6, nonzero=6, one-row nullity=2
+outside row bound (7, 3, 2, (2, 2, 3), (2, 3), (10, 2)): nullity 1 of 6 highest vectors
+outside row bound (7, 3, 2, (2, 3, 3), (2, 3), (10, 3)): nullity 1 of 8 highest vectors
+passed 57 exact weight tests, 359 highest vectors, 14832 source weight columns; largest matrix has 1377 columns.
+10 outside-bound controls all had nonzero kernel.
