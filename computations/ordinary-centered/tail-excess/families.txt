@@ -1,0 +1,3 @@
+Family arithmetic j=4..200, direct anchored determinants j=4..7 checked.
+Checked highest-word projections: 716
+Two bottom ones j=6..200 and explicit centered bracket evaluations j=6..22 modulo 31 passed.

@@ -1,0 +1,7 @@
+j s degree cases pairings nonzero other-pattern
+2 2 1 2 4 4 2
+2 3 2 4 10 10 6
+2 3 3 4 8 8 4
+3 2 2 21 225 225 204
+3 3 2 27 405 405 378
+3 2 3 12 234 234 198

@@ -1,0 +1,2 @@
+shapes, P=a-1, first-row condition, with threshold zero 139274 45227 106330 45616
+size constants verified through gap 1000 for both parities
