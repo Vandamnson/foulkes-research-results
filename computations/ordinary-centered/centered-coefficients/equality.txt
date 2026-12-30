@@ -1,0 +1,7 @@
+Wedge maps: 104 exact full ranks, 13746 columns in total
+Outside the bound m<k: 6 rank-one controls at m=k
+Adams strip tests by direct alternants: 678
+Direct ordinary and mixed methods agree: (14, 9, 6, 6, 6, 1) (6, 49)
+Direct ordinary and mixed methods agree: (18, 11, 9, 9, 8, 8, 8, 1) (6, 678)
+Direct ordinary and mixed methods agree: (18, 11, 10, 8, 8, 8, 8, 1) (27, 1284)
+Direct ordinary and mixed methods agree: (19, 12, 8, 8, 8, 8, 8, 1) (25, 811)

@@ -1,0 +1,2 @@
+shapes, outside (1), inside (1), inside with g>1, inside with ties 51783 7038 44745 25955 3174
+marker labels, D>0, N=1, l-s=2 455532 191398 46028 6985

@@ -1,0 +1,5 @@
+(16, 9, 5, 5, 5, 2) g S H T 1 2 2 4 source intermediate target 0 14 14 direct True
+(19, 8, 5, 2, 1) g S H T 2 2 2 3 source intermediate target 10 26 81 direct True
+(20, 8, 4, 2, 1) g S H T 2 2 2 3 source intermediate target 9 24 59 direct True
+(21, 9, 6, 6, 4, 2) g S H T 2 2 2 4 source intermediate target 18 154 1858 direct True
+(30, 10, 5, 4, 3, 2) g S H T 3 3 3 4 source intermediate target 20 168 4219 direct True

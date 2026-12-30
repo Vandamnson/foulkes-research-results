@@ -1,0 +1,2 @@
+Zero joint kernels above the first-row bound: 40
+Nonzero controls at equality, covering all positions: 18
