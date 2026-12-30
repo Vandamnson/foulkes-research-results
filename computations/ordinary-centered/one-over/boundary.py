@@ -25,7 +25,7 @@ def requests(X,Y):
 
 
 def count(b,c):
-    # At each site, total negative degree = total positive degree + c.
+    # At each site, total Y degree = total X degree + c.
     n = b-1+c
     req = []
     for i,X in enumerate([(b-2,1),(b-1,1)]):
