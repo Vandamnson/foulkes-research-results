@@ -1,0 +1,3 @@
+spectator patterns 2025
+nonfull spectators trials, outputs, assignments 582 1667 24876
+full first markers trials, outputs, assignments 600 600 26277

@@ -1,0 +1,2 @@
+tuples, split, exhaustive allocations, competing counts, alternative allocations
+1500 1037 1169 901 901

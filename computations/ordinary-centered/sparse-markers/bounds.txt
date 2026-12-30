@@ -1,0 +1,2 @@
+boundary and sparse cases by unsplit, nonfull spectators and full first markers [95513, 2217283, 1086378] minimum margin 5
+seeded larger cases by unsplit, nonfull spectators and full first markers [10399, 51496, 38105] minimum margin 7
