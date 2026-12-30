@@ -1,0 +1,4 @@
+nonempty switches checked 725645
+incidence patterns, including non-singleton J 37066 28046
+parameter triples with endpoint H 666750
+outputs, non-singleton J, C meeting large sites 2500 1553 2493
