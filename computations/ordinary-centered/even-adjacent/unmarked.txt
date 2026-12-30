@@ -1,0 +1,7 @@
+4 matchings 8 triples 1
+6 matchings 30 triples 2
+8 matchings 92 triples 3
+10 matchings 235 triples 4
+12 matchings 557 triples 5
+14 matchings 1201 triples 6
+16 matchings 2480 triples 7

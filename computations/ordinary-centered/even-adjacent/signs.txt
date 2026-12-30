@@ -1,0 +1,6 @@
+width 4 marks 0 assignments 612
+width 4 marks 1 assignments 696
+width 6 marks 0 assignments 3194
+width 6 marks 1 assignments 1675
+width 8 marks 0 assignments 3640
+width 8 marks 1 assignments 1669

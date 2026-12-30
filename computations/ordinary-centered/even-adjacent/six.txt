@@ -1,0 +1,4 @@
+M interpolation zeros: 1000
+M: [-7776, 49248, -28512, -28512, 49248, -33696] sum 0
+N: [-171072, 1254528, -689472, -689472, 1254528, -819072] sum 139968
+N interpolation agrees for all six receiver sums.
