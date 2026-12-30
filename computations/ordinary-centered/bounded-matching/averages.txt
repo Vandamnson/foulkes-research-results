@@ -1,0 +1,8 @@
+g 3 direct subset counts and elimination passed
+g 4 direct subset counts and elimination passed
+g 5 direct subset counts and elimination passed
+g 6 direct subset counts and elimination passed
+g 7 direct subset counts and elimination passed
+g 8 direct subset counts and elimination passed
+g 9 direct subset counts and elimination passed
+eliminations through gap 50, nonzero prime reductions through gap 2000

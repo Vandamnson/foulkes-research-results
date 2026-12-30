@@ -1,0 +1,6 @@
+height 2 moves 8 selection entries 24
+height 3 moves 15 selection entries 90
+height 4 moves 24 selection entries 240
+height 5 moves 35 selection entries 525
+height 6 moves 48 selection entries 1008
+height 7 moves 63 selection entries 1764

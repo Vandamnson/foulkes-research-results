@@ -1,0 +1,11 @@
+gap 3 ordered chain shear tests 36
+gap 4 ordered chain shear tests 288
+gap 5 ordered chain shear tests 1200
+gap 6 ordered chain shear tests 3600
+gap 7 ordered chain shear tests 8820
+gap 8 ordered chain shear tests 18816
+gap 9 ordered chain shear tests 36288
+gap 10 ordered chain shear tests 64800
+gap 11 ordered chain shear tests 108900
+gap 12 ordered chain shear tests 174240
+two-hit input weights passed
