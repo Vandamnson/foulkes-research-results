@@ -1,0 +1,10 @@
+size 3 sharp vanishing orders 50
+size 4 sharp vanishing orders 49
+size 5 sharp vanishing orders 50
+size 6 sharp vanishing orders 50
+size 7 sharp vanishing orders 50
+size 8 sharp vanishing orders 50
+size 9 sharp vanishing orders 50
+size 10 sharp vanishing orders 50
+size 11 sharp vanishing orders 50
+chart identities 3600

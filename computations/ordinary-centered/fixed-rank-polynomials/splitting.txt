@@ -1,0 +1,5 @@
+old rank, ideals, tested lines, square-zero lines, split lines
+1 92 1150 232 232
+2 92 2392 284 224
+3 92 4876 356 204
+4 92 9844 496 204

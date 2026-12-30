@@ -1,0 +1,2 @@
+occupancy distributions 331 balanced tuples 80
+Haar estimate exponent checks 1000

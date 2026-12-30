@@ -1,0 +1,6 @@
+vertices 6 rank 1 families 64
+vertices 6 rank 2 families 32768
+vertices 5 rank 3 families 1024
+vertices 6 rank 4 families 32768
+vertices 7 rank 6 families 128
+all families 66752
