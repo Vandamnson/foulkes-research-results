@@ -1,0 +1,11 @@
+powers of P for data, principal, A0, f, B 2000 4007 4011 4017 8024
+powers of W for T, J, L, h, R, occupied, next q 12884901947 12884901948 12884901951 12884901953 12884901956 12884901958 4722366482873940180994
+iteration 1 exponent less than 2 to power 94
+iteration 2 exponent less than 2 to power 174
+iteration 3 exponent less than 2 to power 254
+iteration 4 exponent less than 2 to power 334
+iteration 5 exponent less than 2 to power 414
+iteration 6 exponent less than 2 to power 494
+iteration 7 exponent less than 2 to power 574
+final row exponent 2^578
+bounded matching parameter comparisons 34986

@@ -1,0 +1,7 @@
+gap 3 checks 444
+gap 4 checks 1380
+gap 5 checks 3480
+gap 6 checks 7602
+gap 7 checks 14952
+gap 8 checks 27144
+stationary first derivatives 55002

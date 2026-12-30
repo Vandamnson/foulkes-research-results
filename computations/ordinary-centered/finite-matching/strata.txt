@@ -1,0 +1,3 @@
+quadratic triples A B C D E F 3875 1625 390 75 18 1
+cubic inputs 157 cube or zero 7 mixed tangent 30
+cubic pairs 12246 quadratic-cubic pairs 5024
