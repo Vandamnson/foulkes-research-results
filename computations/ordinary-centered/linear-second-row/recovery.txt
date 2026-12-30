@@ -1,0 +1,9 @@
+sites=4, cap=3, letters=2 {'cuts': 89, 'kernel': 22, 'without_linear': 265, 'tested_columns': 270, 'extensions': 52, 'strict': 52}
+sites=5, cap=3, letters=2 {'cuts': 152, 'kernel': 48, 'without_linear': 684, 'tested_columns': 908, 'extensions': 120, 'strict': 120}
+sites=4, cap=4, letters=2 {'cuts': 152, 'kernel': 69, 'without_linear': 1288, 'tested_columns': 804, 'extensions': 98, 'strict': 98}
+sites=3, cap=3, letters=3 {'cuts': 77, 'kernel': 14, 'without_linear': 283, 'tested_columns': 164, 'extensions': 27, 'strict': 27}
+sites=4, cap=2, letters=3 {'cuts': 66, 'kernel': 12, 'without_linear': 85, 'tested_columns': 165, 'extensions': 29, 'strict': 27}
+Opposite step (8, 2, 2, 3) letters 2 independent columns 108
+Opposite step (9, 2, 2, 2, 3) letters 2 independent columns 220
+Opposite step (7, 2, 2) letters 3 independent columns 162
+Opposite step (8, 2, 3) letters 3 independent columns 566

@@ -1,0 +1,7 @@
+Projector on 2 letters through t=18: 294 monomials
+Projector on 3 letters through t=12: 581 monomials
+t=4088, degrees=(8, 9), q=8, R=8, weight=(4096, 11): joint harmonic rank 2 = [1, 1], reduced-power rank 12
+t=5110, degrees=(8, 8, 9), q=8, R=10, weight=(5120, 17): joint harmonic rank 11 = [3, 3, 5], reduced-power rank 84
+t=6132, degrees=(9, 10), q=9, R=12, weight=(6144, 9): joint harmonic rank 3 = [1, 2], reduced-power rank 21
+t=4599, degrees=(8, 9), q=8, R=9, weight=(4608, 9, 1): joint harmonic rank 4 = [1, 3], reduced-power rank 27
+Pieri containments for (11) 635375
