@@ -1,0 +1,8 @@
+skew size 3 independent derivatives modulo line 2
+skew size 5 independent derivatives modulo line 4
+skew size 7 independent derivatives modulo line 6
+skew size 9 independent derivatives modulo line 8
+skew size 11 independent derivatives modulo line 10
+skew size 13 independent derivatives modulo line 12
+parameter triples by branch 62 290 13325 248500 13325
+trace pairings 92910
