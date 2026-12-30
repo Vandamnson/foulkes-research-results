@@ -1,0 +1,8 @@
+n  tested-columns  rank-by-weight-symmetry
+2 1 2
+3 7 18
+4 30 178
+5 156 2175
+6 881 32786
+7 5774 597604
+even-width leading coefficients 2401

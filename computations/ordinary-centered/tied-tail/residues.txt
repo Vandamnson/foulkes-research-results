@@ -1,0 +1,2 @@
+full exterior compatibility identities 96
+pole coefficient tests, nonzero, scalar exceptions detected, off-pair tests 16270 1108 7 13016

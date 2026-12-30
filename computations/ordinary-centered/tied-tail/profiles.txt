@@ -1,0 +1,9 @@
+f,t,first rank,second rank,middle dimension 1 1 12 0 12
+f,t,first rank,second rank,middle dimension 3 2 99 21 120
+f,t,first rank,second rank,middle dimension 5 3 416 144 560
+f,t,first rank,second rank,middle dimension 7 4 1250 550 1800
+f,t,first rank,second rank,middle dimension 9 5 3060 1560 4620
+f,t,first rank,second rank,middle dimension 11 6 6517 3675 10192
+f,t,first rank,second rank,middle dimension 13 7 12544 7616 20160
+f,t,first rank,second rank,middle dimension 15 8 22356 14364 36720
+minor relations through doubleton degree 20

@@ -1,0 +1,8 @@
+b cases largest-multiplicity repeated-labels scalar-terms
+7 18 2 1 2
+9 33 2 5 5
+11 52 3 15 9
+13 75 4 37 14
+15 102 5 80 20
+17 133 6 159 27
+19 168 7 297 35
