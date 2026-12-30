@@ -1,0 +1,4 @@
+exhaustive rank 1 labels 1 to 4 [('match', 24), ('pair', 40)]
+exhaustive rank 2 labels 1 to 11 [('match', 5441), ('pair', 4559)]
+exhaustive rank 3 labels 1 to 12 [('match', 39488), ('pair', 60512)]
+larger samples [('match', 459), ('pair', 351)]

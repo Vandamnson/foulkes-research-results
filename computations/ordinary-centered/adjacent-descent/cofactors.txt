@@ -1,0 +1,15 @@
+a 7 rank 1 adjugate vector components 6
+  core size 0 selected coefficient 464258683973469821850108
+  core size 1 selected coefficient 53723546775834223382941384
+a 10 rank 2 adjugate vector components 80
+  core size 0 selected coefficient -5362885797678084841711191744210
+  core size 1 selected coefficient 49621534240145660328943200123855
+  core size 2 selected coefficient 16671737507087322756298832053319
+a 13 rank 3 adjugate vector components 780
+  core size 0 selected coefficient -35927127968004099596634054097222709436600
+  core size 1 selected coefficient -5849322056703443338901449762491103891248
+  core size 2 selected coefficient -2325035245706009179334836280607696033168
+  core size 3 selected coefficient -7944728599438984309290402578617575362376
+a 11 rank 4 adjugate vector components 1155
+  core size 3 selected coefficient -20992305374008336356802560
+  core size 4 selected coefficient 49367403169131760975872000

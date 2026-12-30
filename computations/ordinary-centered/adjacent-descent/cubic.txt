@@ -1,0 +1,11 @@
+rank 1 single block absolute coefficient 2 support of (6) 9 order 12
+  16 mark patterns on a block, nonzero 2
+rank 2 single block absolute coefficient 8 support of (6) 33 order 21
+  128 mark patterns on a block, nonzero 4
+rank 3 single block absolute coefficient 64 support of (6) 81 order 33
+  2048 mark patterns on a block, nonzero 8
+rank 4 single block absolute coefficient 1024 support of (6) 162 order 48
+rank 5 single block absolute coefficient 32768 support of (6) 285 order 66
+rank 6 single block absolute coefficient 2097152 support of (6) 459 order 87
+rank 7 single block absolute coefficient 268435456 support of (6) 693 order 111
+rank 8 single block absolute coefficient 68719476736 support of (6) 996 order 138

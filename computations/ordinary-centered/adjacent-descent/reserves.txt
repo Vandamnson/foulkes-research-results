@@ -1,0 +1,10 @@
+strict transfer schedules 20300
+rank 1 largest count in sample has 9 digits
+rank 2 largest count in sample has 73 digits
+rank 3 largest count in sample has 73 digits
+rank 4 largest count in sample has 73 digits
+rank 5 largest count in sample has 73 digits
+rank 6 largest count in sample has 73 digits
+rank 7 largest count in sample has 73 digits
+rank 8 largest count in sample has 73 digits
+shared recursions 4320

@@ -1,0 +1,23 @@
+dimension 1 relations [] free axes [1] projected clean monomials 38
+dimension 1 relations [(1, 1)] free axes [] projected clean monomials 6
+dimension 1 relations [(1, 1)] free axes [] projected clean monomials 6
+dimension 2 relations [] free axes [1, 2] projected clean monomials 260
+dimension 2 relations [(1, 1)] free axes [2] projected clean monomials 91
+dimension 2 relations [(1, 1), (2, 2)] free axes [] projected clean monomials 16
+dimension 2 relations [(1, 1, 2), (1, 2, 2)] free axes [] projected clean monomials 44
+dimension 2 relations [(1, 2), (2, 2, 2)] free axes [] projected clean monomials 28
+dimension 3 relations [] free axes [1, 2, 3] projected clean monomials 1060
+dimension 3 relations [(1, 1)] free axes [2, 3] projected clean monomials 528
+dimension 3 relations [(1, 1), (2, 2), (3, 3)] free axes [] projected clean monomials 40
+dimension 3 relations [(1, 1, 2), (1, 2, 2)] free axes [3] projected clean monomials 370
+dimension 3 relations [(1, 2), (2, 2, 2)] free axes [3] projected clean monomials 268
+dimension 4 relations [] free axes [1, 2, 3, 4] projected clean monomials 3220
+dimension 4 relations [(1, 1)] free axes [2, 3, 4] projected clean monomials 1935
+dimension 4 relations [(1, 1), (2, 2), (3, 3), (4, 4)] free axes [] projected clean monomials 96
+dimension 4 relations [(1, 1, 2), (1, 2, 2)] free axes [3, 4] projected clean monomials 1564
+dimension 4 relations [(1, 2), (2, 2, 2)] free axes [3, 4] projected clean monomials 1228
+dimension 5 relations [] free axes [1, 2, 3, 4, 5] projected clean monomials 8092
+dimension 5 relations [(1, 1)] free axes [2, 3, 4, 5] projected clean monomials 5450
+dimension 5 relations [(1, 1), (2, 2), (3, 3), (4, 4), (5, 5)] free axes [] projected clean monomials 222
+dimension 5 relations [(1, 1, 2), (1, 2, 2)] free axes [3, 4, 5] projected clean monomials 4712
+dimension 5 relations [(1, 2), (2, 2, 2)] free axes [3, 4, 5] projected clean monomials 3897
