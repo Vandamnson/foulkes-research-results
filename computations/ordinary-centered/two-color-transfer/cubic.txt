@@ -1,0 +1,10 @@
+specialized derivative terms 12 forbidden mixed terms 0
+rank-two polynomial identity checked
+rank 1 order 48 twos 6 ones 36
+rank 2 order 90 twos 18 ones 144
+rank 3 order 144 twos 36 ones 360
+rank 4 order 210 twos 60 ones 720
+rank 5 order 288 twos 90 ones 1260
+rank 6 order 378 twos 126 ones 2016
+rank 7 order 480 twos 168 ones 3024
+rank 8 order 594 twos 216 ones 4320

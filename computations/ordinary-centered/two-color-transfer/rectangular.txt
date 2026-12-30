@@ -1,0 +1,3 @@
+D=4: active=-480, mixed=0, exterior=-480
+D=6: active=754790400, mixed=0, exterior=377395200
+D=8: active=-49143682990080000, mixed=0, exterior=-16381227663360000

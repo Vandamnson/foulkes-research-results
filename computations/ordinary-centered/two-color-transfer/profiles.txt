@@ -1,0 +1,13 @@
+squares 9 required singletons 48 order 66
+squares 8 required singletons 54 order 70
+squares 7 required singletons 60 order 74
+squares 6 required singletons 66 order 78
+squares 5 required singletons 72 order 82
+squares 4 required singletons 78 order 86
+squares 3 required singletons 84 order 90
+squares 2 required singletons 90 order 94
+squares 1 required singletons 96 order 98
+squares 0 required singletons 102 order 102
+aggregate profiles 23165 min H 20 max h 9 max occupied 215
+penultimate cutoff 218 old slots at least 215
+all score inequalities passed

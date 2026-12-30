@@ -1,0 +1,5 @@
+m= 4 all degrees through 20
+m= 5 all degrees through 20
+m= 6 all degrees through 20
+m= 7 all degrees through 20
+m= 8 all degrees through 20

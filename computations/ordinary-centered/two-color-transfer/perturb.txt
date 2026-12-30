@@ -1,0 +1,2 @@
+ordered hits checked 16 wrong terms after correction 0
+wrong terms before correction 4

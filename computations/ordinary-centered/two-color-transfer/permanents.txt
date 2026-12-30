@@ -1,0 +1,13 @@
+p= 10 all orders 2 through p correct
+p= 12 all orders 2 through p correct
+p= 14 all orders 2 through p correct
+p= 16 all orders 2 through p correct
+p= 18 all orders 2 through p correct
+p= 20 all orders 2 through p correct
+p= 22 all orders 2 through p correct
+p= 24 all orders 2 through p correct
+p= 26 all orders 2 through p correct
+p= 28 all orders 2 through p correct
+p= 30 all orders 2 through p correct
+p= 32 all orders 2 through p correct
+240 checks passed

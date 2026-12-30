@@ -1,0 +1,5 @@
+profile (2, 2, 0, 0) all-marked coefficient 96 two hits [(2, 2), (3, 1)]
+profile (2, 1, 1, 0) all-marked coefficient -96 two hits [(2, 2), (3, 1), (4, 0)]
+profile (1, 1, 1, 1) all-marked coefficient 576 two hits [(2, 2), (3, 1)]
+two deletions (twos,ones) [((6, 40), 10), ((8, 36), 50), ((10, 32), 45)]
+rectangular ratios checked for 3 through 31 blocks
