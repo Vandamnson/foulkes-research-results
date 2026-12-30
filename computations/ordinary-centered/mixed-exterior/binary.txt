@@ -1,0 +1,7 @@
+Numerical settings 20000
+forms,H,W,T,code length,ambient dimension,rank 1 1 2 3 4 15 32
+forms,H,W,T,code length,ambient dimension,rank 1 2 2 5 9 28 814
+forms,H,W,T,code length,ambient dimension,rank 2 1 2 3 7 44 225
+forms,H,W,T,code length,ambient dimension,rank 2 1 3 5 11 69 630
+forms,H,W,T,code length,ambient dimension,rank 2 2 2 4 12 69 12080
+Total matrix columns 13781

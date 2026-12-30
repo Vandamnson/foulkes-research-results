@@ -1,0 +1,3 @@
+Labelled placements 16425 including vanishing overlaps 7153
+Ordered terms 14688 old/new collisions 1351 equal sizes 12180
+Anchor tests 10642

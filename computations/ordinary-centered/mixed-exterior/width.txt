@@ -1,0 +1,3 @@
+Fixed tail 52760 settings, minimum q-9D* 690
+Odd adjacent 52760 settings, minimum q-9D* 7828
+Matched primary profiles 18296
