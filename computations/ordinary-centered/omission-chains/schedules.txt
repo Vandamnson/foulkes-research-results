@@ -1,0 +1,3 @@
+common donors before T1 0 strict edges 1393194 3 <= g <= 200
+common donors before T1 1 strict edges 1413291 3 <= g <= 200
+common donors before T1 7 strict edges 1533873 3 <= g <= 200

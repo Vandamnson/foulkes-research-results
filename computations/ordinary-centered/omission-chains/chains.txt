@@ -1,0 +1,2 @@
+80 oriented determinant exchanges, ranks 2 to 5
+marker tests 900 exchange steps 1572 ranks 2 to 10

@@ -1,0 +1,7 @@
+a 3 g 3 r 2 comparisons 120 nonzero 120 negative orientations among nonzero 54
+a 4 g 2 r 2 comparisons 90 nonzero 88 negative orientations among nonzero 40
+a 4 g 3 r 2 comparisons 210 nonzero 206 negative orientations among nonzero 110
+a 4 g 3 r 3 comparisons 210 nonzero 210 negative orientations among nonzero 101
+a 5 g 3 r 2 comparisons 336 nonzero 335 negative orientations among nonzero 150
+a 5 g 3 r 3 comparisons 336 nonzero 330 negative orientations among nonzero 171
+a 5 g 3 r 4 comparisons 336 nonzero 336 negative orientations among nonzero 170

@@ -1,0 +1,6 @@
+common quotient tests 240
+binary leaf polarization with a repeated center, length 2 passed
+binary leaf polarization with a repeated center, length 3 passed
+binary leaf polarization with a repeated center, length 4 passed
+binary leaf polarization with a repeated center, length 5 passed
+binary leaf polarization with a repeated center, length 6 passed
