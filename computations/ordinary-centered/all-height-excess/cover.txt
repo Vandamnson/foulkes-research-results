@@ -1,0 +1,11 @@
+Coordinate wedge ranks 696 full 361 proper 335
+Determinant exchanges 25137
+Small symmetric and exterior character cross-checks 48
+Character comparisons 5828 positive source 4353 beyond Height.md tests 3300
+Samples beyond those tests in order a, b, rho, S, unrestricted, T
+7 8 (9, 8, 1, 1, 1, 1) 5 5 17
+4 6 (6, 2, 2) 2 2 6
+8 9 (11, 4, 4, 4, 4, 4, 4) 3 4 54
+5 7 (8, 2, 2, 2) 2 3 15
+11 12 (15, 12, 1, 1, 1, 1, 1, 1, 1, 1) 1 1 2
+6 8 (10, 6, 6, 6, 6) 1 2 70

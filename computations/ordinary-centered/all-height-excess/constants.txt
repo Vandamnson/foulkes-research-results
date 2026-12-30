@@ -1,0 +1,3 @@
+mixed coefficient 48000 upper bound 812884063975887/813694976000000
+mixed coefficient 1200 upper bound 402747006813062271/402988728320000000
+All normalized endpoint inequalities hold.

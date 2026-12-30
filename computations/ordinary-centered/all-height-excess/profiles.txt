@@ -1,0 +1,11 @@
+legal 34716
+area 4148
+low score 22085
+both tests 7657
+large score only 826
+cover 420
+two excess 20925
+uniform 4800
+improved 7266
+dense 7970
+All profile implications passed.
