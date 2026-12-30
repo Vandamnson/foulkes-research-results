@@ -1,0 +1,7 @@
+v s w raw-columns common-rank nonzero-identities
+5 3 3 160 70 24
+5 4 3 65 25 24
+6 3 2 6 6 24
+6 4 3 726 236 24
+4 3 4 180 75 24
+totals 1137 412 120

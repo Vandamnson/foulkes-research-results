@@ -1,0 +1,6 @@
+5 <= a <= 128
+above 156953
+double 122
+potential 172329
+residual 146931
+single 470859
