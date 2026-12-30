@@ -1,0 +1,1 @@
+3 <= g <= 60, profiles 47016 allocations [('ordinary', 23880), ('paired', 17103), ('two', 6033)]

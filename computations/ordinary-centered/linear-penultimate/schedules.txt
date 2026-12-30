@@ -1,0 +1,2 @@
+rank g+0 strict edges 1393392 3 <= g <= 200
+rank g+1 strict edges 1413291 3 <= g <= 200

@@ -1,0 +1,10 @@
+g 3 rank 3 receiver subsets 42 solutions 1
+g 3 rank 4 receiver subsets 130 solutions 1
+g 4 rank 4 receiver subsets 163 solutions 1
+g 4 rank 5 receiver subsets 562 solutions 1
+g 5 rank 5 receiver subsets 638 solutions 1
+g 5 rank 6 receiver subsets 2380 solutions 1
+g 6 rank 6 receiver subsets 2510 solutions 1
+g 6 rank 7 receiver subsets 9949 solutions 1
+g 7 rank 7 receiver subsets 9908 solutions 1
+g 7 rank 8 receiver subsets 41226 solutions 1

@@ -1,0 +1,6 @@
+size 2 prime 3 monomials 3 probe patterns 1
+size 3 prime 3 monomials 21 probe patterns 1
+size 3 prime 5 monomials 120 probe patterns 2
+size 4 prime 3 monomials 282 probe patterns 0
+size 4 prime 5 monomials 10147 probe patterns 1
+size 3 prime 7 monomials 406 probe patterns 2

@@ -1,0 +1,2 @@
+rank 2, order 4 positive agreements 3 minimum 16 maximum 96
+rank 2, order 8 positive agreements 35 minimum 576 maximum 1022976
