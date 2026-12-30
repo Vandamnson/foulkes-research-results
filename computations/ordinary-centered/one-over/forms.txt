@@ -1,0 +1,9 @@
+b 6 T rank 5 B rank 6 T kernel identity ok
+b 8 T rank 7 B rank 8 T kernel identity ok
+b 10 T rank 9 B rank 10 T kernel identity ok
+b 12 T rank 11 B rank 12 T kernel identity ok
+b 14 T rank 13 B rank 14 T kernel identity ok
+b 7 pair rank 6 triple rank 5 primitive kernels ok
+b 9 pair rank 8 triple rank 7 primitive kernels ok
+b 11 pair rank 10 triple rank 9 primitive kernels ok
+b 13 pair rank 12 triple rank 11 primitive kernels ok

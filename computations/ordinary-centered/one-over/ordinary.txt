@@ -1,0 +1,4 @@
+a 3 full 2 positive sources 0 boundary []
+a 4 full 13 positive sources 8 boundary [(2, 1, 1), (3, 1, 3)]
+a 5 full 54 positive sources 38 boundary [(3, 1, 3), (4, 2, 9)]
+a 6 full 208 positive sources 163 boundary [(4, 0, 1), (5, 0, 13)]
