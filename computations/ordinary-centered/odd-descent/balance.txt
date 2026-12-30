@@ -1,0 +1,9 @@
+balanced scalar samples 488
+dimension of L 1 rank on enlarged quadrics 4
+dimension of L 2 rank on enlarged quadrics 8
+dimension of L 3 rank on enlarged quadrics 13
+dimension of L 4 rank on enlarged quadrics 19
+dimension of L 5 rank on enlarged quadrics 26
+dimension of L 6 rank on enlarged quadrics 34
+active mark and vacancy samples 2420
+capacity inequality samples passed

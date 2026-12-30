@@ -1,0 +1,7 @@
+dimension 1 exponent 8 tested replacements 12
+dimension 2 exponent 12 tested replacements 24
+dimension 3 exponent 16 tested replacements 36
+dimension 4 exponent 20 tested replacements 48
+dimension 5 exponent 24 tested replacements 60
+dimension 6 exponent 28 tested replacements 72
+terminal inequalities and compression samples passed
