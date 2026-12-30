@@ -1,0 +1,2 @@
+directed constructions, even monomials 268 7934
+mixed-direction assignments, polarized coefficients 146 1443

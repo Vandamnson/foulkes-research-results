@@ -1,0 +1,2 @@
+boundary profiles, readings shared by different counts, least strict margin 374501 5460 2
+seeded larger profiles, least strict margin 50000 7

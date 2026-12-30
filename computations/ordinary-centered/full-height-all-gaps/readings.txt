@@ -1,0 +1,2 @@
+tuples, split, exhaustive allocations, competing counts, alternative allocations
+1500 1027 1162 895 895

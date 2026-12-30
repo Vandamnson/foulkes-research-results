@@ -1,0 +1,21 @@
+# Internal review of the comparison at two extra sites
+
+Two AI-assisted reviews separately checked the [draft](Proof.md). Both found the proposed deduction consistent. The text now points out explicitly that the original cap is automatic for $b\ge q$, that the polynomial in the direct test is fixed at given $(n,D)$, and that the frozen factors are coefficient indices in the restricted letter argument. Independent mathematical review and formal verification remain pending.
+
+## Sources and targets
+
+* At tail $\mu$ the original source has threshold $\max(0,q-b)$ in the complement. Its length and degree give surjectivity from the unrestricted source by [OE, Section B](../one-over/Proof.md). This is a dimension upper bound. The gap-two target label is dominant by the identity in Section 1, even when $q>a+2$.
+* The full-site derivative is onto by integration when the lower target has nonnegative surplus and ordinary length below its site count. At negative surplus the lower space is zero. The leading marker space retains all sizes and the full tensor sum of contractions, including at $j=a$. The two insertions have no full symbol and the full-height old weight lacks $u$. Thus they contribute in the stated derivative kernels.
+* For gap one the [adjacent result](../adjacent-all-levels/Proof.md) is a separate input. The stronger stabilized comparison in (1) is asserted for $b\ge a+2$.
+
+## Coefficient tests
+
+1. The linear complements are in spaces of highest joint invariants. The tuple only chooses a construction and the place to read its coefficient. In particular the projection onto ordinary markers in the first group is taken after applying the coproduct and insertion. Multiplication back at that projection gives $\binom{j-t}p$, since the two shuffle signs agree.
+2. The first comparison at fixed nominal pair is by least total deficiency over **all** marker counts. Every competing insertion on a prescribed site must retain the old marker letters there. Every reassigned old site uses an ordinary marker because $H$ letters on it are protected. Thus equality of deficiencies is forced. At equality the number of inserted sites is at most the selected $n$, and every deficient prescribed site must occur with its full assigned letters. This is why only the remaining ordinary pairs need the independent set.
+3. A small old site has just one unprotected letter and needs no graph edge. At $Q=5$ the split is necessary and $j\ge6$, giving a strict lower bound above nine in (4). A deleted endpoint still prevents an edge from lying in the chosen pairs. In the one-marker operation a reassigned old site would have to absorb precisely the entire omitted set. There are too few such sites to prevent its selection.
+4. In the bipartite construction the even capacity after rounding suffices on each side. Terms of even degrees throughout have positive sign by counting degree on one side. The degree bound (7) follows from the strict integer ceiling test. At two distinguished maxima the assignment average of mixed directions polarizes the single-direction minor product. For that product the site space has dimension three, so the Cartan inclusion uses the entire symmetric power of bivectors. This justifies polarization without a higher-dimensional decomposability assumption.
+5. The first group's tag signs are unchanged after freezing the other symbols. Its ordinary singleton character after transposition is alternating for even $a$ and trivial for odd $a$. Inequality (10) ensures enough fresh letters for the [chain of minors](../adjacent-all-levels/Proof.md#4-a-chain-of-two-letter-minors). The two omissions of the split reading have opposite parities. In the other construction they have the same parity. Sorting preserves the individual bounds, with equality requiring both maxima. At those maxima the two remaining groups record the entire chosen tuple, including $w$.
+
+## Verification limits
+
+The [recorded tests](README.md#reproduction) cover arithmetic, polarization, signs, and ambiguity in reconstructing inserted sites. A second calculation checked the size inequalities and mixed coefficients on overlapping ranges. The earlier complement and adjacent theorems were used as inputs. These checks do not independently certify the whole dependency chain or resolve the unrestricted conjecture.
