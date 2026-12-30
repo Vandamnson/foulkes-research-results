@@ -1,0 +1,9 @@
+dim sites parity matrices-input-columns forced-vanishings nonzero-cohomology-blocks
+2 1 0 200 29 16
+2 1 1 200 29 16
+2 3 0 2300 77 16
+2 3 1 2300 77 16
+3 2 0 7150 92 26
+3 2 1 7150 92 26
+4 2 0 65940 144 36
+4 2 1 65940 144 36
