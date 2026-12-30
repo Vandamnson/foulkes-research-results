@@ -1,0 +1,5 @@
+gap 1 reverse/forward below 1/100000000
+gap 2 reverse/forward below 1/250
+rational bounds at 2^120 passed
+gap 1 counts: tests, repeated maxima q, shifts 7200 1533 1533
+gap 2 counts: tests, repeated maxima q, shifts 7200 1483 1483

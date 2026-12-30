@@ -1,0 +1,4 @@
+onset, normalized bounds and both count tests passed
+small splits 1054690 maximum reverse count 11
+large splits 12000
+sampled cuts 7712 nonzero shifts 3126 rejected pairs 46980

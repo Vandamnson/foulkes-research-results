@@ -1,0 +1,3 @@
+positive cochain degrees present at 69 types, alternating 18
+matrices 382 weight columns 7509 maximum 525
+Exact highest-weight equalities certify vanishing on the samples.
