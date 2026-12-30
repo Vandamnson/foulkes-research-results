@@ -1,0 +1,5 @@
+coincident marks 8190
+extra degree reversals 3072
+ordered marks 49140
+repeated pairs 31320
+subset edges 12747

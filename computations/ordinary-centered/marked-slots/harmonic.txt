@@ -1,0 +1,5 @@
+dimension, nonlinear, cap 2 1 4 {'weights': 16, 'columns': 135, 'leading': 46, 'constraints': 9, 'lifted': 37}
+dimension, nonlinear, cap 2 2 4 {'weights': 39, 'columns': 2097, 'leading': 374, 'constraints': 122, 'lifted': 252}
+dimension, nonlinear, cap 2 3 3 {'weights': 36, 'columns': 1455, 'leading': 442, 'constraints': 276, 'lifted': 166}
+dimension, nonlinear, cap 3 1 4 {'weights': 34, 'columns': 647, 'leading': 172, 'constraints': 24, 'lifted': 148}
+dimension, nonlinear, cap 3 2 3 {'weights': 47, 'columns': 1898, 'leading': 689, 'constraints': 315, 'lifted': 374}

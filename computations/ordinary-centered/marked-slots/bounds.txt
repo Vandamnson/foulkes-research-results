@@ -1,0 +1,4 @@
+consecutive interval estimates 702
+cubic choices 1185
+parameter selections 1367
+regular estimates 972
