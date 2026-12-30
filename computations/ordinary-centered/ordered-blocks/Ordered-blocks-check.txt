@@ -1,0 +1,5 @@
+Paired prefix contractions 24
+Exchange costs 95928
+Optimal orders 455
+Interpolation determinant terms 504000
+Parameter tests 336

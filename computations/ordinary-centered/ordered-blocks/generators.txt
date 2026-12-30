@@ -1,0 +1,3 @@
+Nonzero one-marker generators 207
+Simultaneous contraction identities 1281
+Top derivatives with a common nonzero ratio 10

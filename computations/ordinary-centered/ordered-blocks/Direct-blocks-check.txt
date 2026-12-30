@@ -1,0 +1,3 @@
+Small-variable coverage tests and exact matches (93528, 32)
+Core omission tests and exact matches (1157324, 120)
+Parameter checks 125
