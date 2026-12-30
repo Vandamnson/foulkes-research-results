@@ -1,0 +1,2 @@
+shapes, with c>1, with ties 20070 10407 2976
+marker labels, with even j, N=2, >=2 parts above c 76894 38391 712 5785
