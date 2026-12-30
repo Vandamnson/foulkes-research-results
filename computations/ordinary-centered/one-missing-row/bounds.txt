@@ -1,0 +1,4 @@
+degree and support bounds 188853
+ordered totals and truncation 3694965
+two-slot assignment counts 28798
+two-slot colorings 3352120

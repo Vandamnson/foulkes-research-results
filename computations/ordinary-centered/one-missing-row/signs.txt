@@ -1,0 +1,3 @@
+Labelled three-site/two-site sign comparisons 4360 profiles 109
+Full rank of one-marker equations over F_1009 for B=1,...,160
+Coordinate-square independence J=5,...,69
