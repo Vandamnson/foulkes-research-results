@@ -1,0 +1,10 @@
+b = 10 columns = 12 split rank = 0 combined rank = 10
+b = 12 columns = 21 split rank = 0 combined rank = 19
+b = 14 columns = 34 split rank = 1 combined rank = 32
+b = 16 columns = 55 split rank = 7 combined rank = 53
+b = 18 columns = 88 split rank = 24 combined rank = 86
+b = 20 columns = 137 split rank = 55 combined rank = 135
+b = 22 columns = 210 split rank = 106 combined rank = 208
+b = 24 columns = 320 split rank = 189 combined rank = 318
+b = 26 columns = 478 split rank = 317 combined rank = 476
+b = 28 columns = 708 split rank = 512 combined rank = 706

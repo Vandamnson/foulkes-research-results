@@ -1,0 +1,2 @@
+b = 6 monomials in K = 1860 fourfold tests = 55
+control ((1, 2), (1, 2), (1, 3), (2, 4), (3, 5), (4, 5)) pairing = 20160
