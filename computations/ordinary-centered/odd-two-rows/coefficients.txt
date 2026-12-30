@@ -1,0 +1,5 @@
+a s L test terms-with-0-1-2-old-distinguished-sites
+9 5 3 direct 2 36 72
+9 5 3 direct 2 36 72
+17 4 3 mixed 2 68 272
+19 4 3 mixed 2 76 342

@@ -1,0 +1,6 @@
+admissible numerical triples 81447
+admissible shape intervals 2825298
+boundary family 390
+direct 707403
+mixed 40030
+one-site 7935793

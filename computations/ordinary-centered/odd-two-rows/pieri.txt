@@ -1,0 +1,2 @@
+horizontal strips 38270 sharp 9086
+integer counts in (5) 2230013 sharp 133229
