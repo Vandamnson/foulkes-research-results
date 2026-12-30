@@ -1,0 +1,7 @@
+i,xs,r,H 26 (3, 3) 2 1 image/source 4 4 pair relations 0 positive blocks 4 columns 16
+i,xs,r,H 36 (3, 4, 4) 2 1 image/source 17 17 pair relations 0 positive blocks 7 columns 106
+i,xs,r,H 40 (4, 4) 2 2 image/source 5 6 pair relations 1 positive blocks 4 columns 24
+i,xs,r,H 47 (4, 4, 4) 2 2 image/source 15 18 pair relations 3 positive blocks 8 columns 114
+i,xs,r,H 47 (4, 4, 5) 3 2 image/source 16 16 pair relations 0 positive blocks 23 columns 318
+i,xs,r,H 54 (4, 4, 4) 3 3 image/source 18 21 pair relations 3 positive blocks 26 columns 504
+Total positive blocks, columns and pair relations 72 1082 7

@@ -1,0 +1,6 @@
+A 126517
+B 162230
+C 162897
+past midpoint 1610
+small 48394
+total 6075

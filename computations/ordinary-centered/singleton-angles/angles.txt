@@ -1,0 +1,15 @@
+Two-position highest-string norm equalities checked: 3300
+Exact binomial estimates at the two endpoints 4256
+i=40, power=3, x=(3, 4, 5), mu=(40, 8, 1): individual ranks [1, 2, 2], combined 5/5, mixed terms 3, largest arithmetic bound 89/109668
+i=40, power=3, x=(4, 4, 5), mu=(40, 7, 2, 1): individual ranks [1, 1, 2], combined 4/4, mixed terms 3, largest arithmetic bound 89/109668
+i=40, power=4, x=(4, 4, 4, 4), mu=(40, 10, 2): individual ranks [3, 3, 3, 3], combined 12/12, mixed terms 6, largest arithmetic bound 1/91390
+i=40, power=4, x=(4, 4, 4, 4), mu=(41, 11): individual ranks [3, 3, 3, 3], combined 12/12, mixed terms 12, largest arithmetic bound 3/7030
+i=48, power=4, x=(4, 5, 5, 6), mu=(49, 15): individual ranks [3, 4, 4, 4], combined 15/15, mixed terms 12, largest arithmetic bound 978/511313
+i=40, power=4, x=(5, 5, 5, 5), mu=(41, 14, 1): individual ranks [11, 11, 11, 11], combined 44/44, mixed terms 12, largest arithmetic bound 17/9139
+Independent choice of transfer power and candidate count:
+i=40, power=3, x=(3, 3, 3, 3), mu=(41, 8): individual ranks [3, 3, 3, 3], combined 12/12, mixed terms 12, largest arithmetic bound 1/247
+i=40, power=4, x=(4, 4, 4), mu=(40, 7, 1): individual ranks [1, 1, 1], combined 3/3, mixed terms 3, largest arithmetic bound 1/91390
+i=42, power=4, x=(4, 5, 6), mu=(43, 10): individual ranks [2, 3, 3], combined 8/8, mixed terms 6, largest arithmetic bound 426/144115
+i=32, power=3, x=(4, 5, 6), mu=(32, 11, 1): individual ranks [2, 2, 2], combined 6/6, mixed terms 3, largest arithmetic bound 1/252
+Negative control, dropping H restriction:
+i=40, power=3, x=(3, 3, 3), mu=(43, 3): individual ranks [4, 4, 4], combined 9/12, mixed terms 12, largest arithmetic bound 99/65
