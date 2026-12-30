@@ -1,0 +1,5 @@
+Primary keys matched 15860
+Split keys, new sizes at or above T, shared secondary sizes 11248 9310 426
+Monotonicity tests 63840
+Width checks 50000
+Incidence estimates 189
