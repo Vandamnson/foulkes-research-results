@@ -1,0 +1,5 @@
+order 12 test 1 coefficients {'exchange': Fraction(2, 1), 'regular': Fraction(-2, 1), 'triple': Fraction(-2, 1)} terms killed by earlier profiles 0
+order 12 test 2 coefficients {'exchange': Fraction(6, 1), 'regular': Fraction(6, 1), 'triple': Fraction(-2, 1)} terms killed by earlier profiles 0
+order 14 test 1 coefficients {'exchange': Fraction(2, 1), 'regular': Fraction(-2, 1), 'triple': Fraction(-2, 1)} terms killed by earlier profiles 0
+order 14 test 2 coefficients {'exchange': Fraction(6, 1), 'regular': Fraction(6, 1), 'triple': Fraction(-2, 1)} terms killed by earlier profiles 0
+order 13 test 3 coefficients {'cubic': Fraction(1, 1), 'regular': Fraction(1, 1), 'single': Fraction(2, 1), 'vacant': Fraction(2, 1)} terms killed by earlier profiles 11

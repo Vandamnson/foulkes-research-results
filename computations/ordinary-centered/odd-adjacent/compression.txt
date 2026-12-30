@@ -1,0 +1,7 @@
+n = 2 tested diagonal entries 77
+n = 3 tested diagonal entries 280
+n = 4 tested diagonal entries 819
+n = 5 tested diagonal entries 2072
+n = 9 tested diagonal entries 2706
+n = 11 tested diagonal entries 5720
+binary operator [[2, 0, 0, 0, 0, 0], [0, 1, 0, 2, 0, 0], [0, 0, 0, 0, 1, 0], [0, 1, 0, 0, 0, 0], [0, 0, 2, 0, 1, 0], [0, 0, 0, 0, 0, 2]]

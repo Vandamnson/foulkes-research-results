@@ -1,0 +1,6 @@
+d = 2 excess-two value -1 excess-one value -2 zero exterior sums 12
+d = 4 excess-two value 4 excess-one value 12 zero exterior sums 30
+d = 6 excess-two value -36 excess-one value -144 zero exterior sums 56
+d = 8 excess-two value 576 excess-one value 2880 zero exterior sums 90
+d = 10 excess-two value -14400 excess-one value -86400 zero exterior sums 132
+d = 12 excess-two value 518400 excess-one value 3628800 zero exterior sums 182

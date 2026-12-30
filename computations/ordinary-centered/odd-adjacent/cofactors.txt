@@ -1,0 +1,2 @@
+a = 10 all four products agree and are nonzero
+a = 12 all four products agree and are nonzero

@@ -1,0 +1,20 @@
+q 3 support 5 more than q False order 11 occupied 11 discarded 19
+q 3 support 5 more than q True order 12 occupied 13 discarded 35
+q 3 support 6 more than q False order 12 occupied 12 discarded 11
+q 3 support 6 more than q True order 12 occupied 12 discarded 11
+q 3 support 7 more than q False order 13 occupied 13 discarded 19
+q 3 support 7 more than q True order 14 occupied 15 discarded 35
+q 3 support 8 more than q False order 14 occupied 14 discarded 11
+q 2 support 2 more than q False order 7 occupied 7 discarded 11
+q 2 support 3 more than q False order 8 occupied 8 discarded 19
+q 2 support 3 more than q True order 9 occupied 10 discarded 35
+q 2 support 4 more than q False order 9 occupied 9 discarded 11
+q 2 support 4 more than q True order 9 occupied 9 discarded 11
+q 2 support 5 more than q False order 10 occupied 10 discarded 19
+q 2 support 6 more than q False order 11 occupied 11 discarded 11
+q 2 support 7 more than q False order 12 occupied 12 discarded 19
+q 2 support 8 more than q False order 13 occupied 13 discarded 11
+q 2 support 9 more than q False order 14 occupied 14 discarded 19
+q 2 support 10 more than q False order 15 occupied 15 discarded 11
+q 2 support 11 more than q False order 16 occupied 16 discarded 19
+permitted maximizing triples 33 parameter choices for the graphs 19
