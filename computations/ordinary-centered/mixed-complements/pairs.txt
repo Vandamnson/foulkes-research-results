@@ -1,0 +1,3 @@
+pair groups 10672 pure odd exceptions 78 weighted comparisons 75
+source constants and binomial bounds through gap 1000
+uniform weight comparisons satisfying the atom cap 207
