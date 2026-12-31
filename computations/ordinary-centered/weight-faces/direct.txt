@@ -1,0 +1,2 @@
+Schur and sorted support checks {'binary exterior family': 18, 'complement comparisons': 30917, 'complement equality prices': 39, 'original comparisons': 114091, 'original equality prices': 63, 'positive source shapes': 217}
+Direct original Newton inclusion checks 8960

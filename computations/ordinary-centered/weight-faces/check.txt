@@ -1,0 +1,4 @@
+Section 4 incidences and both modifications 200343
+Section 5 initial odd prefix constructions 1128
+Section 5 pure odd direct support comparisons 110399
+Section 3 local constructions {'first even': 30476, 'first odd': 65640, 'one fresh repair': 219, 'one lower even': 10, 'second exception': 3, 'two fresh repair': 281}
