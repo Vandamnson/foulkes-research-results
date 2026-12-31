@@ -1,0 +1,4 @@
+i j tail 22 21 (34, 34) selected 11 22 full mixed 430904 521770
+i j tail 24 23 (37, 37) selected 10 20 full mixed 1084453 1303895
+i j tail 24 23 (38, 36) selected 32 64 full mixed 3256918 3900978
+i j tail 28 25 (42, 42) selected 11 54 full mixed 5246877 8786716

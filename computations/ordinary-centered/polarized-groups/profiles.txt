@@ -1,0 +1,6 @@
+extended False j 3 joint dimension surplus 5
+extended False j 50 joint dimension surplus 48467410615025936013782474172
+Verified 48 families
+extended True j 4 joint dimension surplus 28997892
+extended True j 20 joint dimension surplus 144357311416139781960
+Verified 17 families
