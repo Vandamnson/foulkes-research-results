@@ -1,0 +1,7 @@
+Completed n, k = 1 2
+Completed n, k = 2 2
+Completed n, k = 2 3
+Completed n, k = 3 2
+Example N = 0 [(1, 1), (1, 2)]
+Example N = 2 [(1, 1), (2, 2), (5, 5), (10, 11)]
+{'exterior positive': 106, 'exterior zero': 72, 'full ordinary alternant pairs': 22, 'padded coefficient pairs': 494, 'persistence comparisons': 452}

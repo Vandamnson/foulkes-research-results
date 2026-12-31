@@ -1,0 +1,7 @@
+Height 3 complete
+Height 4 complete
+Height 5 complete
+Height 6 complete
+Ordinary coefficient pairs 3706
+Minimum prices and all leading coefficients 7010
+{'binary': 152, 'cap cancellation': 170, 'hook': 22, 'strict band': 6666}
