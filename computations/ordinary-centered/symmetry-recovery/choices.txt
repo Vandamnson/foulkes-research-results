@@ -1,0 +1,3 @@
+Repeated values 288 largest rank ratio 779/375 smallest surplus in units v/h 922595/10510002
+Distinct values 480 profiles
+Uniform exponent and overlap checks passed

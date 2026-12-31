@@ -1,0 +1,9 @@
+valuation n 5 permutations 120 optimal 8 least order off block 12
+valuation n 6 permutations 720 optimal 8 least order off block 12
+valuation n 7 permutations 5040 optimal 8 least order off block 12
+valuation n 8 permutations 40320 optimal 8 least order off block 12
+full projection matrix n 5 p 2 rank 120 mod 1000003
+full projection matrix n 5 p 3 rank 120 mod 1000003
+full projection matrix n 6 p 2 rank 720 mod 1000003
+full projection matrix n 6 p 3 rank 720 mod 1000003
+full projection matrix n 6 p 4 rank 720 mod 1000003

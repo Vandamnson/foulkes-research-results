@@ -1,0 +1,3 @@
+n 6 J 1440 u 110106 uniform degree 36702 input 6 lemma bound relative to input 2881/2880 symmetric 34363478394 alternating 34307348801
+n 10 J 100 u 75030 uniform degree 15006 input 70 lemma bound relative to input 271375146507/107699200 symmetric 11505649635146903816006 alternating 11457449673179854818732
+quadratic correction cases 34 character comparisons 388
