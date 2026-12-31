@@ -1,0 +1,25 @@
+Outer degree 1 labels checked 1
+Outer degree 2 labels checked 2
+Outer degree 3 labels checked 4
+Outer degree 4 labels checked 7
+Outer degree 5 labels checked 11
+Outer degree 6 labels checked 18
+Outer degree 7 labels checked 28
+Outer degree 8 labels checked 43
+Outer degree 9 labels checked 62
+Outer degree 10 labels checked 92
+Outer degree 11 labels checked 130
+Outer degree 12 labels checked 186
+Outer degree 13 labels checked 255
+Total 839 including 232 with leading row m+2.
+Also checked by direct weight expansion in ranks 1..4: 395
+Zeros: [(5, 4), (11, 10), (17, 16)]
+P_0(h, k) h = 2 k = 2..h [1]
+P_0(h, k) h = 3 k = 2..h [1, 1]
+P_0(h, k) h = 4 k = 2..h [1, 1, 1]
+P_0(h, k) h = 5 k = 2..h [1, 1, 1, 1]
+P_0(h, k) h = 6 k = 2..h [1, 1, 1, 1, 1]
+P_1(h, k, 1^q), pair (2, 2) q = 0..h+k-1 [1, 2, 1, 2]
+P_1(h, k, 1^q), pair (3, 2) q = 0..h+k-1 [2, 4, 6, 5, 4]
+P_1(h, k, 1^q), pair (3, 3) q = 0..h+k-1 [2, 4, 6, 8, 6, 5]
+PASS

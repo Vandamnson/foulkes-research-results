@@ -1,0 +1,23 @@
+(6, 6, 6) even 265 odd 264 difference 1
+(6, 6, 4, 2) even 1759 odd 1758 difference 1
+(7, 6, 6, 2) even 4617 odd 4616 difference 1
+(8, 8, 6, 2) even 8273 odd 8271 difference 2
+Exact radial polynomials for 18 starting pairs and 184 append operations.
+Binary contractions: 1012 through order 14
+Alternant polynomials agree in ranks 1 through 5.
+m 2 labels 1 zeros 1
+m 3 labels 1 zeros 1
+m 4 labels 3 zeros 2
+m 5 labels 3 zeros 2
+m 6 labels 7 zeros 2
+m 7 labels 8 zeros 2
+m 8 labels 15 zeros 2
+m 9 labels 18 zeros 2
+m 10 labels 30 zeros 2
+m 11 labels 37 zeros 2
+m 12 labels 58 zeros 2
+m 13 labels 71 zeros 2
+m 14 labels 105 zeros 2
+m 15 labels 131 zeros 2
+Total labels 488 zeros 26
+PASS
