@@ -1,0 +1,6 @@
+Rank 2 orbital Taylor comparisons through degree 8 36 GT weights 102
+Rank 3 orbital Taylor comparisons through degree 8 48 GT weights 420
+Rank 4 orbital Taylor comparisons through degree 8 54 GT weights 1323
+Rank 5 orbital Taylor comparisons through degree 8 57 GT weights 3426
+Parameter tests 8649 plus onset estimates for s=40 through 1000
+Beyond square-root bound, symmetric and exterior examples [270, 181]
