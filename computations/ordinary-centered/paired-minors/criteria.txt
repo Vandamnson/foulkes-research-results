@@ -1,0 +1,2 @@
+coverage {'3 groups': 3986, '4 groups': 63, 'cyclic': 207164, 'dense': 14597} total 225810
+cyclic sizes checked 3775
