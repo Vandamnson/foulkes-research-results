@@ -1,0 +1,10 @@
+Columns / multiplicities at offsets 0, 2, 4
+() (1, 1, 1)
+(1,) (0, 1, 1)
+(2,) (0, 2, 1)
+(1, 1) (1, 2, 2)
+(2, 1) (1, 6, 4)
+(2, 2) (2, 8, 5)
+Single heights 3..10, offset 0: [1, 1, 1, 2, 2, 2, 3, 3]
+Positive for both requested labels for every |tau| <= 7: 90 checks.
+PASS

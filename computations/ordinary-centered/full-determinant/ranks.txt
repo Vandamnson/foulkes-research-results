@@ -1,0 +1,8 @@
+a 3 shape (8, 4) weight dimension 4 source 1 rank 0 kernel 1
+a 5 shape (22, 6, 2) weight dimension 63 source 6 rank 6 kernel 0
+a 5 shape (12, 12, 6) weight dimension 1309 source 5 rank 4 kernel 1
+a 2 height at most 2 {'shapes': 4}
+a 3 height at most 3 {'positive kernel': 1, 'shapes': 19}
+a 4 height at most 3 {'positive kernel': 1, 'shapes': 44}
+a 5 height at most 2 {'positive kernel': 2, 'shapes': 16}
+a 6 height at most 2 {'positive kernel': 4, 'shapes': 22}

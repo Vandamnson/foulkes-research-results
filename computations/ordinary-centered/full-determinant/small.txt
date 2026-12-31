@@ -1,0 +1,16 @@
+a 1 gap 1 {'eligible': 1, 'positive source': 1, 'strict': 0}
+a 1 gap 2 {'eligible': 1, 'positive source': 1, 'strict': 0}
+a 1 gap 3 {'eligible': 1, 'positive source': 1, 'strict': 0}
+a 2 gap 1 {'eligible': 3, 'positive source': 1, 'strict': 0}
+a 2 gap 2 {'eligible': 2, 'positive source': 1, 'strict': 0}
+a 2 gap 3 {'eligible': 1, 'positive source': 0, 'strict': 0}
+a 3 gap 1 {'eligible': 7, 'positive source': 3, 'strict': 0}
+a 3 gap 2 {'eligible': 3, 'positive source': 1, 'strict': 0}
+a 3 gap 3 {'eligible': 1, 'positive source': 1, 'strict': 0}
+a 4 gap 1 {'eligible': 14, 'positive source': 2, 'strict': 4}
+a 4 gap 2 {'eligible': 5, 'positive source': 1, 'strict': 2}
+a 4 gap 3 {'eligible': 1, 'positive source': 0, 'strict': 1}
+a 5 gap 1 {'eligible': 28, 'positive source': 6, 'strict': 10}
+a 5 gap 2 {'eligible': 7, 'positive source': 1, 'strict': 3}
+a 5 gap 3 {'eligible': 1, 'positive source': 1, 'strict': 0}
+total {'eligible': 76, 'positive source': 21, 'strict': 20}

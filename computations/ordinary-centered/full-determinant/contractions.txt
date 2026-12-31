@@ -1,0 +1,13 @@
+Pairs (1,1) linear coefficient, (1,2), (2,2): -5184 576 96
+Offset 2: (-1, 12, -6)
+Offset 4: (-2, 72, 96)
+Height 3 value 576
+Height 4 value -51840
+Height 5 value -5760
+Height 6 value 46448640
+Height 7 value 829440
+Height 8 value -104509440000
+Height 9 value -522547200
+Height 10 value 496628858880000
+Height 11 value 936404582400
+PASS

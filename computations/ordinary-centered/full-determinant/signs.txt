@@ -1,0 +1,7 @@
+a 2 q 4 tested 6 nonzero 6
+a 2 q 5 tested 45 nonzero 45
+a 3 q 5 tested 35 nonzero 35
+a 3 q 6 tested 680 nonzero 680
+a 3 q 7 tested 7770 nonzero 7770
+a 4 q 6 tested 15 nonzero 15
+a 4 q 7 tested 5985 nonzero 5985
