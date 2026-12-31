@@ -1,0 +1,4 @@
+allocation cases 400 summands 346875 including all m 10056425
+weight and cost tests 766
+last branching tests 30097 nonzero 4553 nonzero with larger tail 2438
+disagreements below the required first part 4678

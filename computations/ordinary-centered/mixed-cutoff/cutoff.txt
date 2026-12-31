@@ -1,0 +1,3 @@
+formal commutator entries 97184
+local inequality eigenvalue pairs 909000
+signed flag bounds 1862 strict 1862 both signs 1710

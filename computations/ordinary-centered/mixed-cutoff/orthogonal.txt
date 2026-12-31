@@ -1,0 +1,6 @@
+C 3 checked 3365 max 106 outside range (c,t,z,h,j,left,right) (2, 0, 0, 2, 0, 0, 1)
+C 4 checked 3365 max 911 outside range (c,t,z,h,j,left,right) (2, 0, 0, 2, 0, 0, 2)
+C 5 checked 3365 max 1191 outside range (c,t,z,h,j,left,right) (2, 0, 0, 2, 0, 0, 2)
+C 6 checked 3365 max 1235 outside range (c,t,z,h,j,left,right) (2, 0, 0, 2, 0, 0, 2)
+C 7 checked 3365 max 1235 outside range (c,t,z,h,j,left,right) (2, 0, 0, 2, 0, 0, 2)
+total 16825 zeros 1727
