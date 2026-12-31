@@ -1,0 +1,22 @@
+finished 2 2 1
+finished 2 3 2
+finished 2 4 3
+finished 2 5 4
+finished 3 2 8
+finished 3 3 13
+finished 3 4 20
+finished 3 5 28
+finished 4 2 38
+finished 4 3 56
+finished 4 4 81
+finished 4 5 112
+finished 5 2 134
+finished 5 3 179
+larger remainder 5 4 (8, 6, 4, 2, 0) 2
+finished 5 4 250
+finished 5 5 343
+finished 6 2 373
+finished 6 3 429
+finished 6 4 508
+finished 7 2 555
+{'above one': 3, 'indicator k=0 parity=0': 11, 'indicator k=0 parity=1': 0, 'indicator k=1 parity=0': 13, 'indicator k=1 parity=1': 6, 'k at most one': 430, 'positive': 77, 'tested': 555}

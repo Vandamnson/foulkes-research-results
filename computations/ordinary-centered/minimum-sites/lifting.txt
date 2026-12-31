@@ -1,0 +1,2 @@
+counterexample 0 1
+{'intact images': 514, 'low-site bounds': 1214, 'positive above cap': 341, 'singleton improvement': 167}

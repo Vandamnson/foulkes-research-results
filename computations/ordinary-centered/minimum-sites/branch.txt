@@ -1,0 +1,23 @@
+(2, 4, 2) {'tested': 5, 'nonzero': 3, 'positive_error': 1, 'positive_both': 0, 'cancellation': 0, 'strict_upper': 0}
+(3, 4, 3) {'tested': 19, 'nonzero': 9, 'positive_error': 2, 'positive_both': 0, 'cancellation': 1, 'strict_upper': 2}
+(4, 3, 4) {'tested': 34, 'nonzero': 12, 'positive_error': 3, 'positive_both': 0, 'cancellation': 7, 'strict_upper': 3}
+(4, 4, 4) {'tested': 64, 'nonzero': 28, 'positive_error': 8, 'positive_both': 1, 'cancellation': 8, 'strict_upper': 9}
+(4, 5, 4) {'tested': 108, 'nonzero': 60, 'positive_error': 12, 'positive_both': 1, 'cancellation': 15, 'strict_upper': 15}
+(5, 3, 5) {'tested': 84, 'nonzero': 28, 'positive_error': 9, 'positive_both': 0, 'cancellation': 20, 'strict_upper': 15}
+example: 5 4 (10, 7, 3, 0, 0) coefficient 2 summands [0, 0, 0, 1, 2, -1] upper error 3
+(5, 4, 5) {'tested': 192, 'nonzero': 95, 'positive_error': 37, 'positive_both': 6, 'cancellation': 36, 'strict_upper': 48}
+example: 5 5 (12, 9, 4, 0) coefficient 5 summands [0, 0, 0, 2, 5, -2] upper error 7
+(5, 5, 4) {'tested': 185, 'nonzero': 151, 'positive_error': 51, 'positive_both': 12, 'cancellation': 45, 'strict_upper': 53}
+example: 5 6 (16, 13, 1, 0) coefficient 3 summands [0, 0, 0, 1, 3, -1] upper error 5
+(5, 6, 4) {'tested': 297, 'nonzero': 258, 'positive_error': 71, 'positive_both': 20, 'cancellation': 75, 'strict_upper': 78}
+example: 6 5 (15, 12, 3, 0) coefficient 9 summands [0, 0, 0, 1, 3, 7, -2] upper error 30
+(6, 5, 4) {'tested': 297, 'nonzero': 275, 'positive_error': 101, 'positive_both': 29, 'cancellation': 100, 'strict_upper': 100}
+example: 6 6 (19, 15, 2, 0) coefficient 10 summands [0, 0, 0, 0, 4, 9, -3] upper error 20
+(6, 6, 4) {'tested': 478, 'nonzero': 457, 'positive_error': 151, 'positive_both': 51, 'cancellation': 151, 'strict_upper': 143}
+example: 7 6 (22, 18, 2) coefficient 23 summands [0, 0, 0, 0, 2, 13, 13, -5] upper error 78
+(7, 6, 3) {'tested': 169, 'nonzero': 163, 'positive_error': 41, 'positive_both': 13, 'cancellation': 41, 'strict_upper': 41}
+example: 7 7 (26, 22, 1) coefficient 15 summands [0, 0, 0, 0, 1, 7, 10, -3] upper error 57
+(7, 7, 3) {'tested': 225, 'nonzero': 220, 'positive_error': 49, 'positive_both': 18, 'cancellation': 48, 'strict_upper': 48}
+example: 8 7 (31, 25, 0) coefficient 9 summands [0, 0, 0, 0, 0, 2, 4, 7, -4] upper error 10
+(8, 7, 3) {'tested': 290, 'nonzero': 285, 'positive_error': 65, 'positive_both': 25, 'cancellation': 65, 'strict_upper': 63}
+total {'tested': 2447, 'nonzero': 2044, 'positive_error': 601, 'cancellation': 612, 'strict_upper': 618, 'positive_both': 176}

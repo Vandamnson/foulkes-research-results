@@ -1,0 +1,5 @@
+minimum-degree splitting through rank 3 {'tested': 1704, 'positive': 812}
+minimum-degree splitting through rank 4 {'tested': 3176, 'positive': 1105}
+minimum-degree splitting through rank 5 {'tested': 3835, 'positive': 1129}
+exterior remainders (2, 32, 8) {'tested': 840, 'nonzero R1': 252, 'nonzero R2': 137, 'nonzero R3': 13}
+exterior remainders (3, 18, 7) {'tested': 876, 'nonzero R1': 280, 'nonzero R2': 105}

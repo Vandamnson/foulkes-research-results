@@ -1,0 +1,16 @@
+n 4 maximum 1
+n 5 maximum 1
+n 6 maximum 2
+n 7 maximum 2
+n 8 maximum 2
+n 9 maximum 2
+n 10 maximum 3
+n 11 maximum 3
+n 12 maximum 3
+n 13 maximum 3
+n 14 maximum 3
+n 15 maximum 4
+n 16 maximum 4
+n 17 maximum 4
+width tests, shapes, direct 147 36447 45
+witnesses through n=1000 4977

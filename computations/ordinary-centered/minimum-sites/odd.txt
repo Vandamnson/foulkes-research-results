@@ -1,0 +1,1 @@
+through n = 29 {'strip coefficients': 54570, 'sharp maxima': 454, 'admissible shapes': 54254}
