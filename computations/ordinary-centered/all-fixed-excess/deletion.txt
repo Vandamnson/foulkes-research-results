@@ -1,0 +1,2 @@
+symmetric [('branch', 3015), ('coefficient', 1029), ('e positive', 435), ('multiple', 347), ('strict', 973)]
+alternating [('branch', 3310), ('coefficient', 1180), ('e positive', 261), ('multiple', 465), ('strict', 1100)]

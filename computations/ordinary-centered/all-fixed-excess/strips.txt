@@ -1,0 +1,6 @@
+Jacobi-Trudi checks 10218
+skew diagrams 4428 coefficients 21574 strict 16297
+shifted LR coefficients 17555 strict 1090
+external character trivial products 530 positive inputs 10774 strict 9355 full-length failures 1323
+external character sign products 530 positive inputs 9892 strict 8526 full-length failures 1849
+two-strip refactorings 286340 extra final row 169850 repeated outputs 1498

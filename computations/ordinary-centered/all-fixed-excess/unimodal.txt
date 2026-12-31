@@ -1,0 +1,6 @@
+k 1 polynomials 525 tests 1519 strict 0 tight hypothesis 540 multiple 0 outside failures 2198
+k 2 polynomials 4060 tests 30431 strict 13385 tight hypothesis 8748 multiple 10677 outside failures 6064
+k 3 polynomials 11242 tests 92562 strict 45895 tight hypothesis 26133 multiple 37438 outside failures 5927
+k 4 polynomials 17833 tests 149397 strict 73474 tight hypothesis 42093 multiple 61861 outside failures 3560
+k 5 polynomials 21875 tests 183992 strict 88747 tight hypothesis 51790 multiple 76317 outside failures 1778
+sharp bound examples 960

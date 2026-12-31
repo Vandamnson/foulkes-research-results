@@ -1,0 +1,4 @@
+Homogeneous cochains {'all': 1518, 'd>0': 96, 'i=j+1,d>0': 9, 'i=j,d>0': 87, 'positive': 126}
+Quotient upper bound {'all': 864, 'only d=0': 37, 'only d>0': 41, 'positive': 83, 'strict': 94}
+Smaller ranks, exceptions to factor one 5
+One extra site {'J < L': 0, 'all': 92, 'equality positive': 6, 'positive lower': 18, 'strict positive': 12}
