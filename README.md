@@ -4,6 +4,8 @@ This repository collects Lean proofs and exact computations comparing the multip
 
 ## Research drafts on ordinary multiplicities
 
+[A quarter-area bound beyond column a + 2](computations/ordinary-centered/mixed-quarter/Proof.md) proposes the ordinary inequality for $\lambda_2\le a+\sqrt a/\log^3(2a)$ and $\sum_{i\ge2}(\lambda_i-a-2)_+\le(1/4-\varepsilon)a$, at every gap, height and parity for fixed $0<\varepsilon<1/4$ and sufficiently large $a$. See the [checks](computations/ordinary-centered/mixed-quarter/README.md) and [internal review](computations/ordinary-centered/mixed-quarter/REVIEW.md). Independent review is pending. The unrestricted conjecture remains open.
+
 [A single area bound beyond column a + 2](computations/ordinary-centered/mixed-reserves/Proof.md) proposes the ordinary inequality at every gap, height and parity for sufficiently large $a$ with $\sum_{i\ge2}(\lambda_i-a-2)_+\le10^{-10}a^{2/3}$. It combines simultaneous transfers with a cyclic order for successive branching. See the [checks](computations/ordinary-centered/mixed-reserves/README.md) and [internal review](computations/ordinary-centered/mixed-reserves/REVIEW.md). Independent review is pending. The unrestricted conjecture remains open.
 
 [Paired minors for an even outer degree](computations/ordinary-centered/paired-minors/Proof.md) proposes the ordinary comparison for $\lambda_1=b+2$ with $b$ even, whenever $a\le b/2$ or $b-a\ge23$. It uses paired determinants and conditional expectation. See the [checks](computations/ordinary-centered/paired-minors/README.md) and [internal review](computations/ordinary-centered/paired-minors/REVIEW.md). Independent review is pending. The unrestricted conjecture remains open.

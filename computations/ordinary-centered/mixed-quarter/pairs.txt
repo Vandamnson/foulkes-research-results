@@ -1,0 +1,3 @@
+floor 1 gap 1 {'larger multiplicities': 0, 'positive sources': 62, 'shapes': 75, 'strict positive': 62}
+floor 2 gap 1 {'larger multiplicities': 268, 'positive sources': 396, 'shapes': 555, 'strict positive': 396, 'using sharper estimate': 45}
+floor 2 gap 2 {'larger multiplicities': 0, 'positive sources': 79, 'shapes': 157, 'strict positive': 79, 'using sharper estimate': 13}

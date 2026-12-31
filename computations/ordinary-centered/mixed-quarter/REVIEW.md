@@ -1,0 +1,10 @@
+# Internal review of the quarter-area comparison
+
+31 December 2026. The draft was checked in separate Codex readings. The earlier results cited in §1 are inputs. Independent mathematical review and formal verification are pending.
+
+* At minimum degree zero the cross-block substitutions act by adding multiples of the distinguished exterior generator. Localization is injective even with the remaining groups as coefficients. Projecting removes one direct summand before transposition. The missing degree-one terms are needed in the odd case to bound the total rank by (5).
+* For (9), first extract the two remaining labels in the Laurent character. The bounds on the first binary coordinate use only ordinary polynomial factors in the trailing alphabets. The two Pieri bounds survive the alternating products. On restricting to the orthogonal group, the reflection on the torus fixed line distinguishes even from odd determinant powers.
+* In (14) the test for a relevant low label is now given explicitly in terms of a high factor and the final label. This avoids relying on the low character before the extraction rule has been established. It permits (9) for all the coefficients used in (20). The dimension and error estimates leave a fixed margin proportional to $\varepsilon$ in the cutoff lemma.
+* The one-row construction groups the extra unmarked linear positions into blocks whose summands are disjoint from all other choices. Both versions of (17) preserve the paired alphabets in the symmetric powers, and record the choices used in producing two copies. Rule (19) requires a reserve at least as large as the first part of the tail. It does not require the entire size of the tail.
+
+The reviewer reproduced the four [transcripts](README.md) and checked Pieri interlacing and the strip bounds separately. The tests in §10 include examples beyond the previous two-row cutoff. No unresolved defect was identified in the stated range. The dependence of the onset on $\varepsilon$ remains qualitative.

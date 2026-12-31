@@ -1,0 +1,13 @@
+floor 1 cap 3 {'nonzero': 545, 'tests': 1061}
+floor 1 cap 4 {'nonzero': 597, 'tests': 1061}
+floor 1 cap 5 {'nonzero': 597, 'tests': 1061}
+floor 1 cap 6 {'nonzero': 597, 'tests': 1061}
+floor 1 total {'nonzero': 2336, 'tests': 4244}
+outside cutoff (cap,c,t,nu,eta,direct,reduced) (3, 3, 0, (0, 0), (2, 0), 0, 1)
+floor 2 cap 3 {'added': 288, 'added nonzero': 279, 'both tails': 180, 'nonzero': 4426, 'tests': 5255}
+floor 2 cap 4 {'added': 288, 'added nonzero': 283, 'both tails': 180, 'nonzero': 4607, 'tests': 5255}
+floor 2 cap 5 {'added': 288, 'added nonzero': 283, 'both tails': 180, 'nonzero': 4607, 'tests': 5255}
+floor 2 cap 6 {'added': 288, 'added nonzero': 283, 'both tails': 180, 'nonzero': 4607, 'tests': 5255}
+floor 2 cap 7 {'added': 288, 'added nonzero': 283, 'both tails': 180, 'nonzero': 4607, 'tests': 5255}
+floor 2 total {'added': 1440, 'added nonzero': 1411, 'both tails': 900, 'nonzero': 22854, 'tests': 26275}
+outside cutoff (cap,c,t,nu,eta,direct,reduced) (3, 2, 1, (0, 0), (1, 0), -1, 0)
