@@ -1,0 +1,28 @@
+Newton recursion agrees with all weight tables through degree 12.
+Invariant calculation in lexicographic permutation order
+signs (1, -1, -1, 1, 1, -1)
+n = 4 weights (25, 21, 21, 16, 18, 16) multiplicity 1
+n = 6 weights (103, 93, 93, 80, 82, 78) multiplicity 1
+ r  s  L-j   j   M(j)  M(j-4)  M(j-6)  M(j-10)   q(j)
+ 6  0    0   8      3       1       1        0      1
+ 0  3    0   5      1       0       0        0      1
+ 2  2    0   6      2       1       0        0      1
+ 4  1    0   7      1       0       0        0      1
+ 5  2    0  10      2       1       0        0      1
+ 7  1    0  11      3       1       1        0      1
+ 1  4    0   8      1       0       0        0      1
+ 9  0    0  12      1       0       0        0      1
+ 3  3    0   9      3       1       1        0      1
+ 1  1    0   3      0       0       0        0      0
+ 3  0    0   4      0       0       0        0      0
+ 3  0    1   3      1       0       0        0      1
+ 1  4    1   7      1       0       0        0      1
+ 2  5    1  10      2       1       0        0      1
+ 0  9    3  12      1       0       0        0      1
+Example b = 4, lambda = (12,0,0), d_0 = 9, T_2, T_14, T_26 (1, 9, 18)
+Regression for b = 3,...,12 and b+c+12 <= 64
+initial shapes 605
+last overall shortfalls 344
+last parity shortfalls 662
+past parity cutoff 23462
+steps 26475

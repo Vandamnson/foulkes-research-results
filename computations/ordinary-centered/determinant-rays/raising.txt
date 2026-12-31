@@ -1,0 +1,17 @@
+Degree 4 invariant dimension 1
+Degree 6 invariant dimension 1
+r s gap 6 0 0 multiplicities [3, 1, 1, 0] numerator 1
+r s gap 0 3 0 multiplicities [1, 0, 0, 0] numerator 1
+r s gap 2 2 0 multiplicities [2, 1, 0, 0] numerator 1
+r s gap 4 1 0 multiplicities [1, 0, 0, 0] numerator 1
+r s gap 5 2 0 multiplicities [2, 1, 0, 0] numerator 1
+r s gap 7 1 0 multiplicities [3, 1, 1, 0] numerator 1
+r s gap 1 4 0 multiplicities [1, 0, 0, 0] numerator 1
+r s gap 9 0 0 multiplicities [1, 0, 0, 0] numerator 1
+r s gap 3 3 0 multiplicities [3, 1, 1, 0] numerator 1
+r s gap 1 1 0 multiplicities [0, 0, 0, 0] numerator 0
+r s gap 3 0 0 multiplicities [0, 0, 0, 0] numerator 0
+r s gap 3 0 1 multiplicities [1, 0, 0, 0] numerator 1
+r s gap 1 4 1 multiplicities [1, 0, 0, 0] numerator 1
+r s gap 2 5 1 multiplicities [2, 1, 0, 0] numerator 1
+r s gap 0 9 3 multiplicities [1, 0, 0, 0] numerator 1
