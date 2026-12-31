@@ -1,0 +1,5 @@
+disjoint skew tests 26191 positive 10768
+differences for P below first part 5568 example [((2, 2, 1), (1, 1, 0), (2, 1, 0), 1, 2)]
+first branching on present labels 1860
+combined products 11255 retained nonzero 4797 strict lower bounds 1210 maximum retained 5
+three high factors and a final factor 16808 positive 9361 strict 8429 multiple marked paths 7676 maximum retained 340

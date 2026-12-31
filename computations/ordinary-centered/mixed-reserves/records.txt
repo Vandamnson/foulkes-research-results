@@ -1,0 +1,4 @@
+gap 2 low pairs through C=480 480
+gap 2 profiles 240 transferred 720 splits 12512 rotations 157 later gaps 120
+gap 1 low pairs through C=480 115918
+gap 1 profiles 240 transferred 720 splits 12679 rotations 165 later gaps 120

@@ -1,0 +1,10 @@
+variables 2 marks (7, 7) E 4 tags 2 grouped False dimension 256 rank 256
+variables 2 marks (7, 7) E 4 tags 2 grouped True dimension 136 rank 136
+variables 2 marks (1, 7, 8) E 4 tags 1 grouped False dimension 144 rank 144
+variables 2 marks (1, 7, 8) E 4 tags 1 grouped True dimension 144 rank 144
+variables 3 marks (7, 7) E 4 tags 1 grouped False dimension 1296 rank 1296
+variables 3 marks (7, 7) E 4 tags 1 grouped True dimension 666 rank 666
+variables 2 marks (9, 9, 9) E 6 tags 1 grouped False dimension 1000 rank 1000
+variables 2 marks (9, 9, 9) E 6 tags 1 grouped True dimension 220 rank 220
+variables 2 marks (4, 7, 7) E 4 tags 1 grouped False dimension 320 rank 320
+variables 2 marks (4, 7, 7) E 4 tags 1 grouped True dimension 180 rank 180
