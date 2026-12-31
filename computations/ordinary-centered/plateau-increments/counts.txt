@@ -1,0 +1,4 @@
+Gap endpoint bounds and threshold count ratio 2905/8604
+Plateau endpoint bounds and count ratio 153/20480
+Large gap degree and inverse checks {'A': 384, 'B': 384, 'C': 320}
+Plateau degree and inverse checks {'tests': 1296, 'with shift': 864}

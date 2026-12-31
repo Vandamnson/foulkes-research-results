@@ -1,0 +1,5 @@
+extraction weights 930
+linear columns 20191
+linear weights 1536
+monomials extracted 13899
+positive new kernels 163
