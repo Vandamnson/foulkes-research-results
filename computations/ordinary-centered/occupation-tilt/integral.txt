@@ -1,0 +1,4 @@
+log modulus, noncommuting, central argument 4320 2592 1080
+power coefficients by direct occupations and log derivative 224
+trace, phase, quarter-product and gap constants through g = 1000
+growing mixed examples, both orders and parities 60

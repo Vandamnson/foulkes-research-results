@@ -1,0 +1,4 @@
+old degree 0 unsigned comparisons 140 positive 45
+old degree 1 unsigned comparisons 224 positive 77
+old degree 2 unsigned comparisons 195 positive 73
+old degree 3 unsigned comparisons 102 positive 35

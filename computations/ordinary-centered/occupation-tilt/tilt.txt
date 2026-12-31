@@ -1,0 +1,2 @@
+enumerated laws, tail recurrences, corrected laws, even only 122 420 60 20
+exact tilt solutions, outside earlier sparse test, near-full odd letter 160 160 40
