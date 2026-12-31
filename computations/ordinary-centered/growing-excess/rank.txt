@@ -1,0 +1,6 @@
+orbit rank 5 heights 2 evaluations 240 distinct ratios 30
+orbit rank 6 heights 3 evaluations 2160 distinct ratios 90
+orbit rank 7 heights 4 evaluations 20160 distinct ratios 210
+orbit rank 8 heights 5 evaluations 201600 distinct ratios 420
+balancing cases 24 degree choices 59490 largest rank 188
+chain families 216 patterns 3222 avoid common block 2554 distinct outputs with subset 52904

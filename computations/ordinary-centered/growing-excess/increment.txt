@@ -1,0 +1,10 @@
+2 3 {'all': 1, 'both+': 0, 'gain+': 0, 'odd': 1, 'previous+': 0}
+2 4 {'all': 1, 'both+': 0, 'gain+': 1, 'odd': 0, 'previous+': 0}
+2 5 {'all': 1, 'both+': 0, 'gain+': 0, 'odd': 1, 'previous+': 0}
+3 4 {'all': 9, 'both+': 0, 'gain+': 4, 'odd': 3, 'previous+': 1}
+3 5 {'all': 12, 'both+': 0, 'gain+': 5, 'odd': 8, 'previous+': 1}
+3 6 {'all': 1, 'both+': 0, 'gain+': 1, 'odd': 0, 'previous+': 0}
+4 5 {'all': 36, 'both+': 5, 'gain+': 23, 'odd': 20, 'previous+': 6}
+4 6 {'all': 3, 'both+': 0, 'gain+': 2, 'odd': 0, 'previous+': 0}
+5 6 {'all': 12, 'both+': 1, 'gain+': 10, 'odd': 0, 'previous+': 1}
+combined {'all': 76, 'both+': 6, 'gain+': 46, 'odd': 33, 'previous+': 9}

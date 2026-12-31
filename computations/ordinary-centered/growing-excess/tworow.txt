@@ -1,0 +1,2 @@
+two-row cases 84 character comparisons 1004 largest row length 48946611532
+bridge counts up to J=128, plus J=1 b=9998, pass
