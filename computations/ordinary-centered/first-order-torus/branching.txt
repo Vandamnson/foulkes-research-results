@@ -1,0 +1,9 @@
+Exterior False complement pairs 9 positive sources 6
+Exterior True complement pairs 5 positive sources 1
+s z b exterior 2 2 4 True (15, 1)
+s z b exterior 2 2 4 False (15, 1)
+s z b exterior 3 1 4 True (34, 18)
+s z b exterior 3 1 4 False (34, 18)
+s z b exterior 3 2 3 True (23, 27)
+s z b exterior 3 2 3 False (23, 27)
+Total branching and insertion comparisons [144, 92]

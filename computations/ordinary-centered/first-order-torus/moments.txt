@@ -1,0 +1,6 @@
+24 triples of composition moment identities, 72 shifted fourth moment bounds OK
+214 Schur variances via semistandard tableaux OK
+65 composed Schur variances OK
+Size, central phase, shell and final exponent inequalities OK
+Exterior example (s, t, a) 25 24 16123801841550
+168 symmetric determinant examples including positive tails OK
