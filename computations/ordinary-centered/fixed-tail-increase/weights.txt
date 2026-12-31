@@ -1,0 +1,3 @@
+checked m_g for 1..99
+ordered deficit compositions 245140
+output profile/order pairs 119549 assignments 84980 incoming weighted inequalities 78437

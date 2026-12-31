@@ -1,0 +1,7 @@
+{'gap at least two': 305, 'one zero': 1301, 'positive covered unrestricted space': 1048, 'positive source increment': 872, 'tight height': 526}
+s,g = 1 1  example a,b,tail,increments = (4, 5, (5, 2, 2), 1, 2)
+s,g = 2 1  example a,b,tail,increments = (7, 8, (9, 2, 2, 2, 2), 1, 15)
+s,g = 2 2  example a,b,tail,increments = (7, 9, (9, 2, 2, 2, 2, 2), 1, 16)
+s,g = 3 1  example a,b,tail,increments = (8, 9, (11, 2, 2, 2, 2, 2, 2), 1, 29)
+s,g = 3 2  example a,b,tail,increments = (10, 12, (13, 2, 2, 2, 2, 2, 2, 2), 1, 94)
+s,g = 3 3  example a,b,tail,increments = (10, 13, (13, 2, 2, 2, 2, 2, 2, 2, 2), 1, 95)

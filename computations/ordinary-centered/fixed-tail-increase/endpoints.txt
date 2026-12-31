@@ -1,0 +1,3 @@
+a >= 2^48, area and height estimates passed
+small E bound passed
+a >= 2^40000, overlap passed

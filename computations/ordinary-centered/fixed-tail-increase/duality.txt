@@ -1,0 +1,2 @@
+exterior pair powers {'columns': 67071, 'injective': 330, 'loss one past bound': 84}
+complementary weight characters {'even': 267, 'odd': 749, 'positive': 439, 'twist matters': 364}

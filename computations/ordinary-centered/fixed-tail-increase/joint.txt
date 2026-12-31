@@ -1,0 +1,2 @@
+Binary checks 72 sum of tested dimensions 172
+Rational threshold and ratios checked

@@ -1,0 +1,5 @@
+Maximal projected components 15503
+Norm comparisons 3028 positive discarded fraction 2099
+Weight projections checked 3028
+Case A endpoint inequalities 864
+Taller-tail ratio upper bound 125/153

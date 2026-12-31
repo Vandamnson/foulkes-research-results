@@ -1,0 +1,4 @@
+A {'checked': 3600, 'multiple y': 1152, 'shift': 1193, 'v<i': 0}
+B {'checked': 3600, 'multiple y': 802, 'shift': 814, 'v<i': 0}
+C {'checked': 3600, 'multiple y': 729, 'shift': 779, 'v<i': 1547}
+large group fraction at most 44239/129114

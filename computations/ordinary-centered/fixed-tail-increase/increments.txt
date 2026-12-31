@@ -1,0 +1,27 @@
+capped even 32
+capped max bits 60
+capped max columns 474
+capped odd 45
+capped positive 46
+capped skipped above 500 columns 67
+first order 2384
+labels 8413
+minimum even 69
+minimum max bits 44
+minimum max columns 407
+minimum odd 74
+minimum positive 81
+minimum skipped above 500 columns 1
+positive source increment 8069
+strict 7375
+target increment below full source 3237
+tied 465
+Examples with T-Tminus < S
+gap, q parity (1, 0) a,b,label,S,T,Sminus,Tminus (3, 4, (7, 4, 1), 1, 1, 1, 1)
+gap, q parity (1, 1) a,b,label,S,T,Sminus,Tminus (4, 5, (14, 5, 1), 1, 1, 1, 1)
+gap, q parity (2, 0) a,b,label,S,T,Sminus,Tminus (3, 5, (9, 6), 1, 1, 1, 1)
+gap, q parity (2, 1) a,b,label,S,T,Sminus,Tminus (4, 6, (17, 7), 1, 1, 1, 1)
+gap, q parity (3, 0) a,b,label,S,T,Sminus,Tminus (3, 6, (12, 6), 2, 2, 1, 1)
+gap, q parity (3, 1) a,b,label,S,T,Sminus,Tminus (4, 7, (21, 7), 2, 2, 1, 1)
+gap, q parity (4, 0) a,b,label,S,T,Sminus,Tminus (3, 7, (13, 8), 1, 1, 1, 1)
+gap, q parity (4, 1) a,b,label,S,T,Sminus,Tminus (3, 7, (13, 7, 1), 1, 1, 1, 1)
