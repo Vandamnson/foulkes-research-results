@@ -1,0 +1,1 @@
+{'full expansions': 6398, 'individual comparisons': 7312, 'positive R1': 2575, 'positive R2': 1637, 'positive R3': 438, 'positive R4': 0}

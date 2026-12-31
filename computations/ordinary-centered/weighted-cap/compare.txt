@@ -1,0 +1,10 @@
+Edges 3 4 (3, 3) (0, 0, 1, 0)
+Edges 4 5 (7, 2, 1) (1, 2, 0, 0)
+Completed tail height 2
+Completed tail height 3
+Completed tail height 4
+Example 6 7 (11, 5, 1, 1, 1) S T virtual (14, 41, 2, 19) stable target 57 transfer 10
+Completed tail height 5
+Costs in half units, S T loss equal (7, 10, (8, 4, 3, 2, 2), (2, 2, 2, 2, 2), 42, 301, 2)
+Costs in half units, S T loss unequal (7, 10, (18, 1, 1, 1, 1), (2, 5, 5, 5, 5), 2, 2, 1)
+{'exact identities': 2266, 'needs unequal prices': 46, 'negative virtual differences': 2, 'positive sources': 1574, 'positive target losses': 484}
