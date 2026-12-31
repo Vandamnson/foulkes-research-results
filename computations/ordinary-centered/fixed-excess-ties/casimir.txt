@@ -1,0 +1,4 @@
+rank 2 sites 2 degree lists 36 blocks 360 largest block 9 monomials 1110
+rank 3 sites 2 degree lists 15 blocks 455 largest block 14 monomials 1918
+rank 3 sites 3 degree lists 20 blocks 860 largest block 120 monomials 14380
+rank 4 sites 4 degree lists 5 blocks 460 largest block 282 monomials 16496

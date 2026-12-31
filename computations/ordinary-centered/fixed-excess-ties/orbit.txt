@@ -1,0 +1,15 @@
+rank 5 height 2 orbit 120 trial 1
+rank 5 height 3 orbit 120 trial 1
+rank 6 height 2 orbit 720 trial 1
+rank 6 height 3 orbit 720 trial 1
+rank 6 height 4 orbit 720 trial 1
+rank 7 height 2 orbit 5040 trial 1
+rank 7 height 3 orbit 5040 trial 1
+rank 7 height 4 orbit 5040 trial 1
+rank 7 height 5 orbit 5040 trial 1
+rank 8 height 2 orbit 40320 trial 5
+rank 8 height 3 orbit 40320 trial 3
+rank 8 height 4 orbit 40320 trial 4
+rank 8 height 5 orbit 40320 trial 1
+rank 8 height 6 orbit 40320 trial 1
+permutation evaluations on successful trials 224160

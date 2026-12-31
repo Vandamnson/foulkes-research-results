@@ -1,0 +1,3 @@
+exhaustive short promotion lists 243870
+large range by (shift used, selected count) [((0, 0), 2000), ((1, 0), 667), ((1, 1), 1333)]
+small range by (shift used, selected count) [((0, 2), 2000), ((0, 3), 2000)]
