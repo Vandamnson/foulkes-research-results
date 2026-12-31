@@ -30,6 +30,15 @@ Three operations make this possible.
 
 We give the low-degree arguments separately in [Lifting](Lifting.md) and [Reassignment](Reassignment.md). In particular the short row in Step 1 can have any of the finitely many lengths $0,\ldots,s-1$ at fixed excess $s$. This is why one argument handles arbitrarily many fixed columns beyond $a$.
 
+### Relation to a near-rectangle result
+
+There is also a short deduction of the stated conclusion by combining an earlier estimate here with [Mingchang Liu, *Foulkes inequalities near a rectangle*, Theorem A](https://hexagonmath.org/pdf/2612.05492v1#page=1). Indeed on a sequence of failures reduced as in §2, the gap is at most $s$ and
+$$
+     \sum_{i=1}^a(\lambda_i-b)_+
+           \le N+a(s-g)=O_s(a\log a).
+$$
+This is exactly within the range of that theorem. For the displayed bound the first part contributes $N+s-g$ and each remaining part contributes at most $s-g$. This deduction needs the upper estimate on $N$ in (1) but no lower estimate. The argument below gives a separate proof without using the near-rectangle theorem. It develops a comparison for the part of a low kernel which fails to lift from minimum zero.
+
 ## 2. Reduction and notation
 
 Use the [repeated-part draft](../fixed-excess-ties/Proof.md) (RP), its [marker reduction](../fixed-excess-ties/Promotion.md) (MR), and its [weight lemma](../fixed-excess-ties/Lemma.md) (WL). Suppose the theorem fails along a sequence with $a\to\infty$. By [Liu, Theorem A](https://hexagonmath.org/pdf/2612.05491v1#page=1), we can pass to a subsequence with $\lambda_2=q=a+s$ for a fixed $s\ge2$. One can also use the corollary of RP for the small excesses.

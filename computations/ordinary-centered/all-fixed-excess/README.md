@@ -6,6 +6,8 @@ $$
 $$
 This includes every gap, height, parity, first part and number of ties. In particular, on a sequence of failures with $a\to\infty$ one would need $\lambda_2-a\to\infty$. The proof gives no practical onset.
 
+The [discussion in §1](Proof.md) also explains how the conclusion follows from the earlier first-row estimate here and [Liu’s near-rectangle theorem](https://hexagonmath.org/pdf/2612.05492v1#page=1). The argument in §§2–6 takes a separate route.
+
 [Lifting](Lifting.md) bounds a quotient of derivative kernels by cohomology and proves an additional finite result about one extra site. [Reassignment](Reassignment.md) removes one short row, frees the site by a column substitution and compares two horizontal-strip counts. The high-degree comparison uses the [repeated-part draft](../fixed-excess-ties/Proof.md) and its appendices.
 
 See the [internal review](REVIEW.md). Independent mathematical review and formal verification are pending. The unrestricted conjecture remains open here.
