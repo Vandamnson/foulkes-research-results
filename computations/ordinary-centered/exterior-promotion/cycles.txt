@@ -1,0 +1,9 @@
+odd threshold 3 canceled pairs 15 block coefficients -2 -6
+even threshold 4 dimension 15 embedded power 3
+odd threshold 5 canceled pairs 315 block coefficients 24 120
+even threshold 6 dimension 35 embedded power 5
+odd threshold 7 canceled pairs 6006 block coefficients -720 -5040
+even threshold 8 dimension 63 embedded power 7
+odd threshold 9 canceled pairs 109395 block coefficients 40320 None
+first partition (23, 14, 14, 14, 14, 14, 14, 14, 11)
+ordinary label and lift capacity tests 1980
