@@ -1,0 +1,13 @@
+marker recurrences 9011
+endpoint budgets at log2 X 40000
+endpoint budgets at log2 X 40001
+endpoint budgets at log2 X 40002
+endpoint budgets at log2 X 60000
+endpoint budgets at log2 X 120000
+degree cases at log2 X 40002 9
+degree cases at log2 X 48000 9
+degree cases at log2 X 60000 9
+weight cases at log2 X 40000 single gap 9 dyadic bands 9
+weight cases at log2 X 40002 single gap 9 dyadic bands 9
+weight cases at log2 X 60000 single gap 9 dyadic bands 9
+spacing and history checks 14300

@@ -1,0 +1,3 @@
+log2 X 40002 magnitude of m in bits 6606 endpoint checks 4
+log2 X 45000 magnitude of m in bits 7439 endpoint checks 4
+log2 X 60000 magnitude of m in bits 9939 endpoint checks 4

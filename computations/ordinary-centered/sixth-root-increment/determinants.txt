@@ -1,0 +1,3 @@
+heights (3, 2) rank 120 determinant 114544 mod 1000003
+heights (2, 3) rank 120 determinant 467230 mod 1000003
+heights (4, 2, 4) rank 720 determinant 500326 mod 1000003

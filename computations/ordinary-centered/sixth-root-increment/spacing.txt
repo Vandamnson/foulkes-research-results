@@ -1,0 +1,9 @@
+single-step cases 10 inputs 672706 outputs 382868 cases attaining 2^(k-1) 9
+chain cases 960 records 7365 walk and graph at same height 768 multiple graph heights 576
+spacings [1, 2, 3, 4, 5, 9] chains with ambiguous local decodings 208
+k 2 spacing 1 old chains 2 old weights 1 new chains 1 peak step options 2
+k 2 spacing 2 old chains 2 old weights 1 new chains 1 peak step options 2
+k 3 spacing 1 old chains 4 old weights 1 new chains 1 peak step options 4
+k 4 spacing 3 old chains 8 old weights 1 new chains 1 peak step options 8
+k 6 spacing 6 old chains 32 old weights 1 new chains 1 peak step options 32
+k 8 spacing 2 old chains 128 old weights 1 new chains 1 peak step options 128
