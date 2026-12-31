@@ -1,0 +1,4 @@
+near displacement and variance constants through s = 2000
+nonzero-source family parameters 362
+variance comparisons, including degrees above s 101 48
+Pieri edge pairs, minus and plus 45 63

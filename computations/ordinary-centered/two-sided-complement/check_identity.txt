@@ -1,0 +1,42 @@
+s b n k B N exterior, identity, first differential, unsigned
+2 6 1 0 2 2 0 16 16 16
+2 6 1 0 2 2 1 16 16 16
+2 6 1 1 2 2 0 64 64 64
+2 6 1 1 2 2 1 64 64 64
+3 4 1 2 1 1 0 25 25 25
+3 4 1 2 1 1 1 25 25 25
+3 5 2 0 1 1 0 31 31 31
+3 5 2 0 1 1 1 31 31 31
+3 5 2 1 1 1 0 72 71 73
+3 5 2 1 1 1 1 72 71 73
+3 6 1 2 2 2 0 168 168 168
+3 6 1 2 2 2 1 168 168 168
+3 7 2 0 2 2 0 163 163 163
+3 7 2 0 2 2 1 163 163 163
+3 7 2 1 2 2 0 511 512 516
+3 7 2 1 2 2 1 511 512 516
+3 6 2 2 1 2 0 371 372 388
+3 6 2 2 1 2 1 371 372 388
+3 5 3 0 1 1 0 92 92 92
+3 5 3 0 1 1 1 92 92 92
+4 5 2 2 1 1 0 169 165 172
+4 5 2 2 1 1 1 169 165 172
+atypical 116
+both 1120
+both nonrow 64
+both nonrow positive 46
+both positive 857
+cross changed 541
+first differential 3358
+flip changed 1050
+flipped 1476
+nonzero corrections 1931
+positive 1903
+positive lower bound 1080
+positive source 382
+separated 1450
+source applications 608
+strict unsigned 2528
+tests 3364
+typical 6974
+unsigned 3416
