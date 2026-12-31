@@ -1,0 +1,3 @@
+Centered triple coefficient tests 166440 including 83220 first-order cancellations
+Five-site centered test, sign parity 0 profiles 6 columns 135 rank 135 modulo 1000003
+Five-site centered test, sign parity 1 profiles 6 columns 108 rank 108 modulo 1000003

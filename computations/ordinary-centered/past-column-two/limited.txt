@@ -1,0 +1,13 @@
+a,s,t,d,j,p (4, 3, 1, 2, 2, 0) full ranks [76, 65]
+a,s,t,d,j,p (4, 3, 1, 2, 2, 1) full ranks [610, 525]
+a,s,t,d,j,p (4, 3, 1, 2, 3, 0) full ranks [76, 45]
+a,s,t,d,j,p (4, 4, 1, 2, 2, 0) full ranks [6, 3]
+a,s,t,d,j,p (4, 4, 1, 2, 1, 2) full ranks [45, 63]
+a,s,t,d,j,p (4, 4, 1, 3, 2, 1) full ranks [1340, 1200]
+a,s,t,d,j,p (4, 4, 2, 3, 3, 0) full ranks [3896, 3380]
+a,s,t,d,j,p (6, 3, 1, 2, 4, 0) full ranks [995, 364]
+a,s,t,d,j,p (5, 4, 1, 3, 3, 1) full ranks [2325, 918]
+a,s,t,d,j,p (5, 5, 1, 4, 2, 1) full ranks [4110, 3780]
+a,s,t,d,j,p (5, 5, 2, 4, 3, 0) full ranks [18900, 17234]
+full column ranks modulo 1000003 total columns 59956
+excluded diagonal tuples 1269213
