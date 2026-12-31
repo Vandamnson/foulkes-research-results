@@ -1,0 +1,5 @@
+sites 3 minimum weight 0 labels 70 positive 52 multiple 22 sign-sensitive 31
+sites 3 minimum weight 1 labels 43 positive 36 multiple 15 sign-sensitive 20
+sites 5 minimum weight 0 labels 130 positive 111 multiple 78 sign-sensitive 79
+sites 5 minimum weight 1 labels 109 positive 105 multiple 92 sign-sensitive 87
+totals (352, 304, 207, 217)

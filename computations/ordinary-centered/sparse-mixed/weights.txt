@@ -1,0 +1,25 @@
+g 1 ordinary (3,) l 0 special 3 residual 0 r 5 nonzero 282 Pieri / shifted 1854 2358
+g 1 ordinary (3,) l 0 special 4 residual 1 r 9 nonzero 585 Pieri / shifted 5484 6216
+g 1 ordinary (3,) l 1 special 3 residual 0 r 5 nonzero 435 Pieri / shifted 13470 19830
+g 1 ordinary (3,) l 1 special 4 residual 1 r 9 nonzero 1168 Pieri / shifted 53154 65010
+g 1 ordinary (3,) l 2 special 3 residual 0 r 5 nonzero 810 Pieri / shifted 62378 102086
+g 1 ordinary (3,) l 2 special 4 residual 1 r 9 nonzero 2018 Pieri / shifted 280134 359715
+g 1 ordinary (3, 3) l 0 special 3 residual 0 r 5 nonzero 682 Pieri / shifted 29971 41785
+g 1 ordinary (3, 3) l 0 special 4 residual 1 r 9 nonzero 1710 Pieri / shifted 129468 153345
+g 1 ordinary (3, 3) l 1 special 3 residual 0 r 5 nonzero 952 Pieri / shifted 248343 434877
+g 1 ordinary (3, 3) l 1 special 4 residual 1 r 9 nonzero 2820 Pieri / shifted 1287678 1710012
+g 1 ordinary (3, 3) l 2 special 3 residual 0 r 5 nonzero 1573 Pieri / shifted 1160528 2437519
+g 1 ordinary (3, 3) l 2 special 4 residual 1 r 9 nonzero 3660 Pieri / shifted 6659870 9631759
+g 1 ordinary (3, 5) l 0 special 3 residual 0 r 5 nonzero 1160 Pieri / shifted 156366 219204
+g 1 ordinary (3, 5) l 0 special 4 residual 1 r 9 nonzero 2760 Pieri / shifted 896952 1061060
+g 1 ordinary (3, 5) l 1 special 3 residual 0 r 5 nonzero 1530 Pieri / shifted 1345992 2186523
+g 1 ordinary (3, 5) l 1 special 4 residual 1 r 9 nonzero 4200 Pieri / shifted 9090508 11537204
+g 1 ordinary (3, 5) l 2 special 3 residual 0 r 5 nonzero 2352 Pieri / shifted 6387731 11712831
+g 1 ordinary (3, 5) l 2 special 4 residual 1 r 9 nonzero 5285 Pieri / shifted 47167058 63232320
+g 2 ordinary (2,) l 0 special 3 residual 0 r 5 nonzero 174 Pieri / shifted 909 909
+g 2 ordinary (2,) l 0 special 4 residual 1 r 9 nonzero 390 Pieri / shifted 2757 2757
+g 2 ordinary (2, 2) l 0 special 3 residual 0 r 5 nonzero 360 Pieri / shifted 9068 9068
+g 2 ordinary (2, 2) l 0 special 4 residual 1 r 9 nonzero 1050 Pieri / shifted 34986 34986
+g 2 ordinary (2, 4) l 0 special 3 residual 0 r 5 nonzero 625 Pieri / shifted 56661 56661
+g 2 ordinary (2, 4) l 0 special 4 residual 1 r 9 nonzero 2030 Pieri / shifted 310365 310365
+cases 24 totals (38611, 75391685, 105328400)

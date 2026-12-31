@@ -1,0 +1,17 @@
+complex 5 1 2 ranks descending [1, 9] cokernel 11
+complex 7 1 3 ranks descending [1, 20, 106] cokernel 104
+complex 7 2 2 ranks descending [4, 24] cokernel 18
+complex 8 2 3 ranks descending [8, 88, 248] cokernel 88
+complex 9 2 3 ranks descending [8, 100, 332] cokernel 172
+complex 9 3 2 ranks descending [9, 45] cokernel 27
+complex 10 3 3 ranks descending [27, 243, 567] cokernel 153
+complex 7 1 4 ranks descending [1, 27, 225, 615] cokernel 225
+sparse 7 1 3 2 words 133 rank 112 prediction 112
+sparse 8 2 3 2 words 176 rank 128 prediction 128
+sparse 8 2 4 2 words 400 rank 336 prediction 336
+sparse 9 1 4 3 words 3537 rank 2691 prediction 2691
+sparse 10 3 3 2 words 280 rank 190 prediction 190
+sparse 7 1 5 2 words 637 rank 602 prediction 602
+sparse 7 1 4 3 words 1561 rank 1071 prediction 1071
+outside small-support range, modular check (133, 90, 91)
+division tests 48

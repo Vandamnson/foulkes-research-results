@@ -1,0 +1,10 @@
+transfer g 1 i 3 r 2 c 5 dim 468 rank 468 weight blocks 60
+transfer g 1 i 3 r 3 c 6 dim 2548 rank 2548 weight blocks 112
+transfer g 2 i 2 r 2 c 5 dim 1620 rank 1620 weight blocks 75
+transfer g 2 i 2 r 3 c 6 dim 8085 rank 8085 weight blocks 133
+singleton d 0 ground 6 l 1 dim 6 rank 6 kernel 0
+singleton d 0 ground 6 l 2 dim 21 rank 21 kernel 0
+singleton d 0 ground 6 l 3 dim 56 rank 56 kernel 0
+singleton d 1 ground 5 l 1 dim 252 rank 168 kernel 84
+singleton d 1 ground 6 l 2 dim 2184 rank 1917 kernel 267
+singleton d 1 ground 7 l 3 dim 13104 rank 12480 kernel 624

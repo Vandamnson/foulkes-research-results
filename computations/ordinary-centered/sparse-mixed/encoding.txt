@@ -1,0 +1,5 @@
+L 2000 K/a 3/200000 LK/a 3/100
+margin over 100000/2^36 + 2/200000 23788807/6710886400000
+equal-parity residues 722 solutions for each z 38
+polytope vertices 512 minimum 3A-2|B| 889/2
+sampled encode/decode examples 20000 reserve pairs sharing (p,u) with ordinary sites 85390

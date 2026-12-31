@@ -1,0 +1,10 @@
+ground 11 singleton 0 profile (4,) nonzero 22 odd first part 9 sum 58
+ground 14 singleton 1 profile (4,) nonzero 66 odd first part 30 sum 678
+ground 20 singleton 2 profile (4,) nonzero 208 odd first part 97 sum 9673
+ground 21 singleton 1 profile (4, 4) nonzero 168 odd first part 78 sum 17094
+ground 21 singleton 1 profile (4, 5) nonzero 148 odd first part 68 sum 23238
+ground 19 singleton 0 profile (6,) nonzero 42 odd first part 18 sum 172
+ground 21 singleton 0 profile (5, 5) nonzero 118 odd first part 52 sum 1782
+ground 21 singleton 2 profile (5,) nonzero 168 odd first part 78 sum 8278
+ground 21 singleton 3 profile (4,) nonzero 195 odd first part 90 sum 23702
+totals {'nonzero': 1135, 'odd': 520, 'multiplicities': 84675}

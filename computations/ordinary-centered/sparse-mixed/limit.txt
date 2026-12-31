@@ -1,0 +1,2 @@
+g 1 {'Pieri sum': 1114509, 'both nonzero': 21024, 'odd first part': 9456, 'profiles': 108, 'shifted sum': 24649743, 'strict Pieri bounds': 18018, 'strict shifts': 15990, 'tests': 23748, 'unshifted sum': 17643249}
+g 2 {'Pieri sum': 9345, 'both nonzero': 2709, 'odd first part': 1176, 'profiles': 36, 'shifted sum': 224946, 'strict Pieri bounds': 2352, 'strict shifts': 0, 'tests': 3045, 'unshifted sum': 224946}
