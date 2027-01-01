@@ -1,0 +1,3 @@
+first vector (-2, -2, 1, 2, -1, 0) second vector (1, 1, 1, -2, 1, -2) determinant 54
+path extension checked through 9 sites
+shapes 2938 Koszul summand weights 29552

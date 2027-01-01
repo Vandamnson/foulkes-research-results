@@ -1,0 +1,10 @@
+a 4 max height 4 {'labels': 32, 'strict': 20, 'outside previous two tests': 14, 'sharp required': 0, 'direct': 32, 'uncapped source': 4}
+a 5 max height 5 {'labels': 160, 'strict': 148, 'outside previous two tests': 60, 'sharp required': 0, 'direct': 160, 'uncapped source': 37, 'steps': 18}
+a 6 max height 6 {'labels': 697, 'strict': 653, 'outside previous two tests': 270, 'sharp required': 0, 'direct': 697, 'uncapped source': 209, 'steps': 118}
+a 7 max height 7 {'labels': 2824, 'strict': 2705, 'outside previous two tests': 1218, 'sharp required': 0, 'uncapped source': 969, 'steps': 526}
+a 8 max height 8 {'labels': 11080, 'strict': 10782, 'outside previous two tests': 5327, 'sharp required': 8, 'uncapped source': 4094, 'steps': 2005}
+a 9 max height 6 {'labels': 3587, 'strict': 3563, 'outside previous two tests': 1080, 'sharp required': 50, 'uncapped source': 1454, 'steps': 1549}
+(9, 10) (65, 13, 5, 4, 3) S T 16433 25165
+(10, 11) (76, 14, 5, 5, 5, 5) S T 27974 76954
+(12, 13) (121, 17, 6, 5, 4, 3) S T 11486959 15960132
+(12, 13) (114, 17, 5, 5, 5, 5, 5) S T 959452 2546106

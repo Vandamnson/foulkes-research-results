@@ -1,0 +1,5 @@
+M 1 {'loss': 1, 'nonzero incomplete': 0, 'tests': 1, 'total ranks': 0}
+M 2 {'loss': 6, 'nonzero incomplete': 2, 'tests': 7, 'total ranks': 4, 'span': 1, 'past rectangle': 0}
+M 3 {'loss': 26, 'nonzero incomplete': 11, 'tests': 31, 'total ranks': 55, 'span': 5, 'past rectangle': 1}
+M 4 {'loss': 103, 'nonzero incomplete': 47, 'tests': 121, 'total ranks': 1268, 'span': 18, 'past rectangle': 7}
+M 5 {'loss': 271, 'nonzero incomplete': 131, 'tests': 330, 'total ranks': 30426, 'span': 59, 'past rectangle': 33}
