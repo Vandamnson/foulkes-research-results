@@ -1,0 +1,3 @@
+partitions / removable corners / bottom blocks 18459 67865 155358
+conditional second moments / noncommuting draws 737 4731
+light-site ratios / cutoff-crossing placements 704 9746646
