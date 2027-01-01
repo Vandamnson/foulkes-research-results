@@ -1,0 +1,5 @@
+1 () cells 64 lower bound in thousandths 2689
+1 (1,) cells 64 lower bound in thousandths 1314
+1 (2,) cells 64 lower bound in thousandths 273
+1 (1, 1) cells 64 lower bound in thousandths 237
+2 () cells 64 lower bound in thousandths 787

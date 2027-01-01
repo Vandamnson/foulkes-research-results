@@ -1,0 +1,4 @@
+finite certificates [((4, 'one step'), 90), ((5, 'one step'), 150)]
+small two-orientation checks [(3, 8395), (4, 2533), (5, 503), (6, 20)]
+comparisons 11451
+adjacent products at second site 82
