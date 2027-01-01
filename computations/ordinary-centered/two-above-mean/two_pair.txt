@@ -1,0 +1,10 @@
+no failed shifts at n>=25 and P>=7
+Pascal (6, 6, 5, 1, 4, 2, 25, 30) P >= 10 supplement 0
+Pascal (6, 6, 5, 1, 4, 3, 26, 31) P >= 11 supplement 2
+Pascal (6, 7, 5, 1, 4, 3, 30, 36) P >= 8 supplement 0
+Pascal (7, 7, 6, 1, 5, 2, 36, 42) P >= 9 supplement 0
+Pascal (7, 7, 6, 1, 5, 3, 37, 43) P >= 10 supplement 0
+Pascal (7, 7, 6, 1, 5, 4, 38, 44) P >= 14 supplement 5
+finite certificates [((4, 'one step'), 54), ((5, 'one step'), 154), ((6, 'one step'), 304), ((6, 'residual'), 3), ((6, 'two steps'), 1), ((7, 'one step'), 440), ((7, 'residual'), 3), ((7, 'two steps'), 7), ((8, 'one step'), 574), ((8, 'two steps'), 20), ((9, 'one step'), 693), ((9, 'two steps'), 35), ((10, 'one step'), 784), ((10, 'two steps'), 56)]
+small two-orientation checks [(3, 261), (4, 160), (5, 92), (6, 44), (7, 9)]
+comparisons 566

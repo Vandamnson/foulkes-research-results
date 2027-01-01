@@ -1,0 +1,2 @@
+r=2 steps=23320 coefficients=318047840
+r=3 steps=23496 coefficients=323083112

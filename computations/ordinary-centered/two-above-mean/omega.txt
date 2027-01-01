@@ -1,0 +1,6 @@
+Gaussian exceptions, earlier layers 1465 2636 scalar losses 25
+Gaussian exceptions, terminal sums 3997
+small exterior pairs 1771 gaps at least three 210
+step profiles at r 2 and S from 31 to 41 verified
+step profiles at r 3 and S from 31 to 41 verified
+identity tests 6048 odd early signs 6048
