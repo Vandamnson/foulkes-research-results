@@ -28,3 +28,7 @@ One Codex worker developed the matching proof, and another worked on the extensi
 | counts | 840 zero-petal schedules and 11,760 positive-petal recurrences |
 
 The [reproduction instructions](README.md) cover these concrete checks. They do not provide an effective threshold, prove termination by computation or certify the asymptotic Haar argument. Particularly important items for external review are uniformity in Sections 3, 5 and 9 and the passage from componentwise tests to the simultaneous ideals in Section 10.
+
+## Clarification of equation (6), 1 January 2027
+
+A fresh review found an ambiguity in §7. The tensor variables in (6) must be indexed by **positions** of $f$. For example, $f(v_1,v_2)=\det(v_1,v_2)$ has the same degree in both variables and vanishes if they are identified. With separate tensors the test for each subset is a nonzero polynomial on a common product of spaces. Each position is shared across the subset factors and then polarized, as required for the physical subset to give a disjoint copy of $f$. The degree counts already count all positions. This clarification changes no exponent or stated threshold.

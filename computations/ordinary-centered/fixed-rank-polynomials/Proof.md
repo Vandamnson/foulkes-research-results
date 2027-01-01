@@ -243,14 +243,14 @@ $$
 $$
 Its individual degrees are at most $D$ and it is nonzero on the selected component and at the desired specialization.
 
-Take fresh probe and frame lists as in §5, omitting the Newton step. Include the scalar rank filters of that section. For each individual degree $e$ in $f$ take a separate tensor $X_e$ of degree $g+e$ and use the same variables across the factors in
+Take fresh probe and frame lists as in §5, omitting the Newton step. Include the scalar rank filters of that section. Index the positions of $f$ by $t$ and write $e_t$ for the individual degree in position $t$. Use a separate tensor $X^{(t)}$ of degree $g+e_t$ at each position, even when two degrees agree. Reuse $X^{(t)}$ in position $t$ across all subset factors of the product
 $$
  \prod_{\substack{S\text{ subset of recovered lines}\\ |S|=g}}
        f\left(
          \left(
-           \operatorname{Sym}^e L
-              \left(\prod_{\ell\in S}\partial_\ell\right)X_e
-          \right)_{\text{positions}}
+           \operatorname{Sym}^{e_t} L
+              \left(\prod_{\ell\in S}\partial_\ell\right)X^{(t)}
+          \right)_{t}
        \right),                                                            \tag{6}
 $$
 where $L:E\to U$ is a fixed generic linear map in normalized coordinates. Clear and normalize all inputs by §5.2 and polarize every repeated tensor argument on distinct slots. Call this enlarged bracket $B$. Its size is polynomial in $g,q$. The positive old order of $f$ and the frame choice ensure positive order of $B$.
@@ -258,8 +258,8 @@ where $L:E\to U$ is a fixed generic linear map in normalized coordinates. Clear 
 Every untouched coefficient has the following properties.
 
 1. It vanishes on all components other than $Y_0$. On a component lacking full degree-one span, the old bracket coefficient already vanishes by its positive order. On any discarded component with full degree-one span the free frame is generically invertible and a scalar rank factor vanishes, and on the remaining ones the physical factor in (6) evaluates $f$ on old inputs, up to scalar changes, and hence vanishes by $s_*$. Indeed each slot of that physical factor requires every mark. The induced map $L$ after normalization is common to its old inputs, so it contributes merely a determinant power.
-2. It is a sum of copies of $f$ on distinct slots times polynomials on disjoint labels, and elements of $P(Y_0)$ on probe labels times arbitrary polynomials in the remaining labels. To see this polarize the $X_e$ slots first and fix their marks. On clean probes the physical factor places the value in the fixed linear span of copies of $f$ on permitted subsets of positions times polynomials on their complements. This holds for arbitrary old $X_e$ inputs. Project to this span along a fixed complement. The remaining coefficients vanish for clean probes and arbitrary frames, so on polarizing the probes and frames they have the second form.
-3. Some untouched coefficient is nonzero on $Y_0$ and at the prescribed specialization, using old degrees at most $D+r$. For any subset $S$, multiply an old input from $W_e$ in its kernel by the selected split basis variables, using the swap of §5. This gives an allowed enlarged tensor, with at most $e+r$ old letters. Its contraction gives back the required kernel input up to nonzero scalar. Choose $L$ invertible on each of the finitely many kernels. Thus each factor of (6) is nonzero on the same allowed input space, so their product is nonzero there. Polarization and selection of ordinary marks now give the assertion.
+2. It is a sum of copies of $f$ on distinct slots times polynomials on disjoint labels, and elements of $P(Y_0)$ on probe labels times arbitrary polynomials in the remaining labels. To see this polarize the $X^{(t)}$ slots first and fix their marks. On clean probes the physical factor places the value in the fixed linear span of copies of $f$ on permitted subsets of positions times polynomials on their complements. This holds for arbitrary old inputs indexed by $t$. Project to this span along a fixed complement. The remaining coefficients vanish for clean probes and arbitrary frames, so on polarizing the probes and frames they have the second form.
+3. Some untouched coefficient is nonzero on $Y_0$ and at the prescribed specialization, using old degrees at most $D+r$. For any subset $S$, multiply an old input from $W_{e_t}$ in its kernel by the selected split basis variables at each position $t$, using the swap of §5. This gives an allowed enlarged tensor at that position with at most $e_t+r$ old letters. Its contraction gives back the required kernel input up to nonzero scalar. Choose $L$ invertible on each of the finitely many kernels. Thus each factor of (6) is a nonzero polynomial on the same product of allowed input spaces indexed by $t$. Their product is nonzero since that polynomial ring is an integral domain. Polarization and selection of ordinary marks now give the assertion.
 
 ## 8. Descending through costs
 
