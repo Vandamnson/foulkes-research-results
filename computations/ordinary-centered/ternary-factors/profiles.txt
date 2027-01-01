@@ -1,0 +1,6 @@
+m,b,l,R 4 5 1 1 matrices 12 full column ranks 298
+m,b,l,R 4 3 1 2 matrices 10 full column ranks 244
+m,b,l,R 4 3 2 1 matrices 9 full column ranks 988
+m,b,l,R 4 2 2 2 matrices 6 full column ranks 236
+m,b,l,R 5 2 3 1 matrices 2 full column ranks 800
+many-row schedules 3040 branches ['interpolate', 'transfer', 'two']
