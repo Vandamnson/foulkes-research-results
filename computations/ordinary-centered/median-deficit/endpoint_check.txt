@@ -1,0 +1,6 @@
+a B q dim_U actual_defect upper_bound increment lower_bound
+4 5 4 1 1 6 1 1
+5 6 5 5 2 10 3 3
+5 7 5 7 5 51 6 5
+6 7 6 16 2 18 5 5
+6 8 6 36 9 96 15 13

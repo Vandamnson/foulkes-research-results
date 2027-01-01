@@ -1,0 +1,4 @@
+Centered minor identities and translation tests 498
+Transfer diagonals and lower-weight terms 1729 25630
+Scalar derivative terms preserving combined caps 186651
+Symmetric padding graph seeds, degrees and nonzero cubic 1102

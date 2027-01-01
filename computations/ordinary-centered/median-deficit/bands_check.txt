@@ -1,0 +1,4 @@
+dyadic cases by number of outer regions {3: 192, 4: 192, 5: 192, 6: 192}
+occupied intervals moved {0: 14, 1: 92, 2: 256, 3: 298, 4: 108}
+marker profiles 96 output orbits 15048 individual shifts 61200
+sparse literal endpoint profiles 6
