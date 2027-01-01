@@ -1,0 +1,3 @@
+pair redistributions = 79238
+compressed large shapes = 36
+minimum lower bound for slack as a percentage of K = 21

@@ -1,0 +1,3 @@
+individual Schur characters = 519
+largest variance-to-bound ratio = 1
+heterogeneous products = 401

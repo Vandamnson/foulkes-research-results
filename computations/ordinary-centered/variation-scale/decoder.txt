@@ -1,0 +1,5 @@
+late tags recovered = 206640
+largest number of tags at one position = 513
+early tags recovered = 43214
+positive early batch counts tested = 11
+largest scaled mass rounded up = 130
