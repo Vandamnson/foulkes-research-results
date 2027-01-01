@@ -1,0 +1,5 @@
+0 {'tested': 90, 'nonzero input': 90, 'nonzero sum': 90, 'multiple occurrences in a slot': 0, 'new coefficient': 0}
+1 {'tested': 90, 'nonzero input': 90, 'nonzero sum': 56, 'multiple occurrences in a slot': 0, 'new coefficient': 0}
+2 {'tested': 90, 'nonzero input': 70, 'nonzero sum': 39, 'multiple occurrences in a slot': 74, 'new coefficient': 7}
+3 {'tested': 90, 'nonzero input': 47, 'nonzero sum': 51, 'multiple occurrences in a slot': 81, 'new coefficient': 12}
+4 {'tested': 90, 'nonzero input': 25, 'nonzero sum': 28, 'multiple occurrences in a slot': 88, 'new coefficient': 5}

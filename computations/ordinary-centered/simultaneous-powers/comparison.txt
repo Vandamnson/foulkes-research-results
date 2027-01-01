@@ -1,0 +1,6 @@
+7 {'steps': 18, 'strict steps': 18, 'boundary': 6, 'nonzero source': 6, 'outside three earlier tests': 0, 'direct': 6}
+8 {'steps': 96, 'strict steps': 96, 'boundary': 26, 'nonzero source': 26, 'outside three earlier tests': 0, 'direct': 26}
+9 {'steps': 324, 'strict steps': 322, 'boundary': 76, 'nonzero source': 76, 'outside three earlier tests': 1}
+10 {'steps': 188, 'strict steps': 187, 'boundary': 188, 'nonzero source': 188, 'outside three earlier tests': 9}
+11 {'steps': 426, 'strict steps': 423, 'boundary': 426, 'nonzero source': 425, 'outside three earlier tests': 46}
+12 {'steps': 918, 'strict steps': 913, 'boundary': 918, 'nonzero source': 914, 'outside three earlier tests': 162}

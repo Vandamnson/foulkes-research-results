@@ -1,0 +1,8 @@
+distinct (K,Q,kappa) 64509
+tested (K,Q,e,kappa) 70175
+positive left side 23532
+positive equalities 599
+positive cases in the R<L branch at least cost 338
+example long (36, 8, 18, (17, 1), 1, 17206)
+example short (36, 4, 18, (17, 1), 1, 16130)
+example unrestricted (36, 36, 18, (17, 1), 1, 17345)

@@ -1,0 +1,7 @@
+positions 1 blocks 1 orbits 1 nonzero entries 0
+positions 2 blocks 2 orbits 2 nonzero entries 2
+positions 3 blocks 3 orbits 5 nonzero entries 10
+positions 4 blocks 4 orbits 15 nonzero entries 69
+positions 5 blocks 5 orbits 52 nonzero entries 561
+positions 6 blocks 6 orbits 203 nonzero entries 4508
+positions 7 blocks 7 orbits 877 nonzero entries 40167
