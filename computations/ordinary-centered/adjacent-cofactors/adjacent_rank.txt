@@ -1,0 +1,5 @@
+prime 1000003
+n 3 labels 5 nonempty 1 columns 1 q below 4 1 nullity 0
+n 4 labels 30 nonempty 14 columns 14 q below 4 13 nullity 0
+n 5 labels 185 nonempty 139 columns 373 q below 4 360 nullity 0
+n 6 labels 7 nonempty 2 columns 5 q below 4 0 nullity 0

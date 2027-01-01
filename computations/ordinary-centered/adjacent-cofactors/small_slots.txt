@@ -1,0 +1,9 @@
+cubic t 0 multiplier 0 / 1
+cubic t 1 multiplier 3 / 1
+cubic t 2 multiplier 1 / 2
+double 1 0 compression -1 / 1 excluded False
+double 1 1 compression 2 / 1 excluded False
+double 2 0 compression 2 / 3 excluded False
+double 2 1 compression -2 / 1 excluded True
+distinct 0 average -1 / 1
+distinct 1 average 2 / 3
