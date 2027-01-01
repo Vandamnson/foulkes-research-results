@@ -1,0 +1,4 @@
+all subsets, two parities = 512
+partly split large groups = 100
+group moves = 6764 displacements = 4616
+occupied destinations containing selected labels = 224

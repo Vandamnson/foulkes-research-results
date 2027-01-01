@@ -1,0 +1,4 @@
+list count = 4
+indices recovered = 1026000
+early high indices = 2360
+largest pass number = 3

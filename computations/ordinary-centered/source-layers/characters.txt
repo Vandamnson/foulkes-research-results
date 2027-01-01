@@ -1,0 +1,6 @@
+small rank-three comparisons = 382
+sites, cap, multiplicity = 14 15 1490490
+sites, cap, multiplicity = 15 14 1630134
+sites, cap, multiplicity = 15 13 1574606
+target gain over source = 139644
+target increment at fixed site count = 55528

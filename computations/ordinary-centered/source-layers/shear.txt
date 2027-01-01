@@ -1,0 +1,5 @@
+14 affine sites, 182 ordered mark pairs, 66 ordinary pairs per choice
+invariance, degrees, strict site cap, shear and recovery at powers (6,3) passed
+diagonal factor = 39243204000
+lambda = (171, 23, 16) S = 1490490 T = 1630134
+target increment at fixed site count = 55528
