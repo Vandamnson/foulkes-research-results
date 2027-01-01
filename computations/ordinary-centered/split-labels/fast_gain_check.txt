@@ -1,0 +1,8 @@
+exact largest-part identity checks 6845
+X=  500 t= 17.435 m= 104 min scaled gain= 0.61947 min scaled restricted count= 0.00711
+X= 1000 t= 24.656 m= 154 min scaled gain= 0.66239 min scaled restricted count= 0.00603
+X= 2000 t= 34.869 m= 230 min scaled gain= 0.72139 min scaled restricted count= 0.00632
+X= 4000 t= 49.312 m= 342 min scaled gain= 0.64048 min scaled restricted count= 0.00652
+X=  500 t= 21.691 m=  35 min scaled gain= 0.70120 min scaled restricted count= 0.00285
+X= 1000 t= 30.463 m=  50 min scaled gain= 0.80630 min scaled restricted count= 0.00329
+X= 2000 t= 43.184 m=  70 min scaled gain= 0.73670 min scaled restricted count= 0.00387

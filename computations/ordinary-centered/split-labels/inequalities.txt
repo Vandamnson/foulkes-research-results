@@ -1,0 +1,3 @@
+hook ratios 14682 one-box mean changes 1269
+budget inequalities 1992
+greedy splits 35072 overshoots by one 15616 second batches 14848

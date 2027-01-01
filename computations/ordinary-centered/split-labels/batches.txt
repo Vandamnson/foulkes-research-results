@@ -1,0 +1,7 @@
+test degree transverse_shapes output_profiles max_multiplicity
+unequal 12 77 15 2
+equal 14 135 15 5
+four_blocks 12 77 75 2566
+two_batches 13 101 56 57
+recombine 13 101 43 35
+two_residues 14 135 12 3
