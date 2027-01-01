@@ -1,0 +1,3 @@
+all-height endpoints, including full grids 707136 6932
+tested steps 4608
+additional third-row endpoints 120000

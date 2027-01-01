@@ -4,6 +4,8 @@ This repository collects Lean proofs and exact computations comparing the multip
 
 ## Research drafts on ordinary multiplicities
 
+[Coordinate transfer before interpolation](computations/ordinary-centered/uniform-powers/Proof.md) proposes the ordinary comparison at every height and gap for $b\ge a\ge524289$ with $2\lambda_3\le a-1$ and $17\lambda_2+18\lambda_3\le35a-1$. It also gives a criterion using the area below the first two rows. See the [checks](computations/ordinary-centered/uniform-powers/README.md) and [internal review](computations/ordinary-centered/uniform-powers/REVIEW.md). Independent review is pending. The unrestricted conjecture remains open.
+
 [A linear bound past twice the smaller parameter](computations/ordinary-centered/retaining-support/Proof.md) proposes the ordinary comparison at every height and gap for $b\ge a\ge320400$ with $9\lambda_2+10\lambda_3\le19a-1$ and $5\lambda_2+8\lambda_3\le11a-1$. For $\lambda_3\le(a-1)/11$ it reaches $\lambda_2=2a+\lfloor(a-1)/99\rfloor$. See the [checks](computations/ordinary-centered/retaining-support/README.md) and [internal review](computations/ordinary-centered/retaining-support/REVIEW.md). Independent review is pending. The unrestricted conjecture remains open.
 
 [A linear extension by sign interpolation](computations/ordinary-centered/sign-interpolation/Proof.md) proposes the ordinary comparison at every height and gap for $b\ge a\ge4$, $q=\lambda_3$, $D=\lambda_2+q-2a$ with $2D\le q$ and $3q+5D\le a-1$. At $a=11r+1,\ q=2r$ this gives $D=r$. See the [checks](computations/ordinary-centered/sign-interpolation/README.md) and [internal review](computations/ordinary-centered/sign-interpolation/REVIEW.md). Independent review is pending. The unrestricted conjecture remains open.

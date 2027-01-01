@@ -1,0 +1,2 @@
+square interval endpoints and minimum ratio floor 7170 1
+recovered edges 252
