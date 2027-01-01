@@ -1,0 +1,16 @@
+slots 1 (2, 1, 1, 1) rank at least 32 of 33
+slots 1 (2, 2, 1, 0) rank at least 18 of 18
+slots 2 (3, 2, 2, 2) rank at least 395 of 396
+slots 2 (3, 3, 2, 1) rank at least 295 of 295
+slots 3 (4, 3, 3, 3) rank at least 2745 of 2746
+slots 3 (4, 4, 3, 2) rank at least 2299 of 2299
+forms (3, 3) weight (3, 3, 3) linear factors 2 rank at least 10 of 10
+forms (4, 4) weight (4, 4, 4, 4) linear factors 2 rank at least 465 of 465
+forms (4, 5) weight (7, 7, 6) linear factors 3 rank at least 176 of 176
+forms (5, 5) weight (9, 8, 8) linear factors 2 rank at least 695 of 695
+forms (5, 5) weight (14, 7, 2, 2) linear factors 2 rank at least 659 of 659
+forms (5, 6) weight (18, 6, 6) linear factors 3 rank at least 494 of 494
+forms (6, 6) weight (26, 5, 5) linear factors 2 rank at least 277 of 277
+forms (7, 7) weight (39, 5, 5) linear factors 2 rank at least 316 of 316
+forms (5, 5) weight (14, 7, 2, 2) linear factors 3 rank at least 659 of 659
+forms (5, 5) weight (14, 7, 2, 2) linear factors 5 rank at least 658 of 659

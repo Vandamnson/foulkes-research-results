@@ -1,0 +1,6 @@
+(2, 2) all input partitions 3 tests used 3 rank mod 1009 3
+(2, 3) all input partitions 10 tests used 11 rank mod 1009 10
+(2, 4) all input partitions 35 tests used 43 rank mod 1009 35
+(2, 5) all input partitions 126 tests used 126 rank mod 1009 126
+(2, 6) all input partitions 462 tests used 462 rank mod 1009 462
+(3, 3) all input partitions 280 tests used 280 rank mod 1009 280
