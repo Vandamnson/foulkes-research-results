@@ -1,0 +1,2 @@
+three-power and frozen checks 39212
+exponent comparisons passed

@@ -1,0 +1,12 @@
+# Review record
+
+The integrated [proof](Proof.md) and all five supplements were reread internally and reviewed by two separate AI workers. Both reported no outstanding objection to the stated alternative. Independent review and formal verification are pending.
+
+* **Input space.** The first cutoff in the site occupation estimate applies after ordering up to $\lceil a^{.465}\rceil$ sites. The spectral alternative explicitly retains this distinction. Exact projections at the start of the local construction use only leading deficit letters and the selected excess letter. Tail estimates involving the full degree do not require imposing a full-degree projection on the output.
+* **Compressing the operators.** The three-power phase induction and the growth of the spare amplitude were checked at the first step and throughout the allowed range. The frozen amplitudes have a bounded multiple of the required compressed coefficient. They need not give the constant coefficient beyond the cutoff. The extra three steps in the cutoff ensure that both sides of a frozen transition count as exceptional for the row and column bounds.
+* **Deficit thinning.** The Poisson tail truncation, overlap after combining zero outcomes, branch decoding including several new letters and variance contributions were checked. Each compression estimate is used only on the corresponding range.
+* **Gain in dimension.** The eligibility register changes by $O(\sqrt{s_1/a})$ in norm under a one-letter addition. Eligibility is invariant under internal leading roots. After the shifts the labels are still distinguished through one root. The high-low squared error from choosing sites is of order at most $a^{1.525+o(1)}$.
+* **Projections.** The nested cuts allow ties above the selected row. Keeping whole rational site types preserves the low equations. The chain count for arbitrary contraction loss has logarithm at most $a^{.503+o(1)}$. The margin for recovering the character on all sites is $a^{.488}$.
+* **Restoration.** The smaller sampling parameters give a negative exponent $-.0092$ in the height error. The product of the sample size and the height margin dominates the number of correction blocks. The excluded block sizes cost at most $a^{.477+o(1)}$ against an interval of order at least $a^{.528}$.
+
+See [reproduction](README.md#reproduction) for finite checks of the local calculations. They do not cover the full representation-theoretic argument.

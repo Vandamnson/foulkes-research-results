@@ -1,0 +1,3 @@
+eligible placement comparisons 36
+labels after one root or less 27048
+shift triangles and variances 15600

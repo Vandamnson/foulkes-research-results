@@ -1,0 +1,10 @@
+law_overlap_scaled: 240 max 0.0684867
+mean_relative: 592 max 7.27596e-16
+norm: 6396 max 3.33067e-16
+second_moment_ratio: 592 max 1.07
+unwanted_transition_tests: 26838
+x_derivative_scaled: 2160 max 0.0684864
+x_root_scaled: 2700 max 0.0897561
+y_derivative: 768 max 3.55271e-15
+z_creation_scaled: 384 max 1.07308
+z_root_scaled: 720 max 1.07308
