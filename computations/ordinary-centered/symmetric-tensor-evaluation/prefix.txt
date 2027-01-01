@@ -1,0 +1,2 @@
+Examples, prefix steps, nonzero adjustments 3570 19661 13515
+Repeated-power lists and root moves 240 41340

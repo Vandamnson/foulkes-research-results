@@ -1,0 +1,5 @@
+Separated content pairs 21276
+Two-letter marginals 2724
+Permutations tested 5232
+Bounds at the degree endpoint 560
+Tensor block residues 7920

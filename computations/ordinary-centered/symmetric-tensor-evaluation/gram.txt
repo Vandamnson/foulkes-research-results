@@ -1,0 +1,2 @@
+Polynomials tested 80
+Row and column moments tested 2580
