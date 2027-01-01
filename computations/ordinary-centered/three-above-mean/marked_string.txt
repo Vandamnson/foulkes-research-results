@@ -1,0 +1,2 @@
+2254 small identities
+68 identities with every summand checked

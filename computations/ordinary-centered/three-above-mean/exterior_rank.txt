@@ -1,0 +1,11 @@
+r 2 k 1 first and combined ranks [(2, 2), (3, 4), (0, 2)]
+r 2 k 2 first and combined ranks [(4, 4), (13, 16), (12, 24), (3, 16), (0, 4)]
+r 2 k 3 first and combined ranks [(6, 6), (30, 36), (54, 90), (45, 120), (18, 90), (3, 36), (0, 6)]
+r 2 k 4 first and combined ranks [(8, 8), (54, 64), (144, 224), (203, 448), (168, 560), (84, 448), (24, 224), (3, 64), (0, 8)]
+r 3 k 2 first and combined ranks [(4, 4), (24, 24), (52, 60), (52, 80), (24, 60), (4, 24), (0, 4)]
+r 3 k 3 first and combined ranks [(6, 6), (54, 54), (196, 216), (384, 504), (450, 756), (326, 756), (144, 504), (36, 216), (4, 54), (0, 6)]
+r 4 k 2 first and combined ranks [(4, 4), (32, 32), (112, 112), (209, 224), (220, 280), (129, 224), (40, 112), (5, 32), (0, 4)]
+r 5 k 2 first and combined ranks [(4, 4), (40, 40), (180, 180), (480, 480), (816, 840), (894, 1008), (616, 840), (256, 480), (60, 180), (6, 40), (0, 4)]
+r 7 k 1 first and combined ranks [(2, 2), (14, 14), (42, 42), (70, 70), (70, 70), (42, 42), (8, 14), (0, 2)]
+69 tests with 11208 target dimensions
+48 tests require a contribution from the second summand
