@@ -1,0 +1,10 @@
+# Internal review of the odd-degree alternating theorem
+
+Two separate Codex readings checked the assembled arguments. The proof concerns a common linear factor on alternating inputs at $d+1$ slots for odd $d\ge3$. It does not classify the even-degree kernel or the kernel of a fully split substitution.
+
+* In the [three-receiver lemma](Three.md) the degree twist is odd. It makes the two omitted slots symmetric and the three receivers alternating. Thus the choice of the two-receiver label is opposite to the symmetric-receiver choice in [the earlier pair lemma](../critical-factor/Pair.md#2-two-overlapping-pairs). The proof gives the alternative interlacing rows explicitly, including $z=P$. The scalar-action argument uses the nonzero one-box coefficients in [Molev, Theorem 2.3](https://arxiv.org/pdf/math/0211289#page=11).
+* The [rank recovery argument](Residue.md) first considers the letters on $I,v$ while freezing $u$. It separates the rectangle before cancelling derivatives. When $m=4$ the three differentiated donors must be used before the fourth in the second transfer. The two test vectors with fixed first coordinate distinguish the claimed highest output even at this endpoint.
+* The [main proof](Proof.md) uses the labelled height-$d$ theorem and full-height descent with the alternating symmetry. The induction step uses both the width and height bounds. At $d=5$ the complementary triple projections commute, which gives a common determinant block and the width bound ten. The pair projections in the final contradiction act on disjoint sets of slots. The rank of the contraction in the four-quintic invariant was checked by exact elimination as well as by the block argument.
+* The [numerical checks](README.md) are separate from the unbounded proof. The modular calculations use one weight at a time. They do not infer the theorem from a finite range.
+
+These checks are internal. The earlier drafts used as inputs and the new deductions still need independent mathematical review and formal verification.

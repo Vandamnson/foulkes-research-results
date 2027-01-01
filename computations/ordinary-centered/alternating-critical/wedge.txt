@@ -1,0 +1,7 @@
+prime 1000003
+letters 2 d 3 weight (6, 6) columns 1 rank 0 kernel 1 expected 1 0
+letters 3 d 3 weight (4, 4, 4) columns 12 rank 11 kernel 1 expected 1 0
+letters 4 d 3 weight (3, 3, 3, 3) columns 77 rank 72 kernel 5 expected 4 1
+letters 2 d 5 weight (15, 15) columns 1 rank 0 kernel 1 expected 1 0
+letters 3 d 5 weight (10, 10, 10) columns 909 rank 908 kernel 1 expected 1 0
+letters 4 d 5 weight (10, 10, 9, 1) columns 4855 rank 4853 kernel 2 expected 2 0

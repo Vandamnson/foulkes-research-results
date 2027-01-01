@@ -1,0 +1,2 @@
+alternative middle rows 460
+six-quintic contraction 15 by 15 absolute determinant 65536
