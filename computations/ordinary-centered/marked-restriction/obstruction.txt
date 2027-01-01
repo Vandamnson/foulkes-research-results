@@ -1,0 +1,4 @@
+5 5 (13, 6, 3, 3) source increment, unrestricted, derivative target, target increment 1 1 2 1
+5 6 (14, 8, 3, 3, 2) source increment, unrestricted, derivative target, target increment 0 0 4 3
+6 6 (18, 7, 4, 3, 2, 2) source increment, unrestricted, derivative target, target increment 1 1 5 2
+6 7 (22, 10, 3, 3, 2, 2) source increment, unrestricted, derivative target, target increment 1 1 16 15

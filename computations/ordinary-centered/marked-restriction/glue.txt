@@ -1,0 +1,11 @@
+overlap 4 3 x 0 (3,) capped, regular, glued, lift loss 1 1 0 0
+(4, 3) {'labels': 24, 'surviving': 7, 'lift obstruction': 3, 'pole': 0, 'overlap': 3}
+pole 4 4 x 1 (5,) capped, regular, glued, lift loss 1 0 0 0
+beyond boundary 4 4 x 2 (4,) capped, regular, glued, lift loss 2 2 1 0
+(4, 4) {'labels': 44, 'surviving': 21, 'lift obstruction': 4, 'pole': 1, 'overlap': 6}
+(4, 5) {'labels': 73, 'surviving': 41, 'lift obstruction': 10, 'pole': 0, 'overlap': 12}
+both 5 3 x 2 (4,) capped, regular, glued, lift loss 2 1 0 0
+(5, 3) {'labels': 44, 'surviving': 20, 'lift obstruction': 3, 'pole': 1, 'overlap': 18}
+(5, 4) {'labels': 87, 'surviving': 93, 'lift obstruction': 12, 'pole': 10, 'overlap': 62}
+(5, 5) {'labels': 125, 'surviving': 294, 'lift obstruction': 41, 'pole': 18, 'overlap': 127}
+(6, 4) {'labels': 114, 'surviving': 328, 'lift obstruction': 22, 'pole': 55, 'overlap': 247}

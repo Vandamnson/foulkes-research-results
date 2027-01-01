@@ -1,0 +1,12 @@
+(4, 3) {'labels': 1, 'unrestricted': 1, 'removed': 1, 'surviving': 0, 'corrections': 1, 'tied corrections': 1}
+(4, 4) {'labels': 3, 'unrestricted': 3, 'removed': 1, 'surviving': 2, 'corrections': 1, 'tied corrections': 0}
+(4, 5) {'labels': 6, 'unrestricted': 7, 'removed': 3, 'surviving': 4, 'corrections': 3, 'tied corrections': 2}
+(5, 4) {'labels': 21, 'unrestricted': 29, 'removed': 4, 'surviving': 25, 'corrections': 4, 'tied corrections': 0}
+(5, 5) {'labels': 42, 'unrestricted': 65, 'removed': 12, 'surviving': 53, 'corrections': 12, 'tied corrections': 7, 'tied losses below full projection': 1}
+(5, 6) {'labels': 70, 'unrestricted': 192, 'removed': 14, 'surviving': 178, 'corrections': 14, 'tied corrections': 0}
+(6, 5) {'labels': 109, 'unrestricted': 201, 'removed': 29, 'surviving': 172, 'corrections': 26, 'tied corrections': 19, 'tied losses below full projection': 6}
+(6, 6) {'labels': 193, 'unrestricted': 751, 'removed': 37, 'surviving': 714, 'corrections': 33, 'tied corrections': 0}
+(6, 7) {'labels': 313, 'unrestricted': 2196, 'removed': 133, 'surviving': 2063, 'corrections': 97, 'tied corrections': 64, 'tied losses below full projection': 15}
+(7, 6) {'labels': 439, 'unrestricted': 2586, 'removed': 95, 'surviving': 2491, 'corrections': 65, 'tied corrections': 0}
+(7, 7) {'labels': 769, 'unrestricted': 10900, 'removed': 644, 'surviving': 10256, 'corrections': 258, 'tied corrections': 193, 'tied losses below full projection': 63}
+(7, 8) {'labels': 1264, 'unrestricted': 43964, 'removed': 741, 'surviving': 43223, 'corrections': 271, 'tied corrections': 0}

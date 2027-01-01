@@ -1,0 +1,16 @@
+(4, 2) {'B=b': 6, 'labels': 10, 'failed lifts': 0, 'total': 4, 'short gap': 8}
+(4, 3) {'B=b': 10, 'labels': 18, 'failed lifts': 2, 'total': 5, 'short gap': 12}
+(4, 4) {'B=b': 15, 'labels': 27, 'failed lifts': 2, 'total': 14, 'short gap': 16}
+(4, 5) {'B=b': 21, 'labels': 37, 'failed lifts': 4, 'total': 16, 'short gap': 20}
+(5, 3) {'B=b': 20, 'labels': 27, 'failed lifts': 1, 'total': 6, 'short gap': 14}
+(5, 4) {'B=b': 35, 'labels': 42, 'failed lifts': 0, 'total': 21, 'short gap': 14}
+(5, 5) {'B=b': 56, 'labels': 63, 'failed lifts': 1, 'total': 25, 'short gap': 14}
+(5, 6) {'B=b': 84, 'labels': 91, 'failed lifts': 0, 'total': 72, 'short gap': 14}
+(6, 4) {'B=b': 70, 'labels': 75, 'failed lifts': 0, 'total': 40, 'short gap': 17}
+(6, 5) {'B=b': 126, 'labels': 131, 'failed lifts': 1, 'total': 65, 'short gap': 17}
+(6, 6) {'B=b': 210, 'labels': 215, 'failed lifts': 0, 'total': 283, 'short gap': 17}
+(6, 7) {'B=b': 330, 'labels': 335, 'failed lifts': 1, 'total': 551, 'short gap': 17}
+(7, 5) {'B=b': 252, 'labels': 256, 'failed lifts': 1, 'total': 168, 'short gap': 23}
+(7, 6) {'B=b': 462, 'labels': 466, 'failed lifts': 0, 'total': 1109, 'short gap': 23}
+(7, 7) {'B=b': 792, 'labels': 796, 'failed lifts': 1, 'total': 3160, 'short gap': 23}
+(7, 8) {'B=b': 1287, 'labels': 1291, 'failed lifts': 0, 'total': 13328, 'short gap': 23}
