@@ -1,0 +1,17 @@
+four vertices [4, 2, 1, 1] (-2,)
+four vertices [3, 3, 1, 1] (-2,)
+four vertices [3, 2, 2, 1] (-2,)
+four vertices [2, 2, 2, 2] (4,)
+path coefficients [(1, -1, -1, 1, 1), (1, -1, 1, -1, 1), (1, 1, -1, -1, 1)]
+isolating pair (2, -2, 0, 0)
+two highs (1, -1, 1, -1, -1)
+two highs (1, -1, -1, 1, -1)
+two highs (1, -1, -1, -1, 1)
+b 3 polarized coefficients 4 connected, sign contradiction
+b 4 polarized coefficients 15 connected, sign contradiction
+b 5 polarized coefficients 56 connected, sign contradiction
+b 6 polarized coefficients 210 connected, sign contradiction
+b 7 polarized coefficients 792 connected, sign contradiction
+b 8 polarized coefficients 3003 connected, sign contradiction
+b 9 polarized coefficients 11440 connected, sign contradiction
+b 10 polarized coefficients 43758 connected, sign contradiction

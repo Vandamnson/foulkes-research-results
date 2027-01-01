@@ -1,0 +1,8 @@
+n 3 b 3 tested 10 nonempty 8 columns 9 nullity 0
+n 4 b 4 tested 54 nonempty 43 columns 83 nullity 0
+n 5 b 5 tested 46 nonempty 32 columns 91 nullity 0
+n 6 b 6 tested 9 nonempty 4 columns 15 nullity 0
+n 6 b 7 tested 3 nonempty 3 columns 14 nullity 0
+kernel 4 3 (5, 4, 1, 1) 1 1
+kernel 4 3 (7, 3, 1, 0) 2 1
+n 4 b 3 tested 27 nonempty 18 columns 26 nullity 2
