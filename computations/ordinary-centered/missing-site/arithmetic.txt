@@ -1,0 +1,4 @@
+row, support and propagation inputs 10710
+linear slope 2 E cutoff 262144 automatic at 36028797018963968
+linear slope 24 E cutoff 262144 automatic at 432345564227567616
+linear slope 64 E cutoff 1048576 automatic at 4611686018427387904

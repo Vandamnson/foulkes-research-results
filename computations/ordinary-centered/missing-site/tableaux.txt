@@ -1,0 +1,2 @@
+baseline and extra counts 171
+finite signed terms 3444 top-row losses 89 subtracted degrees with invalid tableaux 176
