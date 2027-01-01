@@ -1,0 +1,6 @@
+patterns 8 strict inequalities with minimum exponent margin 49/5000000000
+probabilities 15 strict inequalities with minimum exponent margin 1/125000000000
+global decay 7 strict inequalities with minimum exponent margin 1/200000000000
+local integral 6 strict inequalities with minimum exponent margin 87/2500
+information 4 strict inequalities with minimum exponent margin 9999997/1000000000000
+total strict inequalities 40
