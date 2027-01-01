@@ -1,0 +1,22 @@
+prime 1000003 symmetry swap
+receivers 0 labels 61 restricted dimension 215 surviving labels 36 dimension 39 positive first parts 35
+receivers 1 labels 297 restricted dimension 1581 surviving labels 26 dimension 27 positive first parts 25
+receivers 2 labels 1226 restricted dimension 1690 surviving labels 9 dimension 9 positive first parts 7
+receivers 3 labels 4494 restricted dimension 312 surviving labels 7 dimension 7 positive first parts 4
+receivers 4 labels 14950 restricted dimension 145 surviving labels 5 dimension 5 positive first parts 0
+(0, 0, 0, -2, -2, -2, -2) 1
+(0, 0, 0, 0, -2, -2, -4) 1
+(0, 0, 0, 0, 0, -4, -4) 1
+(0, 0, 0, 0, 0, -2, -6) 1
+(0, 0, 0, 0, 0, 0, -8) 1
+prime 1000033 symmetry strings
+receivers 0 labels 61 restricted dimension 215 surviving labels 36 dimension 39 positive first parts 35
+receivers 1 labels 297 restricted dimension 1581 surviving labels 26 dimension 27 positive first parts 25
+receivers 2 labels 1226 restricted dimension 1690 surviving labels 9 dimension 9 positive first parts 7
+receivers 3 labels 4494 restricted dimension 312 surviving labels 7 dimension 7 positive first parts 4
+receivers 4 labels 14950 restricted dimension 145 surviving labels 5 dimension 5 positive first parts 0
+(0, 0, 0, -2, -2, -2, -2) 1
+(0, 0, 0, 0, -2, -2, -4) 1
+(0, 0, 0, 0, 0, -4, -4) 1
+(0, 0, 0, 0, 0, -2, -6) 1
+(0, 0, 0, 0, 0, 0, -8) 1
