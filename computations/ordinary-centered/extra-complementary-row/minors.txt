@@ -1,0 +1,3 @@
+specialized entries 5296
+full-rank matrices with shared reference columns 21
+largest orbit 48
