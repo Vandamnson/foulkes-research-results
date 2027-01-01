@@ -1,0 +1,8 @@
+principal specializations 66 slide bounds 1452 rank bounds 30
+finite sums in the binary string range 7876
+penalties from two partition counts 169
+K m d X with positive baseline, h times least relative gain
+48 14 17 48 4.50508
+96 24 23 96 5.86807
+192 39 33 192 7.80031
+384 63 46 384 9.79614

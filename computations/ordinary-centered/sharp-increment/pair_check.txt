@@ -1,0 +1,3 @@
+horizontal deletions through size 12 189067
+skew Pieri major-index polynomials 259
+skew semistandard counts through weight 9 87

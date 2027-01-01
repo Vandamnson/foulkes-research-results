@@ -1,0 +1,5 @@
+m 3 pmax 5 layers 15 character values 45 profile terms 3 rank sum 6
+m 4 pmax 5 layers 28 character values 140 profile terms 8 rank sum 31
+m 5 pmax 5 layers 41 character values 287 profile terms 18 rank sum 170
+m 6 pmax 5 layers 53 character values 583 profile terms 36 rank sum 756
+m 7 pmax 4 layers 33 character values 495 profile terms 25 rank sum 749
