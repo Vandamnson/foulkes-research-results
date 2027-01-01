@@ -1,0 +1,3 @@
+record transitions 4200 error below 1e-9
+character projections 40 surviving terms 2142
+cut choices 441

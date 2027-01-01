@@ -1,0 +1,3 @@
+pairs of separate spins 221
+positive tridiagonal comparisons 7293
+signed adjacent entries 10330
