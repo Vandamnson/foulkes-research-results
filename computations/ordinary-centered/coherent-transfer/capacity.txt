@@ -1,0 +1,3 @@
+smaller and larger third rows, including shifts 26667 373333
+small-distance reductions 262144
+decoded scalar records 11340
