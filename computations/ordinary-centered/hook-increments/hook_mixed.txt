@@ -1,0 +1,2 @@
+factorizations and signs up to b = 22 {'polynomial pairs': 1540, 'neither predecessor legal': 8855, 'strict gains': 83652, 'one predecessor legal': 4454, 'all legal': 132673, 'smallest illegal': 8084}
+full Weyl differences up to b = 8 {'ordinary': 902, 'k=a-1': 193, 'k=a': 178, 'strict with both positive': 339}

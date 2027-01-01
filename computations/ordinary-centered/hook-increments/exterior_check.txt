@@ -1,0 +1,5 @@
+Binary slot products and cross division through b = 20
+beyond support 1900
+full polynomials 3230
+last nonzero 171
+last numerator 171
