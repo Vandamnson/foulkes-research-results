@@ -1,0 +1,7 @@
+2 5 {'tests': 5, 'columns': 18, 'lifted': 2, 'tight lifts': 1, 'two transverse rows': 0}
+3 4 {'tests': 8, 'columns': 91, 'lifted': 4, 'tight lifts': 2, 'two transverse rows': 0}
+3 5 {'tests': 20, 'columns': 538, 'lifted': 12, 'tight lifts': 4, 'two transverse rows': 3}
+3 6 {'tests': 39, 'columns': 2181, 'lifted': 30, 'tight lifts': 9, 'two transverse rows': 10}
+4 4 {'tests': 19, 'columns': 1043, 'lifted': 13, 'tight lifts': 5, 'two transverse rows': 4}
+4 5 {'tests': 34, 'columns': 2577, 'lifted': 44, 'tight lifts': 13, 'two transverse rows': 12}
+5 4 {'tests': 23, 'columns': 1533, 'lifted': 21, 'tight lifts': 6, 'two transverse rows': 3}

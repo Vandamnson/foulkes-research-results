@@ -1,0 +1,8 @@
+4 5 {'differential': 1, 'tight differential': 0, 'tight padding': 1, 'labels': 6, 'equal': 1, 'source sum': 4, 'target sum': 10, 'marker': 5, 'nonzero marker': 3, 'H1 corrections': 1}
+4 6 {'differential': 1, 'tight differential': 0, 'tight padding': 0, 'labels': 10, 'equal': 1, 'source sum': 5, 'target sum': 21, 'marker': 9, 'nonzero marker': 4, 'H1 corrections': 1}
+5 6 {'differential': 4, 'tight differential': 1, 'tight padding': 3, 'marker': 34, 'nonzero marker': 10, 'labels': 28, 'equal': 4, 'source sum': 19, 'target sum': 77, 'H1 corrections': 1}
+5 7 {'differential': 7, 'tight differential': 1, 'tight padding': 3, 'marker': 41, 'nonzero marker': 13, 'labels': 38, 'equal': 3, 'source sum': 28, 'target sum': 206, 'H1 corrections': 0}
+6 7 {'differential': 13, 'tight differential': 1, 'tight padding': 9, 'marker': 115, 'nonzero marker': 33, 'labels': 80, 'equal': 14, 'source sum': 72, 'target sum': 476, 'H1 corrections': 0}
+6 8 {'differential': 25, 'tight differential': 2, 'tight padding': 12, 'marker': 173, 'nonzero marker': 62, 'labels': 135, 'equal': 12, 'source sum': 143, 'target sum': 3588}
+7 8 {'differential': 34, 'tight differential': 2, 'tight padding': 21, 'marker': 414, 'nonzero marker': 135, 'labels': 250, 'equal': 39, 'source sum': 313, 'target sum': 6140}
+7 9 {'differential': 63, 'tight differential': 2, 'tight padding': 29, 'marker': 525, 'nonzero marker': 210, 'labels': 355, 'equal': 31, 'source sum': 711, 'target sum': 44781}

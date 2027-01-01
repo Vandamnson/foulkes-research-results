@@ -1,0 +1,9 @@
+a 4 height <= 4 steps 6 strict 6 outside three-row-sum condition 6
+a 5 height <= 5 steps 28 strict 27 outside three-row-sum condition 22
+a 6 height <= 6 steps 80 strict 71 outside three-row-sum condition 42
+a 7 height <= 7 steps 250 strict 229 outside three-row-sum condition 117
+a 8 height <= 4 steps 44 strict 44 outside three-row-sum condition 44
+a 9 height <= 4 steps 62 strict 62 outside three-row-sum condition 62
+(8, 9) (54, 12, 3, 3) S 209 T 244
+(9, 10) (70, 14, 3, 2, 1) S 914 T 1014
+(10, 11) (88, 14, 4, 4) S 2931 T 3233
