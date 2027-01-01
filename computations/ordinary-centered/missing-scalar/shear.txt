@@ -1,0 +1,10 @@
+s 4 nu (3,) g 2 inputs 7 removed 2 lifted 2
+s 4 nu (3, 1) g 2 inputs 8 removed 1 lifted 2
+s 4 nu (4,) g 3 inputs 9 removed 2 lifted 2
+s 5 nu (3,) g 2 inputs 23 removed 4 lifted 4
+s 5 nu (3, 1) g 2 inputs 37 removed 5 lifted 4
+s 5 nu (4,) g 3 inputs 31 removed 4 lifted 3
+s 5 nu (4, 1) g 3 inputs 52 removed 5 lifted 4
+s 5 nu (5,) g 3 inputs 31 removed 8 lifted 2
+s 6 nu (4,) g 2 inputs 89 removed 19 lifted 8
+s 6 nu (5,) g 3 inputs 102 removed 19 lifted 5

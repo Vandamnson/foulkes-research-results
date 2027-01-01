@@ -1,0 +1,6 @@
+5 6 (18, 7, 3, 2) 6 12
+5 6 (17, 7, 3, 3) 2 5
+6 7 (24, 9, 3, 3, 3) 2 10
+7 8 (35, 9, 4, 4, 4) 90 226
+Short labels 29 outside criterion 4
+Admissible small parameter envelopes for (8), steps 3166445

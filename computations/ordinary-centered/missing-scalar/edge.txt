@@ -1,0 +1,11 @@
+a 4 max height 4 steps 13 positive source 9 equal 3
+a 5 max height 5 steps 44 positive source 40 equal 1
+a 6 max height 6 steps 145 positive source 133 equal 8
+a 7 max height 7 steps 370 positive source 330 equal 16
+a 8 max height 4 steps 62 positive source 62 equal 0
+a 9 max height 4 steps 80 positive source 80 equal 0
+7 8 (43, 8, 5) S T 39 44 JS JT 2 7
+7 8 (42, 10, 4) S T 75 83 JS JT 8 16
+8 9 (57, 10, 5) S T 122 133 JS JT 5 16
+9 10 (73, 12, 5) S T 319 338 JS JT 11 30
+10 11 (90, 14, 5, 1) S T 1803 1903 JS JT 40 140
