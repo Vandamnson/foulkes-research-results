@@ -1,0 +1,1 @@
+{'contraction coordinates': 7814, 'single-site coordinates': 4017, 'mean and replacement': 1710, 'single-private patterns': 8718, 'orientation bounds': 34}

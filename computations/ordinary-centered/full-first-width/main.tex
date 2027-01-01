@@ -1,0 +1,419 @@
+\documentclass[12pt,letterpaper,twoside]{article}
+\usepackage[letterpaper,hmargin=1.12in,top=1.04in,bottom=1.00in,headheight=25pt,headsep=18pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,mathtools,amsthm}
+\usepackage{newpxtext,newpxmath}
+
+
+\usepackage{microtype,graphicx,booktabs,xcolor,tikz,titlesec,fancyhdr}
+\usepackage{caption}
+\definecolor{navy}{HTML}{202E40}
+\definecolor{pine}{HTML}{08685F}
+\definecolor{rust}{HTML}{A34D20}
+\definecolor{line}{HTML}{A4BCBA}
+\usepackage[hypertexnames=false,colorlinks,linkcolor=pine,citecolor=pine,urlcolor=pine,
+ pdftitle={Foulkes multiplicities and exterior products},pdfauthor={}]{hyperref}
+\usepackage[capitalize,nameinlink,noabbrev]{cleveref}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE,RO]{\small\color{pine}\bfseries\thepage}
+\fancyhead[RE]{\small\color{navy}\itshape Foulkes multiplicities and exterior products}
+\fancyhead[LO]{\small\color{navy}\itshape\nouppercase{\leftmark}}
+\renewcommand{\sectionmark}[1]{\markboth{#1}{}}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{line}\leaders\hrule height .45pt\hfill}}
+\titleformat{\section}{\large\bfseries\color{navy}}{\textcolor{pine}{\thesection.}}{.55em}{}
+\titlespacing*{\section}{0pt}{1.0em plus .3em minus .15em}{.45em}
+\titleformat{\subsection}{\normalsize\bfseries\color{pine}}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{.85em}{.32em}
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{1pt plus .5pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\setlength{\emergencystretch}{2em}
+\linespread{1.045}
+\raggedbottom
+\renewcommand{\arraystretch}{1.12}
+\newcommand{\tightlist}{\setlength{\itemsep}{1pt}\setlength{\parskip}{1pt}}
+\newcommand{\pandocbounded}[1]{#1}
+\newcommand{\real}{\mathbb R}
+\newcommand{\complex}{\mathbb C}
+\providecommand{\1}{\mathbf1}
+\widowpenalty=10000
+\clubpenalty=10000
+
+\newcommand{\CC}{\mathbb C}
+\newcommand{\Ss}{\mathfrak S}
+\newcommand{\Sh}{\mathbf S}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\Irr}{\mathsf I}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\E}{\mathcal E}
+\newcommand{\D}{\Delta}
+\newcommand{\subhead}[1]{\par\addvspace{.6em}\noindent{\bfseries\color{navy}#1.}\enspace}
+\newtheoremstyle{statement}{7pt plus 2pt}{6pt plus 2pt}{\itshape}{}{\bfseries\color{pine}}{.}{.52em}{}
+\theoremstyle{statement}
+\newtheorem{thm}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{prop}{Proposition}
+\begin{document}
+\thispagestyle{empty}
+\noindent{\footnotesize\sffamily\color{pine} RESEARCH DRAFT\hfill 13 December 2026}
+\par\vspace{3pt}\hrule height .55pt\vspace{12pt}
+\noindent{\color{navy}\fontsize{24}{28}\selectfont\bfseries
+Foulkes multiplicities at\\the second row \(\boldsymbol{a+1}\)\par}
+\vspace{9pt}
+\noindent We propose an argument for the first second-row length beyond stability at the diagonal, including arbitrarily many ties. The main step is a statement about a tensor product of exterior powers. One class of products covers every site label. Another class has no label common to all its factors. We show how these two classes can span the whole space.
+
+\par\medskip\noindent{\color{pine}\small Over $\CC$. Independent review is pending. The unrestricted comparison remains open in this work.}
+
+\section{The proposed comparison}
+
+Let $h_i$ denote the complete symmetric functions and $s_\lambda$ the Schur functions. We use the usual plethysm notation and call the two coefficients
+\[
+ S_{a,b}(\lambda)=[s_\lambda]h_a[h_b],
+ \qquad T_{a,b}(\lambda)=[s_\lambda]h_b[h_a].
+\]
+For $a\le b$ the ordinary conjecture asks whether $S_{a,b}\le T_{a,b}$ on every partition of $ab$.
+
+\begin{thm}\label{main}
+For integers $2\le a\le b$ and every partition $\lambda$ of $ab$,
+\[
+ \boxed{\qquad \lambda_2\le a+1\quad\Longrightarrow\quad
+               S_{a,b}(\lambda)\le T_{a,b}(\lambda).\qquad}
+\]
+Missing parts count as zero. In particular there is no condition on the number of rows equal to $a+1$.
+\end{thm}
+
+The substance is the adjacent pair $a=n-1$, $b=n$, with $\lambda_2=n$. The proof gives a rank statement there for $n\ge7$ outside a short list. For $\rho=(n,2)$, direct restriction has a one-dimensional kernel and cokernel. A short finite calculation for $3\le n\le6$ is included separately. No particular map between the two original plethysms is assumed injective.
+
+\newpage
+\section{The two site conditions}
+
+Write $\rho=(\lambda_2,\lambda_3,\ldots)$ for the tail. In $j$ vector variables, called sites, consider polynomials invariant under simultaneous translation and symmetric in the sites. Write $U_j(\rho)$ for the space of highest vectors of type $\rho$ under linear changes of the vector coordinates, using sufficiently many coordinates. Then
+\[
+ \dim \{f\in U_j(\rho):\deg_i f\le d\text{ at every site }i\}
+       =[s_{(jd-|\rho|,\rho)}] h_j[h_d]                                  \tag{1}
+\]
+for a valid padded shape. Indeed, homogenize every site to degree $d$ with a new first coordinate. On dehomogenizing, the infinitesimal raising operators into that coordinate become the simultaneous derivatives. The remaining raising operators give the highest conditions of type $\rho$. These operations are inverse on the indicated spaces. A site degree cannot exceed $\rho_1$, by horizontal Pieri applied to the homogeneous degree in that site.
+
+Let $\Omega$ be the $n$ labels and
+\[
+ V=\{x\in\CC^\Omega:\textstyle\sum_i x_i=0\},\qquad
+ v_i=e_i-\tfrac1n\mathbf1,\quad H_i=V\cap\{x_i=0\}.
+\]
+Translation invariance identifies polynomials with their restriction to centered inputs, with inverse given by subtracting the mean. The site degree in (1) is always tested after extending back to independent inputs. Cauchy decomposition gives $U_n(\rho)=(\Sh_\rho V)^{\Ss_n}$. Equivalently, the polynomial letter for site $i$ is represented in the centered model by $v_i$.
+
+Assume now $\rho_1=n$, $\ell(\rho)\le n-2$. For either character $\chi=1$ or $\sgn$ let $U^\chi$ be the $\chi$ subspace of $\Sh_\rho V$. Fix $i\in\Omega$ and let $P_e$ be the weight-$e$ projection for the line in $V=H_i\oplus\CC v_i$. Put
+\[
+ K^\chi=\ker(P_0|_{U^\chi}),\qquad T^\chi=\ker(P_n|_{U^\chi}).
+\]
+These kernels are independent of $i$ by the site symmetry. The ambient projections need not preserve $U^\chi$. Setting the centered site $i$ to zero detects $P_0$. Varying just that site before centering moves the centered input along $v_i$, so $P_n$ detects the top degree there. The width precludes higher degrees.
+
+\subhead{The ordinary difference}
+By (1) the adjacent source is $U_{n-1}(\rho)$ and the target is $T^1$. Restriction $\pi:U^1\to U_{n-1}(\rho)$ by appending a zero to centered sites is onto. To see this, express an invariant polynomial by polarized power sums. Products of sums give the sums over distinct indices by subtracting repeated-index contributions inductively. Positive-degree power sums do not change on appending zero. Lift the expression to $n$ centered sites, then take the required highest type by equivariance and semisimplicity. Thus
+\[
+ T_{n-1,n}(\lambda)-S_{n-1,n}(\lambda)
+        =\dim K^1+\dim T^1-\dim U^1.                                   \tag{2}
+\]
+In particular $K^1+T^1=U^1$ suffices and means $\pi|_{T^1}$ is onto.
+
+\subhead{Choosing which diagram to use}
+Write $c_1,\ldots,c_n$ for the column heights of $\rho$, so $1\le c_i\le n-2$. Complement $\rho$ in the rectangle with $n-1$ rows of length $n$, rotating the remainder through $180^\circ$. The resulting heights are $n-1-c_i$ in reverse order. The complement $\rho^\vee$ satisfies
+\[
+                  \Sh_{\rho^\vee}V\simeq(\det V)^n\otimes(\Sh_\rho V)^* .
+\]
+This follows by highest weights. Identify the dual using the orthogonal tensor model on the real form, extended bilinearly. The group action then uses inverse transpose, with the displayed determinant twist. Permutations act orthogonally and the twist gives $\sgn^n$. The line weights $e$ become $n-e$ because our splitting is orthogonal. Thus $K,T$ exchange places and the sum property and the dimension expression in (2) are preserved, using $\chi=\sgn^n$ on the complement. We make no surjectivity assumption for restriction of alternating polynomials.
+
+Let $h=\min c_i$ and $H=\max c_i$. Choose the original or complemented diagram so that
+\[
+             h+H\le n-1 .                                                \tag{3}
+\]
+In the equality case, we choose the orientation with at most as many columns of minimum height as of maximum height, unless $h=H$. Only $h=2,\ H=n-3$ will need this convention.
+
+\section{An exterior product problem}
+
+Use the heights in the chosen orientation, and consider
+\[
+                    M=\bigotimes_{\alpha=1}^n\wedge^{c_\alpha} V .
+\]
+There is a $\mathrm{GL}(V)$-equivariant surjection from $M$ to the Schur module in question. For example, the product of highest wedges generates the summand of highest weight the sum of the column weights. Project to this summand, then average over the site permutations with character $\chi$. Denote the composition by $Q:M\to U^\chi$.
+
+For an ordered set $A=(a_0,\ldots,a_c)$ of distinct labels put
+\[
+ \D_A=(e_{a_1}-e_{a_0})\wedge\cdots\wedge(e_{a_c}-e_{a_0})
+                    \in\wedge^c V .
+\]
+A reordering affects only the sign. The empty wedge for a singleton is $1$. These elements span, since one base label may be fixed to give an exterior basis. For $L$ of size $c$ put $v_L=\bigwedge_{i\in L}v_i$, using any fixed order.
+
+\begin{lemma}\label{tests}
+The following two classes have images in the indicated subspaces.
+\[
+\begin{array}{rcll}
+ \bigotimes_\alpha v_{L_\alpha}&\longmapsto& K^\chi
+      &\text{if }\bigcup_\alpha L_\alpha=\Omega,\\
+ \bigotimes_\alpha\D_{A_\alpha}&\longmapsto& T^\chi
+      &\text{if }\bigcap_\alpha A_\alpha=\varnothing .
+\end{array}
+\]
+\end{lemma}
+
+\begin{proof}
+In the first class, for any $i$ one factor contains $v_i$ and hence the tensor has zero weight-zero component for that line. In the second class, for any $i$ some exterior factor consists entirely of vectors in $H_i$. Since an exterior power can contribute at most one copy of the line, weight $n$ is absent. Both properties hold for every site before averaging. Equivariance of the Schur projection and permutation stability of the tests finish the proof.
+\end{proof}
+
+Suppose a functional on $U^\chi$ annihilates $K^\chi+T^\chi$. Pull it back by $Q$ to a multilinear functional $G$ on the factors of $M$. It vanishes on both classes of Lemma~\ref{tests}. We will work solely with these two vanishing conditions. In particular no symmetry among columns of equal height is needed in the combinatorial argument.
+
+
+\begin{prop}\label{span}
+Suppose $n\ge7$ and the heights have been oriented as in (3), including the tie convention. If $G\ne0$ vanishes on both classes of Lemma~\ref{tests}, then $h=1$, all the heights are at most two, and at most two of them equal two.
+\end{prop}
+
+This is the main step. We give the proof in Sections 4--7. The small exceptional list will be handled on the invariant subspaces in Section 8.
+
+\section{Fixing the common labels}
+
+If $G\ne0$, there exists a tuple $(A_\alpha)$ with $|A_\alpha|=c_\alpha+1$ on which $G(\bigotimes \D_{A_\alpha})\ne0$. Call such a tuple nonzero. Choose a nonzero tuple minimizing the number $q$ of common labels. By Lemma~\ref{tests} we have $q\ge1$. Let $S$ be the common set. Freeze $r$ columns whose sets already intersect in $S$. We may arrange
+\[
+                r\le h+2-q                                               \tag{4}
+\]
+and include a minimum-height column. Indeed, start with that column and for each of its $h+1-q$ unwanted labels include a column omitting it. We will also use other choices of frozen columns when their intersection is the same.
+
+There are $s=n-r$ remaining columns and $m=n-q$ labels in $O=\Omega\setminus S$. Let $W$ be the sum-zero space on $O$, extended by zero on $S$. Write $l_i$ for the coordinate functional on $V$ at $i\in S$. Contracting a wedge by the $q$ covectors $l_i$ in fixed order gives
+\[
+              C_S:\wedge^c V\longrightarrow\wedge^{c-q}W .
+\]
+
+\begin{lemma}\label{contract}
+After freezing, $G$ factors through $C_S$ in every remaining column. In particular $c\ge q$ there. The resulting functional $R$ on the remaining exterior powers of $W$ is nonzero. For $D\subseteq O$ with $|D|=c+1-q$ one has
+\[
+                          C_S\D_{S\cup D}=\pm\D_D .                    \tag{5}
+\]
+\end{lemma}
+\begin{proof}
+The frozen tuple forces an intersection of size at most $q$. In any one remaining column a difference wedge missing any member $i$ of $S$ gives zero, by minimality, for all other inputs by multilinearity. These wedges span $\wedge^c H_i$. The $l_i$ for $i\in S$ are independent, since $S$ is a proper subset of $\Omega$. Take a basis consisting of a basis of $W$ and vectors dual to the $l_i$. All basis wedges missing any of these $q$ dual vectors are killed by the functional. This is exactly the kernel of $C_S$, including the whole space if $c<q$. Formula (5) follows by using a base label in $D$ and expanding the contraction. The original nonzero tuple proves $R\ne0$.
+\end{proof}
+
+In particular, whenever $R(\bigotimes\D_{D_\alpha})\ne0$, restoring $S$ in the remaining columns gives a nonzero tuple for $G$. The frozen columns are unchanged.
+
+\subsection{How the covering test descends}
+
+The projected site vectors $v_j$ for $j\in O$ have identical evaluations under all $l_i$, $i\in S$. Together with any $q-1$ distinct $v_i$ from $S$, one such $v_j$ gives an invertible matrix of evaluations. In fact subtracting its column from the others gives $q-1$ coordinate vectors, and the remaining entry is $-1/n$. Consequently, for any $D\subset O$ of size $c+1-q$ and $S'\subset S$ of size $q-1$,
+\[
+                C_S(v_{S'}\wedge v_D)=\text{a nonzero multiple of }\D_D .
+                                                                          \tag{6}
+\]
+To see the remaining wedge, subtract one outside vector from all the other outside vectors. The resulting differences are in $W$.
+
+If $q\ge2$, choose the $S'$ in two remaining columns to omit different members of $S$. This covers all of $S$. There are at least two remaining columns by (3)--(4) for $n\ge7$. The tensor in the frozen columns may be arbitrary when the other columns already cover all labels, since wedges of site vectors span. It follows that
+\[
+        q\ge2,\quad \bigcup_\alpha D_\alpha=O
+                 \quad\Longrightarrow\quad R(\bigotimes\D_{D_\alpha})=0. \tag{7}
+\]
+
+If $q=1$, let $S=\{z\}$ and $u_i=e_i-\mathbf1_O/m$ for $i\in O$, extended by zero at $z$. The projection of $v_i$ to $W$ along $v_z$ is $u_i$. Thus $C_S(v_z\wedge v_J)$ is a nonzero scalar times $u_J=\bigwedge_{i\in J}u_i$ for $|J|=c-1$. We may cover $z$ in a chosen column $\beta$. The corresponding test is
+\[
+ J\cup\bigcup_{\alpha\ne\beta} D_\alpha=O
+       \quad\Longrightarrow\quad
+ R(\ldots,u_J,\ldots)=0,                                                 \tag{8}
+\]
+where the other entries are $\D_{D_\alpha}$. A scalar wedge is allowed. In particular, expanding $\D_D$ as the alternating sum of $u_{D\setminus\{i\}}$ for $i\in D$ shows that a tuple covering $O$ gives zero if any one of its sets has no label of its own.
+
+\section{Maximizing the union}
+
+A label is \emph{private} to a remaining set if it occurs in that set and in no other remaining set. Frozen columns do not enter this definition. Choose a nonzero tuple for $R$ maximizing the size of its union in $O$. Such a tuple exists since the difference wedges span.
+
+\begin{lemma}\label{private}
+Every set of the maximizing tuple has a private label.
+\end{lemma}
+\begin{proof}
+For full union this follows from (7)--(8). Otherwise, let $p$ be an unused label. The elementary boundary relation expresses $\D_D$ as a signed sum of the $\D_{D-\{i\}+\{p\}}$ over $i\in D$. This is the expansion of a wedge of differences using $p$ as a new base point, and holds even for a singleton. If $D$ has no private label, every summand increases the union, contradicting maximality and nonvanishing.
+\end{proof}
+
+For any one remaining set the other $s-1$ sets now need at least $s-1$ distinct labels outside it. In case $q\ge2$ the union has size at most $m-1$ by (7), so
+\[
+                  h+1-q\le |D|\le m-s=r-q\le h+2-2q .
+\]
+This is impossible. We have proved that the minimum common intersection has size exactly one.
+
+Henceforth $q=1$, so $m=n-1$ and $|D_\alpha|=c_\alpha$ in the remaining columns. The same count gives
+\[
+                  h\le |D|\le m-s+1=r\le h+1 .                         \tag{9}
+\]
+If some remaining column has size $r$, equality in the count forces full union, and each of the other sets has precisely one label outside that column. These outside labels are distinct and private.
+
+\section{The equality case in the count}
+
+We record the argument when the maximum allowed size $r$ is present. Choose a particular remaining column of that size. Among the tuples giving full union choose one maximizing the absolute value of $R$. The value is nonzero by (9) and the preceding paragraph. Call its specified set $D$. Each set of the tuple has a private label by (8). Suppose $D$ has exactly one private label $p$, so that
+\[
+                  D=C\cup\{p\},\qquad |C|=r-1 .
+\]
+Index the other sets by their distinct private labels $j\in O\setminus D$, writing them as $D_j$. Each $D_j$ contains $j$ and a subset of $C$.
+
+\begin{lemma}\label{estimate}
+If $D$ has this single private label, at least $r-1$ members of $C$ belong to exactly one of the sets $D_j$.
+\end{lemma}
+\begin{proof}
+Keep all inputs other than $D$ fixed. For $t\in O$ put
+\[
+       g(t)=R\left(\ldots,\ \bigwedge_{c\in C}(u_c-u_t),\ \ldots\right),
+\]
+using a fixed order on $C$. Thus $|g(p)|>0$ is the maximum just chosen. In the expansion at $p$, any term containing $u_p$ omits a member of $C$ which occurs elsewhere, so it vanishes by (8). Since $\sum_{t\in O}u_t=0$ and this wedge is affine in $u_t$, we obtain
+\[
+                \sum_{t\in O} g(t)=mR(\ldots,u_C,\ldots)=m g(p).
+\]
+For $t\in C$ the value is zero. For $j\in O\setminus D$ expand $g(j)$ by writing $u_c-u_j=(u_c-u_p)+(u_p-u_j)$. This yields $g(p)$ and one term for each $c\in C$ with the new set
+\[
+                         (D\setminus\{c\})\cup\{j\}.
+\]
+These terms still cover all of $O$, since $c$ was not private. For a term to survive, $D_j$ must regain a private label after losing $j$. Only $c$ can become private, so it must occur in $D_j$ and no other $D_k$. Each such $c$ contributes to at most one error term, of absolute value at most $|g(p)|$. Subtracting $(1+m-r)g(p)$ from the displayed sum leaves $(r-1)g(p)$. The triangle inequality proves the lemma.
+\end{proof}
+
+Two consequences will be used.
+\begin{itemize}
+\item If all the remaining sets have size $r\ge2$ and $s\ge3$, the case is impossible. All $D_j$ must contain $C$ because their other $r-1$ labels lie in $D$ and must avoid a private label of $D$. That label is unique. Every member of $C$ occurs in at least two other sets, contradicting Lemma~\ref{estimate}.
+\item If all have size at least $r-1$, $r\ge3$, $s\ge4$, and $D$ has only one private label, each $D_j$ misses at most one member of $C$. At most one member of $C$ can belong to exactly one other set. Indeed if two did, among the at least three other sets some set would miss both. This contradicts $r-1\ge2$.
+\end{itemize}
+
+
+\section{Finishing the exterior argument}
+
+\subsection{Minimum height at least two}
+
+Suppose $h\ge2$. Take any nonzero tuple with common intersection $\{z\}$. No subcollection of $r\le h$ columns can have the same intersection. In fact we could freeze those columns and repeat the argument leading to (9). This would force $r=h$, all remaining sizes equal to $r$, and $s=n-r\ge3$, contrary to the first consequence of Lemma~\ref{estimate}.
+
+Remove $z$ from each set, including in this paragraph the sets that might be frozen. Every two resulting sets must intersect in at least $h-1$ labels. Otherwise, starting with those two, choose one other set to omit each label in their intersection. This gives at most $h$ columns with no common outside label, which we just excluded. We will use this observation for every nonzero tuple with common label $z$ alone.
+
+Now freeze $r=h+1$ columns with intersection $\{z\}$ including a column of minimum height, as allowed by (4). Here
+\[
+                     s=n-h-1\ge3 .
+\]
+By (9) the remaining column sizes are all either $h$ or $h+1$. We claim that, for some nonzero choice of the remaining arguments, at least $s-1$ of the remaining sets have the form
+\[
+                  B\cup\{j_\alpha\},\qquad |B|=h-1,                    \tag{10}
+\]
+with distinct $j_\alpha$ outside $B$. Moreover at least three such sets are present.
+
+If all remaining sizes are $h$, take a tuple maximizing the union. Each set has a private label, yet it meets every other one in at least $h-1$ labels. Thus each set has exactly one private label and its other $h-1$ members are in every set. This gives (10) for all $s$ sets.
+
+Otherwise there is a column of size $r=h+1$. We have $s\ge4$ in this case. Indeed $H\ge h+1$ and (3) give $s\ge h+1$, and when $h=2$ the bound follows from $n\ge7$. Take the maximizing full-union tuple of Section 6 with this column designated as $D$. The second consequence of Lemma~\ref{estimate} excludes a single private label for $D$. It can have at most two private labels, since every other set has at least $r-2$ entries in $D$. Therefore it has exactly two, and the other $s-1$ sets all consist of the remaining $h-1$ entries of $D$ together with their respective private labels. This proves the claim.
+
+\subsection{The last size constraint}
+
+Restore the frozen columns and still remove $z$ from every set. By (5) this is a nonzero tuple in the sense needed for the pairwise intersection bound. The total intersection outside $z$ is empty. Choose a member $b$ of $B$ in (10) and a set $L$ omitting it. To meet each set in (10) in at least $h-1$ places, $L$ must contain $B\setminus\{b\}$ and all the distinct $j_\alpha$.
+
+In the case of $s$ sets of form (10) this gives
+\[
+                       |L|\ge h-2+s=n-3.
+\]
+In the case of $s-1$ sets, $L$ must also meet $D$ in at least $h-1$ places. Since $D$ consists of $B$ and its two private labels, $L$ needs at least one of those two labels. Neither is among the $j_\alpha$. We again get $|L|\ge n-3$.
+
+It follows from (3) that $h=2$ and $H=n-3$. There are at least $s-1$ minimum columns among those in (10), and a further minimum column among the frozen ones. This gives at least $s=n-3>n/2$ minimum columns. The maximum and minimum heights are distinct for $n\ge7$, so this is impossible by the tie convention following (3).
+
+\subsection{Minimum height one}
+
+Suppose $h=1$ and first assume there are at least two columns of this height. Their label sets are pairs. In a nonzero tuple with just one common label we may take two of these pairs to be distinct. If all coincide, expand one difference through a third label. Each term has a pair different from another height-one column. At least one term is nonzero and its intersection is nonempty by hypothesis, hence a singleton.
+
+Freeze two different such pairs, so $r=2$. By (9) all remaining sizes are at most two. If at least three are two, take a maximizing full-union tuple with one of these designated as $D$. Every other size-two set uses its own outside label and the same one member of $D$, since $D$ has a private label. That member then occurs in at least two other sets. The private label of $D$ is unique, and Lemma~\ref{estimate} gives a contradiction.
+
+If there is exactly one minimum column, freeze it and a second column omitting its noncommon label. All $n-2$ remaining sizes must be two by (9), which is impossible by the same argument. This proves Proposition~\ref{span}.
+
+\section{The exceptions and propagation}
+
+In the chosen orientation the exceptional heights give only
+\[
+                          \rho=(n),\quad(n,1),\quad(n,2).
+\]
+Let $w=0,1,2$ respectively. The weight-$n$ space for the distinguished line, as a module for the stabilizer of the site, is $\Sym^w H_i$. This is the branching rule for removing a horizontal $n$-strip, which must remove a box from every column. In particular $U^\chi/T^\chi$ embeds into the $\chi$ space there. For $n\ge7$ there is no sign polynomial of these degrees. Extend a centered polynomial by subtracting the mean, and use divisibility of an alternating polynomial by the Vandermonde. For the trivial character the dimensions of these three invariant spaces are respectively $1,0,1$. A symmetric quadratic on sum-zero inputs is a multiple of the sum of squares.
+
+Thus only $w=0,2$ for the trivial character need a lower bound on $\dim K^1$, and one vector suffices. On centered sites let $Y$ be the first letter. For $w=0$ use $\prod_i Y_i$. For $w=2$ use a second letter $X$, write $[ij]=X_iY_j-X_jY_i$, and take
+\[
+           F=\sum_i\sum_{\substack{j<k\\j,k\ne i}}
+               [ij][ik]Y_i\prod_{\ell\notin\{i,j,k\}}Y_\ell .
+\]
+It is symmetric, invariant under $X\mapsto X+tY$, and every site occurs. At $Y=(1^{n-2},-(n-2)/2,-(n-2)/2)$ and $X=(1,-1,0,\ldots,0)$ its value is
+\[
+                 \left(\prod_iY_i\right)
+                 \left(n(n-1)-\sum_iY_i^2\right)\ne0,
+\]
+by expanding the brackets. This proves the required nonnegativity in (2), including after complementation.
+
+\subhead{A defect of direct restriction}
+For $\rho=(n,2)$ the kernel $K^1$ is exactly the line through $F$. Indeed, write $E=\sum_{d\ge0}(-1)^d e_d$ and $H_+=\sum_{d\ge1}h_d$. Before centering, the invariant character on $j$ sites is $h_j[1+H_+]$. Removing the mean multiplies by $E$. Surjectivity of $\pi$ gives the kernel series $E h_n[H_+]$ by subtraction. Its degree $n+2$ component is
+\[
+             e_2 h_n-h_{n-1}s_{(2,1)}+h_{n-2}(s_{(4)}+s_{(2,2)}).
+\]
+The Pieri contributions at $(n,2)$ are $0,-1,2$.
+
+Put $m=n-1$ and evaluate at $Y=(-m,1,\ldots,1)$ and $X=(0,x)$ with $\sum_j x_j=0$. This detects $P_n$ on these highest vectors. Indeed this $Y$ spans the distinguished line, and any component of $X$ on that line can be removed by $X\mapsto X+tY$. For $r_i=X_i/Y_i$, expansion gives
+\[
+ \frac{2F}{\prod_i Y_i}=n(n-1)\sum_i X_i^2
+ -2(n-1)\left(\sum_i X_iY_i\right)\sum_i r_i
+ +\left(\Big(\sum_i r_i\Big)^2-\sum_i r_i^2\right)\sum_i Y_i^2.
+\]
+This vanishes at the stated evaluation. On the other hand the highest vector $\sum_i Y_i^{n-2}\sum_{k\ne i}[ik]^2$ evaluates to $((-m)^n+m^2+2m)\sum_j x_j^2$, a nonzero polynomial. Thus $K^1\subseteq T^1$ and $\dim U^1/T^1=1$. Equation (2) gives equality of the ordinary multiplicities, while $\pi|_{T^1}$ has kernel and cokernel of dimension one.
+
+\subhead{Returning to all pairs}
+The source is zero for more than $a$ rows by Pieri, and the diagonal is equality. Fix a tail $\rho$ of width $w$ with at most $a-1$ rows. For $b_0=\max(a,w)$ the padded partition is valid because $|\rho|+w\le aw$. The source is constant from $b_0$ onward, by (1) and the site-degree bound. The target cannot decrease. Multiplication by the first highest generator in the polynomial ring $\Sym(\Sym^a)$ is injective and adds $a$ boxes to the first row. For $w\le a$ start at the diagonal. For $w=a+1$ start at the adjacent pair, proved above for $n\ge7$ and checked next for smaller $n$.
+
+
+\section{Finite verification and scope}
+
+\subhead{The four small values}
+Here is a reproducible finite calculation completing the proposed proof of Theorem~\ref{main}. Work in $r=5$ letters, enough for all nonzero sources below. For $j,d$ equal to $n-1,n$ in either order, form
+\[
+      M_{j,d}(X)=[t^j]\prod_{\substack{\alpha\in\mathbb N^r\\|\alpha|=d}}
+                          (1-tX^\alpha)^{-1}.
+\]
+This is exactly the monomial character of $\Sym^j(\Sym^d\CC^r)$. By the Weyl alternant the desired multiplicity is
+\[
+     \sum_{\sigma\in\mathfrak S_r}\sgn(\sigma)
+          [X^{(\lambda_i-i+\sigma(i))_{i=1}^r}]M_{j,d}.
+\]
+To reproduce the table, initialize a counter with coefficient one at $(0,0)$ in $(t,X)$ degrees. For each $\alpha$ in the product, for $k=1,\ldots,j$ in increasing order add every counter at $(k-1,\beta)$ to $(k,\beta+\alpha)$. Use the final degree-$j$ counters in the alternating sum. Test all $\rho=(n,\tau)$ with $\ell(\tau)\le n-3$ and $\tau_1\le n$, including the empty $\tau$. Pad on the left to size $n(n-1)$.
+\[
+ \begin{array}{c|r|rr|c}
+ n &\text{tails}&\text{equal}&\text{strict}&\min(T-S)\\\hline
+ 3&1&1&0&0\\
+ 4&5&5&0&0\\
+ 5&21&14&7&0\\
+ 6&84&13&71&0
+ \end{array}
+\]
+The program \texttt{small.py} uses the same recursion with the first exponent implicit from homogeneity. A second calculation uses the character formula below.
+
+\subhead{Independent calculations of the dimensions}
+Write $I_j(\eta)=\dim U_j(\eta)$, and let $\rho^{(k)}$ delete the first $k$ rows of $\rho$. Suppose $\rho$ begins with exactly $t$ rows of length $n$. For the adjacent pair and the tail $\rho$ one has
+\[
+       S= I_{n-1}(\rho),\qquad T= I_n(\rho)-
+       \sum_{k=1}^t(-1)^{k-1}c_k I_{n-k}(\rho^{(k)}),\qquad
+       c_k=\begin{cases}1&k=1\text{ or }n\text{ odd},\\0&\text{otherwise}.\end{cases}
+\]
+For clarity, in an auxiliary alphabet write $H=\sum_{j\ge0}h_j$ and $E=\sum_{j\ge0}(-1)^j e_j$. The unrestricted series on $n$ sites is $E h_n[H]$ by removing the mean. At a valid padded partition, replacing $H$ by $H_{\le n-1}$ gives the capped coefficient by first-row Weyl extraction. Indeed the distinguished letter can be set to one by homogeneity, and the Weyl factors involving it supply $E$.
+
+In the generating series in the number of sites this replacement multiplies by the inverse complete series for the removed alphabet. At width $n$ only the removed degree $n$ can occur, giving the alternating exterior terms $(-1)^k e_k[h_n]$. By Pieri, a contribution from $k$ factors of degree $n$ fitting this width must be rectangular $(n^k)$. Its determinant line occurs once in the tensor power and carries $\sgn^n$ under permutations of those factors. This gives $c_k$. Removing $k$ horizontal $n$-strips gives just $\rho^{(k)}$, with a unique chain. Equivalently, on diagrams of width at most $n$, multiplication by $h_n^k$ has the same effect as multiplication by $s_{(n^k)}$.
+
+For cycle lengths $d_i$ of a permutation on $j$ sites the complete series on the standard representation is $(1-x)/\prod_i(1-x^{d_i})$. The program \texttt{dimensions.py} uses Jacobi--Trudi and class averaging to evaluate $I_j$. For the sign check the average includes the permutation sign and the roles of complete and exterior powers are interchanged in the inverse series. The computation agrees with the small table and also gives
+\[
+ \begin{array}{c|r|rr|r}
+  n&\text{tails}&\text{equal}&\text{strict}&
+     \text{outside the previous criteria}\\\hline
+  7&330&29&301&2\\
+  8&1287&54&1233&18\\
+  9&5005&103&4902&107\\
+  10&19448&180&19268&543
+ \end{array}
+\]
+The last column refers to the earlier local partial draft and is included only to specify the extent of the extra checks. The table counts labels, including zero multiplicities. It is not a large-$n$ argument.
+
+\subhead{Checking the exterior calculations}
+The program \texttt{identities.py} tests (5), (6), and the projection used in (8) by integer determinants with denominators cleared. It also tests the signed replacement and mean calculations in Lemma~\ref{estimate}, and enumerates the possible omissions in the single-private-label case up to $n=15$, up to permuting the other sets. These are internal checks. Formal verification and independent review remain outstanding.
+
+\subhead{What changes at the next width}
+For the same adjacent pair at width $n+1$, the source degree cap can now matter. More importantly, a column avoiding a given label guarantees only weight at most $n$ in the corresponding line. The target requires weight at most $n-1$. A proof extending this particular argument must control labels absent from only one column. The preceding minimum-intersection argument does not by itself do that.
+
+\subhead{Context}
+For background on stable plethysm coefficients see S.~Sarkar, \emph{Stability of plethysm coefficients and modified polynomial induction}, \href{https://arxiv.org/abs/2610.07929}{arXiv:2610.07929}. The elementary propagation used here is given in Section 8. No assertion of priority is made.
+
+\end{document}
