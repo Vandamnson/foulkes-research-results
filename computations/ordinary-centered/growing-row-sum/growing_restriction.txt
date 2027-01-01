@@ -1,0 +1,13 @@
+4 (2,) dim 10 F_E 10 F_prev 4 output-quotient rank 6 kernel 4
+4 (2, 1) dim 20 F_E 15 F_prev 0 output-quotient rank 20 kernel 0
+4 (2, 2) dim 20 F_E 10 F_prev 0 output-quotient rank 20 kernel 0
+4 (2, 2, 1) dim 20 F_E 0 F_prev 0 output-quotient rank 20 kernel 0
+5 (2, 1) dim 40 F_E 40 F_prev 15 output-quotient rank 20 kernel 20
+5 (2, 2) dim 50 F_E 45 F_prev 10 output-quotient rank 40 kernel 10
+5 (2, 2, 1) dim 75 F_E 45 F_prev 0 output-quotient rank 75 kernel 0
+5 (3, 1) dim 105 F_E 39 F_prev 0 output-quotient rank 105 kernel 0
+5 (3, 2) dim 175 F_E 30 F_prev 0 output-quotient rank 175 kernel 0
+6 (3,) dim 56 F_E 56 F_prev 30 output-quotient rank 20 kernel 36
+6 (3, 1) dim 210 F_E 189 F_prev 39 output-quotient rank 165 kernel 45
+6 (3, 2) dim 420 F_E 273 F_prev 30 output-quotient rank 390 kernel 30
+6 (4, 1) dim 504 F_E 77 F_prev 0 output-quotient rank 504 kernel 0

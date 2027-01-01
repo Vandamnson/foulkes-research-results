@@ -1,0 +1,10 @@
+e types with-sign rectangles 1 5 5 5
+e types with-sign rectangles 2 35 32 5
+e types with-sign rectangles 3 145 129 5
+e types with-sign rectangles 4 460 405 5
+e types with-sign rectangles 5 1231 1084 5
+e types with-sign rectangles 6 2919 2572 5
+D K low high deficits companions 2 180 10 4 1 1
+D K low high deficits companions 3 270 18 7 2 3
+D K low high deficits companions 4 360 31 12 2 3
+D K low high deficits companions 5 450 50 19 3 6

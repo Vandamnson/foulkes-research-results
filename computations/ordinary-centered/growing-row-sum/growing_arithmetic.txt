@@ -1,0 +1,2 @@
+{'upper scalar grades': 183120, 'support levels': 38540, 'propagated parameter sets': 9212, 'corollary endpoints': 606}
+coefficient upper bound for (H-q)/a 566573/4096000 0.138323486328125

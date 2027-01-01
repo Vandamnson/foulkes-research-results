@@ -1,0 +1,13 @@
+D q H distinct 2 4 120 38
+D q H distinct 2 5 157 64
+D q H distinct 2 6 158 105
+D q H distinct 3 6 267 319
+D q H distinct 3 7 268 512
+D q H distinct 3 8 269 804
+D q H distinct 4 8 370 2022
+D q H distinct 4 9 371 3151
+D q H distinct 4 10 462 4812
+D q H distinct 5 10 593 11390
+D q H distinct 5 11 594 17269
+D q H distinct 5 12 595 25767
+boundary and larger input tests 287
