@@ -1,0 +1,4 @@
+Permutations and surviving assignments 120 1
+Reference costs, free exponents, residual matchings 254025
+Nonzero contraction pivots 259200
+Direct binary strings and variance 3251

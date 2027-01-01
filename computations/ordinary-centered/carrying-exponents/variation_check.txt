@@ -1,0 +1,4 @@
+Adjacent caps and squared tensor product estimates 6950
+Normalized characters by cycle type and Weyl dimension ratios 13064
+Finite comparison with E=0, even transverse degree and a=4095 passes
+Midpoint family parameters, sizes and parities 15499
