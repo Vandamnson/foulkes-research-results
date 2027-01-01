@@ -1,0 +1,3 @@
+including diagrams with negative individual deficits 405
+prefix comparisons 4765
+successes 1678, ties at first/second strict tests 888/1503, positive endpoint at most l 909

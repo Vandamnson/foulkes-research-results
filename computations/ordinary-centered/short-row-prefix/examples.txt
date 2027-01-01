@@ -1,0 +1,11 @@
+l = 1, last k allowed by second test = 0, passing k = 0
+l = 2, last k allowed by second test = 51, passing k = 8
+l = 3, last k allowed by second test = 51, passing k = 8
+l = 4, last k allowed by second test = 25, passing k = 0
+l = 5, last k allowed by second test = 0, passing k = 0
+example margins 1601 1
+one-unit boundary checks 6
+u = 128, m = 3126781, margins 3825941894806 and 253
+u = 500, m = 187518997, margins 13672552249316650 and 997
+u = 1000, m = 1500287997, margins 875135877111758150 and 1997
+growing examples 437

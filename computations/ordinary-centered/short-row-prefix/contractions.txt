@@ -1,0 +1,3 @@
+partial receiver tensors 30
+independent evaluations 120 nonzero 110
+area parameters 4500 strict implications 1800
