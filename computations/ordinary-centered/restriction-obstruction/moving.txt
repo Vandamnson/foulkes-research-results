@@ -1,0 +1,8 @@
+full H 2 q 3 g 1 pairing 800/9
+full H 3 q 3 g 1 pairing 251136/343
+full H 4 q 3 g 1 pairing 89280
+full H 5 q 3 g 1 pairing 934543360/3
+short H 3 q 3 g 1 pairing -38016/343
+short H 4 q 3 g 1 pairing -11151/4
+short H 5 q 3 g 1 pairing 3112960/3
+28 passed
