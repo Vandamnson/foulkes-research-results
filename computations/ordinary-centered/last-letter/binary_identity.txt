@@ -1,0 +1,4 @@
+coefficient grid 81
+cleared numerator grid 216
+first nonzero on example (8,8,2) -36
+exceptional frame tests 475
