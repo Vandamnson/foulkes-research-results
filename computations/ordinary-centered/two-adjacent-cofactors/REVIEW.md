@@ -1,0 +1,10 @@
+# Internal review of the odd adjacent extension
+
+The two-edge argument and the binary calculation were checked in separate Codex readings. The [odd critical kernel](../alternating-critical/Proof.md) and [alternating reduction](../adjacent-cofactors/Proof.md#2-removing-the-full-column) are earlier research drafts. There is no claim of external review or formal verification.
+
+* **Signs.** The two constant-coefficient determinants can be applied before or after moving the swap to the far left and exchanging the corresponding column names. At $i\in L$ both determinants change sign on selecting the only allowed donors. The remaining minus sign comes from alternation of $F$. The two projections in [Path §1](Path.md#1-the-identity) therefore have the same factor of $1/2$.
+* **Restriction.** The equation on the smaller alternating map is restricted to a fixed plane in $L,u$ only. The slot $p$ remains free until after $E_{hp}$. Differentiating after restricting $p$ to the plane could lose the third coordinate. The partial trace uses the dimension $d+1$ on the receiver, and gives $1+2/(d+1)$ at odd $d$.
+* **Evaluation.** The two compositions in [Binary §3](Binary.md#3-evaluating-the-two-sums) use different substitutions. The mixed derivative in the first includes the term $\epsilon z h$. The second requires twice the quadratic Taylor coefficient. The checks compute both from the full product of brackets without the interpolation shortcut. In the Lagrange sum, the unselected incident pairs form a set of size $d-s+j$, and including the distinguished vertex increases this size by one.
+* **Endpoints.** The probability argument bounds the absolute value of the second sum, except that its negative sign is used explicitly at $s=n$. At $n=5$ the compared differences have both signs. Their nonvanishing suffices. The parity at the distinct-omission step uses $d+1=n-1$ even.
+
+The [test guide](README.md) describes the finite comparisons. They check local identities. The proof handles the entire indicated range algebraically.

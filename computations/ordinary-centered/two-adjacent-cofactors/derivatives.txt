@@ -1,0 +1,5 @@
+n 5 direct derivatives 12 minimum absolute gap 1
+signed gaps 15 27 15 3 -9/5 -1
+n 7 direct derivatives 16 minimum absolute gap 4040/429
+n 9 direct derivatives 20 minimum absolute gap 1036051/32890
+n 11 direct derivatives 24 minimum absolute gap 4962513656/80560285

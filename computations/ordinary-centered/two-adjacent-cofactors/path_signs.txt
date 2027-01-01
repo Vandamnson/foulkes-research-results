@@ -1,0 +1,10 @@
+n 5 identities 28
+n 6 identities 28
+n 7 identities 28
+n 8 identities 28
+n 9 identities 28
+two-edge checks n 5 ordered pairs 20
+two-edge checks n 6 ordered pairs 30
+two-edge checks n 7 ordered pairs 42
+two-edge checks n 8 ordered pairs 56
+two-edge checks n 9 ordered pairs 72
