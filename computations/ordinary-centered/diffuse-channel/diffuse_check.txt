@@ -1,0 +1,2 @@
+local compression tests 156576
+maximum absolute error 2.84e-14

@@ -1,0 +1,4 @@
+compressed matrix columns 24360
+derivative phase checks 4000
+decoded tag configurations 2880
+exponent comparisons passed
