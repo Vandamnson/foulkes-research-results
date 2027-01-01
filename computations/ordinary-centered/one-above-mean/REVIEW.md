@@ -1,0 +1,10 @@
+# Internal review
+
+This is a research draft. Several passes by Codex, including separate agents, checked the new arguments. These passes do not constitute independent external review or a formal proof.
+
+- In [PlusOne](PlusOne.md) the two internal-cut estimates and the minimum cost on alternating sites both lead to the same exterior power of binary quadratics. The width-six family needs separate treatment. At the cap defect the Euler characteristic alone would leave open whether the required multiplication map has full rank. Section 4 checks this action at the smallest exterior weight.
+- [PlusPair](PlusPair.md) extends the index range of an earlier comparison. The checks include the extra $M=n$ products, the short $n=4$ products and the one leftover comparison at $(r,B)=(6,7)$. The scalar exception in the five-site argument is excluded by the parity of $ab-p$ at the stated pair.
+- For [SixInitial](SixInitial.md) the cancellation uses the complete evaluation sum, including its initial two terms. The signed expansion at the short site counts is interpolated from Euler expressions. The unbounded comparison in [BinaryCut](BinaryCut.md) uses the period of the weight denominator and bounds on each polynomial piece. The changes of exterior index were checked separately in [ExteriorStep](ExteriorStep.md).
+- In [SixLayers](SixLayers.md) the module at the first count is different from the one at the next count. Review covered the shifts, the division by the resultant after pullback, the endpoint $s=8$, the two possible losses and the positive layer used to cover them. A preliminary estimate using $[s-7]^2$ at the fourth coefficient was too strong at a low weight. The proof and script use $[s-8][s-6]$ instead. The large-site calculation covers 68,976 regions by forward differences. The short-site calculations use the separate residue bounds with the indicated periods.
+
+The checks reproduce the finite arithmetic only. The assertions about modules, the comparison of filtrations and the reductions to finite regions rely on the written arguments. Earlier results are used as cited.

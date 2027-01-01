@@ -1,0 +1,53 @@
+quartic regions 2016
+large-s regions 68976
+small exterior checks 535
+small odd totals 9240
+cubics 8
+8 0 6 33 60 692
+verified 8 0
+8 1 6 45 60 698
+verified 8 1
+9 0 6 43 60 697
+verified 9 0
+9 1 6 55 60 703
+verified 9 1
+10 0 6 53 60 702
+verified 10 0
+10 1 6 65 60 708
+verified 10 1
+11 0 6 63 60 707
+verified 11 0
+11 1 6 75 60 713
+verified 11 1
+12 0 6 73 60 712
+verified 12 0
+12 1 6 85 60 718
+verified 12 1
+13 0 6 83 60 717
+verified 13 0
+13 1 6 95 60 723
+verified 13 1
+14 0 6 93 60 722
+verified 14 0
+14 1 6 105 60 728
+verified 14 1
+15 0 6 103 60 727
+verified 15 0
+15 1 6 115 60 733
+verified 15 1
+16 0 6 113 60 732
+verified 16 0
+16 1 6 125 60 738
+verified 16 1
+17 0 6 123 60 737
+verified 17 0
+17 1 6 135 60 743
+verified 17 1
+18 0 6 133 60 742
+verified 18 0
+18 1 6 145 60 748
+verified 18 1
+19 0 6 143 60 747
+verified 19 0
+19 1 6 155 60 753
+verified 19 1

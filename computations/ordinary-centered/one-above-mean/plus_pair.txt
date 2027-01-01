@@ -1,0 +1,6 @@
+matched by Pascal at P>=8 (6, 7, 5, 1, 4, 3, 31, 37) -1
+finite certificates [((4, 'one step'), 48), ((5, 'one step'), 105), ((6, 'one step'), 167), ((6, 'residual'), 1), ((7, 'one step'), 221), ((7, 'two steps'), 4), ((8, 'one step'), 254), ((8, 'two steps'), 10)]
+small two-orientation checks [(3, 3284), (4, 1660), (5, 678), (6, 146)]
+comparisons 5768
+supplementary adjacent products 211
+short adjacent products 380

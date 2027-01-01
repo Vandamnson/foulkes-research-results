@@ -1,0 +1,12 @@
+sites index slope offset period regions
+6 0 6 19 60 205
+6 1 6 17 60 204
+6 2 5 16 60 195
+6 3 4 13 12 137
+direct comparisons at 6 sites: 506
+7 0 7 30 420 260
+7 1 7 28 420 260
+7 2 6 27 60 209
+7 3 5 24 60 195
+7 4 4 19 12 140
+direct comparisons at 7 sites: 506
