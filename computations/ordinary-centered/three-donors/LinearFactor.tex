@@ -1,0 +1,833 @@
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\documentclass[12pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1.05in,top=1.02in,bottom=.99in,headheight=16pt,headsep=15pt]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{newpxtext,newpxmath}
+\usepackage[scaled=.94]{sourcesanspro}
+\usepackage{microtype,xcolor,fancyhdr,enumitem,titlesec,graphicx}
+\definecolor{ink}{HTML}{192C3C}
+\definecolor{ocean}{HTML}{00655E}
+\definecolor{light}{HTML}{EBF5F2}
+\definecolor{soft}{HTML}{475C68}
+\usepackage[colorlinks=true,urlcolor=ocean,linkcolor=ocean,citecolor=ocean,
+ pdftitle={Equations of forms with a linear factor},
+ pdfsubject={Common transfers in the first possible degree},
+ pdfauthor={}]{hyperref}
+\usepackage{bookmark}
+\linespread{1.115}
+\setlength{\parskip}{.50em}
+\setlength{\parindent}{0pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\bfseries\color{ocean}FORMS WITH A LINEAR FACTOR}
+\fancyhead[R]{\footnotesize\sffamily\color{soft}Research draft\qquad 1 January 2027}
+\fancyfoot[L]{\footnotesize\sffamily\color{soft}Common transfers in the first possible degree}
+\fancyfoot[R]{\sffamily\color{ocean}\bfseries\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\renewcommand{\footrulewidth}{.25pt}
+\titleformat{\section}{\sffamily\bfseries\large\color{ocean}}{\thesection}{.7em}{}
+\titlespacing*{\section}{0pt}{.72em}{.32em}
+\newcommand{\lead}[1]{\textcolor{ocean}{\sffamily\bfseries #1}\enspace}
+\newcommand{\disp}[1]{\par\begingroup\setlength{\fboxsep}{10pt}\colorbox{light}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\par\endgroup}
+\newcommand{\GL}{\mathrm{GL}}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Sch}{\mathbf S}
+\newcommand{\page}[1]{\clearpage\section{#1}}
+\newcommand{\ruleend}{\unskip\nobreak\hfill\ensuremath{\square}}
+\raggedbottom
+\begin{document}
+\color{ink}
+\setlength{\abovedisplayskip}{.53em}
+\setlength{\belowdisplayskip}{.49em}
+\setlength{\abovedisplayshortskip}{.30em}
+\setlength{\belowdisplayshortskip}{.30em}
+\pdfbookmark[1]{The main theorem}{theorem}
+{\sffamily\bfseries\fontsize{25}{30}\selectfont Equations of forms with a linear factor\par}
+\vspace{.35em}
+{\large\itshape Common transfers in the first possible degree\par}
+\vspace{.65em}
+Let $V$ be a finite-dimensional complex vector space and $d\ge1$. Inside the space
+$S^dV$ of degree-$d$ forms on $V^*$ consider
+\[
+     X_d=\{uR:u\in V,\ R\in S^{d-1}V\}.
+\]
+How low can the degree of a polynomial equation for $X_d$ be? Its nonzero points
+have slice rank one in the terminology of Bik and Oneto~\cite{BO}.
+Write $I_t(X_d)\subseteq S^t((S^dV)^*)$ for the space of degree-$t$ equations.
+The elementary transfer inequality implies $I_t(X_d)=0$ for $t\le d$.
+We determine the next space.
+
+\disp{\lead{Theorem A}In every dimension,
+\[
+ I_{d+1}(X_d)=
+  \begin{cases}
+   0,&d\ \text{odd},\\[2pt]
+   \Sch_{(d^{d+1})}V^*,&d\ \text{even}.
+  \end{cases}
+\]
+The rectangular Schur module occurs once when $d$ is even and
+$\dim V\ge d+1$. It vanishes in smaller dimension.}
+
+\lead{The example to keep in mind}
+On $d+1$ vector inputs take a maximal minor of their matrix and raise it to the $d$th
+power. For even $d$ this polynomial is symmetric in the inputs and has degree $d$ in
+each. It represents a polarized equation. Replacing one letter in each input by the
+same vector gives zero, since two replacements must fall in the same determinant.
+The theorem says these examples and their linear combinations exhaust the equations.
+For $d=2$ one recovers the cubic equations of quadrics of rank at most two.
+
+\lead{Strategy}
+We keep one common factor as an extra variable. Its weight pins down a three-slot
+representation. To control its extension by one further input, we temporarily extract
+four common factors. Two changes of order in an interlacing pattern leave only two
+possible families of labels, and a Casimir calculation rules out the exceptional family.
+An overlap argument then propagates a restriction on negative parts one input at a time.
+A count of the total degree closes the proof.
+
+The proof also treats a labelled transfer with one distinguished donor and explains
+why extracting two common factors in the square case is injective on symmetric tensors.
+All arguments are in characteristic zero and use no finite search. Requiring a form to
+split completely gives a different restriction. The ordinary Foulkes comparison remains
+open in this work.
+
+\vfill
+{\small\color{soft}\sffamily This draft was developed with OpenAI Codex. Independent mathematical review is pending.}
+
+
+\page{Transfer operators and the slot action}
+
+Polarize $F\in S^t((S^dV)^*)$ and put
+\[
+                f(v_1,\ldots,v_t)=\widetilde F(v_1^d,\ldots,v_t^d).
+\]
+Here a \emph{slot} is a vector variable. The polynomial $f$ is symmetric in the slots
+and has degree $d$ in each. Conversely every such polynomial arises this way, by
+polarization in each slot. We use
+\[
+       E_{i,j}=v_i\cdot\partial_{v_j},\qquad
+       D_{w,S}=\prod_{j\in S} E_{w,j}
+\]
+with a fresh slot $w$, called a receiver, and a set $S$ of donor slots. Slot names
+may replace indices. The factors of $D_{w,S}$ commute. The equation condition is
+\begin{equation}\label{eq:criterion}
+                 F\in I_t(X_d)\quad\Longleftrightarrow\quad
+                          D_{w,[t]}f=0 .
+\end{equation}
+Indeed, fix $w$, polarize in the cofactor and use the fact that the powers
+$v_j^{d-1}$ span $S^{d-1}V$. Each differentiation replaces $v_j^d$ by
+$d\,w v_j^{d-1}$. Further extractions into fresh slots have the analogous meaning.
+
+\lead{Degree test}
+The generators satisfy $[E_{i,j},E_{k,l}]=\delta_{jk}E_{i,l}-\delta_{li}E_{k,j}$.
+In the Fischer inner product, with monomials orthogonal and squared norm $\alpha!$
+at exponent $\alpha$, opposite transfers are adjoints. Thus for degrees $d_i,d_j$,
+\[
+              \|E_{i,j}h\|^2-\|E_{j,i}h\|^2=(d_j-d_i)\|h\|^2 .
+\]
+This is the elementary shift used in the quadratic stabilization argument~\cite{OAI}.
+Transfer from a larger to a smaller degree is injective, even with spectators.
+This proves the assertion through degree $d$ by~\eqref{eq:criterion}. At equal
+degrees one vanishing direction forces the other to vanish. When all off-diagonal
+transfers vanish on a block of equal degree $b$, the slot action on that vector
+is the character $\det^b$.
+
+\lead{Representations}
+We use matrix Cauchy in the form
+\[
+ \operatorname{Sym}(V^*\otimes\C^s)
+       =\bigoplus_{\lambda}\Sch_\lambda V^*\otimes\Sch_\lambda\C^s .
+\]
+The two actions, on letters and slots, commute. A slot type is an irreducible
+highest weight on the indicated slots. A vector is supported on a type if its
+projection there is nonzero. We often shift the slot action by $\det^{-b}$, subtracting
+$b$ from every weight coordinate and highest-weight entry. This preserves
+off-diagonal operators and multiplies each transposition by $(-1)^b$.
+
+Under restriction from $\GL_s$ to $\GL_{s-1}$ the types interlace without
+multiplicity. Successive row sums are prefix weight sums. Reorder the slots by
+applying the corresponding permutation in this basis, as in Appendix~A.
+See Molev~\cite[Theorems 2.1 and 2.3]{Mo}.
+
+
+\page{How a bound on the number of negative parts propagates}
+
+\lead{Overlap lemma}
+Consider slots $C,u,v$, with $c=|C|\ge2$. Suppose a vector in a rational
+representation has a fixed type on $C$ with one positive part $M>0$ and
+$j\le c-2$ negative parts. Suppose also that on $C,u$ and on $C,v$ every
+supporting type has at most one positive part. Then the same holds on $C,u,v$.
+
+\lead{Proof}
+Project onto a full type $\lambda$ with two positive parts $a_1,a_2$ and $b$ negative
+parts. More than two positive parts are already excluded by interlacing. The support conditions
+are preserved by the action on $C$, so it suffices to exclude a nonzero $C$-highest
+vector $F$. Number $C$ from $1$ to $c$.
+
+Realize the full representation on a pair of matrices $X,Y$ with $c+2$ columns and
+$2,b$ rows, respectively, restricted to
+\[
+             XY^{\mathsf T}=0,\qquad
+             X\mapsto Xg,\quad Y\mapsto Yg^{-\mathsf T}.
+\]
+Take the product of initial minors on $X$ prescribed by $(a_1,a_2)$ and terminal
+column minors on $Y$ prescribed by the reversed negated negative parts, using initial
+rows in both. This is slot-highest of type $\lambda$. It survives on the locus
+since $2+b\le c+2$ allows the active columns to be disjoint. Its slot span realizes
+the required copy. Every element is highest of type $(a_1,a_2)$ for the separate
+row group on $X$, which commutes with slot changes.
+
+\lead{A fact about a block of columns}
+Write $Z_H=\sum_{i\in H}X_iY_i^{\mathsf T}$, with $X_i,Y_i$ denoting columns.
+If a type on $H$ has only one positive part $a$, its isotypic subspace in the
+unrestricted polynomial ring is spanned by expressions with the following form.
+Besides entries outside $H$ and entries of $Z_H$, the only $X$ variables used
+are $a$ factors $tX_i$ for a \emph{single} row vector $t$ per term. For a highest
+vector these factors use just the first column of $H$, and the unpaired $Y$ variables
+use the last $j'$ columns if the type has $j'$ negative parts. The same applies
+with $a=0$ if there is no positive part.
+
+Indeed, for the slot space $W$ of $H$, use the highest product in
+$S^aW\otimes\Sch_\delta W^*$ where $\delta$ is the reversed negated negative
+part. This product uses disjoint positive and negative columns. By complete
+reducibility any equivariant map from its irreducible span lifts and extends to
+a map between mixed tensor powers. Moving dual factors to the opposite side
+and using Schur--Weyl duality expresses such maps by pairings of inputs,
+insertions of identity tensors at the output, and permutations of the remaining
+factors. Input pairings vanish on the highest product, and inserted pairs
+give entries of $Z_H$. The remaining $a$ positive factors have symmetric row
+indices, so they are spanned by pure powers in a single row combination.
+Acting on $H$ gives the isotypic statement. Complete reducibility in each
+bidegree gives the same description on the locus by equivariant lifting.
+
+
+\clearpage
+\lead{Comparing two descriptions of the same vector}
+Apply the fact to $H=C\cup\{u\}$. Replace $Z_H$ by $-X_vY_v^{\mathsf T}$.
+On $C,u$ only a single row combination of $X$ now occurs in each term.
+Project onto the chosen $C$-highest space. This fixes $F$ and preserves that
+property term by term. Indeed one can use the isotypic projector followed by
+the highest-weight projector on that type, obtained by averaging over the compact
+form and its torus. These operators preserve every $C$-stable subspace, in
+particular the one using a fixed row combination on $C$.
+
+Use the highest-vector statement a second time, now on $C$ with just this one
+row. It gives $(tX_1)^M$, the last $j$ columns of $Y$ in $C$, variables at $u,v$,
+and entries of
+\[
+                tZ_C=-(tX_u)Y_u^{\mathsf T}-(tX_v)Y_v^{\mathsf T}.
+\]
+Thus the expression for $F$ uses only
+\begin{equation}\label{eq:free}
+              X_1,\quad Y_{c-j+1},\ldots,Y_c,\quad X_u,Y_u,X_v,Y_v .
+\end{equation}
+All occurrences of $X_1,X_u$ in a given term have the same row combination.
+Consequently after polarization at any fixed multidegree the coefficient tensor
+is symmetric across all the occurrences of these two columns together.
+
+The displayed variables are algebraically independent on the locus. For arbitrary
+values with $X_1\ne0$, choose $X_2$ independent of $X_1$ and the remaining $X$
+columns in $C$ zero. The as yet unspecified $Y_1,Y_2$ can realize the prescribed
+matrix $-X_uY_u^{\mathsf T}-X_vY_v^{\mathsf T}$ as
+$X_1Y_1^{\mathsf T}+X_2Y_2^{\mathsf T}$. This uses $j\le c-2$.
+
+Repeating with $C,v$ gives the very same polynomial in~\eqref{eq:free}.
+Thus it is symmetric across the occurrences of $X_1,X_v$ as well. Since $X_1$
+occurs $M>0$ times, the two sets of transpositions generate all permutations
+of the $X$ occurrences. The subring in~\eqref{eq:free} respects row changes on $X$.
+Full symmetry therefore permits only a one-row type for that group, contradicting
+$a_2>0$.\ruleend
+
+\lead{Propagation rule}
+Suppose a vector has a fixed block $C_0$ of $c_0\ge2$ slots whose supporting
+types all have exactly one negative part and at most $c_0-2$ positive parts.
+If each extension by one slot has at most one negative part, then every larger
+block containing $C_0$ has exactly one negative part.
+
+Indeed an $n$-slot extension has at least one negative and at most $n-2$ positive
+parts by interlacing. Induct by writing the larger block as $C,u,v$ with
+$C_0\subseteq C$. Project to a full type and a type on $C$. These projections
+preserve both intermediate support conditions by nesting. Twisting the action by
+$g\mapsto g^{-\mathsf T}$ reverses and negates highest weights. The overlap lemma
+now applies and excludes a second negative part in the original convention.\ruleend
+
+
+\page{The labelled transfer with one distinguished donor}
+
+Take $m\ge2$ vector slots, called donors, each of degree $b\ge m$. We impose
+no symmetry. Distinguish one donor $x$ and write $I$ for the others. Put
+$e=b-m+1\ge1$. The following transfer takes $b+1$ letters into a fresh slot.
+
+\disp{\lead{Theorem B}
+On $((S^bV)^*)^{\otimes m}$ the kernel of $E_{w,x}^{e+1}D_{w,I}$ is precisely
+$\Sch_{(b^m)}V^*$. It has multiplicity one when $\dim V\ge m$ and is zero otherwise.}
+
+\lead{Proof}
+Put $T=D_{w,I}f$ for a vector $f$ in the kernel. This first operation
+is injective by the degree test. In the slot action twisted by $\det^{-b}$ the
+$x,w$ weights of $T$ are $0,-e$. Since $E_{w,x}^{e+1}T=0$, the two-slot
+strings give $E_{x,w}T=0$. Indeed a string with highest weight difference
+$e+2l$ permits $e+l$ further lowerings from difference $e$. Thus only
+the type $(0,-e)$ occurs on $x,w$.
+
+Fix $y\in I$. Put $K=D_{w,I\setminus\{y\}}f$. In the order $x,w,y$ its weights
+are $(0,-e-1,0)$ and those of $T=E_{w,y}K$ are $(0,-e,-1)$. Project onto
+one three-slot irreducible copy supporting $T$. By interlacing its type must be
+\[
+                     (p,-q,-p-e-1+q),\qquad p\ge0,\quad 0\le q\le e .
+\]
+Take a Gelfand--Tsetlin middle row $(l,-e-1-l)$ of $K$ with maximal $l$
+in this copy. Its bottom entry is zero. By interlacing,
+\[
+                                  0\le l\le p-q .
+\]
+If $q>0$, raising the first entry of the middle row by one is admissible under
+$E_{w,y}$. It has a nonzero coefficient by the generator formulas in the appendix.
+No smaller $l$ contributes to this new row and a larger one is absent. This
+contradicts the unique middle row $(0,-e)$ of $T$. We conclude that $q=0$.
+
+Now $x,w$ form a block as in the propagation rule, with one negative part and
+a zero. Every extension by a single $y$ has one negative part. Hence on all
+$m+1$ slots the same holds. The sum of the twisted weights is $-b$, and
+the last part is at least $-b$ by polynomiality before twisting. The only
+possible type is $(0^m,-b)$.
+
+Untwisting and using matrix Cauchy gives letter type $(b^m)$.
+The injection taking $f$ to $T$ is letter-equivariant, so the same holds for
+$f$. Conversely this type occurs once in the input, by the determinant
+character on $m$ slots. On $m+1$ slots its largest part is still $b$, excluding
+an output of receiver degree $b+1$.\ruleend
+
+
+\page{Two common factors}
+
+\lead{Theorem C}
+For $b\ge m\ge2$, extracting $b-m+2$ common letters from $m$ donors of
+degree $b$ has kernel contained in the alternating donor subspace. In particular
+it is injective on symmetric inputs.
+
+\lead{Proof}
+The first $b-m$ extractions are injective by the degree test and commute with
+donor permutations. It suffices to handle $b=m$. At $m=2$ the first extraction
+is injective and the second takes the diagonal of a bilinear form. This determines
+the symmetric part.
+
+Assume the assertion for $r=m-1\ge2$. If the kernel contains a vector that does
+not alternate, symmetrize it in a pair for which this gives a nonzero result $f$.
+Choose $x$ outside this pair and let $I$ denote all the other donors. Use three
+new slots $u,v,w$ and put
+\[
+        P_j=D_{j,I},\qquad G=P_w f,\qquad
+        h=P_uP_vG,\qquad h_j=E_{j,x}h\quad (j=u,v,w).
+\]
+The three new slots enter symmetrically. For $k\ne j$ among them,
+$E_{k,x}h_j=0$ by the assumed two full extractions followed by a third
+extraction omitting $x$. In $h_j$ the slots $k$ and $x$ both have degree $r$,
+so $E_{x,k}h_j=0$ too. Commuting the transfers shows that the three slots
+other than $j$ among $x,u,v,w$ act by $\det^r$ on $h_j$.
+
+Take distinct $j,k,l$ among the new slots. We have
+\[
+ E_{l,x}E_{j,x}E_{x,k}h
+    =E_{l,x}(E_{j,k}h+E_{x,k}h_j)=E_{j,k}h_l=0 .
+\]
+On $E_{x,k}h$ the $x$ degree is $r+2$. The next two transfers are injective
+in succession against degrees $r$. Thus $E_{x,w}h=0$. This reads
+$P_uP_v E_{x,w}G=0$. The $r$ donors in $I$ have degree $r$ and still have
+the chosen pair symmetry. By induction the two extractions cancel, giving
+$E_{x,w}G=0$. The degrees on $x,w$ are $r+1,r$, so the two-slot strings give
+$E_{w,x}^2G=0$.
+
+Theorem B at $b=m$ now forces the rectangular type. For odd $m$ this contradicts
+the chosen pair symmetry. For even $m$, the odd determinant character above
+negates $h_j$ on exchanging the other two new slots, whereas symmetry fixes it.
+Thus $h_j=0$ and $h=0$ by injectivity of $E_{j,x}$. Induction applied to
+$G$ gives $G=0$, and $P_w$ is injective. This contradicts $f\ne0$.\ruleend
+
+\lead{Why the exception is needed}
+In two letters and $b=m$, the alternating input
+$\bigwedge^m S^m V^*$ is nonzero. After extracting two factors the old slots
+would have to lie in $\bigwedge^m S^{m-2} V^*=0$.
+
+
+\page{Three elementary reductions}
+
+\lead{Odd form degree}
+From now on $f$ polarizes an element of $I_{d+1}(X_d)$, so that
+\eqref{eq:criterion} holds with $t=d+1$. The case $d=1$ is immediate.
+For odd $d\ge3$ omit a slot $x$ and extract two common letters $u,v$ from
+the other $d$ donors. Denote the result by $K$. The degrees on $x,u,v$ are all $d$.
+Both $E_{u,x}$ and $E_{v,x}$ kill $K$ by~\eqref{eq:criterion}. Their opposites
+kill it as well, so this block acts by $\det^d$. But the exchange of $u,v$
+fixes $K$ by construction. Hence $K=0$. Theorem C on the $d$ treated donors
+gives $f=0$.
+
+\lead{Quadrics}
+For $d=2$, letter types have at most three parts by matrix Cauchy, so their
+highest vectors can be tested in three letters. There the quadrics with a
+linear factor are exactly the symmetric matrices of rank at most two. Indeed
+one can diagonalize by congruence, and binary quadrics split. This locus is
+irreducible as the image of multiplication of two linear forms, and its determinant
+has nonzero derivative at a matrix of rank two. Its cubic equations therefore
+form the determinant line, of letter type $(2,2,2)$. This proves Theorem A at $d=2$.
+
+\lead{A test using two possible orders of the last slots}
+Let a block $H$ be followed by two slots $u,v$. Project onto a type on the full
+block and a type on $H$. Suppose a vector is symmetric in $u,v$ and is
+supported on just one middle type on $H,u$. Then this middle row is the
+\emph{only} interlacing row of the prescribed sum between the fixed rows.
+
+Indeed the same middle type occurs on $H,v$. Write
+$C_S=\sum_{i,j\in S} E_{i,j}E_{j,i}$ for the quadratic Casimir on slots $S$.
+Each term on the right of
+\[
+           E_{u,v}E_{v,u}+E_{v,u}E_{u,v}
+             =C_{H,u,v}-C_{H,u}-C_{H,v}+C_H
+\]
+acts by a scalar on the vector. In the pattern basis the left side connects
+each admissible middle row to every neighbor obtained by a single box move.
+Indeed it differs from $2E_{u,v}E_{v,u}$ by a diagonal operator. The unique
+path lowers the entry to be decreased, then raises the other entry.
+The allowed entry intervals are independent by interlacing, so both steps are
+admissible and have nonzero coefficients. The earlier rows are unchanged.
+
+If any other row of that sum is possible, a neighbor is possible by moving
+one entry up and one down toward the other row. A vector supported on just the
+given row cannot then be an eigenvector, proving the test.\ruleend
+
+
+\page{Two omitted donors}
+
+Use rational slot weights. Suppose $K$ has weights $0,0$ on $x,y$ and $-1$ on
+each of one or two receivers. Assume separate symmetries in the donors and
+in the receivers, and $E_{u,x}E_{u,y}K=0$ for each receiver $u$.
+For $K\ne0$ take $P$ maximal with $L=E_{x,y}^P K\ne0$.
+
+\lead{Pair lemma}
+Then $P$ is even. On $x,y,u$ the type of $L$ is $(P,0,-P-1)$,
+with $x$ at its highest weight. If $P>0$ and there are two receivers $u,v$,
+the four-slot type is $(P,0,0,-P-2)$ and the type on $u,v,y$ is $(0,0,-P-2)$.
+
+\lead{One receiver}
+The operator $E_{u,y}$ is injective at the given weights. Its image is killed
+by $E_{u,x}$ at equal weights, so the $x,u$ type there is $(0,0)$.
+Branching gives $(p,0,-p-1)$ on $x,y,u$ for $K$, with $p\ge0$.
+
+Realize this type in the bidegree $(p,p+1)$ part of
+\[
+   \C[X_i,Y_i:i=x,y,u]\big/\Big(\sum_i X_iY_i\Big),
+           \qquad E_{i,j}=X_i\partial_{X_j}-Y_j\partial_{Y_i}.
+\]
+The highest product $X_x^pY_u^{p+1}$ survives. Subtracting multiples of
+the relation gives dimension $(p+1)(p+2)(2p+3)/2$, the Weyl dimension.
+With $T_i=X_iY_i$ the initial weight consists of $Y_u F(T_x,T_y)$,
+where $F$ has degree $p$ and $T_u=-T_x-T_y$. Direct differentiation gives
+\[
+   E_{u,x}E_{u,y}(Y_u F)
+                 =X_uY_xY_y\,\partial_{T_x}\partial_{T_y}(T_u F).
+\]
+The quotient is a domain with $T_x,T_y$ algebraically independent. Thus $T_uF$
+is a sum of two pure powers and $F$ is proportional to
+\[
+                     \frac{T_x^{p+1}-(-T_y)^{p+1}}{T_x+T_y}.
+\]
+Interchange acts by $(-1)^p$. Only even $p$ occurs. On $T_y=-T_x$
+the quotient equals $(p+1)T_x^p$. Since $E_{x,y}$ differentiates $F$ by
+$\partial_{T_y}-\partial_{T_x}$ with multiplier $X_xY_y$, precisely $p$
+successive raises are possible on a nonzero solution in this type.
+
+Hence the largest $p$ is $P$. For each receiver separately, only $p=P$ survives
+in $L$. All raises into $x$ kill $L$ since $x$ has reached the largest part.
+The type on $y,u$ is $(0,-P-1)$. Here we use the first-slot rule. In an irreducible
+module the kernel of all raises into one slot carries the remaining highest
+weight with the first part deleted. Indeed a highest vector there for the
+other slots is globally highest, proving the rule by complete reducibility.
+
+
+\clearpage
+\lead{Two receivers}
+Assume $P>0$. On $y,u,v$ the weights are $(-P,-1,-1)$ with middle
+row $(0,-P-1)$ on $y,u$. By the test in Section~5 no other middle row
+of the same sum interlaces the fixed endpoints in a supporting type.
+Write the top row as $(q,-h,-P-1-s)$ with
+\[
+                  q,h,s\ge0,\qquad h+s=q+1,\qquad h\le P+1 .
+\]
+If $1\le h\le P$, the middle row $(-1,-P)$ also interlaces. If $q,s>0$,
+then $(1,-P-2)$ does. This leaves $(0,0,-P-2)$ or $(P,-P-1,-P-1)$.
+The latter module is $\det^{-P-1}\otimes S^{2P+1}\C^3$. Its indicated
+weight is the monomial $y u^P v^P$ times the twist, alternating under
+$u,v$ since $P$ is even. This excludes it. All raises into $x$ kill $L$,
+so the first-slot rule proves the pair lemma.\ruleend
+
+\section{Three omitted donors and two receivers}
+
+Let $K$ have weights $(0,0,0,-2,-2)$ on $x,y,z,u,v$.
+Suppose it is symmetric in $x,y$ and in $u,v$, and satisfies
+\[
+               E_{w,x}E_{w,y}E_{w,z}K=0\qquad (w=u,v).
+\]
+Let $P>0$ be maximal with $L=E_{x,y}^P K\ne0$.
+
+\lead{Five-slot lemma}
+Then $P$ is even, and $L$ is supported only on
+\[
+ \begin{aligned}
+   \mathrm A_2&=(p,q,0,0,-p-q-4),\qquad p\ge P\ge q\ge0,\\
+   \mathrm B_2&=(P,P,0,-P-2,-P-2).
+ \end{aligned}
+\]
+\lead{A single pattern}
+Apply $E_{u,z}E_{v,z}$ to $K$. These two transfers are injective in succession
+and commute with $E_{x,y}$. The result satisfies the pair lemma on $x,y,u,v$,
+with $P$ unchanged. Thus $P$ is even. In the order $u,v,y,x,z$, the vector
+$J=E_{u,z}E_{v,z}L$ has the following first four rows.
+\[
+     (-1),\qquad (0,-2),\qquad (0,0,-P-2),\qquad (P,0,0,-P-2).
+\]
+Indeed the three-slot type on $u,v,y$ is a dual symmetric power.
+In each irreducible copy this leaves one line. By interlacing its top row must be
+\[
+   \gamma=(p,q,0,-h,-s),\quad p\ge P\ge q\ge0,\quad
+            0\le h\le P+2\le s,\quad h+s=p+q+4.
+\]
+The task is to show that $h>0$ forces the exceptional label $\mathrm B_2$.
+
+
+\clearpage
+\lead{A forbidden row}
+On $u,v,z$ the vector $J$ cannot contain the type
+\[
+                            (l,-1,-l-3),\qquad l\ge0\text{ even}.
+\]
+Project $L$ to this type. The weights on $u,v$ are $-2,-2$ with symmetric exchange,
+so their type is $(i,-4-i)$ with $i$ even. Interlacing gives $-1\le i\le l-1$,
+hence $0\le i\le l-2$. For a nonzero projection take the largest such $i$.
+Applying $E_{u,z}E_{v,z}$ has nonzero projection on $(i+2,-4-i)$.
+Indeed these operators form the middle weight in a symmetric square of transfers.
+The projection to the highest constituent of its tensor product with the old
+two-slot type is a nonzero map, since $E_{v,z}^2$ can raise the first entry of that
+row twice. Both steps are admissible with bottom entry $-2$. The highest constituent
+map is multiplication of binary forms up to a determinant twist and a nonzero
+scalar. It is therefore nonzero on the middle weights too. No smaller $i$ reaches
+this type, contradicting the sole two-slot row $(0,-2)$ of $J$.
+
+\lead{Moving the third donor inward}
+Assume $h>0$. Change the order first to $u,v,y,z,x$ and then to $u,v,z,y,x$.
+By the first exchange formula in the appendix, every admissible fourth row
+\[
+      (a,0,-b,-c),\quad q\le a\le p,\quad 0<b\le h,\quad P+2\le c\le s,
+                  \quad b+c=P+a+4
+\]
+occurs in the first change. In the second change these fourth rows do not mix.
+Each starts with a single third row. Thus by the second exchange formula and
+the forbidden row, for \emph{every} even $l$ in the indicated interval we must have
+\begin{equation}\label{eq:zero}
+   (P+1)(l+2)(l+3)=(a+3)(b-1)c,\qquad
+              \max(0,b-3)\le l\le\min(a,c-3).
+\end{equation}
+In particular the interval cannot contain two distinct even values.
+
+If $1\le h\le q+1$, take $a=q,b=h,c=P+4+q-h$. The interval ends at $q$.
+At $q=0$ or $q=h=1$, \eqref{eq:zero} fails at zero. For even $q\ge2$
+the interval contains $q-2,q$. For odd $q\ge3$ and $h\le q$ it contains
+$q-3,q-1$. For odd $q$ and $h=q+1$, take $l=q-1$. Then \eqref{eq:zero}
+gives $P=q(q+3)-1$, which is odd.
+
+Thus $h\ge q+2$. Take $a=q,b=q+2,c=P+2$. If $q<P$, use $l=q$ for even
+$q$, giving $P=q$, or $l=q-1$ for odd $q$, giving
+$(P+1)(q+2)=(q+3)(P+2)$. Both fail. Hence $q=P$ and $h=P+2$.
+If $p>P$ take $a=P+1,b=P+2,c=P+3$, possible since $s=p+2$.
+The interval contains $P$, violating \eqref{eq:zero} again.
+Thus $p=P$ and $\gamma=\mathrm B_2$. This proves the five-slot lemma.\ruleend
+
+
+\page{Four receivers exclude the exceptional type}
+
+Let $A=\{x,y,z\}$ and use four receivers with twisted weights $-2$.
+Suppose a vector $L$ has weights $(P,-P,0)$ on $A$, with $P>0$, is symmetric
+in the receivers, and satisfies the conclusion of the five-slot lemma on
+$A$ and every pair of receivers. We show that $\mathrm B_2$ is absent.
+
+\lead{Three receivers}
+First consider any three receivers $u,v,w$ and a full six-slot type
+$\lambda$ supporting a nonzero $\mathrm B_2$ projection on $A,u,v$.
+In this projection some type
+\[
+                        \mu=(P,j,-j,-P-2),\quad 1\le j\le P
+\]
+must occur on $A,u$. Indeed interlacing allows just these possibilities and $j=0$.
+If only zero occurred, the type on $A$ would have to be $(P,0,-P)$ by
+the $x$ weight $P$. But the middle row with $j=1$ interlaces the same two
+endpoints, contradicting the test in Section~5 applied inside this $\mathrm B_2$
+projection.
+
+Now fix such a $\mu$ in the $\lambda$ component, without projecting further
+on $A,u,v$. On each of $A,u,v$ and $A,u,w$ only $\mathrm B_2$ is possible
+because $\mathrm A_2$ would force the third part of $\mu$ to be zero.
+The symmetry in $v,w$ is preserved. Thus the test applies with these
+last two slots. Write
+\[
+ \lambda=(P+a,P,b,-c,-P-2,-P-2-e),\qquad
+               c+e=a+b+2,
+\]
+where $a,e\ge0$, $0\le b\le P$, $0\le c\le P+2$.
+In the middle row $\mathrm B_2$, entry three can decrease if $c>0$ since $j>0$.
+Then neither entry one nor entry four can increase. This forces $a=0$ and
+$c=P+2$, whence $b=P$ and $e=0$. When $c=0$, entry four can increase
+and entry five can decrease, again impossible. The sole remaining type is
+\[
+                  \mathrm B_3=(P,P,P,-P-2,-P-2,-P-2).
+\]
+
+\lead{Four receivers}
+Fix a full type and project onto $\mathrm B_2$ on $A$ and two specified receivers.
+A nonzero projection would force $\mathrm B_3$ on each triple containing those
+receivers. Here and above a projection onto a full type or a common prefix type
+preserves the support restrictions on both intermediate blocks by nesting.
+The full label is then
+\[
+       (P+a,P,P,-c,-P-2,-P-2,-P-2-e),\qquad c+e=a+2
+\]
+with $a,e\ge0$ and $0\le c\le P+2$.
+At the middle row $\mathrm B_3$ entry three can decrease. Either entry one or
+entry four can increase unless $a=0,c=P+2$, impossible by the sum since $P>0$.
+This contradicts the same test and excludes $\mathrm B_2$.\ruleend
+
+
+\page{Proof of Theorem A in even degree}
+
+Take $d\ge4$ even. If all off-diagonal transfers annihilate $f$, the action
+on its $d+1$ slots is $\det^d$. By matrix Cauchy this gives precisely the
+rectangular type asserted in Theorem A. Conversely it occurs once when the
+dimension permits, and its highest vector is the determinant power discussed
+on the first page. Thus it suffices to exclude a pair $x,y$ with $E_{x,y}f\ne0$.
+
+Choose $P>0$ maximal with $g=E_{x,y}^P f\ne0$. Write $I$ for the $d-1$
+other donors. From now on twist each block by $\det^{-d}$, preserving all
+permutation symmetries. With one fresh receiver $u$ form
+\[
+                           G=D_{u,I}g .
+\]
+It is nonzero by the degree test. On $C_0=\{x,y,u\}$ it has weights $(P,-P,-1)$
+and type $(P,0,-P-1)$ by the pair lemma. Indeed $D_{u,I}f$ satisfies the
+hypotheses by~\eqref{eq:criterion}, and the maximal exponent is unchanged
+by injectivity and commutation.
+
+\lead{The extension by one donor}
+Fix $z\in I$, put $w_1=u$ and take three more receivers. Define
+\[
+         K_r=\prod_{j=1}^r D_{w_j,I\setminus\{z\}} f,\qquad
+         L_r=E_{x,y}^P K_r,\quad 1\le r\le4.
+\]
+\begin{center}
+\includegraphics[width=.965\linewidth]{ReceiverDiagram.pdf}
+\end{center}
+The four extractions are injective on the $d-2$ symmetric donors of degree
+$d$ by Theorem C, since $d-(d-2)+2=4$. They commute with $E_{x,y}$, so
+$P$ is still maximal. Each receiver has twisted weight $-2$, and $K_4$ satisfies
+the triple equation of Section~7 for each receiver since every argument then
+shares that factor. The five-slot lemma and Section~8 leave just $\mathrm A_2$
+on $x,y,z$ and any two receivers in $L_4$. By interlacing $C_0,z$ has at most
+one negative part.
+
+The same is true in $L_1$. The last three extractions commute with
+all projections on $C_0,z$ and are injective by Theorem C on $d-2$ symmetric
+donors of degree $d-1$, since $(d-1)-(d-2)+2=3$. Finally $G=E_{u,z}L_1$
+is obtained by an operator internal to this block.
+
+\lead{The last part}
+The propagation rule now gives exactly one negative part on all $d+2$
+slots of $G$. The twisted weights sum to $-d$ and the first part is at least
+$P>0$. Thus the last part is strictly below $-d$, impossible in a polynomial
+representation twisted by $\det^{-d}$. This proves Theorem A.\ruleend
+
+
+\appendix
+\fontsize{11.4}{13.2}\selectfont
+\page{Divided powers and adjacent transpositions}
+
+We derive the two change-of-order formulas used in Section~7.
+We use the rational Gelfand--Tsetlin generators~\cite[Theorem~2.3]{Mo}.
+A determinant twist translates every entry of every row by the same integer,
+so the off-diagonal formulas are unchanged.
+
+Fix rows of lengths $k-1,k+1$ and change only the intervening row of length $k$. Use shifted coordinates, subtracting $i-1$ from entry $i$ of each row. Let $L(t),U(t)$ be the monic polynomials whose roots are the shifted entries of the shorter and longer fixed rows, respectively. Write $C,D$ for shifted middle rows. Put
+\[
+              F=E_{k+1,k},\quad E=E_{k,k+1},
+              \qquad T^{(j)}=T^j/j!.
+\]
+
+In these coordinates the coefficient of $C\mapsto C-\epsilon_i$ under $F$
+is $L(C_i)/\prod_{j\ne i}(C_i-C_j)$, while that of $C\mapsto C+\epsilon_i$
+under $E$ is $-U(C_i)/\prod_{j\ne i}(C_i-C_j)$. Invalid patterns are omitted.
+
+For $C\ge D$ entrywise, $m=\sum_i(C_i-D_i)$, the coefficient from $C$ to $D$ under $F^{(m)}$ is
+\[
+       \prod_i \prod_{t=D_i+1}^{C_i}
+                  \frac{L(t)}{\prod_j(t-D_j)}.                            \tag{A1}
+\]
+For $C\le D$, $m=\sum_i(D_i-C_i)$, that under $E^{(m)}$ is
+\[
+       \prod_i \prod_{t=C_i}^{D_i-1}
+                  \frac{U(t)}{\prod_j(t-D_j)}.                            \tag{A2}
+\]
+
+Indeed the possible values of the different shifted entries lie in disjoint integer intervals by interlacing. Thus every monotone path between the rows stays admissible and every displayed factor is nonzero. For (A1), take one lowering step first and apply induction. Dividing by the proposed product leaves the sum
+\[
+           \sum_i\frac{\prod_j(C_i-D_j)}
+                          {\prod_{j\ne i}(C_i-C_j)}=m,
+\]
+by the coefficient of $t^{-1}$ at infinity of $\prod_j(t-D_j)/\prod_j(t-C_j)$. The zero terms account for unchanged entries. For (A2) the sign of the simple raising formula reverses the sum, again giving $m$.
+
+On a weight whose $k$th and $(k+1)$st coordinates are $l\ge m$, the transposition of these slots acts by
+\[
+          (-1)^m\sum_{j\ge0}(-1)^j F^{(l-m+j)}E^{(j)}.                   \tag{A3}
+\]
+For $l\le m$ interchange $E,F$ and $l,m$. To see this, use a two-slot symmetric power with monomial $X^rY^s$, $r\ge s$, and a determinant twist. The sum without the initial sign multiplies the exchanged monomial by
+$\sum_j(-1)^j\binom{s}{j}\binom{r+j}{s}=(-1)^s$, as follows by taking the coefficient of $t^s$ in $(1+t)^r(-t)^s$. The initial sign implements the determinant twist too.
+
+\page{The first exchange}
+
+For the rest of the argument rows in pattern displays are \emph{unshifted}. Let $P\ge2$ be even. Start with the last three rows
+\[
+ \begin{aligned}
+  \rho&=(0,0,-P-2),\\
+  \theta&=(P,0,0,-P-2),\\
+  \gamma&=(p,q,0,-h,-s),
+ \end{aligned}
+\qquad
+ p\ge P\ge q\ge0,\quad 0\le h\le P+2\le s,\quad h+s=p+q+4.
+\]
+The last two weights are $P,-2$.
+
+\lead{Claim} After swapping the last two slots the coefficient at every admissible middle row
+\[
+             \tau=(a,0,-b,-c),\qquad b+c=P+a+4,
+       \quad q\le a\le p,\quad 0\le b\le h,\quad P+2\le c\le s
+\]
+is nonzero.
+
+\lead{Proof} Write $(t)_n=t(t+1)\cdots(t+n-1)$. In (A3) only the first entry can be raised from $\theta$. Put $N=p-P$. The summand indexed by $j$ uses the intermediate first entry $P+j$, so $0\le j\le N$ and $P+j\ge a$. Up to a common nonzero factor the sum is
+\[
+ \sum_{j=0}^N(-1)^j\binom Nj
+       (P-a+1+j)_{a-q}
+       (P+b+3+j)_{h-b}(P+c+4+j)_{s-c},                                  \tag{A4}
+\]
+where the first factor after the binomial vanishes for $P+j<a$.
+
+For clarity, at successive admissible indices the ratio of terms in (A3) is
+\[
+      -\frac{N-j}{j+1}
+        \frac{(P+j-q+1)(P+j+h+3)(P+j+s+4)}
+             {(P+j-a+1)(P+j+b+3)(P+j+c+4)} .
+\]
+Indeed the added raising coefficient at $t=P+j$, before division by $j+1$, is
+\[
+      -\frac{(t-p)(t-q+1)(t+2)(t+h+3)(t+s+4)}
+                {(t+1)(t+2)(t+P+5)},
+\]
+and the lowering product (A1) acquires the factor
+$(t+1)(t+2)(t+P+5)/((t+1-a)(t+2)(t+b+3)(t+c+4))$. This proves (A4) since the first admissible term is nonzero. The polynomial after the binomial is monic of degree $a-q+h-b+s-c=N$. Its $N$th difference is $N!$, proving the first exchange formula.\ruleend
+
+\page{The second exchange}
+
+Keep $P\ge2$ even. Consider three consecutive rows
+\[
+ (0,-2),\qquad \rho=(0,0,-P-2),\qquad
+ \tau=(a,0,-b,-c),\qquad c=P+4+a-b
+\]
+with $1\le b\le\min(P+2,a+2)$ and $a\ge0$. The final two weights are $-P,-2$.
+
+\lead{Claim} After swapping the last two slots the coefficient at the middle row
+\[
+       \phi=(l,-1,-l-3),\qquad
+          \max(0,b-3)\le l\le\min(a,c-3)
+\]
+vanishes if and only if
+\[
+                 (P+1)(l+2)(l+3)=(a+3)(b-1)c.                            \tag{A5}
+\]
+
+\lead{Proof} Use (A3) with the generators reversed. In shifted coordinates the incoming and outgoing middle rows are
+\[
+           C=(0,-1,-P-4),\qquad D=(l,-2,-l-5).
+\]
+Put $J=c-P-2=a+2-b$. After lowering from $C$, to reach $D$ by raising the intervening row must be
+\[
+             (0,-1-t,-P-4-j),\qquad
+       1\le t\le\min(2,b),\quad 0\le j\le J,\quad j\ge l+1-P.
+\]
+The top and bottom polynomials are
+\[
+          U(v)=(v-a)(v+1)(v+b+2)(v+c+3),\qquad L(v)=v(v+3).
+\]
+For the divided lowering power (A1) the coefficient is
+\[
+ \begin{aligned}
+  &\frac{\binom2t}{(P+4+j-t)_t}
+                   \frac{(P+1)_j}{(P+3-t)_j\,j!}\\
+  &\quad=\binom2t(P+3-t+j)
+           \frac{(P+2-t)!}{(P+3+j)!}\frac{(P+1)_j}{j!}.
+ \end{aligned}
+\]
+In the divided raising power (A2) the first coordinate contributes a nonzero factor independent of $t,j$. The second contributes one for $t=1$ and
+\[
+                 2H,\qquad H=\frac{(a+3)(b-1)c}{(l+3)(l+2)}
+\]
+for $t=2$. If $b=1$, the second choice is absent and $H=0$. The third contributes
+\[
+                A_j=\prod_{v=-P-4-j}^{-l-6}
+                         \frac{U(v)}{(v-l)(v+2)(v+l+5)} .
+\]
+Combining $t=1,2$ with signs $(-1)^{j+t}$ leaves, up to a nonzero factor independent of $j$,
+\[
+ \sum_{j=\max(0,l+1-P)}^J
+ \frac{(-1)^j (P+1)_j A_j}{j!\,(P+3+j)!}
+       \big((P+1)(P+2+j)-H(P+1+j)\big).                                   \tag{A6}
+\]
+
+\clearpage
+\lead{Finite difference}
+Set
+\[
+                  R(j)=(P+5+l+j)_{a-l}(P-l+j)_{l-b+3}.
+\]
+Then (A6), again up to a nonzero constant, is
+\[
+     \sum_{j=0}^J(-1)^j\binom Jj R(j)
+                  \left(\frac{P+1}{P+1+j}-\frac{H}{P+2+j}\right).           \tag{A7}
+\]
+Indeed
+\[
+   \frac{A_{j+1}}{A_j}
+       =\frac{(P+5+a+j)(P+4+j)(P+3-b+j)(J-j)}
+                   {(P+5+l+j)(P+3+j)(P-l+j)} .
+\]
+This verifies equality of successive ratios for the factors outside the brackets after placing the two fractions in (A7) over a common denominator. On the admissible range $R(j)\ne0$. At the omitted indices $j<l+1-P$ its second rising factorial contains zero, since its final argument is $P+2-b+j\ge0$. This also deals with the endpoint $l\ge P$.
+
+Now $R$ is monic of degree $J+1$. Dividing by the two linear denominators in (A7) leaves a polynomial of degree at most $J$ with coefficient $P+1-H$ at $j^J$, and two simple fractions. The latter cancel under the sum. Indeed
+\[
+       R(-P-1)=\frac{(a+3)(b-1)}{(l+3)(l+2)}R(-P-2),
+       \qquad
+       \sum_{j=0}^J\frac{(-1)^j\binom Jj}{t+j}
+                       =\frac{J!}{(t)_{J+1}}\quad(t>0).
+\]
+The first equality follows from the endpoints of the rising factorials and the second by integrating $x^{t-1}(1-x)^J$ on the unit interval. The needed factor is $P+2+J=c$. Thus (A7) equals $(-1)^JJ!(P+1-H)$, proving (A5).\ruleend
+
+\begin{thebibliography}{9}
+\small
+\bibitem{BO} A. Bik and A. Oneto,
+\href{https://arxiv.org/abs/2005.08617}{\emph{On the strength of general polynomials}},
+arXiv:2005.08617.
+\bibitem{Mo} A. I. Molev,
+\href{https://arxiv.org/pdf/math/0211289\#page=11}{\emph{Gelfand--Tsetlin bases for classical Lie algebras}},
+Handbook of Algebra \textbf{4} (2006), 109--170. See in particular (2.5)--(2.7).
+\bibitem{OAI} OpenAI,
+\href{https://github.com/openai/math/tree/main/preprints/Quadratic-Stabilization-of-the-Canonical-Foulkes-Howe-Map-September-25-2026}{\emph{Quadratic stabilization of the canonical Foulkes--Howe map}},
+preprint, 25 September 2026. See the degree-shift lemma.
+\end{thebibliography}
+\end{document}

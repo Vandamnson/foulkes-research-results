@@ -1,0 +1,2 @@
+first exchange 1519 inputs 13248 nonzero coefficients
+second exchange 964 inputs 7232 tested coefficients 21 zeros
