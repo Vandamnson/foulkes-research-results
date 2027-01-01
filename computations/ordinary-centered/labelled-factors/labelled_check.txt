@@ -1,0 +1,9 @@
+two transfers, m = 2 letters = 2 weights = 3 independent inputs = 4
+two transfers, m = 3 letters = 3 weights = 12 independent inputs = 135
+two transfers, m = 4 letters = 2 weights = 9 independent inputs = 212
+two transfers, m = 5 letters = 2 weights = 13 independent inputs = 2268
+graph ranks, m = 2 [1]
+graph ranks, m = 3 [2, 3]
+graph ranks, m = 4 [3, 6, 10]
+graph ranks, m = 5 [4, 10, 20, 35]
+graph ranks, m = 6 [5, 15, 35, 70, 126]
