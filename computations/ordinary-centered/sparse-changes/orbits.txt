@@ -1,0 +1,3 @@
+Compressed diagonal terms from signed orbits 1518 1236
+Decodings with repetitions, recorded changes and both signs 12600
+Auxiliary annihilator and alternating evaluations 5912

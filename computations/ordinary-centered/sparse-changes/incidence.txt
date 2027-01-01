@@ -1,0 +1,8 @@
+Instances, positive lower bounds, also positive source 15496 310 273
+Positive lower bounds by twist 308 2
+a b c shape D S upper T lower 7 9 8 (22, 8, 8, 8, 8, 6, 3) 4 4 17 1520 53
+a b c shape D S upper T lower 6 8 6 (20, 6, 6, 6, 6, 4) 3 1 2 41 5
+a b c shape D S upper T lower 7 9 6 (29, 6, 6, 6, 6, 6, 4) 3 1 2 45 6
+a b c shape D S upper T lower 4 5 2 (14, 2, 2, 2) 1 1 1 1 1
+a b c shape D S upper T lower 6 7 7 (15, 7, 7, 7, 3, 3) 3 1 1 10 1
+a b c shape D S upper T lower 7 8 7 (22, 7, 7, 7, 7, 3, 3) 3 0 0 12 1
