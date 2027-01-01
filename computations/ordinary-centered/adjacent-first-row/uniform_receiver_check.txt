@@ -1,0 +1,4 @@
+commutator and column identity, random / exterior / positive lower bound: 60 52 11
+two groups, degree / receivers / columns / modular rank: 2 1 81 81
+two groups, degree / receivers / columns / modular rank: 3 2 256 256
+binomial annihilation identities: 1485

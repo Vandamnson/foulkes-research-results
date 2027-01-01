@@ -1,0 +1,3 @@
+(5, 1, 3, 1, 6) placements 1620 squares lower 480 aggregate higher 1620 need aggregate order 1140
+(6, 2, 5, 1, 8) placements 21692 squares lower 4312 aggregate higher 21692 need aggregate order 16456
+(7, 3, 5, 2, 9) placements 387855 squares lower 66690 aggregate higher 387855 need aggregate order 291681

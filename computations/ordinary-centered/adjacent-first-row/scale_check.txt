@@ -1,0 +1,3 @@
+strict comparisons 57
+smallest positive exponent gap in thousandths 1
+loss exponents in thousandths, sparse and crowded 558 554

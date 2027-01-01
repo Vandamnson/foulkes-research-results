@@ -1,0 +1,6 @@
+(k, r, A, deg) (2, 2, 1, 5) columns 56 nonzero 44
+(k, r, A, deg) (2, 3, 2, 6) columns 462 nonzero 280
+(k, r, A, deg) (3, 2, 1, 5) columns 252 nonzero 102
+(k, r, A, deg) (2, 2, 3, 7) columns 120 nonzero 40
+nonzero terms before, filtered, transferred 96 64 144
+tested principal minors of orders 1,2,3 [[0, 0, 0], [16, 0, 0], [48, 4, 0]]

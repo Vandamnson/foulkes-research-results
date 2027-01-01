@@ -1,0 +1,2 @@
+matrix degree up to 12 removable edges 78 columns 2814
+exact mixed-site commutator and balanced support 200
