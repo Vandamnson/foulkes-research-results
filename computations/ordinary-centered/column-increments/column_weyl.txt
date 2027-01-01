@@ -1,0 +1,5 @@
+through b = 3 {'labels': 1, 'one legal': 1, 'one two': 1, 'strict': 1}
+through b = 4 {'four legal': 1, 'labels': 15, 'multiple twos': 4, 'one legal': 9, 'one two': 11, 'strict': 4, 'three legal': 3, 'two legal': 2}
+through b = 5 {'four legal': 23, 'labels': 92, 'multiple twos': 38, 'one legal': 35, 'one two': 54, 'strict': 23, 'three legal': 17, 'two legal': 17}
+through b = 6 {'four legal': 136, 'labels': 364, 'multiple twos': 190, 'one legal': 107, 'one two': 174, 'strict': 106, 'three legal': 64, 'two legal': 57}
+through b = 7 {'four legal': 515, 'labels': 1096, 'multiple twos': 653, 'one legal': 254, 'one two': 443, 'strict': 373, 'three legal': 167, 'two legal': 160}

@@ -1,0 +1,1 @@
+first-band identities through 8 {'hook': 560, 'occupied': 1680}

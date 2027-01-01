@@ -1,0 +1,2 @@
+exterior bound through n = 43 {'top pairs': 21, 'other pairs': 1750, 'strings': 3500}
+mixed q-Pascal equality and signs through 12 4290
