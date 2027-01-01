@@ -1,0 +1,5 @@
+rejected list fraction bounded by 3617/5120
+remaining source / available target bounded by 516096/1018081
+exact choice and record bounds tested = 12879
+family tests passed = 3024
+first odd input with t=0 and H=577 under (1) = 18465

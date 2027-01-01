@@ -1,0 +1,1 @@
+translation dimensions and Euler identities {'upper': 4191, 'resolved': 32763, 'resolved nonzero': 72, 'higher outside sufficient test': 22483, 'splits': 6865}
