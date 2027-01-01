@@ -1,0 +1,3 @@
+weight-zero spin eigenvectors / spin-one cases 22776 148
+largest observed normalized second moment 1949/3250
+moment expansions 3150

@@ -1,0 +1,2 @@
+highest weights / branches 3431 58199
+symmetric-power binomial averages 10013
