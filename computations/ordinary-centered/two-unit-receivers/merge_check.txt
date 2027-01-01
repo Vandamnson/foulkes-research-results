@@ -1,0 +1,4 @@
+baseline means 627
+decoded degrees 127110
+internal new-letter transitions 10640
+record changes 5454
