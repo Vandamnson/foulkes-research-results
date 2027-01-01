@@ -1,0 +1,20 @@
+order four [(10, 8)] identities 286 augmented rank 10
+variation n 9 augmented rank 14
+variation n 11 augmented rank 18
+variation n 13 augmented rank 22
+variation n 15 augmented rank 26
+variation n 17 augmented rank 30
+variation n 19 augmented rank 34
+variation n 21 augmented rank 38
+variation n 23 augmented rank 42
+variation n 25 augmented rank 46
+variation n 27 augmented rank 50
+variation n 29 augmented rank 54
+variation n 31 augmented rank 58
+variation n 33 augmented rank 62
+variation n 35 augmented rank 66
+variation n 37 augmented rank 70
+variation n 39 augmented rank 74
+n 5 b 4 B 8 primitive drop 2 1
+n 7 b 6 B 18 primitive drop 7 6
+sample quotient ranks by order {1: 225, 2: 207, 3: 184, 4: 146, 5: 125, 7: 54}

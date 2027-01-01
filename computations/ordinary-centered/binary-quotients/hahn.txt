@@ -1,0 +1,3 @@
+Final k=6 squared margin ratio 28403284787200000000/14521559183993082321
+Hahn identities in full coefficients 825
+Positive pairings 2310

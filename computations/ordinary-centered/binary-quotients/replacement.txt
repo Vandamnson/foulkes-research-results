@@ -1,0 +1,15 @@
+Coefficient expansions 198
+n 7 original 6 augmented 6 obstruction sign 0
+n 9 original 8 augmented 9 obstruction sign -1
+n 11 original 10 augmented 11 obstruction sign 1
+n 13 original 12 augmented 13 obstruction sign -1
+n 15 original 14 augmented 15 obstruction sign 1
+n 17 original 16 augmented 17 obstruction sign -1
+n 19 original 18 augmented 19 obstruction sign 1
+n 21 original 20 augmented 21 obstruction sign -1
+n 23 original 22 augmented 23 obstruction sign 1
+n 25 original 24 augmented 25 obstruction sign -1
+n 27 original 26 augmented 27 obstruction sign 1
+n 29 original 28 augmented 29 obstruction sign -1
+n 31 original 30 augmented 31 obstruction sign 1
+n 33 original 32 augmented 33 obstruction sign -1
