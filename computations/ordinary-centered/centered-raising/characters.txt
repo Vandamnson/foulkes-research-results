@@ -1,0 +1,16 @@
+3 4 3 {'positive': 19, 'order 1 losses observed': 9, 'primitive': 15}
+4 4 4 {'positive': 56, 'order 1 losses observed': 16, 'primitive': 46, 'order 2': 14}
+5 3 5 {'positive': 41, 'order 1 losses observed': 4, 'primitive': 38, 'order 2': 35}
+5 5 4 {'positive': 302, 'order 1 losses observed': 2, 'primitive': 280, 'order 2': 250}
+5 6 4 {'positive': 533, 'order 1 losses observed': 2, 'primitive': 493, 'order 2': 453}
+6 5 4 {'positive': 533, 'order 1 losses observed': 6, 'primitive': 493, 'order 2': 453, 'order 3': 97}
+6 7 3 {'positive': 326, 'order 1 losses observed': 6, 'primitive': 312, 'order 2': 298, 'order 3': 54}
+7 8 3 {'positive': 570, 'order 1 losses observed': 2, 'primitive': 550, 'order 2': 532, 'order 3': 184}
+8 8 3 {'positive': 738, 'order 1 losses observed': 2, 'primitive': 716, 'order 2': 694, 'order 3': 292, 'order 4': 100}
+9 4 4 {'positive': 825, 'order 1 losses observed': 2, 'primitive': 772, 'order 2': 721, 'order 4': 619, 'order 3': 416}
+9 9 3 {'positive': 1166, 'order 1 losses observed': 2, 'primitive': 1138, 'order 2': 1110, 'order 4': 1056, 'order 3': 536}
+10 6 3 {'positive': 652, 'order 1 losses observed': 2, 'primitive': 630, 'order 2': 610, 'order 4': 570, 'order 3': 336, 'order 5': 72}
+11 7 3 {'positive': 1056, 'order 1 losses observed': 2, 'primitive': 1030, 'order 2': 1004, 'order 4': 952, 'order 3': 590, 'order 5': 220}
+12 8 3 {'positive': 1624, 'order 1 losses observed': 2, 'primitive': 1590, 'order 2': 1558, 'order 4': 1494, 'order 3': 952, 'order 5': 456, 'order 6': 144}
+total {'positive': 8441, 'order 1 losses observed': 59, 'primitive': 8103, 'order 2': 7732, 'order 3': 3457, 'order 4': 4791, 'order 5': 748, 'order 6': 144}
+verified the four-site exception

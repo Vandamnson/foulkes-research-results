@@ -1,0 +1,8 @@
+2x+5 minimum constants [288, 720]
+2x+6 minimum constants [756, 864]
+2x+7 minimum constants [1872, 1008]
+5, s=2 minimum constants [288, 16, 1200]
+Nonnegative polynomials 36
+n=5, N = 1 pairings 80 75 100 42
+n=5, N = 2 pairings 585/2 9625/36 375 704/3
+Raw coefficient identities 17632

@@ -1,0 +1,5 @@
+first k 4 scaled lower 24598714368/39112590125 scaled cost 131072/231525
+first k 8 scaled lower 2442317022563/3373232128000 scaled cost 70129201665606/118689037748575
+determinant coefficients 22140
+positive weighted sums 9216
+matching coefficients and second moment bounds 27648
