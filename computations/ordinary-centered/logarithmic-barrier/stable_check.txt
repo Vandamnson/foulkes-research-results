@@ -1,0 +1,3 @@
+rank 3 shapes 27 through size 7
+stable identities and profile bounds 687
+finite kernel, inclusion and two loss bounds 2812
