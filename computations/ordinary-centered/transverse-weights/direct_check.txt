@@ -1,0 +1,8 @@
+Exterior contractions and nonanchor pivots 963
+Simultaneous replacement and corrected product 1192
+Two-anchor ordered tensor minor rank modulo 1009 400
+Filtered donor pairs and uniform degrees 9401
+Ordered marker one-factor dual tests 636
+Tag decodings with peeled and exceptional labels 53500
+Two-row budgets, parity and residual capacities 60
+Small residual graphs with exact free degrees 5433

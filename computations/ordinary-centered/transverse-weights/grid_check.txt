@@ -1,0 +1,3 @@
+First two rows equal, positive-source parity and size tests 819
+Exact grid positions with a unique batch and tag decoder 1600000
+Donor weights, effective caps and marker budgets 124

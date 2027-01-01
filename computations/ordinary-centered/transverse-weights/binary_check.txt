@@ -1,0 +1,4 @@
+Column determinants against direct restriction to the binary kernel 5928
+Tag evaluation matrices diagonal and invertible for b = 2,...,24
+Residual degrees filled by explicit positive graph terms 3822
+Nonzero leading tensor coefficients after both transfers 2688

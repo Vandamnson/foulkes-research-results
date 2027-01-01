@@ -1,0 +1,7 @@
+Triangular Schur extraction at all 674 partitions of length at most 5
+Agreement of cycle and multiset counts on 144 weights in each orientation
+a b diagram S T
+5 6 (10, 10, 4, 4, 2) 2 5
+5 6 (8, 8, 8, 4, 2) 1 2
+5 6 (12, 12, 4, 2, 0) 5 9
+5 6 (10, 10, 8, 2, 0) 3 6
