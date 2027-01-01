@@ -1,0 +1,4 @@
+Filler and sorting ledgers, scrambled orders 560 555
+Cuts and prefix corrections 256 784
+Direct corrections below degree 17 336
+List inversions with repetitions 7266

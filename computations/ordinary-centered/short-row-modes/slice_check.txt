@@ -1,0 +1,2 @@
+Coordinates recovered, including a second test after J-scaling 3024
+Denominator comparisons for alternating columns 1032

@@ -1,0 +1,4 @@
+skew pairs, tableaux, directed edges 1495 16893 57626
+matrix evaluations, nonzero shapes 108 27
+mode dimensions 140910
+orbit normalization coordinates checked 7800

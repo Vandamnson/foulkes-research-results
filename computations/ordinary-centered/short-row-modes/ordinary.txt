@@ -1,0 +1,3 @@
+Harmonic pairs, positive source, positive source with excess 2731 2318 2242
+Auxiliary-site bounds, positive bounds 857 242
+Example a b c shape cutoff S T lower 7 9 10 (17, 10, 10, 10, 8, 6, 2) 2 33 14384 191
