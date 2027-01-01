@@ -1,0 +1,12 @@
+D q K compared positive shifted 2 4 20 188 132 1
+D q K compared positive shifted 2 5 22 303 194 2
+D q K compared positive shifted 2 8 28 1096 528 9
+D q K compared positive shifted 2 10 32 2362 937 16
+D q K compared positive shifted 3 6 30 1636 722 6
+D q K compared positive shifted 3 7 32 2378 953 9
+D q K compared positive shifted 4 8 40 2338 1840 16
+D q K compared positive shifted 5 10 50 4890 3906 30
+D q K compared positive shifted 2 4 23 188 132 0
+D q K compared positive shifted 3 6 33 1636 722 0
+D q K compared positive shifted 4 8 43 2338 1840 4
+height cutoffs, steps, corollary endpoints 1239 38409 195330

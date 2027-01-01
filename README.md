@@ -4,6 +4,8 @@ This repository collects Lean proofs and exact computations comparing the multip
 
 ## Research drafts on ordinary multiplicities
 
+[A linear extension by sign interpolation](computations/ordinary-centered/sign-interpolation/Proof.md) proposes the ordinary comparison at every height and gap for $b\ge a\ge4$, $q=\lambda_3$, $D=\lambda_2+q-2a$ with $2D\le q$ and $3q+5D\le a-1$. At $a=11r+1,\ q=2r$ this gives $D=r$. See the [checks](computations/ordinary-centered/sign-interpolation/README.md) and [internal review](computations/ordinary-centered/sign-interpolation/REVIEW.md). Independent review is pending. The unrestricted conjecture remains open.
+
 [A growing extension of the sum of two rows](computations/ordinary-centered/growing-row-sum/Proof.md) proposes the ordinary comparison for $q=\lambda_3\le 2a/5$ and $\lambda_2+q\le2a+\min(q/2,\sqrt a/256)$ at every gap and height. The explicit threshold can give a wider range. See the [checks](computations/ordinary-centered/growing-row-sum/README.md) and [internal review](computations/ordinary-centered/growing-row-sum/REVIEW.md). Independent review is pending. The unrestricted conjecture remains open.
 
 [Two powers and the sum of the second and third rows](computations/ordinary-centered/double-power/Proof.md) proposes the ordinary comparison at every height and gap for $b\ge a\ge4$ and $\lambda_2+\lambda_3\le2a+2$. At the last exponent a two-label covering equation is reduced using the action on the exterior columns. See the [checks](computations/ordinary-centered/double-power/README.md) and [internal review](computations/ordinary-centered/double-power/REVIEW.md). Independent review is pending. The unrestricted conjecture remains open.
