@@ -1,0 +1,12 @@
+prime 1000003 method swap
+2 donors 39 candidate types 47 columns 8 surviving types 8 surviving columns
+3 donors 114 candidate types 184 columns 6 surviving types 6 surviving columns
+4 donors 115 candidate types 160 columns 4 surviving types 4 surviving columns
+5 donors 44 candidate types 51 columns 1 surviving types 1 surviving columns
+6 donors 9 candidate types 9 columns 0 surviving types 0 surviving columns
+prime 1000033 method strings
+2 donors 39 candidate types 47 columns 8 surviving types 8 surviving columns
+3 donors 114 candidate types 184 columns 6 surviving types 6 surviving columns
+4 donors 115 candidate types 160 columns 4 surviving types 4 surviving columns
+5 donors 44 candidate types 51 columns 1 surviving types 1 surviving columns
+6 donors 9 candidate types 9 columns 0 surviving types 0 surviving columns

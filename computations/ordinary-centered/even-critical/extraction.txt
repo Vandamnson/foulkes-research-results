@@ -1,0 +1,4 @@
+prime 1000003
+degree 2 weights 7 columns 6 aggregate nullity 3
+degree 4 weights 44 columns 642 aggregate nullity 14
+degree 6 weights 4 columns 87 aggregate nullity 4

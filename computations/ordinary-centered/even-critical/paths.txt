@@ -1,0 +1,4 @@
+prime 1000003
+100 pairs of swaps
+1040 binary strip containments
+179 nonzero minimal projections
