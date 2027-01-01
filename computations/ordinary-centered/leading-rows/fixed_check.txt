@@ -1,0 +1,12 @@
+Role and tag recovery 200425 rectangular rounding tests 20000
+Annulus assignments and recovered old tags 21420 1376370
+Slot discrepancy and Casimir bounds 45410
+Terminal interlacing versus Pieri 10616
+interlacing Casimir tests 125197
+stabilized monomial exchange tests 7000
+ordered adjacency frequencies 448
+rank-by-rank correction and parity tests 73447
+Equal-size nested detector tests 1959
+Detector, corrections, distributed transfer and residual degrees 756
+nonidentity direction-filter substitutions 5877
+coefficient identities 1815 disjoint group tests 120
