@@ -1,0 +1,3 @@
+(3, 3, 5, 5) monomials 62 centered 14 image 6
+(3, 4, 4, 4) monomials 62 centered 13 image 6
+(3, 3, 3, 4, 4) monomials 195 centered 40 image 10

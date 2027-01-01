@@ -1,0 +1,7 @@
+x 1 q 3 labels 4 sum T-S 13
+x 1 q 4 labels 15 sum T-S 533
+x 1 q 5 labels 56 sum T-S 19128
+x 1 q 6 labels 210 sum T-S 1469965
+x 1 q 7 labels 792 sum T-S 179096678
+x 2 q 3 labels 10 sum T-S 145
+x 2 q 4 labels 35 sum T-S 7112

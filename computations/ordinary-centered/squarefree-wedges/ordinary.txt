@@ -1,0 +1,9 @@
+a 4 {'labels': 18, 'strict': 13, 'A only': 6, 'B only': 5, 'past missing-scalar (1)': 5, 'direct': 18, 'g=1': 5}
+a 5 {'labels': 100, 'strict': 93, 'A only': 36, 'B only': 24, 'past missing-scalar (1)': 36, 'direct': 100, 'g=1': 21}
+a 6 {'labels': 427, 'strict': 399, 'A only': 162, 'B only': 113, 'past missing-scalar (1)': 184, 'direct': 427, 'g=1': 84}
+a 7 {'labels': 1606, 'strict': 1507, 'A only': 580, 'B only': 516, 'past missing-scalar (1)': 861, 'g=1': 330}
+a 8 {'labels': 5753, 'strict': 5510, 'A only': 1784, 'B only': 2302, 'past missing-scalar (1)': 3609, 'g=1': 1287}
+8 9 (56, 10, 6) S T 176 197
+10 11 (86, 13, 7, 4) S T 22211 26208
+11 12 (103, 14, 7, 5, 3) S T 642464 811676
+12 13 (132, 15, 9) S T 6194 6471

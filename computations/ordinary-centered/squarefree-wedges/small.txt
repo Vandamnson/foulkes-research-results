@@ -1,0 +1,7 @@
+3 5 6 {'direct': 4, 'labels': 4, 'equal': 0, 'sum T-S': 13, 'sum JS': 7}
+4 6 7 {'direct': 15, 'labels': 15, 'equal': 0, 'sum T-S': 533, 'sum JS': 65}
+5 7 8 {'direct': 1, 'labels': 56, 'equal': 0, 'sum T-S': 19128, 'sum JS': 681}
+6 8 9 {'direct': 1, 'labels': 210, 'equal': 0, 'sum T-S': 1469965, 'sum JS': 17232}
+7 9 10 {'direct': 1, 'labels': 792, 'equal': 0, 'sum T-S': 179096678, 'sum JS': 649853}
+x=2 3 6 7 {'labels': 10, 'equal': 0, 'sum T-S': 145}
+x=2 4 7 8 {'labels': 35, 'equal': 0, 'sum T-S': 7112}

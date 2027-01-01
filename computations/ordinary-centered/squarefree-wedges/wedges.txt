@@ -1,0 +1,20 @@
+n N 3 3 columns (2,) rank 3 dimension 3
+n N 3 2 columns (2,) rank 2 dimension 3
+n N 3 3 columns (1, 1) rank 6 dimension 6
+n N 3 2 columns (1, 1) rank 4 dimension 6
+n N 4 4 columns (2, 2) rank 20 dimension 20
+n N 4 3 columns (2, 2) rank 17 dimension 20
+n N 5 5 columns (3, 3) rank 50 dimension 50
+n N 5 4 columns (3, 3) rank 46 dimension 50
+n N 4 4 columns (1, 1, 1) rank 20 dimension 20
+n N 4 3 columns (1, 1, 1) rank 16 dimension 20
+n N 5 5 columns (2, 2, 2) rank 175 dimension 175
+n N 5 4 columns (2, 2, 2) rank 165 dimension 175
+n N 5 5 columns (1, 1, 1, 1) rank 70 dimension 70
+n N 5 4 columns (1, 1, 1, 1) rank 66 dimension 70
+n N 4 4 columns (2, 1) rank 20 dimension 20
+n N 5 4 columns (2, 2) rank 50 dimension 50
+n N 5 5 columns (3, 1) rank 45 dimension 45
+n N 5 5 columns (2, 2, 1) rank 175 dimension 175
+n N 5 5 columns (2, 1, 1) rank 105 dimension 105
+n N 6 5 columns (3, 2) rank 210 dimension 210
