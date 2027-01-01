@@ -32,3 +32,7 @@ The following are included with exact outputs. Only the interpolation test uses 
 | [Exponent arithmetic](powers.py) · [log](powers.txt) | 69 strict inequalities at each of the three choices of $d$, using rational arithmetic. This checks selected power separations, not the estimates from which they arise. |
 
 The computations use [the earlier permutation helpers](../cycle-roots/recurrence.py), [the character and strip helpers](../cycle-roots/pieri.py), [the site enumeration](../cycle-roots/ordinary.py), [partitions](../common-roots/cluster.py) and [character tables](../common-roots/full.py). The latter site enumeration also loads [leading](../leading-interval/leading.py), [interval](../ternary-interval/interval.py), [columns](../ternary-pairs/columns.py) and [exact](../ternary-deviations/exact.py). See [reproduction instructions](README.md#reproduction) and [file hashes](SHA256SUMS).
+
+## Correction on 1 January 2027
+
+In [the large-removal estimate](Tail.md#4-larger-removals) the log cost of an inverse moment can be as large as the available bound $D_i a^{-1000d}$. The earlier exponent $1-5000d$ did not follow from this bound. Using $D_i\le a(\log a)^{10}$ gives $O(a^{1-999d})$ uniformly for the three allowed values of $d$. This is still $o(a^{1-150d})$, so the displacement gain in the lemma and its applications are unchanged.

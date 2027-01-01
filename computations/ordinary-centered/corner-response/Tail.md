@@ -132,8 +132,8 @@ $$
   a^{-1000d l_i}D_i^{l_i}/(D_i-h_i)_{l_i}
                   \le \exp(D_i a^{-1000d})
 $$
-by [the inverse moment bound (4)](../strip-moments/Strips.md#2-application-to-inverse-moments), including value one for an empty remainder. Sum over the polynomially many powers and at most $\exp(a^{.6})$ strip chains as in that argument. Relative to the real crossing-free product we have log cost at most $O(a^{1-5000d})$ from its residual scalar, the small prefactor and these site costs. The site product before this scalar is bounded by its positive real value. Together with (2), the total log cost against $H_*$ is at most
+by [the inverse moment bound (4)](../strip-moments/Strips.md#2-application-to-inverse-moments), including value one for an empty remainder. Indeed $(D_i-h_i)_{l_i}\ge l_i!$ on the stated range. Sum over the polynomially many powers and at most $\exp(a^{.6})$ strip chains as in that argument. Since $D_i\le a(\log a)^{10}$ and $d$ ranges over a fixed finite set of positive numbers, $D_i a^{-1000d}=O(a^{1-999d})$. Relative to the real crossing-free product we have log cost at most $O(a^{1-999d})$ from its residual scalar, the small prefactor and these site costs. The site product before this scalar is bounded by its positive real value. Together with (2), the total log cost against $H_*$ is at most
 $$
-              -\delta h/2+O(a^{1-5000d}+a^{.8}+N^6)+a^{1+10d}\delta^2 .
+              -\delta h/2+O(a^{1-999d}+a^{.8}+N^6)+a^{1+10d}\delta^2 .
 $$
 Here $\delta h>a^{1-150d}$ while the last term is $a^{1-190d}$. This proves (1) also for the larger removals. $\square$
