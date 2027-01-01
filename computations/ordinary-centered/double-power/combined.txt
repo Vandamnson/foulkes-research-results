@@ -1,0 +1,5 @@
+K,q pairs 1083
+simultaneous power extractions 372978
+low-support scalar comparisons 6438
+grouped two-row checks 22701
+K=2,q=5 incidence multisets and remaining doubled stars (324632, 10)
