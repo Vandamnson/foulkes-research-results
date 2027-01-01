@@ -1,0 +1,5 @@
+small exact deletion tree {'states': 562, 'transitions': 1936, 'increments': 9680, 'conditional': 10840, 'leaves': 330, 'paths': 7920}
+pinned clock paths {'couplings': 121, 'thresholds': 231, 'not_reached': 132}
+grouped exact deletion tree {'states': 144, 'transitions': 432, 'blocked': 336, 'increments': 2160, 'conditional': 4400, 'leaves': 32, 'path_digits': 108}
+polynomial Gaussian moments {'types': 110, 'monomials': 2077, 'moments': 840, 'last_row': 330, 'rectangle': 180}
+Gram Chernoff exponents at least 1/600 locally and 1/200000 globally

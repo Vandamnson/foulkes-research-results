@@ -1,0 +1,3 @@
+Permutation evaluation matrices and exact entries 18 89436
+Weyl gain and loss for a removed rectangle 287
+Examples with even parts, dominance and prescribed size 28

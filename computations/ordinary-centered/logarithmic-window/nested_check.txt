@@ -1,0 +1,4 @@
+Weight-dependent caps, two reserves for probes and parity 135
+Residual graphs and those requiring edges at I 24662 2540
+Recovered monomials after Artinian unit cancellation 9
+Placements before testing, then after J, I and marker tests 40320 1440 96 4
