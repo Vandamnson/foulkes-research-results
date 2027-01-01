@@ -1,0 +1,305 @@
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1.1in,top=1.05in,bottom=1in,headheight=16pt,headsep=16pt]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{newpxtext,newpxmath}
+\usepackage[scaled=.93]{sourcesanspro}
+\usepackage{microtype,xcolor,fancyhdr,enumitem,titlesec}
+\definecolor{ink}{HTML}{182B39}
+\definecolor{blue}{HTML}{105B67}
+\definecolor{pale}{HTML}{EBF4F3}
+\usepackage[colorlinks=true,urlcolor=blue,linkcolor=blue,citecolor=blue,
+ pdftitle={Concentration of possible counterexamples to the Foulkes inequality},
+ pdfsubject={Two conditional reductions for uniform asymptotic Schur positivity},
+ pdfauthor={}]{hyperref}
+\usepackage{bookmark}
+\linespread{1.115}
+\setlength{\parskip}{.54em}
+\setlength{\parindent}{0pt}
+\setlength{\abovedisplayskip}{.60em}
+\setlength{\belowdisplayskip}{.60em}
+\setlength{\abovedisplayshortskip}{.36em}
+\setlength{\belowdisplayshortskip}{.36em}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{blue}ORDINARY FOULKES INEQUALITY}
+\fancyhead[R]{\small\sffamily\color{ink}Research draft\quad\textperiodcentered\quad 1 January 2027}
+\fancyfoot[L]{\small\sffamily\color{ink}Uniform asymptotic comparison\quad\textperiodcentered\quad Conditional on the cited inputs}
+\fancyfoot[R]{\sffamily\bfseries\color{blue}\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\renewcommand{\footrulewidth}{.25pt}
+\titleformat{\section}{\sffamily\color{blue}\Large\bfseries}{\thesection}{.7em}{}
+\titlespacing*{\section}{0pt}{.8em}{.45em}
+\newcommand{\head}[1]{\textcolor{blue}{\sffamily\bfseries #1}\quad}
+\newcommand{\src}[2]{\href{#1}{\textsf{#2}}}
+\newcommand{\ellp}{\ell(\lambda)}
+\newcommand{\C}{\mathbb C}
+\newcommand{\LiuR}[1]{https://hexagonmath.org/pdf/2612.05492v3\#page=#1}
+\newcommand{\LiuG}[1]{https://hexagonmath.org/pdf/2612.06971v1\#page=#1}
+\newcommand{\Peng}{https://hexagonmath.org/pdf/2612.00293v2\#page=1}
+\newcommand{\proj}[1]{https://github.com/Vandamnson/foulkes-research-results/blob/4df0dd8df0208536b3034e44653e8aa65e585f5e/computations/ordinary-centered/#1}
+\newcommand{\disp}[1]{\par\begingroup\setlength{\fboxsep}{10pt}\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\par\endgroup}
+\raggedbottom
+\begin{document}
+\color{ink}
+\pdfbookmark[1]{Concentration and the two reductions}{p1}
+{\sffamily\bfseries\fontsize{25}{28}\selectfont
+Concentration of possible counterexamples\\[-1pt]
+to the Foulkes inequality\par}
+\vspace{.45em}
+{\large\itshape Two conditional reductions for the uniform asymptotic problem\par}
+\vspace{.55em}
+Let $1\le a\le b$ be integers and $\lambda\vdash ab$. Set
+\[
+       S=[s_\lambda]h_a[h_b],\qquad T=[s_\lambda]h_b[h_a].
+\]
+Foulkes' conjecture in characteristic zero asks whether $S\le T$. Call a triple
+$(a,b,\lambda)$ with $S>T$ a failure. The question here is whether failures can occur
+for arbitrarily large $a$, allowing $b$ and the shape to vary without restriction.
+
+\disp{\head{Concentration}Assume the three preprint results stated on page 2.
+There is an absolute integer $K$ such that every failure with sufficiently large $a$
+satisfies, with $\eta=10^{-6}$,
+\[
+  \sum_{i>K}\lambda_i\le 3b\,a^{1-\eta},
+  \qquad \lambda_1\ge \frac{ab}{2K}.
+\]
+In particular, the first $K$ rows would contain a fraction $1-o(1)$ of the area,
+uniformly in $b$. The proof gives a bound below every row, including when $b\ge2a$.}
+
+\vspace{.23em}
+\head{How this reduces the conjecture}It suffices for the asymptotic problem to
+prove the comparison on diagrams with $\lambda_1\ge a^2/(2K)$. This is one fixed
+case of a \src{\proj{corner-response/Proof.md}}{project draft on polynomial gaps}.
+Together the statements would imply
+\begin{equation}
+    \exists a_0\ \ \forall b\ge a\ge a_0\ \ \forall\lambda\vdash ab,
+                  \qquad S\le T.                                      \label{eq:goal}
+\end{equation}
+A different proof of the implication, on page 4, combines a comparison for wide
+diagrams with two estimates near a rectangle.
+
+\head{Relation to earlier work}Mingchang Liu already deduced \eqref{eq:goal}
+conditionally from five project comparisons in
+\src{\LiuG{3}}{Theorem A and Table 1}. We use his growth and trace estimates,
+his work near a rectangle, and parts of his reductions. We do not assume
+his conditional conclusion. Both arguments here retain research inputs
+that require independent review.
+
+\head{Scope}Even if all inputs hold, no effective $a_0$ follows here. The unresolved
+finite problem is described on page 4. Neither implication settles the full
+conjecture or exhibits an injective map. Page 5 records the sources and the scope of the two formal checks.
+\newpage
+\section{Which rank detects a large spread?}
+
+If $a=b$, the two coefficients agree. If $\ellp>a$, then $S=0$ by the horizontal
+strip rule applied to the tensor product of $a$ symmetric powers. Suppose
+$a<b$ and $\ellp\le a$. Pad $\lambda$ by zeros. Write $g=b-a$, $\mu=\lambda_{\lfloor a/2\rfloor+1}$,
+and for $a\le n\le b$ set
+\begin{equation}
+ J_n=\sum_{i=1}^{\lfloor n/2\rfloor}
+          \log\left(1+\frac{\lambda_i-\lambda_{n+1-i}}{n}\right).
+                                                               \label{eq:spread}
+\end{equation}
+Let $D_n=\dim\mathbf S_\lambda\C^n$ and $K_n$ be a weight multiplicity where
+the entries of the weight differ by at most one. Such a weight is maximal in
+multiplicity by the two-coordinate $\mathfrak{sl}_2$ strings. At $n=a,b$ put
+$M_a=S$, $M_b=T$.
+
+\head{Three inputs}We record exactly the estimates used to prove concentration.
+\begin{enumerate}[leftmargin=1.6em,label=\textcolor{blue}{\sffamily\bfseries\arabic*.},nosep,itemsep=.45em]
+\item \src{\Peng}{Peng, Theorem 1.2.} The canonical multiplication to the
+representation with multiplicity $S$ is surjective if $b\ge(a-1)^2-3$.
+Thus a failure has $b<a^2$.
+\item \src{\LiuG{2}}{Liu, Theorem B and (1.2).} There are constants $c,D>0$
+with $cD>20$ such that for all large $n$ with $\ellp\le n$, $|\lambda|\le 2n^2$ and
+$J_n\ge D\log n$, one has $K_{n+1}\ge e^{cJ_n}K_n$. At an endpoint satisfying
+these conditions, $M_n=(1+o(1))K_n/n!$. Increase $D$ to at least 20.
+\item \src{\LiuR{49}}{Liu, Corollary 9.1.} For any fixed $B,C>0$, there are no
+failures at sufficiently large $a$ with $J_a\le B\log a$, $g\mu\le Ca\log a$,
+and $\mu\ge2a^{1-\eta}$. Here $\eta=10^{-6}$.
+\end{enumerate}
+
+\head{Proof of concentration}Assume a failure at large $a$. Since there are at most
+$(1+ab)^b$ weights at rank $b$, the second input implies
+\begin{equation}
+    J_b\ge D\log b\quad\Longrightarrow\quad
+    T\ge \frac{D_b}{2b!(1+ab)^b}.
+                                                               \label{eq:endpoint}
+\end{equation}
+The log of the denominator is at most $4b\log b$ eventually. Since $S$ counts
+permutation invariants at the constant weight in rank $a$, we have $S\le K_a\le D_a$.
+
+\head{Case $b\ge2a$}We use the second input only at rank $b$, where
+$ab\le b^2$. Each nonzero row in \eqref{eq:spread} faces a zero.
+The Weyl dimension formula gives
+\[
+ \log\frac{D_b}{D_a}
+   =\sum_{l=a+1}^b\sum_{i=1}^a \log\left(1+\frac{\lambda_i}{l-i}\right)
+   \ge g\sum_{i=1}^a\log\left(1+\frac{\lambda_i}{b}\right)=g J_b.
+\]
+As $g\ge b/2$, the inequality $J_b\ge D\log b$ would force $T>D_a$ by
+\eqref{eq:endpoint}. Thus $J_b<D\log b\le 2D\log a$. This treats every
+large ratio at once, without a growth estimate at any intermediate rank.
+
+\newpage
+\section{The first rows carry almost all the area}
+
+\head{Case $a<b<2a$}Here $ab\le2n^2$ at every rank $a\le n\le b$.
+Padding can only increase the first $\lfloor a/2\rfloor$ paired differences.
+Concavity gives $J_n\ge(a/n)J_a$. If $J_a\ge4D\log a$, then
+$J_n\ge D\log n$ throughout. The two endpoint estimates and the growth
+of $K_n$ in each step give
+\[
+       \frac TS\ \ge\ (1+o(1))\exp\big(cgJ_a/2-g\log b\big)>1.
+\]
+So $J_a<4D\log a$. Write $r=\lfloor a/3\rfloor\ge a/4$ for large $a$.
+By area $\mu\le 2b$, whence $v=\log(1+\mu/b)\ge\mu/(3b)$. At least
+$\min(g,r)$ of the first $r$ rows face zeros in $J_b$. In the Weyl quotient
+all $rg$ pairs of these rows with added zeros contribute at least $v$ in log.
+Consequently
+\[
+ J_b\ge v\min(g,r)\ge \frac{g\mu}{12b},\qquad
+ \log(D_b/D_a)\ge rgv\ge\frac{ag\mu}{12b}.
+\]
+If $g\mu\ge400D a\log a$, these exceed $D\log b$ and $4b\log b$ respectively.
+Again \eqref{eq:endpoint} is impossible. The third input with
+$B=4D,\ C=400D$ forces $\mu<2a^{1-\eta}$.
+
+\head{A bound below any row}Take $n=b$ for $b\ge2a$ and $n=a$ otherwise.
+Then $J_n\le4D\log a$ and $m=\lambda_{\lfloor n/2\rfloor+1}<2a^{1-\eta}$.
+For $1\le i\le a$ put
+\[
+ x_i=\log\left(1+\frac{(\lambda_i-\lambda_{n+1-i})_+}{n}\right).
+\]
+These are decreasing and nonnegative with sum $J_n$. One member of every
+pair has length at most $m$, so $\lambda_i\le m+n(e^{x_i}-1)$. Fix $0\le k\le a$.
+For $i>k$, the first $k+1$ terms give $x_i\le u=4D\log a/(k+1)$. The chord
+bound on $[0,u]$ yields $e^{x_i}-1\le x_i(e^u-1)/u$. Summing yields
+\begin{equation}
+ \boxed{\displaystyle
+       \sum_{i>k}\lambda_i\le (a-k)m+n(k+1)\big(a^{4D/(k+1)}-1\big).}
+                                                               \label{eq:tail}
+\end{equation}
+Take $K=\lceil8D\rceil$. The right side of \eqref{eq:tail} is then at most
+$2a^{2-\eta}+(K+1)b\sqrt a\le3ba^{1-\eta}$ eventually. For $b\ge2a$ the
+first term can be omitted because $m=0$. The first $K$ rows therefore
+carry at least half the area for large $a$, proving $\lambda_1\ge ab/(2K)$.
+\hfill$\square$
+
+\head{Application}The third alternative in
+\src{\proj{corner-response/Proof.md}}{the polynomial-gap draft, Theorem 1},
+at $\epsilon=1/(2K)$, would exclude all such shapes since $ab\ge a^2$.
+This proves the implication to \eqref{eq:goal}.
+
+\newpage
+\section{A second argument using the variation}
+
+The following proof of \eqref{eq:goal} uses the first rectangle theorem
+of Liu and two project estimates. The reduction is useful because the
+cutoffs use a single constant. Let
+\[
+ E=\sum_{i=1}^a(\lambda_i-b)_+,\quad
+ R_n=\sum_{1\le i<j\le n}(\lambda_i-\lambda_j),\quad
+ v_b=\frac{\sum_{i=1}^b(\lambda_i-a)^2+R_b}{b^2-1}.
+\]
+The excess $E$ counts the boxes strictly to the right of the rectangle $(b^a)$.
+
+\head{Hypotheses}Assume the following comparisons for $\ellp\le a$ and $a<b$.
+Each says $S\le T$ under the indicated conditions.
+\begin{enumerate}[leftmargin=1.6em,label=\textcolor{blue}{\sffamily\bfseries\arabic*.},nosep,itemsep=.45em]
+\item For large $a$ and $\lambda_1\ge2a$, use the
+\src{\proj{adjacent-first-row/Proof.md}}{first-row draft, (1)}. Its actual
+threshold is $a+a^{.999}$.
+\item For some absolute $A>0$ and large $b$, if $\lambda_1<2a$ and
+$v_b\ge A\log b$, use the
+\src{\proj{logarithmic-bound/Comparison.md}}{logarithmic variation draft, (1)}.
+Its width factor $\max(1,(\lambda_1-a)/b)$ is one here.
+\item For every fixed $C>0$ and sufficiently large $a$, if $g\le C\log a$
+and $E\le Ca\log a$, use \src{\LiuR{1}}{Liu, Theorem A near a rectangle}.
+\end{enumerate}
+
+\head{Proof}Let $I=\{i\le a:\lambda_i>b\}$. The pairs across this cut
+contribute exactly $aE$ to $R_a$, since
+\[
+  \sum_{i\in I,\ j\notin I,\ j\le a}(\lambda_i-\lambda_j)
+       =a\sum_{i\in I}\lambda_i-|I|ab.
+\]
+The other pairs are nonnegative. Each of the $g$ appended zeros contributes
+$ab$, so
+\begin{equation}
+             (b^2-1)v_b\ge R_b=R_a+gab\ge aE+gab.                \label{eq:cut}
+\end{equation}
+In a large failure the first two comparisons give $b\le\lambda_1<2a$
+and $v_b<A\log b$, using the average of the first $a$ rows. Now
+\eqref{eq:cut} implies
+\[
+ g< A(b/a)\log b\le4A\log a,\qquad E<A(b^2/a)\log b\le8Aa\log a.
+\]
+The third input at the single value $C=8A$ completes the argument. The
+maximum of the three thresholds and $2$ works because $b\ge a$.
+\hfill$\square$
+
+\head{The finite problem}Either deduction of \eqref{eq:goal}, combined with
+Peng's quadratic bound, would leave only $a<a_0$ and $a<b<(a-1)^2-3$.
+No usable $a_0$ follows. For example, $3a^{-\eta}\le1/2$ in the first argument
+alone requires $a\ge6^{10^6}$. The inputs have their own unspecified thresholds.
+An isolated failure below them is still possible.
+
+\newpage
+\section{Dependencies and verification}
+
+\head{Attribution}The bounded-ratio part of the concentration proof follows
+the first part of \src{\LiuG{3}}{Liu's Proposition 2.1}. The paired differences
+and the subsequence argument for a bounded number of long rows occur in
+\src{\LiuR{50}}{Lemma 9.2 and \S9.4 of his rectangle paper}. We give the direct
+rank-$b$ argument for large ratios and the bound \eqref{eq:tail} for every $k$.
+The project inputs to the two reductions share predecessors. Agreement of
+the conclusions cannot certify those inputs.
+
+\head{What was checked}The accompanying directory contains two Lean files
+checked with Lean 4.34.1 and Mathlib. Both report only the standard axioms
+of propositional extensionality, classical choice and quotient soundness.
+
+\begin{itemize}[leftmargin=1.45em,nosep,itemsep=.5em]
+\item \texttt{Concentration.lean} proves the exponential sum bound and the
+row estimate behind \eqref{eq:tail}. It accepts an upper bound on $J_n$.
+\item \texttt{Reduction.lean} proves \eqref{eq:cut}, both logarithmic cutoffs
+and the uniform implication on page 4 for an arbitrary comparison predicate,
+taking the three comparisons as explicit hypotheses.
+\end{itemize}
+
+The finite checks include 7,210 partitions and 175,727 choices of rank and cut
+in the area inequality. The scripts compare integer powers after clearing
+denominators. Separate tests check steps in predecessor arguments. These
+checks leave the plethysm estimates and their asymptotic thresholds open
+to independent review.
+
+\subsection*{\sffamily\color{blue}Sources}
+\small
+\begin{enumerate}[leftmargin=1.7em,label=\textcolor{blue}{[\arabic*]},nosep,itemsep=.48em]
+\item M. Liu. \src{\LiuR{1}}{Foulkes inequalities near a rectangle}.
+Hexagon 2612.05492v3. Theorem A, Corollary 9.1 and \S9.
+\item M. Liu. \src{\LiuG{1}}{A reduction of the uniform asymptotic Foulkes conjecture
+to five comparisons}. Hexagon 2612.06971v1. Theorem B, formula (1.2),
+Table 1 and Proposition 2.1.
+\item X. Peng. \src{\Peng}{Foulkes' conjecture at the quadratic boundary and for
+the seventh, eighth and ninth symmetric powers}. Hexagon 2612.00293v2.
+Theorem 1.2.
+\item \src{\proj{corner-response/Proof.md}}{The ordinary Foulkes comparison
+for gaps above a fixed positive power}. Project draft, Theorem 1,
+with the \src{\proj{corner-response/Tail.md}}{corrected inverse moment estimate}.
+\item \src{\proj{adjacent-first-row/Proof.md}}{First-row comparison at every gap}.
+Project draft, equation (1).
+\item \src{\proj{logarithmic-bound/Comparison.md}}{Ordinary Foulkes at logarithmic
+variation}. Project draft, equation (1).
+\end{enumerate}
+
+\vspace{.45em}
+{\sffamily\color{blue}Project references point to revision \texttt{4df0dd8}.
+This research draft was developed with OpenAI Codex. Independent review is pending.}
+\end{document}

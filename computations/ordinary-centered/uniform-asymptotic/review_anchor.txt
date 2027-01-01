@@ -1,0 +1,12 @@
+alphabet,regular,d,c,H,beta: 4 3 2 1 1 (4, 3, 2) 50
+Full rank 50 simultaneous choices 6
+alphabet,regular,d,c,H,beta: 4 3 2 2 2 (6, 5, 4) 52
+Full rank 52 simultaneous choices 6
+alphabet,regular,d,c,H,beta: 5 4 2 1 2 (4, 4, 4, 2) 24
+Full rank 24 simultaneous choices 6
+alphabet,regular,d,c,H,beta: 5 4 3 1 1 (4, 3, 2, 1) 112
+Full rank 112 simultaneous choices 24
+alphabet,regular,d,c,H,beta: 5 3 2 2 2 (6, 5, 3) 72
+Full rank 72 simultaneous choices 6
+alphabet,regular,d,c,H,beta: 5 4 2 2 4 (7, 7, 6, 5) 16
+Full rank 16 simultaneous choices 6

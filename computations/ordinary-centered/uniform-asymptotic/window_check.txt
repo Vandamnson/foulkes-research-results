@@ -1,0 +1,6 @@
+padded partitions 7210
+area tests across intermediate ranks and all cuts 175727
+nonrectangular equalities R_a = a E 158
+width at most 2a 1512
+intermediate and final rank tests of n J_n >= a J_a 21952
+median and Weyl product tests 7007

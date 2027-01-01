@@ -1,0 +1,7 @@
+3 2 {'full': 9, 'certified': 102, 'certified positive': 8, 'positive with spectator': 5, 'decompositions': 27, 'negative controls': 38}
+3 3 {'full': 18, 'certified': 915, 'certified positive': 41, 'positive with spectator': 34, 'decompositions': 108, 'negative controls': 233}
+3 4 {'full': 34, 'certified': 4534, 'certified positive': 185, 'positive with spectator': 172, 'decompositions': 340, 'negative controls': 1014}
+4 2 {'full': 15, 'certified': 248, 'certified positive': 11, 'positive with spectator': 8, 'decompositions': 45, 'negative controls': 79}
+4 3 {'full': 34, 'certified': 2423, 'certified positive': 91, 'positive with spectator': 83, 'decompositions': 204, 'negative controls': 704}
+4 4 {'full': 51, 'certified': 8929, 'certified positive': 454, 'positive with spectator': 437, 'decompositions': 510, 'negative controls': 2767}
+total {'full': 161, 'certified': 17151, 'certified positive': 790, 'positive with spectator': 739, 'decompositions': 1234, 'negative controls': 4835}

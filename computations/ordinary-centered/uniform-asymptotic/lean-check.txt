@@ -1,0 +1,3 @@
+'FoulkesReduction.ordered_pair_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FoulkesReduction.rectangle_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FoulkesReduction.uniform_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]

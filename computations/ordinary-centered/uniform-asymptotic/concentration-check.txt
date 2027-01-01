@@ -1,0 +1,2 @@
+'FoulkesConcentration.exponential_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FoulkesConcentration.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
