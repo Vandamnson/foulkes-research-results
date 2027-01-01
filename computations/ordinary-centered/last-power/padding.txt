@@ -1,0 +1,10 @@
+edge 4 2 source, marked, correction 0 1 1
+edge 4 3 source, marked, correction 0 0 0
+edge 4 4 source, marked, correction 0 1 1
+4 {'steps': 24, 'strict after padding': 11, 'small gap': 3, 'nonzero correction': 2}
+edge 5 5 source, marked, correction 0 0 0
+5 {'steps': 104, 'strict after padding': 50, 'small gap': 1, 'nonzero correction': 0}
+edge 6 6 source, marked, correction 0 1 1
+6 {'steps': 410, 'strict after padding': 201, 'small gap': 1, 'nonzero correction': 1}
+edge 7 7 source, marked, correction 0 0 0
+7 {'steps': 1572, 'strict after padding': 777, 'small gap': 1, 'nonzero correction': 0}

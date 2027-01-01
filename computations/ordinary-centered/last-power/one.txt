@@ -1,0 +1,16 @@
+K,q pairs 1005
+scalar extractions 357095
+low-support Specht comparisons 5794
+combined two-row bounds 12972
+minimum (5, 1, ()) 1
+minimum (5, 1, (1,)) -1
+minimum (5, 2, ()) 2
+minimum (5, 2, (1,)) 1
+minimum (5, 2, (2,)) 1
+minimum (5, 2, (1, 1)) -1
+minimum (6, 1, ()) 0
+minimum (6, 1, (1,)) -1
+minimum (6, 2, ()) 2
+minimum (6, 2, (1,)) 3
+minimum (6, 2, (2,)) 0
+minimum (6, 2, (1, 1)) -1
