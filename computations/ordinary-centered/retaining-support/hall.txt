@@ -1,0 +1,4 @@
+comparisons and minimum integer ratio 7170 29
+orbit edges 220
+propagated parameter sets 468
+corollary endpoints 898005
