@@ -1,0 +1,2 @@
+full comparisons 34
+indices [('adjacent', 155), ('gap', 48), ('no subtraction', 55), ('odd division', 11), ('reflection', 262)]

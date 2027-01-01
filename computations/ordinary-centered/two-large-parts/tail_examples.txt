@@ -1,0 +1,2 @@
+2756 length and excess pairs, 1196 constructed witnesses
+Checked the example at orders 61 and 62

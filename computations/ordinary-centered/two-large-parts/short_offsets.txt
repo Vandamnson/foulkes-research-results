@@ -1,0 +1,3 @@
+presentation 1360
+support bounds [('residual', 240034), ('width', 122486)]
+pairs [('double', 684503), ('endpoint', 18), ('long', 1696473), ('single', 5587735)]
