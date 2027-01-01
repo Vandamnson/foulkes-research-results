@@ -1,0 +1,1 @@
+{'parameter triples': 17303, 'direct cap': 1656505, 'U5 power 0': 1507245, 'exceptional': 158436, 'balanced d': 8364, 'U5 power 1': 226340, 'lifted cap': 154536, 'U5 power 2': 77456, 'high d': 371447, 'shared marker degrees': 77456}

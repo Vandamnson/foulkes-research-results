@@ -1,0 +1,1 @@
+{'tests': 20, 'nonzero coefficients': 119251, 'U5 power 0': 4, 'after donor multiplication': 7, 'U5 power 1': 8, 'U5 power 2': 8}
