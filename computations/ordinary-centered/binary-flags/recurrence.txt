@@ -1,0 +1,16 @@
+negative 2 4 3 3 (2,) G2 -1
+negative 2 4 3 3 (2,) G3 -1
+negative 2 6 5 5 (2,) G2 -1
+negative 2 6 5 5 (2,) G3 -1
+negative 2 7 5 5 (4,) G2 -1
+negative 2 7 5 5 (4,) G3 -1
+negative 3 4 6 4 (2,) G3 -1
+negative 3 6 8 8 (2,) G3 -1
+negative 3 8 11 11 (2,) G3 -1
+negative 5 10 27 20 (3,) G3 -1
+negative 6 11 36 27 (3,) G3 -3
+negative 7 12 46 36 (2,) G3 -1
+negative 3 5 6 6 (2, 1) G3 -1
+negative 4 6 10 8 (3, 3) G2 -1
+negative 4 6 10 8 (3, 3) G3 -1
+Counter({'checked': 5865, 'negative G3': 12, 'negative G2': 4})

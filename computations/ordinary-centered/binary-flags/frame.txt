@@ -1,0 +1,11 @@
+checked orders 5 1
+checked orders 7 1
+checked orders 7 2
+checked orders 9 2
+checked orders 9 3
+checked orders 11 3
+checked orders 11 4
+checked orders 13 4
+checked orders 13 5
+checked orders 15 5
+{'shear identities': 6345, 'pair leading terms': 150}

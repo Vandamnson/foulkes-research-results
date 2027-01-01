@@ -1,0 +1,34 @@
+checked 3 5 3
+checked 4 6 3
+checked 5 8 3
+checked 6 8 3
+checked 7 9 3
+checked 8 9 3
+checked 4 5 4
+checked 5 6 4
+correction 1 452
+correction 2 93
+correction 3 0
+correction 4 0
+correction 5 0
+positive source 1 120
+positive source 2 87
+positive source 3 18
+positive source 4 0
+positive source 5 0
+source 1 983
+source 2 789
+source 3 563
+source 4 370
+source 5 220
+target 1 347
+target 2 488
+target 3 445
+target 4 335
+target 5 195
+obstruction 5 8 (23, 11, 6)
+order 0 source 33 target 77
+order 1 source 12 target 37
+order 2 source 1 target 11
+order 3 source 0 target 4
+order 4 source 2 target 1

@@ -1,0 +1,1 @@
+{'strip': 60, 'nonzero kernel in at least one orientation': 52, 'negative uncorrected G3': 3, 'stable corrected': 36}

@@ -1,0 +1,5 @@
+partial fractions and balanced formula checked for 8 <= n <= 1000, n even
+n 8 start (27, 21, 2) [4, 7] end (30, 23, 2) [3, 5] balanced (19, 19, 2) [1, 2] G3 -1
+n 10 start (32, 26, 2) [11, 15] end (35, 28, 2) [5, 8] balanced (24, 24, 2) [6, 7] G3 -1
+n 12 start (37, 31, 2) [8, 14] end (40, 33, 2) [5, 8] balanced (29, 29, 2) [3, 6] G3 -3
+n 14 start (42, 36, 2) [17, 24] end (45, 38, 2) [7, 11] balanced (34, 34, 2) [10, 13] G3 -3

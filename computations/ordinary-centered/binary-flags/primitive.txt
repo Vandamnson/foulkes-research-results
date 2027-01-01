@@ -1,0 +1,68 @@
+done 3 4 3
+done 4 5 3
+done 5 6 3
+failed 5 8 (23, 11, 6) 4 2 1
+failed 5 10 (25, 17, 8) 5 5 2
+failed 5 12 (31, 19, 10) 5 7 4
+done 6 7 3
+failed 6 9 (30, 19, 5) 6 1 0
+failed 6 10 (35, 17, 8) 5 9 7
+failed 6 10 (34, 20, 6) 6 2 0
+failed 6 11 (38, 21, 7) 6 2 0
+failed 6 12 (42, 22, 8) 6 4 0
+failed 6 13 (46, 23, 9) 6 4 0
+failed 7 8 (35, 15, 6) 5 7 6
+failed 7 8 (34, 18, 4) 6 1 0
+done 7 8 3
+failed 7 9 (39, 19, 5) 6 1 0
+failed 7 10 (45, 17, 8) 5 15 12
+failed 7 10 (44, 20, 6) 6 3 0
+failed 7 11 (49, 21, 7) 6 2 0
+failed 7 12 (54, 22, 8) 6 5 0
+failed 7 13 (59, 23, 9) 6 5 0
+failed 7 14 (64, 24, 10) 6 8 1
+failed 8 8 (43, 15, 6) 5 9 8
+failed 8 8 (42, 18, 4) 6 1 0
+failed 8 9 (48, 19, 5) 6 1 0
+done 8 9 3
+failed 8 10 (55, 17, 8) 5 19 16
+failed 8 10 (54, 20, 6) 6 3 0
+failed 8 11 (60, 21, 7) 6 3 0
+failed 8 12 (66, 22, 8) 6 5 0
+failed 8 13 (72, 23, 9) 6 6 0
+failed 8 14 (78, 24, 10) 6 9 1
+failed 8 15 (84, 25, 11) 6 10 1
+done 3 4 4
+done 4 5 4
+done 5 6 4
+failed 5 8 (23, 11, 6, 0) 4 2 1
+failed 4 2
+failed 5 7
+failed 6 114
+nontrivial 1 1477
+nontrivial 2 1023
+nontrivial 3 290
+onetest 1 5677
+onetest 2 8254
+onetest 3 7573
+onetest 4 5563
+onetest 5 3795
+onetest 6 2350
+stable 1 4148
+stable 2 5876
+stable 3 5622
+stable 4 4557
+stable 5 3215
+stable 6 1946
+tested 1 14886
+tested 2 12835
+tested 3 10022
+tested 4 7383
+tested 5 5071
+tested 6 3097
+zerotest 1 2954
+zerotest 2 5077
+zerotest 3 6401
+zerotest 4 5529
+zerotest 5 3795
+zerotest 6 2350

@@ -1,0 +1,37 @@
+checked 4 6 3
+checked 5 8 3
+checked 6 8 3
+checked 7 9 3
+checked 8 9 3
+checked 4 5 4
+checked 5 6 4
+checked 5 7 4
+checked 6 7 4
+checked order 2 102
+checked order 3 71
+checked order 4 42
+checked order 5 20
+checked order 6 9
+negative source 2 0
+negative source 3 38
+negative source 4 1
+negative source 5 16
+negative source 6 0
+nonzero correction at r 1 183
+nonzero correction at r 2 3
+nonzero formal 2 99
+nonzero formal 3 30
+nonzero formal 4 0
+nonzero formal 5 0
+nonzero formal 6 0
+repeated first row 2 4
+repeated first row 3 2
+repeated first row 4 1
+repeated first row 5 0
+repeated first row 6 0
+binary residual 8 19 20 (324, 42, 14) 39
+binary residual 10 23 24 (475, 61, 16) 64
+binary residual 12 27 28 (654, 84, 18) 103
+binary residual 16 35 36 (1096, 142, 22) 251
+binary residual 20 43 44 (1650, 216, 26) 572
+binary residual 30 63 64 (3525, 471, 36) 3658
